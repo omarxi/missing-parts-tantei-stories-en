@@ -5,7 +5,7 @@ import os
 import struct
 from typing import Dict, Set
 
-PROFILES_PATH = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl/profiles.json"
+PROFILES_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "profiles.json")
 
 
 def _load_profile_map() -> Dict[str, str]:

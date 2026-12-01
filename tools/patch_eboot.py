@@ -253,7 +253,7 @@ def patch_eboot_bytes(eboot_data: bytes) -> bytes:
 
 
 if __name__ == "__main__":
-    base = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     in_p = os.path.join(base, "NPJH50689_EBOOT.BIN")
     with open(in_p, "rb") as f:
         patched = patch_eboot_bytes(f.read())

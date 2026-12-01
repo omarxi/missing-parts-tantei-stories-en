@@ -4,7 +4,7 @@ import glob
 import json
 import os
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH_SIZE = 100
 CONCURRENCY = 10
 MODEL = "flash"

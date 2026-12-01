@@ -15,7 +15,7 @@ import pspfs
 import sts_archive
 import tob
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG_ISO = os.path.join(BASE_DIR, "Missing Parts - The Tantei Stories Complete (Japan) (v1.01).iso")
 ORIG_DATA_DAT = os.path.join(BASE_DIR, "extracted/PSP_GAME/USRDIR/DATA.DAT")
 JSON_DIR = os.path.join(BASE_DIR, "script_json")

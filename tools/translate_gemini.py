@@ -17,7 +17,7 @@ import urllib.error
 import urllib.request
 from typing import Dict, List
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT_DIR = os.path.join(BASE_DIR, "script_json")
 BACKUP_DIR = os.path.join(BASE_DIR, "backups")
 GLOSSARY_PATH = os.path.join(BASE_DIR, "glossary.json")

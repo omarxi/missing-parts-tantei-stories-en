@@ -3,7 +3,7 @@
 import json
 import os
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROFILES_PATH = os.path.join(BASE_DIR, "profiles.json")
 
 with open(os.path.join(BASE_DIR, "glossary.json"), "r", encoding="utf-8") as gf:

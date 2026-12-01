@@ -9,7 +9,7 @@ import pspfs
 import sts_archive
 import tob
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DAT = os.path.join(BASE_DIR, "extracted/PSP_GAME/USRDIR/DATA.DAT")
 OUT_DIR = os.path.join(BASE_DIR, "script_json")
 

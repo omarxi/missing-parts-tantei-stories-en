@@ -344,7 +344,7 @@ def patch_sys01_imy(orig_bytes: bytes) -> bytes:
 if __name__ == "__main__":
     import pspfs
 
-    base = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     dat = os.path.join(base, "extracted/PSP_GAME/USRDIR/DATA.DAT")
 
     t2 = patch_title_imy(pspfs.read_file(dat, "TITLE2B.IMY"), is_glow=False)

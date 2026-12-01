@@ -4,7 +4,7 @@ import glob
 import json
 import os
 
-BASE_DIR = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARCHIVE = args.get("archive", "STS1")
 BATCH_SIZE = int(args.get("batch_size", 100))
 CONCURRENCY = int(args.get("concurrency", 12))
