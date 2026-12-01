@@ -1,0 +1,1925 @@
+{
+  "source": "STS6.DAT/s6_d04c_3_c.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･B落ﾁﾉC",
+      "en": "* B-fall to C"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ﾓﾄｶﾗC",
+      "en": "* Originally C"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･どｺﾆ逃げﾙﾂﾓﾘでｽｶ",
+      "en": "* Where do you think you're running?"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･1ﾂだｹ聞ｶｾﾃ下ｻｲ",
+      "en": "* Just let me ask one thing"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･話ｦ合ﾜｾﾙ",
+      "en": "* Play along"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･氷室ﾆ任ｾﾙ",
+      "en": "* Leave it to Himuro"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･話ｼｶｹﾃ時間ｦ稼ぐ",
+      "en": "* Stall for time by talking"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･問ｲﾂﾒﾃﾐﾙ",
+      "en": "* Try pressing him"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･観念ｼﾀフリｦｽﾙ",
+      "en": "* Pretend to give up"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･問ｲﾂﾒﾙ",
+      "en": "* Press him"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･外ﾆ誰ｶｲﾙ､ﾄ言ｳ",
+      "en": "* Say someone is outside"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･京香ﾆ逃げﾙﾖｳ言ｳ",
+      "en": "* Tell Kyoka to run"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･咄嗟ﾆ身ｦ伏ｾﾙ",
+      "en": "* Duck down immediately"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･京香ﾆ逃げﾛﾄ言ｳ",
+      "en": "* Tell Kyoka to run!"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "･カサギ製薬ﾉｺﾄ",
+      "en": "* About Kasagi Pharma"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "･異様ﾆ株価が高ｲｺﾄ",
+      "en": "* About the weird stock price"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "<fs 110>｢早ｸどｹ!!<fs>",
+      "en": "Get out of the way!"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "<fs 110>ｿﾚﾄﾓｺｺで死ﾆﾀｲｶ!?｣<fs>",
+      "en": "Or do you want to die here?!"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "駄目ｶ･･･｡",
+      "en": "No good..."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "どｳﾔﾗ背後ﾆｲﾙ奴ﾊ引ｷずﾘ出ｼ",
+      "en": "It seems drawing out the person"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "損ﾈﾀﾗｼｲ｡",
+      "en": "behind this is going to be tough."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "（ｼﾏｯﾀﾅ､逃げﾗﾚﾙｶﾓ･･｡",
+      "en": "(Damn, they might get away...)"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "ｲﾔ､逃げﾅｸﾃﾓどｳｾ警察ﾆﾓ",
+      "en": "No, even if they escape, the police"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "パーツ関係者ﾊｲﾙｼ･･･）",
+      "en": "have insiders everywhere anyway..."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "最悪､聞ｷ込ﾝだ証言ﾓ無駄ﾆﾅﾙｶﾓ",
+      "en": "At worst, the testimonies we gathered"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲ･･･｡",
+      "en": "might all go to waste..."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "氷室刑事が､ﾁﾗｯﾄ自分ﾉ腕時計ﾆ",
+      "en": "Detective Himuro glances at his"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "目ｦ向ｹﾃｶﾗ俺ﾉ方ｦ見ﾙ｡",
+      "en": "watch, then looks over at me."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "（･･･時間ｦ稼げｯﾃ事ｶ･･･?）",
+      "en": "(...Is he telling me to buy time...)"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢ｻｱ･･観念ｽﾙﾉﾊ",
+      "en": "Come now... The one who needs"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ｿﾁﾗﾉ方だ･･･｣",
+      "en": "to give up is you..."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "京香ｻﾝｦ押ｻｴﾂｹﾀﾏﾏ､塩武社長ﾊ",
+      "en": "Keeping Kyoka pinned, President Shiomi"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ｺﾁﾗﾍ迫ｯﾃｸﾙ｡",
+      "en": "presses forward toward us."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "（････ｼﾏｯﾀ･･･）",
+      "en": "(...Damn it...)"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "銃ぐﾗｲ持ｯﾃﾙｶﾓｼﾚﾅｲｯﾃ事ﾊ",
+      "en": "I should have anticipated that he"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "予想ｼﾄｸべｷだｯﾀ･･･｡",
+      "en": "might actually be carrying a gun..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "<fs 110>｢早ｸどｹ!!<fs>",
+      "en": "Get out of the way!"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "<fs 110>ｿﾚﾄﾓｺｺで死ﾆﾀｲｶ!?｣<fs>",
+      "en": "Or do you want to die here?!"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "氷室刑事が､ﾁﾗｯﾄ自分ﾉ腕時計ﾆ",
+      "en": "Detective Himuro glances at his"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "目ｦ向ｹﾃｶﾗ俺ﾉ方ｦ見ﾙ｡",
+      "en": "watch, then looks over at me."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "（･･･時間ｦ稼げｯﾃ事ｶ･･･?）",
+      "en": "(...Is he telling me to buy time...)"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢どｺﾆ逃げﾙﾂﾓﾘでｽｶ､",
+      "en": "Where do you think you're running,"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "今更･･･｣",
+      "en": "after all this...?"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ事貴様ﾆ教ｴﾃﾔﾙ",
+      "en": "I have no obligation to tell"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "義理ﾊﾅｲ!!｣",
+      "en": "the likes of you!"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "俺ﾉ言葉ｦ{遮/ｻｴぎ}ｯﾃ､塩武社長ﾊ怒鳴ﾙ｡",
+      "en": "President Shiomi barks, cutting me off."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "聞ｸ耳ﾅど持ｯﾃｲﾅｲﾄｲｳ雰囲気で､",
+      "en": "Looking in no mood to listen, he"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "京香ｻﾝﾆ銃口ｦ押ｼ当ﾃﾀ｡",
+      "en": "pressed the gun muzzle against Kyoka."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢<fs 110>ｿｺｦどｹ!!<fs>",
+      "en": "Move out of the way!"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "早ｸｼﾅｲﾄ､ｺﾉ女ﾉ頭が",
+      "en": "Do it fast, or this woman's head"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "吹ｷ飛ぶぞ!?｣",
+      "en": "is going to blow off?!"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢･･･ﾏｱ､待ﾁﾅｯﾃ｣",
+      "en": "...Now, hold on a second."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ﾉﾝびﾘｼﾀ口調で氷室刑事が",
+      "en": "Detective Himuro chimed in with"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "口ｦ挟ﾝだ｡",
+      "en": "a laid-back tone."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｺﾉ部屋ｶﾗ出ﾀﾄｺﾛで､",
+      "en": "Even if you make it out of this room,"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "非常線ﾊどｳﾔｯﾃ突破ｽﾙ気だ?｣",
+      "en": "how do you plan to break the cordon?"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ﾋ･･非常線･･･?｣",
+      "en": "Th-The cordon...?"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢ｵｲｵｲ､俺ﾊ一応刑事だﾖ?",
+      "en": "Come on, I'm a detective, you know?"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "何ﾉ手配ﾓｾずﾆ乗ﾘ込ﾝでｷﾀﾄでﾓ",
+      "en": "Did you really think I'd barge in here"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "思ｯﾃﾝﾉｶﾈ｣",
+      "en": "without making any arrangements?"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢･････!!｣",
+      "en": "...!!?"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "手配ﾅﾝﾃ､ｿﾝﾅ暇ｱｯﾀだﾛｳｶ･･｡",
+      "en": "Did he even have time to arrange that...?"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｲﾔ､巡回中ﾉ交通課ｶﾗﾓ隠ﾚﾃ出ﾃｷﾀ",
+      "en": "No, we even slipped past the traffic division"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ｸﾗｲだ､多分コレﾊﾊｯﾀﾘだ･･･｡",
+      "en": "on patrol, this is probably a bluff..."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢･･･俺達がｺｺﾍ向ｶｯﾃｶﾗ",
+      "en": "It's been quite a while since we"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ｶﾅﾘ経ｯﾃﾏｽｶﾗﾈ｣",
+      "en": "started heading here, after all."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢非常線ｦ張ﾘ終ﾜﾙﾆﾊ",
+      "en": "It should be plenty of time to finish"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "十分だﾄ思ｲﾏｽが｣",
+      "en": "setting up the cordon."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢ｳ･･････｣",
+      "en": "Ugh......"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｺｺｶﾗ逃げﾗﾚﾀﾄｺﾛで､",
+      "en": "Even if you escape from here,"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "都内ｶﾗﾊ出ﾗﾚﾝﾖ｡",
+      "en": "you won't leave Tokyo."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "･･･諦ﾒﾀ方がｲｲﾝじｬﾅｲｶ?｣",
+      "en": "...Don't you think it's better to give up?"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "<fs 110>｢じ･･冗談じｬﾅｲｯ!!｣<fs>",
+      "en": "Th-That's out of the question!"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "<fs 110>｢私ﾊﾏだ死ﾇ気ﾊﾅｲﾝだ!!<fs>",
+      "en": "I don't intend to die yet!"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "<fs 110>だｯﾀﾗ､非常線ﾄﾔﾗｦ解除ｻｾﾛ!｣<fs>",
+      "en": "Then call off this cordon nonsense!"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢･･･無茶言ｳﾅ､俺ﾆｿｺﾏでﾉ",
+      "en": "...Don't be absurd, do you think"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "権限がｱﾙﾄ思ｯﾃﾝﾉｶ?｣",
+      "en": "I have that kind of authority?"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗ上ﾉ奴ﾆﾔﾗｾﾚばｲｲ!",
+      "en": "Then have someone higher up do it!"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "解除ｽﾙﾏで､ｺﾉ女ﾊ放ｻﾝｶﾗﾅ!!｣",
+      "en": "I won't let this woman go until you do!"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "･･･どｳﾔﾗ､捕ﾏｯﾀﾗ命ﾊﾅｲﾄ",
+      "en": "...Looks like he thinks he won't survive"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "思ｯﾃﾙﾐﾀｲだﾅ･･･｡",
+      "en": "if he gets caught."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "（ﾔｯぱﾘ､警察内部ﾆﾊﾏだ",
+      "en": "(Could there still be someone inside"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "組織ﾄ{繋/ﾂﾅ}がﾘﾉｱﾙ人間がｲﾙﾉｶ･･）",
+      "en": "the police tied to the organization...)"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢･･･ﾏｱ､ｿﾉ子ｦ放ｼﾃｸﾚﾙﾝﾅﾗ､",
+      "en": "...Well, if you let the girl go, I can"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｱﾝﾀﾄﾊ似ﾃﾓﾆﾂｶﾝ人相報告ｼﾃﾓ",
+      "en": "file a completely different description"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "ｲｲﾝだｹどﾅｧ?｣",
+      "en": "of you, how's that?"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "<fs 105>｢氷室ｻﾝ!!｣<fs>",
+      "en": "Detective Himuro?!"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢仕方ﾅｲだﾛ､ｺｳﾅｯﾀﾗ｣",
+      "en": "What else can I do, under the circumstances?"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢･･･ｼ､<fs 110>信用出来ﾙｶ!<fs>",
+      "en": "...C-Can I trust you?!"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "ｿﾝﾅ･･･｣",
+      "en": "Such a..."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗ､ｺﾉﾏﾏ逃げﾃﾐﾙｶｲ?",
+      "en": "Then, why don't you try running as you are?"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "試ｼﾃﾓｲｲが､多分都内ｶﾗ出ﾗﾚﾝﾄ",
+      "en": "You can try, but I doubt you'll make"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "思ｳぞ｣",
+      "en": "it out of Tokyo."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "氷室刑事ﾉ交渉ﾆ､ｶﾅﾘ迷ｲが生じﾀ",
+      "en": "Himuro's negotiation clearly shook him,"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ﾗｼｸｻｯｷﾏでﾉ勢ｲが無ｸﾅｯﾀ｡",
+      "en": "and his momentum vanished."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢早ｸｼﾅｲﾄ､非常線どｺﾛｶ",
+      "en": "If you don't hurry, you won't just face"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ｺｺﾏで包囲ｻﾚﾙぞ?｣",
+      "en": "a cordon, you'll be surrounded here!"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "<fs 110>｢<fs><fs 100>ﾔ､<fs><fs 110>ﾔﾒｻｾﾛ!!<fs>",
+      "en": "L-Let me go!!"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "<fs 110>今ｽぐ連絡ｼﾃ解除ｻｾﾛ!!｣<fs>",
+      "en": "Contact them and call it off right now!"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢･･･俺ﾆｿｺﾏでﾉ権限ﾅｲﾖ｡",
+      "en": "...I don't have that kind of authority."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｾｲぜｲ誤報流ｽｸﾗｲｼｶ｣",
+      "en": "At best, I can only spread false reports."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "｢ﾄｯﾄﾄ決ﾒﾅｲﾄ､ｿﾚﾓ",
+      "en": "If you don't decide quickly, even that"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "間ﾆ合ﾜﾅｸﾅﾙぞ｡",
+      "en": "will be too late."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "早ｸ彼女ｦ放ｽﾝだﾅ｣",
+      "en": "You better let her go soon."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "<fs 110>｢<fs><fs 100>ﾊ･･<fs><fs 110>放ｾﾙｶｧ!!<fs>",
+      "en": "L-Let you go?! As if I could!"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "<fs 120>今放ｽﾜｹﾆｲｸｶｯ!!<fs><fs 110>｣<fs>",
+      "en": "There's no way I'm letting go now!"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "<fs 120>｢先ﾆ貴様が連絡ｼﾛ!<fs>",
+      "en": "You contact them first!"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "<fs 120>ﾄｯﾄﾄ解除ｻｾﾙﾝだ!!｣<fs>",
+      "en": "Make them lift the cordon right now!"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "ﾜﾒｷﾁﾗｼ､塩武社長ﾊ銃口ｦ",
+      "en": "Screaming, President Shiomi turned his"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｺﾁﾗﾆ向ｹﾀ――",
+      "en": "gun muzzle toward us――"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "<fs 110>｢小僧､伏ｾﾛ!!｣<fs>",
+      "en": "Kid, get down!"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢待ｯﾃ下ｻｲ､塩武社長｡",
+      "en": "Wait a minute, President Shiomi."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "1ﾂだｹ聞ｶｾﾃ下ｻｲ｣",
+      "en": "Let me ask you just one thing."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "<fs 110>｢ﾔｶﾏｼｲ!!<fs>",
+      "en": "Shut up!"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "<fs 110>今更貴様ﾄ話ｽ事ﾅどｱﾙｶ!!｣<fs>",
+      "en": "As if I have anything to talk about now!"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢･･･1ﾂだｹでｽ｣",
+      "en": "...Just one thing."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ｺﾚﾏでﾆﾓ､退路ｦ断ﾀﾚﾃ逆上ｼﾀ",
+      "en": "I've faced cornered criminals pushed to"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "犯人ﾄﾊ何度ｶ対峙ｼﾃﾙだｹﾆ､下手ﾅ",
+      "en": "the brink before, so I know saying"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "事ｦ言ｯﾃﾓ無駄だﾄﾊﾜｶｯﾃｲﾙ｡",
+      "en": "anything reckless is useless."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "ｺｺﾊ時間ｦ稼ｲで､ﾅﾝﾄｶ京香ｻﾝｦ",
+      "en": "I need to buy time and somehow rescue"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "無事ﾆ取ﾘ戻ｽ事だｹ考ｴﾀ方がｲｲ･･･｡",
+      "en": "Kyoka safely... That's all I should focus on."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢ｺﾉ不況ﾆ､異様ﾅﾎど",
+      "en": "Despite this recession, your stock price"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "株価が高ｲでｽﾖﾈ､ｺﾉ会社｣",
+      "en": "is suspiciously high, isn't it?"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢ﾜ､我が社ﾉ業績が",
+      "en": "W-What are you saying about"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "どｳｼﾀﾄｲｳﾝだ!?｣",
+      "en": "my company's performance?!"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢ﾜｹﾉﾜｶﾗﾝ事ｦ",
+      "en": "Stop talking nonsense"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "言ｯﾃﾅｲでｿｺｦどｹ!!｣",
+      "en": "and get out of the way!"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢どｺｶﾗｿﾝﾅ金が･･･｣",
+      "en": "Where on earth did you get that money..."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "<fs 110>｢何ﾉ話だ!!<fs>",
+      "en": "What are you talking about?!"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "<fs 110>根拠ﾓﾅｲごﾀｸｦ聞ｲﾃｲﾙ<fs>",
+      "en": "I don't have time to listen"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "<fs 110>暇ﾊﾅｲﾝだ､<fs><fs 120>どｹｴｯ!!<fs><fs 110>｣<fs>",
+      "en": "to baseless opinions, get lost!"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "ﾜﾒｷﾁﾗｼﾅがﾗ､塩武社長ﾊ",
+      "en": "Raving mad, President Shiomi"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "俺ﾉ方ﾍ銃口ｦ向ｹﾀ――",
+      "en": "pointed his gun at me――"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢カサギ製薬ﾉ事ﾄｶ｣",
+      "en": "Like about Kasagi Pharmaceuticals."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "｢･･･!!｣",
+      "en": "...!!"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "｢確ｶ､潰ﾚﾙ寸前ﾆカサギﾉ",
+      "en": "If I recall, right before they went under,"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "社員ｦ引ｷ抜ｶﾚﾃﾏｽﾖﾈ?｣",
+      "en": "you poached Kasagi's employees, right?"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "｢ｿ､ｿﾚが･･ｿﾚがどｳｼﾀ!!｣",
+      "en": "S-So what... So what about that?!"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢カサギﾊ倒産ｼﾀﾉﾆ､ｺﾁﾗﾊ",
+      "en": "Kasagi went bankrupt, yet your company"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "異様ﾅﾎど業績ｦ伸ばｼﾃ株価ﾓ",
+      "en": "has grown so much that your stock"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "上がﾘ続ｹﾃｲﾙ･･･｣",
+      "en": "keeps rising..."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢ｿﾉ資金ﾊどｺｶﾗ出ﾃﾙﾝでｽ｡",
+      "en": "Where is that funding coming from?"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "組織ﾉ裏金じｬﾅｲﾝでｽｶ｣",
+      "en": "Isn't it the organization's slush fund?"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "｢ﾅ･･何ﾉ事だ･･･｡",
+      "en": "Wh-What are you talking about..."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "組織ﾄｶ･･･｣",
+      "en": "An organization...?"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢ﾄぼｹﾃﾓ無駄でｽﾖ｡",
+      "en": "Playing dumb won't work."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "カサギﾊ木原ﾉ裏帳簿ﾆ載ｯﾃｲﾀ",
+      "en": "Kasagi was a company listed in"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "会社じｬﾅｲでｽｶ｣",
+      "en": "Kihara's secret ledger, wasn't it?"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢････!!｣",
+      "en": ".........!!"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "｢ｱﾉ裏帳簿ﾊﾏだ生ｷﾃﾙﾝでｼｮｳ｡",
+      "en": "That secret ledger is still active, right?"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "ｿﾚが資金源だ､違ｲﾏｽｶ?｣",
+      "en": "That's your source of funds, am I wrong?"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "｢ｼ､知ﾗﾝ!!",
+      "en": "I-I don't know anything about that!"
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "裏金だﾉ帳簿だﾉ･･･｣",
+      "en": "Slush funds, ledgers..."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾓﾉ知ﾗﾝ!!",
+      "en": "I know nothing of the sort!"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "早ｸｿｺｦどｶﾅｲｶ!!｣",
+      "en": "Will you get out of the way already?!"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "･･･ｼﾗばｯｸﾚﾃﾙﾉﾊ見ｴ見ｴ",
+      "en": "...It's obvious he's just playing dumb."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "ﾅﾝだｹどﾅ･･･｡",
+      "en": "Well, the thing is..."
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ｺﾚ以上追ｲﾂﾒﾙﾉﾊ逆ﾆﾏずｲ",
+      "en": "Though pressing him any further"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "ｶﾓｼﾚﾅｲｹど･･･｡",
+      "en": "might actually be dangerous..."
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢ｿﾚだｹ聞ｲﾀﾗ､道ｦｱｹﾏｽ｡",
+      "en": "Once I hear that, I'll clear the path."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "ﾀだｼ京香ｻﾝﾊ置ｲﾃｲｯﾃ下ｻｲﾖ｣",
+      "en": "Just leave Kyoka behind."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "刺激ｼﾅｲﾖｳﾆ､ﾂﾄﾒﾃ{下手/ｼﾀﾃ}ﾆ出ﾀ口調で",
+      "en": "I spoke in a lowered, submissive tone"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "話ｼｶｹﾙ｡",
+      "en": "so as not to provoke him."
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "｢ｼ･･信用出来ﾝﾅ･･･｣",
+      "en": "I-I can't trust that..."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "｢京香ｻﾝｻｴ無事ﾆ返ｼﾃ",
+      "en": "As long as you return Kyoka safely,"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ｸﾚﾙﾅﾗ､ｱﾅﾀが逃げﾙﾉﾆ",
+      "en": "we won't get in the way"
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "邪魔ﾊｼﾏｾﾝ｣",
+      "en": "of your escape."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝだｯﾃ令状ﾅﾝｶ",
+      "en": "Even Detective Himuro didn't"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "取ｯﾃｷﾀﾜｹでﾓﾅｲﾝでｽｼ｣",
+      "en": "bring a warrant or anything."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢･･･ﾏｱﾅ｡",
+      "en": "...Well, yeah."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "実ﾉﾄｺﾛ､上ﾉ許可ﾊ取ｯﾃﾅｲﾖ｣",
+      "en": "Truth is, I didn't get approval from above."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢ﾊｯ･･<fs 110>ﾊﾊﾊﾊ!!<fs>",
+      "en": "Ha... Hahahahaha!"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "<fs 110>当然だﾛｳﾅ!!<fs>｣",
+      "en": "Of course you didn't!"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "氷室刑事が{頷/ｳﾅず}ｸﾄ､塩武社長ﾊ急ﾆ",
+      "en": "When Detective Himuro nodded, President"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "勢ｲｦ取ﾘ戻ｼﾀ｡",
+      "en": "Shiomi suddenly regained his momentum."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "｢証拠がﾅｲｶﾗ､ﾜざﾜざ",
+      "en": "You barged in here because"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "乗ﾘ込ﾝでｷﾀﾝだﾛｳが!?",
+      "en": "you didn't have any proof, didn't you?!"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ご苦労ﾅ事だ!!｣",
+      "en": "How pathetic!!"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢･･･ｿﾉ通ﾘでｽﾖ｡",
+      "en": "...That's right."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "ｺｺﾊﾓｳ､俺達ﾉ負ｹでｽ｣",
+      "en": "We've lost this round."
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "｢京香ｻﾝｻｴ返ｼﾃｸﾚﾚば､",
+      "en": "Just return Kyoka, and"
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "ｺﾉ場ﾊ退ｷﾏｽﾖ｣",
+      "en": "we'll back off."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "｢真神ｸﾝ･･･｣",
+      "en": "Magami..."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "｢仕方ﾅｲでｽﾖ｡",
+      "en": "It can't be helped."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "準備不足ﾊｺｯﾁﾉミスでｽ｣",
+      "en": "Being unprepared was our mistake."
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢潔ｲｺﾄだﾅ!!",
+      "en": "How sporting of you!"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "だｯﾀﾗ壁際ﾏで下がｯﾃ",
+      "en": "Then back away all the way"
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "ﾓﾗｵｳｶ!?｣",
+      "en": "to the wall, will you?!"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "氷室刑事ﾄ目線ｦ合ﾜｾ､言ﾜﾚﾀ通ﾘ",
+      "en": "I exchanged glances with Himuro"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "後退ｽﾙ｡",
+      "en": "and retreated as told."
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ﾖ･･ﾖｰｼ､動ｸﾅﾖ･･｣",
+      "en": "A-Alright, don't move..."
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢京香ｻﾝｦ放ｼﾃ行ｯﾃ下ｻｲﾖ｡",
+      "en": "Please let Kyoka go."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "ｿｯﾁﾊ銃ﾓ構ｴﾃﾙﾝでｽｶﾗ､",
+      "en": "You've got your gun drawn, so"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "ｺﾚだｹ離ﾚﾃﾚばｲｲでｼｮｳ｣",
+      "en": "this distance should be enough."
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢ﾏだだ!",
+      "en": "Not yet!"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "扉ﾉ前ﾏでﾊ･･･｣",
+      "en": "Not until the door..."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "警戒ｼﾃﾊｲﾙが､塩武社長ﾉ意識ﾊﾓｳ",
+      "en": "He's still cautious, but half his mind"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "半分扉ﾉ外ﾍﾄ向ｲﾃｲﾙﾖｳだ･･･",
+      "en": "seems focused on escaping out the door..."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢･･･今､足音がｼﾏｾﾝでｼﾀ?｣",
+      "en": "...Did you hear footsteps just now?"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢ﾅ､何!?｣",
+      "en": "W-What?!"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢外ﾆ誰ｶｲﾏｽﾖ｣",
+      "en": "There's someone outside."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "俺が扉ﾉ方ﾆ視線ｦ向ｹﾙﾄ､塩武社長ﾊ",
+      "en": "When I looked toward the door, President"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "ﾂﾗﾚﾃ扉ﾉ外ｦ見ﾀ｡",
+      "en": "Shiomi instinctively looked outside too."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "<fs 110>｢京香ｻﾝ､逃げﾃ!!｣<fs>",
+      "en": "Kyoka, run!"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢――ッ!!｣",
+      "en": "\"...!!\""
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "手ｦ伸ばｽﾄ､京香ｻﾝﾊ塩武社長ﾉ",
+      "en": "As I reached out, Kyoka shook off Shiomi's"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "腕ｦ振ﾘ払ｯﾃ倒ﾚﾙﾖｳﾆ俺ﾆ飛びﾂｲﾃ",
+      "en": "arm and threw herself into"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "来ﾀ｡",
+      "en": "my arms as if collapsing."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ｷｯ･･貴様!?｣",
+      "en": "Y-You bastard...!"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "慌ﾃﾀ塩武社長ﾊ､狼狽ｼﾅがﾗｺﾁﾗﾍ",
+      "en": "Panicking, President Shiomi tried to point"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "銃口ｦ向ｹﾖｳﾄｽﾙ｡",
+      "en": "his gun at us in fluster."
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "｢･･･言ｯﾀだﾛ｣",
+      "en": "...Like I said."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢ぐｱ･･!!｣",
+      "en": "Guh...!!"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "･･･が､横ｶﾗ氷室刑事ﾆ思ｲｯｷﾘ",
+      "en": "...However, Detective Himuro kicked him"
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "{蹴/ｹ}ﾘｦ入ﾚﾗﾚﾃ床ﾆﾊｲﾂｸばｯﾀ｡",
+      "en": "hard from the side, sending him sprawling."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "ｿﾚｦ上ｶﾗ取ﾘ押ｻｴﾙ｡",
+      "en": "He pinned him down from above."
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢往生際悪ｲｯﾃｻｱ｣",
+      "en": "You sure don't know when to quit."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "｢････････!!｣",
+      "en": ".........!!"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "<fs 110>｢京香ｻﾝ､逃げﾃ!!｣<fs>",
+      "en": "Kyoka, run!"
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢････!!｣",
+      "en": ".........!!"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "叫びﾅがﾗ､{驚愕/ｷｮｳがｸ}ﾉ目ﾄ共ﾆｺﾁﾗｦ",
+      "en": "Crying out in shock, I leaped sideways"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "向ｲﾀ銃口ｦ避ｹﾙﾖｳﾆ横ﾆ飛びﾉｸ｡",
+      "en": "to dodge the muzzle turning toward us."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "｢ｷｬｱｱｯ!?｣",
+      "en": "Kyaaaah!?"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "耳が痛ｲﾎどﾉ{轟音/ごｳｵﾝ}ﾆﾏぎﾚﾃ､京香ｻﾝﾉ",
+      "en": "Drowned out by an ear-splitting roar,"
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "悲鳴が聞ｺｴﾀ｡",
+      "en": "I heard Kyoka scream."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢･･･急ﾆ何ｶｦ処分ｼﾖｳﾄ",
+      "en": "...The fact that you started trying to"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "ｼ始ﾒﾀｯﾃｺﾄﾊ､俺達ﾉ動ｷｦ",
+      "en": "dispose of things so suddenly... means"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "察ｼﾃｲﾀﾝでｽｶ?｣",
+      "en": "you had figured out our movements?"
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢ﾌﾝ､当然だ!",
+      "en": "Hmph, obviously!"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "貴様等ﾉ動ｷﾅﾝぞ前々ｶﾗ",
+      "en": "I knew what you guys were up to"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "ﾜｶﾘｷｯﾃｲﾀﾜ!!｣",
+      "en": "long before now!"
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "俺ﾉ態度ｦ見ﾃ､塩武社長ﾊ案ﾉ定",
+      "en": "Seeing my attitude, President Shiomi"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "急ﾆ強気ﾆﾅﾙ｡",
+      "en": "grew bold as expected."
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "｢･･･前々ｶﾗ･･･｣",
+      "en": "...Long before now..."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳだﾄﾓ!",
+      "en": "Yeah, that's right!"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "ｺｿｺｿ嗅ぎ回ｯﾃｲﾀ事ｸﾗｲ",
+      "en": "I saw right through you sneaking"
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "ｵ見通ｼだ!｣",
+      "en": "around sniffing for clues!"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "｢･･･ﾂﾏﾘ､前々ｶﾗ",
+      "en": "...In other words, our investigation"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "ｺﾁﾗﾉ調査ﾊ正ｼｲ方向ﾍ",
+      "en": "has been heading in the right"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "進ﾝでｲﾀﾜｹでｽﾈ｣",
+      "en": "direction all along."
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢･･････!!｣",
+      "en": ".........!!"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢逐一､動向ｦ見守ﾗﾅｹﾚば",
+      "en": "To the point where you had to monitor"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "危険ﾅ程度ﾆﾊ?｣",
+      "en": "our every move just to be safe?"
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢･･･ｷ･･ｻﾏ･･･｣",
+      "en": "...Y-You...!"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "勝ﾁ誇ｯﾃｲﾀ表情が､ﾏﾀｼﾃﾓ",
+      "en": "His triumphant expression instantly"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "一転ｼﾃ狼狽ﾆ変ﾜﾙ｡",
+      "en": "turned to panic once again."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "｢･･･ﾓｳﾄｯｸﾆ､",
+      "en": "...You haven't had anywhere"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "逃げ場ﾊﾅｸﾅｯﾃﾙﾝじｬ",
+      "en": "to run to for a long time"
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "ﾅｲでｽｶ｣",
+      "en": "now, have you?"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "<fs 110>｢だ､黙ﾚ若造が!!<fs>",
+      "en": "Shut up, you brat!"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "<fs 110>誰ﾉｾｲで･･ｺﾝﾅ事ﾆﾅｯﾀﾄ<fs>",
+      "en": "Who do you think caused"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "<fs 110>思ｯﾃﾙﾝだｧ!?｣<fs>",
+      "en": "all this to happen?!"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢ｱｸﾏで俺ﾉｾｲだｯﾃ",
+      "en": "Are you really going to say"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "言ｳﾝでｽｶ?｣",
+      "en": "it's entirely my fault?"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢数限ﾘﾅｲ不正ｦﾔｯﾃｵｲﾃ",
+      "en": "You commit countless illegal acts, and"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "バレﾀﾗ調べﾀ奴が悪ｲｯﾃ?｣",
+      "en": "when you're caught, the investigator's bad?"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "｢上手ｸ行ｯﾃｲﾀﾝだ!!",
+      "en": "It was going smoothly!"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "貴様ｻｴｲﾅｹﾚば!!｣",
+      "en": "If it weren't for you!"
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "<fs 110>｢貴様がｼｬｼｬﾘ出ﾃ来ｻｴ<fs>",
+      "en": "If you hadn't stuck your"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "<fs 110>ｼﾅｹﾚばｧ!!｣<fs>",
+      "en": "nose into this!"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "逆上ｼﾀ塩武社長ﾊ､我ｦ忘ﾚﾀﾖｳﾆ",
+      "en": "Beside himself with rage, President Shiomi"
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "俺ﾉ方ﾆ銃口ｦ向ｹﾀ――",
+      "en": "pointed his gun at me――"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "｢･･･!!｣",
+      "en": "...!!"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "{咄嗟/ﾄｯｻ}ﾆ床ﾆ倒ﾚ込ﾑﾖｳﾆ伏ｾﾀ｡",
+      "en": "I reflexively dropped and hit the floor."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "｢･･･大丈夫でｽｶ､京香ｻﾝ?｣",
+      "en": "...Are you alright, Kyoka?"
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢ｳ･･ｳﾝ･･･｡",
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "ｱﾘがﾄｳ真神ｸﾝ･･･｣",
+      "en": "Thank you, Magami..."
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "ｻｽがﾆ真ｯ青ﾅ顔ﾆﾅｯﾀ京香ｻﾝが､",
+      "en": "Kyoka, whose face had gone completely pale,"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "息ｦ整ｴﾅがﾗ言ｳ｡",
+      "en": "spoke as she caught her breath."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢ごﾒﾝﾈ･･･｡",
+      "en": "Sorry..."
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "結局､邪魔ｼﾁｬｯﾀﾈ｣",
+      "en": "In the end, I just got in the way."
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢ｲｴ､無事だｯﾀﾝでｽｶﾗ",
+      "en": "No, you're safe, so isn't that"
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "ｲｲじｬﾅｲでｽｶ｣",
+      "en": "all that matters?"
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "｢･･･ｼｶｼ､ｱﾉ状況でﾖｸ",
+      "en": "...Still, you had sharp enough ears"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "足音ﾏで聞ｲﾃﾀﾅｧ｣",
+      "en": "to hear footsteps in that situation."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢ｴ? ﾏｻｶ､嘘でｽﾖ｡",
+      "en": "Eh? No way, I was bluffing."
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ｿﾝﾅ余裕ﾅｶｯﾀでｽｼ､",
+      "en": "I didn't have that kind of composure,"
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "誰ﾓｲﾅｲで･････｣",
+      "en": "there wasn't anyone..."
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "･･･だ､誰ｶ･･本当ﾆ誰ｶ､",
+      "en": "...Wait, someone... There's actually"
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "廊下ﾆｲﾙ･･･!?",
+      "en": "someone in the hallway...!"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "｢だ･･誰ｯ･･･｣",
+      "en": "W-Who's there..."
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "｢ｴ･･･｣",
+      "en": "Eh...?"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "｢ﾅｰﾝだ､ハッタリｶｧ!｣",
+      "en": "Man, it was a bluff!"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ｿﾘｬ見事だ､ｳﾝ!!｣",
+      "en": "No, that was brilliant, yeah!"
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢ｵ･･ｵ父ｻﾝ!?｣",
+      "en": "D-Dad!?"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "｢･････所長･････｣",
+      "en": "...Chief...?"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢ﾔﾙﾅｧ､青少年!",
+      "en": "Nice one, kid!"
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "ｵ陰でｵじｻﾝ出番ﾅｶｯﾀじｬﾝﾖ｡",
+      "en": "Thanks to you, I didn't even get a turn."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "ﾏｰ､楽でｲｲｹどﾅ?｣",
+      "en": "Well, makes it easier for me though."
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": ".........."
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "呆然ﾄｽﾙ俺達ｦﾅがﾒﾅがﾗ､",
+      "en": "As we stared in utter shock,"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "誠司所長が大笑ｲｼﾃｲﾀ･･･｡",
+      "en": "Chief Seiji burst out laughing..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢伏ｾﾛ!｣",
+      "en": "Get down!"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "｢ﾊ･･ﾊｲｯ!!｣",
+      "en": "Y-Yes sir!!"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "言ﾜﾚﾙﾏﾏﾆｿﾉ場ﾆ伏ｾﾙ｡",
+      "en": "I hit the floor just as told."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "･･･ｴ･･今ﾉ声､氷室刑事じｬ",
+      "en": "...Wait... That voice wasn't"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀﾝじｬ･･･!?",
+      "en": "Detective Himuro's...?"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "｢･･･ぐｵ･･!!｣",
+      "en": "...Guhh...!"
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "ｳﾒｷ声ﾄ共ﾆ､塩武社長が床ﾆ叩ｷ",
+      "en": "With a groan, President Shiomi"
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "ﾂｹﾗﾚﾀﾉが見ｴﾀ｡",
+      "en": "was slammed onto the floor."
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "氷室刑事が､ｿﾚｦ押ｻｴﾂｹﾙ｡",
+      "en": "Detective Himuro pinned him down."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢･･･ﾌｳ｣",
+      "en": "...Phew."
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "じﾀばﾀﾓがｸ社長ｦ押ｻｴﾂｹﾅがﾗ､",
+      "en": "Pinning down the thrashing president,"
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "氷室刑事ﾊｱｻｯﾃﾅ方ｦ見ﾃﾆﾔｯﾄ",
+      "en": "Detective Himuro looked off to the side"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "笑ｲ､言ｯﾀ｡",
+      "en": "with a grin and said."
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "｢･･･相変ﾜﾗず､",
+      "en": "...You always manage to swoop in"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "ｵｲｼｲﾄｺ持ｯﾃｲｸﾉ",
+      "en": "and steal the spotlight, don't you?"
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "上手ｲでｽﾈ｣",
+      "en": "My bad, my bad."
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "｢ﾔ､悪ｲﾈ｣",
+      "en": "Ah...!!"
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "｢ｱ･･･!!｣",
+      "en": "D-Dad...?"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "｢ｵ･･ｵ父ｻﾝ･･･!?｣",
+      "en": "That happens to be one of my talents."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢ｿﾚが俺ﾉ特技ﾉ1ﾂﾅﾝだﾜ｣",
+      "en": "Chief Seiji was there, supporting"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "呆然ﾄｽﾙ京香ｻﾝｦ支ｴﾙ､誠司所長ﾉ",
+      "en": "a stunned Kyoka..."
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "姿がｱｯﾀ･･･｡",
+      "en": "I found them..."
+    }
+  ]
+}

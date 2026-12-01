@@ -1,0 +1,707 @@
+{
+  "source": "STS4.DAT/s4_deb.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "title",
+      "jp": "デバッグ・モード",
+      "en": "Debug Mode"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "＜scene＞呼出",
+      "en": "Call 《scene》"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "4話デバッグ",
+      "en": "Ep. 4 Debug"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "メール",
+      "en": "Mail"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "人物ファイル",
+      "en": "Profiles"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "スナップ",
+      "en": "Snapshots"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "ムービー",
+      "en": "Movies"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "1日目",
+      "en": "Day 1"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "2日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "3日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "4日目",
+      "en": "Day 4"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "次ﾍ",
+      "en": "Next"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "5日目",
+      "en": "Day 5"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "6日目",
+      "en": "Day 6"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "7日目",
+      "en": "Day 7"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "ED",
+      "en": "ED"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "前ﾍ",
+      "en": "Prev"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 24,
+      "kind": "choice",
+      "jp": "･ｱｻｵｷﾙ",
+      "en": "-Morning Wake Up"
+    },
+    {
+      "id": 25,
+      "kind": "choice",
+      "jp": "･ﾆﾝｲｲどｰ",
+      "en": "-Free Move"
+    },
+    {
+      "id": 26,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 27,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 28,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 29,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 30,
+      "kind": "choice",
+      "jp": "･ｵｷﾃ奈々子",
+      "en": "-Wake Up, Nanako"
+    },
+    {
+      "id": 31,
+      "kind": "choice",
+      "jp": "･昼前移動",
+      "en": "-Pre-Noon Move"
+    },
+    {
+      "id": 32,
+      "kind": "choice",
+      "jp": "･院内移動",
+      "en": "-Hospital Move"
+    },
+    {
+      "id": 33,
+      "kind": "choice",
+      "jp": "･病院内赤イベント",
+      "en": "-Hospital Red Event"
+    },
+    {
+      "id": 34,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 35,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 36,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 37,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 38,
+      "kind": "choice",
+      "jp": "･ｵｷﾃ",
+      "en": "-Wake Up"
+    },
+    {
+      "id": 39,
+      "kind": "choice",
+      "jp": "･昼前移動",
+      "en": "-Pre-Noon Move"
+    },
+    {
+      "id": 40,
+      "kind": "choice",
+      "jp": "･学校〜病院",
+      "en": "-School to Hospital"
+    },
+    {
+      "id": 41,
+      "kind": "choice",
+      "jp": "･院内移動",
+      "en": "-Hospital Move"
+    },
+    {
+      "id": 42,
+      "kind": "choice",
+      "jp": "･クマ結果",
+      "en": "-Bear Result"
+    },
+    {
+      "id": 43,
+      "kind": "choice",
+      "jp": "･病院夜",
+      "en": "-Hospital Night"
+    },
+    {
+      "id": 44,
+      "kind": "choice",
+      "jp": "･外夜",
+      "en": "-Outside Night"
+    },
+    {
+      "id": 45,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 46,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 47,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 48,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 49,
+      "kind": "choice",
+      "jp": "･ｵｷﾃ",
+      "en": "-Wake Up"
+    },
+    {
+      "id": 50,
+      "kind": "choice",
+      "jp": "･昼前移動",
+      "en": "-Pre-Noon Move"
+    },
+    {
+      "id": 51,
+      "kind": "choice",
+      "jp": "･病院ｲｯﾃ",
+      "en": "-Go to Hospital"
+    },
+    {
+      "id": 52,
+      "kind": "choice",
+      "jp": "･昼任意",
+      "en": "-Noon Free Move"
+    },
+    {
+      "id": 53,
+      "kind": "choice",
+      "jp": "昼前半戦",
+      "en": "Noon First Half"
+    },
+    {
+      "id": 54,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 55,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 56,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 57,
+      "kind": "choice",
+      "jp": "･昼ｵｷﾃ",
+      "en": "-Noon Wake Up"
+    },
+    {
+      "id": 58,
+      "kind": "choice",
+      "jp": "･院内移動",
+      "en": "-Hospital Move"
+    },
+    {
+      "id": 59,
+      "kind": "choice",
+      "jp": "･病院出ﾙﾏで",
+      "en": "-Until Leaving Hosp."
+    },
+    {
+      "id": 60,
+      "kind": "choice",
+      "jp": "･警察",
+      "en": "-Police"
+    },
+    {
+      "id": 61,
+      "kind": "choice",
+      "jp": "･奈々子ﾆﾂｶﾏﾙ",
+      "en": "-Caught by Nanako"
+    },
+    {
+      "id": 62,
+      "kind": "choice",
+      "jp": "･ゾンビ発見",
+      "en": "-Zombie Found"
+    },
+    {
+      "id": 63,
+      "kind": "choice",
+      "jp": "･物置サーチ",
+      "en": "-Storage Search"
+    },
+    {
+      "id": 64,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 65,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 66,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 67,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 68,
+      "kind": "choice",
+      "jp": "･ゾンビｦ探ｽ",
+      "en": "-Search for Zombie"
+    },
+    {
+      "id": 69,
+      "kind": "choice",
+      "jp": "･発見後",
+      "en": "-After Discovery"
+    },
+    {
+      "id": 70,
+      "kind": "choice",
+      "jp": "･任意移動",
+      "en": "-Free Move"
+    },
+    {
+      "id": 71,
+      "kind": "choice",
+      "jp": "･威?",
+      "en": "-Threat?"
+    },
+    {
+      "id": 72,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning-piyo"
+    },
+    {
+      "id": 73,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Noon-piyo"
+    },
+    {
+      "id": 74,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night-piyo"
+    },
+    {
+      "id": 75,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Back-piyo"
+    },
+    {
+      "id": 76,
+      "kind": "choice",
+      "jp": "･早朝",
+      "en": "-Early Morning"
+    },
+    {
+      "id": 77,
+      "kind": "choice",
+      "jp": "･昼前",
+      "en": "-Pre-Noon"
+    },
+    {
+      "id": 78,
+      "kind": "choice",
+      "jp": "･昼",
+      "en": "-Noon"
+    },
+    {
+      "id": 79,
+      "kind": "choice",
+      "jp": "･夕方前",
+      "en": "-Pre-Evening"
+    },
+    {
+      "id": 80,
+      "kind": "choice",
+      "jp": "･EDぴﾖ",
+      "en": "-ED-piyo"
+    },
+    {
+      "id": 81,
+      "kind": "choice",
+      "jp": "･ｽべﾃ",
+      "en": "-All"
+    },
+    {
+      "id": 82,
+      "kind": "choice",
+      "jp": "･2日目",
+      "en": "-Day 2"
+    },
+    {
+      "id": 83,
+      "kind": "choice",
+      "jp": "･3日目",
+      "en": "-Day 3"
+    },
+    {
+      "id": 84,
+      "kind": "choice",
+      "jp": "･1･4日目",
+      "en": "-Days 1 & 4"
+    },
+    {
+      "id": 85,
+      "kind": "choice",
+      "jp": "･5日目",
+      "en": "-Day 5"
+    },
+    {
+      "id": 86,
+      "kind": "choice",
+      "jp": "･6日目",
+      "en": "-Day 6"
+    },
+    {
+      "id": 87,
+      "kind": "choice",
+      "jp": "･7日目",
+      "en": "-Day 7"
+    },
+    {
+      "id": 88,
+      "kind": "choice",
+      "jp": "･ED･BAD",
+      "en": "-ED / BAD"
+    },
+    {
+      "id": 89,
+      "kind": "choice",
+      "jp": "･戻ﾙ",
+      "en": "-Back"
+    },
+    {
+      "id": 90,
+      "kind": "choice",
+      "jp": "･WIN",
+      "en": "-WIN"
+    },
+    {
+      "id": 91,
+      "kind": "choice",
+      "jp": "･PS2",
+      "en": "-PS2"
+    },
+    {
+      "id": 92,
+      "kind": "choice",
+      "jp": "･戻ﾙ",
+      "en": "-Back"
+    },
+    {
+      "id": 93,
+      "kind": "choice",
+      "jp": "4話",
+      "en": "Episode 4"
+    },
+    {
+      "id": 94,
+      "kind": "choice",
+      "jp": "WILD",
+      "en": "WILD"
+    },
+    {
+      "id": 95,
+      "kind": "choice",
+      "jp": "KAORU",
+      "en": "KAORU"
+    },
+    {
+      "id": 96,
+      "kind": "choice",
+      "jp": "ﾄｵば",
+      "en": "Toba"
+    },
+    {
+      "id": 97,
+      "kind": "choice",
+      "jp": "同窓会",
+      "en": "Reunion"
+    },
+    {
+      "id": 98,
+      "kind": "choice",
+      "jp": "コロ",
+      "en": "Koro"
+    },
+    {
+      "id": 99,
+      "kind": "choice",
+      "jp": "風ﾉ便ﾘ",
+      "en": "Rumor"
+    },
+    {
+      "id": 100,
+      "kind": "choice",
+      "jp": "ウィルス",
+      "en": "Virus"
+    },
+    {
+      "id": 101,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 102,
+      "kind": "choice",
+      "jp": "1日目",
+      "en": "Day 1"
+    },
+    {
+      "id": 103,
+      "kind": "choice",
+      "jp": "2日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 104,
+      "kind": "choice",
+      "jp": "3日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 105,
+      "kind": "choice",
+      "jp": "4日目",
+      "en": "Day 4"
+    },
+    {
+      "id": 106,
+      "kind": "choice",
+      "jp": "5日目",
+      "en": "Day 5"
+    },
+    {
+      "id": 107,
+      "kind": "choice",
+      "jp": "6日目",
+      "en": "Day 6"
+    },
+    {
+      "id": 108,
+      "kind": "choice",
+      "jp": "戻ﾙ",
+      "en": "Return"
+    },
+    {
+      "id": 109,
+      "kind": "choice",
+      "jp": "OP2",
+      "en": "OP2"
+    },
+    {
+      "id": 110,
+      "kind": "choice",
+      "jp": "OP3",
+      "en": "OP3"
+    },
+    {
+      "id": 111,
+      "kind": "choice",
+      "jp": "ED4",
+      "en": "ED4"
+    },
+    {
+      "id": 112,
+      "kind": "choice",
+      "jp": "ED5",
+      "en": "ED5"
+    },
+    {
+      "id": 113,
+      "kind": "choice",
+      "jp": "ED6",
+      "en": "ED6"
+    },
+    {
+      "id": 114,
+      "kind": "choice",
+      "jp": "EDex",
+      "en": "EDex"
+    },
+    {
+      "id": 115,
+      "kind": "choice",
+      "jp": "フラグ",
+      "en": "Flags"
+    },
+    {
+      "id": 116,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "source": "STS4.DAT/s4_bad_1.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･失敗ｼﾃ病院",
+      "en": "- Fail, End Up in Hospital"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･沖山発見",
+      "en": "- Okiyama Found"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ｵばﾁｬﾝ大慌ﾃ",
+      "en": "- Old Lady Panics"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･若林逮捕",
+      "en": "- Wakabayashi Arrested"
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "面会時間ﾊ､ﾓｳ終ﾜﾙだﾛｳｹど",
+      "en": "Visiting hours are almost over, but"
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄだｹ{勘弁/ｶﾝべﾝ}ｼﾃﾓﾗｵｳ｡",
+      "en": "let me have just a moment of your time."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず哲平ﾉ部屋ﾆ行ｯﾃﾐﾖｳｶ･･･",
+      "en": "Let's head over to Teppei's room..."
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "エレベーターﾉ方ﾍ歩ｲﾃｲｸﾄ､誰ｶが",
+      "en": "As I walked toward the elevator, I heard"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "走ｯﾃｸﾙ足音が聞ｺｴﾀ｡",
+      "en": "the sound of someone running toward me."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "｢ﾜｯ!?｣",
+      "en": "\"Whoa!?\""
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "ﾅﾝだｶｽごｲ勢ｲで､掃除ﾉｵばｻﾝが",
+      "en": "With astonishing speed, a cleaning lady"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "走ﾘ去ｯﾃｲｯﾀ｡",
+      "en": "came rushing past."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "{血相/ｹｯｿｳ}ｦ変ｴﾃﾀﾐﾀｲだｹど､何ｶｱｯﾀﾉ",
+      "en": "She looked completely panicked. Did"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "ｶﾅ･･･｡",
+      "en": "something happen...?"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "（･･･扉が開ｲﾃﾙ?）",
+      "en": "(...Is the door open?)"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "ｵばｻﾝが走ｯﾃｷﾀ方ｦ見ﾙﾄ､扉が開ｲﾀ",
+      "en": "Looking where the woman had run from, I"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ﾏﾏﾆﾅｯﾀ部屋がｱｯﾀ｡",
+      "en": "saw a room with its door left wide open."
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "･･･ﾅﾝだｶ嫌ﾅ予感がｼﾀ｡",
+      "en": "...I suddenly had a bad feeling about this."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "（一体､何が･･･）",
+      "en": "(What on earth...)"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "悪ｲﾄﾊ思ｯﾀが､放ｯﾃｵｸ気ﾆﾓ",
+      "en": "I knew I shouldn't, but I couldn't just"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ﾅﾚﾅｶｯﾀﾉでﾉぞｲﾃﾐﾙ｡",
+      "en": "leave it alone, so I peeked inside."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "物置ｶ､掃除道具置ｷ場ｶﾅ･･･｡",
+      "en": "Is this a storage or cleaning room...?"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･｣",
+      "en": "\"Eh...\""
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "開ｹ放ﾀﾚﾃｲﾀロッカーﾉ中ﾆ､",
+      "en": "Inside the wide-open locker,"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "ｳずｸﾏｯﾃｲﾙ人影がｱｯﾀ｡",
+      "en": "there was a huddled figure."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢･･･ｵ､沖山ｻﾝ!?｣",
+      "en": "\"...O-Okiyama-san!?\""
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ｳﾂﾑｲﾃﾊｲﾙが､確ｶﾆ沖山ｻﾝだ｡",
+      "en": "Her head was bowed, but it was definitely her."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "白衣ﾉ胸元ｦ赤ｸ染ﾒﾃ､ロッカーﾆ押ｼ",
+      "en": "The chest of her lab coat stained red,"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "込ﾏﾚﾙﾖｳﾆ座ｯﾃｲﾙ｡",
+      "en": "she sat wedged into the locker."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "俺ﾉ叫び声ｦ聞ｲﾃﾓ､ぴｸﾘﾄﾓ動ｶﾅｲ｡",
+      "en": "Even hearing my cry, she didn't budge."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "彼女ﾊ､ﾓｳ････",
+      "en": "She was already..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "（･･･ﾅﾝで･･･）",
+      "en": "(...Why...)"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "ﾅﾝで沖山ｻﾝが殺ｻﾚﾃﾙﾝだ｡",
+      "en": "Why was Okiyama-san killed?"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "どｳ見ﾃﾓ事故ﾔ自殺ﾅﾝｶじｬﾅｲ｡",
+      "en": "This was clearly no accident or suicide."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "だｹど彼女が殺ｻﾚﾃｼﾏｳ理由ﾅﾝﾃ､",
+      "en": "Yet what possible reason could there"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "何がｱﾙｯﾃ言ｳﾝだ･･･?",
+      "en": "be for someone to kill her...?"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "（ﾂﾅがｯﾃﾙﾉｶ･･･",
+      "en": "(Is this connected...)"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "陣堂ﾉ事件ｶ､池辺先生ﾉ事件ﾄ･･）",
+      "en": "To Jindo's case, or Dr. Ikebe's...?)"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば陣堂ﾉ死後､彼ﾆﾂｲﾃﾉ妙ﾅ",
+      "en": "Come to think of it, after Jindo's death,"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "噂ｦ流ｼﾃｲﾀ張本人ﾊｵｿﾗｸ彼女だｯﾀ",
+      "en": "she was likely the one spreading strange"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ﾖｳだｹど･･･｡",
+      "en": "rumors about him..."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､ｿﾉ辺ﾘで何ｶ気付ｲﾃﾊ",
+      "en": "Could she have noticed something she"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ｲｹﾅｲ事ﾆでﾓ気付ｲﾀﾉｶ｡",
+      "en": "wasn't supposed to around here?"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾓｼｸﾊ､<co 0f0>見ﾃﾊｲｹﾅｲﾓﾉ<co>でﾓ見ﾃ",
+      "en": "Or perhaps, she saw something <co 0f0>she<co>"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "ｼﾏｯﾃｲﾀﾉｶ･･･｡",
+      "en": "shouldn't have seen...?"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢ｿ､ｿﾉ中でｽ!!｣",
+      "en": "\"I-It's in here!!\""
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "｢ｺｺ･･･ｯﾃ､ｵ前ﾅｧ!!｣",
+      "en": "\"Hey... You idiot!!\""
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢ｱ､森川｣",
+      "en": "\"Ah, Morikawa\""
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "考ｴ込ﾝでｲﾙｳﾁﾆ､森川が到着ｼﾃ",
+      "en": "While I was lost in thought, Morikawa"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ｡",
+      "en": "had arrived."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "例ﾆﾖｯﾃ氷室刑事ﾊ不在だが､制服ﾉ警官ﾔ",
+      "en": "Detective Himuro was absent as usual, but"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ｱﾏﾘﾅじﾐﾉﾅｲ刑事ﾊ一緒だｯﾀ｡",
+      "en": "a uniform and a plainclothes cop were with him."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢痛ｲﾅ､ｵｲ!",
+      "en": "\"That hurts, hey!"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "引ｯ張ﾙﾅﾖ｣",
+      "en": "Don't pull me!\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢部外者ﾉクセﾆ平然ﾄ",
+      "en": "\"You're an outsider, so stop trespassing"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "現場ﾆ立ﾁ入ﾙﾝじｬﾅｲｯ!!｣",
+      "en": "at the crime scene!!\""
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢何ﾓ触ｯﾃﾅｲｯﾃ｣",
+      "en": "\"I didn't touch anything.\""
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢当ﾀﾘ前だ､馬鹿!",
+      "en": "\"Obviously, you idiot!"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ﾎﾗ､ｻｯｻﾄ行ｹ邪魔だｶﾗ!｣",
+      "en": "Now scram, you're in the way!\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢ﾊｲ､部外者ﾊ出ﾃ下ｻｲ｣",
+      "en": "\"Right, outsiders please leave.\""
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢･･･ﾜｶﾘﾏｼﾀﾖ｣",
+      "en": "\"...Understood.\""
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "他ﾉ警官ﾏで､退出ｦｳﾅがｽ｡",
+      "en": "Even the other officer urged me to leave."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "ﾏｱ､知ﾗﾅｲ人だｶﾗ仕方ﾅｲｹど｡",
+      "en": "Well, I'm a stranger to them, so it can't be helped."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢ﾌﾝ､探偵ﾉ出ﾙ幕じｬﾅｲﾝだﾖ!｣",
+      "en": "\"Hmph, this is no place for a detective!\""
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝでｵ前が",
+      "en": "\"...Why do you have to"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "偉ｿｳﾅﾝだﾖ･･･｣",
+      "en": "be so smug...\""
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ガキｸｻｸ勝ﾁ誇ｯﾀﾖｳﾅ顔ｦｼﾃ､",
+      "en": "With a childishly triumphant look on his face,"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "森川ﾊ{威/ｲ}{張/ば}ﾘ散ﾗｼﾃｲﾀ｡",
+      "en": "Morikawa lorded it over everyone."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "氷室刑事がｲﾅｲﾄ言ｲﾀｲ放題だﾅ･･｡",
+      "en": "He really runs wild when Himuro isn't around..."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ごﾈﾃﾓ無駄ﾅﾖｳﾅﾉで､ﾄﾆｶｸ現場ｦ",
+      "en": "It was useless to argue, so I decided"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "離ﾚﾙ事ﾆｽﾙ｡",
+      "en": "to leave the scene for now."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "（ｹど､ﾅﾝで沖山ｻﾝが･･･?）",
+      "en": "(Still, why Okiyama-san...?)"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "疑問だﾗｹﾉ頭ｦ抱ｴﾃ､病院ｶﾗ",
+      "en": "Clutching my head filled with questions,"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "出ﾀ･･･｡",
+      "en": "I left the hospital..."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ｼばﾗｸｱﾁｺﾁｦｳﾛﾂｲﾀが､ﾒぼｼｲ",
+      "en": "I wandered around aimlessly for a while, but"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "手がｶﾘﾊ得ﾗﾚず家ﾆ戻ｯﾃｷﾀ｡",
+      "en": "finding no leads, I returned home."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "（沖山ｻﾝﾉ事､ニュースﾆ",
+      "en": "(I wonder if Okiyama-san's case"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "出ﾃﾙｶﾅ･･･）",
+      "en": "is on the news...)"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "{何気/ﾅﾆげ}ﾅｸテレビｦﾂｹﾃﾐﾙﾄ､",
+      "en": "Casually turning on the television,"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ{友凛/ﾕｳﾘﾝ}{病院/びｮｳｲﾝ}ﾉ前が映ｯﾃｲﾀ｡",
+      "en": "Yurin Hospital was suddenly on screen."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢ｴｯ!?｣",
+      "en": "\"Eh!?\""
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "『ｴｰ､ﾀだｲﾏ犯人が連行ｻﾚﾃ",
+      "en": "\"Ah, the suspect is being"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "行ｷﾏｽ!!』",
+      "en": "taken away right now!!\""
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "上着ｦｽｯぽﾘ頭ｶﾗｶぶｯﾀ人物が､",
+      "en": "A figure with a jacket thrown completely"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "警察ﾆ引ｯ張ﾗﾚﾃ病院ｶﾗ出ﾃ来ﾙ",
+      "en": "over their head was being dragged"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ﾄｺﾛだｯﾀ｡",
+      "en": "out of the hospital by police."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "『若林容疑者ﾊ､被害者､沖山瞳ｻﾝﾉ",
+      "en": "\"Suspect Wakabayashi is a colleague of"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "同僚で､{友凛/ﾕｳﾘﾝ}{病院/びｮｳｲﾝ}ﾉ小児科医ｦ務ﾒ･･･』",
+      "en": "the victim, Hitomi Okiyama, and serves...\""
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢ｿ･･･ｿﾝﾅ馬鹿ﾅ!!｣",
+      "en": "\"T-That's ridiculous!!\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ﾅﾝでｱﾉ人が犯人ﾅﾜｹがｱﾙﾝだ｡",
+      "en": "Why on earth would that person be the culprit?"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒﾆ殺人ﾅﾝｶ･･･｡",
+      "en": "What possible motive for murder..."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "慌ﾃﾃ携帯ｦ手ﾆ取ﾘ､氷室刑事ﾆ電話ｦ",
+      "en": "Panicking, I grabbed my cell phone and"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "掛ｹﾙ｡",
+      "en": "called Detective Himuro."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "『･･･小僧ｶ?』",
+      "en": "\"...Kid?\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ｱ､氷室ｻﾝｯ!!",
+      "en": "\"Hey, Himuro!!"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ﾅﾝﾅﾝでｽｶ､ｱﾉ逮捕ｯﾃ!｣",
+      "en": "What is the meaning of this arrest?!\""
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "『ニュース見ﾀﾉｶ･･･｡",
+      "en": "\"So you saw the news..."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "俺ﾓﾏｻｶﾄﾊ思ｯﾀﾝだがﾅｧ､",
+      "en": "I honestly wouldn't have believed it myself,"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "証拠が出ﾁﾏｯﾃ･･･』",
+      "en": "but the evidence came to light...\""
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢証拠!?｣",
+      "en": "\"Evidence!?\""
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "『凶器ｦ隠ｼ持ｯﾃﾀ｡",
+      "en": "\"They had the murder weapon hidden."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "ｿﾚﾆｲｸﾂｶ動機ﾆﾅﾘｿｳﾅ話ﾓ",
+      "en": "We've also gotten testimonies for a few"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "証言で取ﾚﾃﾃﾅ･･･』",
+      "en": "things that point to a motive...\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ<w>･<w>･<w>･｣",
+      "en": "\"That's <w>im<w>-<w>pos<w>-<w>sible...\""
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "俺ﾊ携帯ｦ握ﾘｼﾒﾀﾏﾏ､{呆然/ぼｳぜﾝ}ﾄテレビｦ",
+      "en": "I gripped my phone tightly and stared"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "見ﾂﾒﾀ｡",
+      "en": "at the TV in a daze."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "絶対何ｶﾉ間違ｲだ･･･｡",
+      "en": "It had to be some kind of mistake..."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "ｿｳﾄｼｶ思ｴﾅｶｯﾀが､俺ﾆﾊﾓｳ手ﾉ",
+      "en": "That's all I could think, but I was left"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "出ｼﾖｳがﾅｸﾅｯﾃｲﾀ<w>･<w>･<w>･<w>･｡",
+      "en": "with nothing more I could do<w>.<w>.<w>.<w>."
+    }
+  ]
+}

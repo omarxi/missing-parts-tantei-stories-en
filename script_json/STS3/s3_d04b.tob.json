@@ -1,0 +1,4127 @@
+{
+  "source": "STS3.DAT/s3_d04b.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･サイ→ﾔﾏ",
+      "en": "Cyberia -> Mountain"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ﾔﾏでｻｰﾁ",
+      "en": "Search the mountain"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ﾘｮｳﾀﾒｰﾙﾊｯｶｸ",
+      "en": "Ryota's email uncovered"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･ﾄﾘｼﾗべｼﾂ",
+      "en": "Interrogation room"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･ｹｲｻﾂﾏｴ",
+      "en": "Outside the police station"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "付近",
+      "en": "Nearby"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "エイジ",
+      "en": "Eiji"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "付近",
+      "en": "Nearby"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "エイジ",
+      "en": "Eiji"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "付近",
+      "en": "Nearby"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "付近",
+      "en": "Nearby"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "エイジ",
+      "en": "Eiji"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "エイジ",
+      "en": "Eiji"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･右手ﾉ方角",
+      "en": "To the right"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "･左手ﾉ方角",
+      "en": "To the left"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "･足下",
+      "en": "At my feet"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "･傘",
+      "en": "Umbrella"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "･ﾂﾗﾗ",
+      "en": "Icicle"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "･どｳｼﾃ?",
+      "en": "Why?"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "･引ｷずｯﾀ跡がｱｯﾀｶﾗ?",
+      "en": "Because there were drag marks?"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "･現場ﾆ血痕がﾅｶｯﾀｶﾗ?",
+      "en": "Because there was no blood at the scene?"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "メニューだｹﾊﾏﾄﾓﾅ{冷麺/ﾚｲﾒﾝ}でｱﾙｺﾄﾆ",
+      "en": "Even so, I started eating, grateful"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "感謝ｼﾂﾂ昼飯ｦ食ｲ始ﾒﾙ｡",
+      "en": "for at least a decent cold noodle dish."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "｢ｿｳｿｳ､恭ﾁｬﾝ｡",
+      "en": "By the way, Kyo-chan."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "亮太ﾉ事ﾔﾈﾝｹどｻ｣",
+      "en": "About Ryota, you see,"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ｳﾝ?｣",
+      "en": "Huh?"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "｢アイツﾅﾝｶ､{族/ゾク}ﾉアタマが",
+      "en": "When the boss of that punk gang was"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "捕ﾏｯﾀﾄｷ､ﾁｮｯﾄ気ﾆﾅﾙ事",
+      "en": "arrested, he said something that"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "{言/ﾕ}ｳﾄｯﾀﾐﾀｲﾔﾈﾝ｣",
+      "en": "caught my attention a bit."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢どﾝﾅ?｣",
+      "en": "Like what?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢リーダーﾆﾊ悪ｲｹど､",
+      "en": "I feel bad for the leader, but"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ｺﾚで組ﾄﾊ手が切ﾚｿｳﾔｯﾃ｣",
+      "en": "he said he might finally cut ties."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢組ﾄ･･･?",
+      "en": "Ties with...?"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "じｬｱﾔｯぱﾘ亮太ﾊ組ﾄﾓ",
+      "en": "Then Ryota really was involved"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "関ﾜｯﾃﾀﾜｹｶ?｣",
+      "en": "with the gang after all?"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢ｿｳﾐﾀｲﾔﾅ｡",
+      "en": "Seems like it."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "どﾉ程度ﾅﾝｶﾜｶﾗﾝｶﾗ､",
+      "en": "I don't know to what extent yet,"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ﾓｳﾁｮｯﾄ調べﾃﾐﾙｹど｣",
+      "en": "so I'll look into it a bit more."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ｳﾝ｣",
+      "en": "Yeah."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "話ｼﾃｲﾙﾄ､どｺｶで見ﾀ顔が店ﾆ入ｯﾃ",
+      "en": "As we were talking, a familiar face"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ｷﾀ｡",
+      "en": "walked into the shop."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢･･･ｱﾚ?",
+      "en": "...Oh?"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "哲平､ｱﾚタカじｬﾅｲ?｣",
+      "en": "Teppei, isn't that Taka?"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ﾍ? ｱ､ホンマﾔ｡",
+      "en": "Huh? Oh, you're right."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "ｵｰｲ､何ｼﾃﾝﾈｰﾝ｣",
+      "en": "Hey, what are you up to?"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "哲平が手ｦ振ﾘﾅがﾗ声ｦ掛ｹﾙﾄ､タカﾊ",
+      "en": "When Teppei called out with a wave,"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "{会釈/ｴｼｬｸ}ｼﾅがﾗ小走ﾘﾆﾖｯﾃ来ﾀ｡",
+      "en": "Taka gave a bow and jogged over."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢どﾓッス｡",
+      "en": "Hey there."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "ｽﾝﾏｾﾝ､{飯/メシ}{時/ドキ}ﾆ｣",
+      "en": "Sorry to bother you at lunch."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ﾅﾝﾔ､どｳｼﾃﾝ?｣",
+      "en": "What is it, something up?"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢ｲﾔ､実ﾊ･･･",
+      "en": "Well, actually..."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "エイジ見ﾃﾅｲッスｶ?｣",
+      "en": "Have you guys seen Eiji?"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢エイジ?｣",
+      "en": "Eiji?"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢･･･ｲｲﾔ?",
+      "en": "...Nope?"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "{会/ｵ}ｳﾃﾍﾝｹど､どｼﾃﾝ?｣",
+      "en": "Haven't seen him. Why, what's wrong?"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "タカﾊ首ｦﾋﾈﾘﾅがﾗ､{困惑/ｺﾝﾜｸ}{気/ぎ}{味/ﾐ}ﾉ口調で",
+      "en": "Taka tilted his head, answering in"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ぶﾂぶﾂﾄ答ｴﾙ｡",
+      "en": "a slightly perplexed tone."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢ｿﾚが､{夕/ﾕｳ}べｱﾚｯｷﾘ",
+      "en": "Well, ever since last night,"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "戻ｯﾃｺﾅｶｯﾀﾝスﾖﾈｪ｣",
+      "en": "he hasn't come back."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢ｱﾚｯｷﾘﾃ､ｱﾉ逃げﾃ･･･",
+      "en": "Ever since he ran away..."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "ﾔﾅｲﾜ､誰ｶﾆ呼び出ｻﾚﾀ{言/ﾕ}ｳﾃ",
+      "en": "No wait, he said someone called him"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "出ﾃ行ｯﾀｱﾚｶ?｣",
+      "en": "out and he went off, right?"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べ､ハードラックでﾉｺﾄだ｡",
+      "en": "That happened at Hard Rack last night."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "携帯ﾆ来ﾀメールｦ読ﾝで､妙ﾆｿﾜｿﾜｼﾀ",
+      "en": "I remember him reading a text on his"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "様子で出ﾃ行ｯﾀﾉﾊ俺ﾓ覚ｴﾃｲﾙ｡",
+      "en": "phone and leaving looking fidgety."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾐﾝﾅﾊ､誰ｶﾆ飯でﾓｵごﾙﾄｶ言ｯﾃ",
+      "en": "Everyone else figured he was just"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "誘ﾜﾚﾀﾝじｬﾅｲｶﾅﾝﾃ言ｯﾃﾀｹど｡",
+      "en": "going out to get treated to food."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝスﾖ｡",
+      "en": "That's just it."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "携帯掛ｹﾃﾓ出ﾔがﾗﾈｴｼ､",
+      "en": "He won't answer his cell, so"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "捜ｼﾃﾝスｹど･･･｣",
+      "en": "we've been looking for him, but..."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢ヒロヤﾊ?｣",
+      "en": "What about Hiroya?"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢一緒ﾆ捜ｼﾃﾏｽ｡",
+      "en": "He's looking too."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "今､他ﾉツレﾝﾁ行ｯﾃﾏｽｹど｣",
+      "en": "He's checking other places right now."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢･･･連絡ﾓﾅｲﾝｶ?｣",
+      "en": "...No contact at all?"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｴｴ､電話ﾓメールﾓﾈｴｼ･･･",
+      "en": "Yeah, no calls or texts..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ｹど電波ﾊ通じﾃﾝスﾖ､コールﾊ",
+      "en": "But his signal goes through, the"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ｽﾙﾝでｽｹど･･･｣",
+      "en": "phone rings and everything, but..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ﾅﾉﾆ､出ﾅｲﾉ?｣",
+      "en": "And yet he won't answer?"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝスﾖ｡",
+      "en": "That's the thing."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べﾊばｯｸﾚﾃﾝﾉｶﾄ思ｯﾃ",
+      "en": "I thought he was just ghosting us"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ﾀﾝスｹど･･･｣",
+      "en": "since last night, but..."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢今ﾆﾅｯﾃﾓ{音/ｵﾄ}{沙/ｻ}{汰/ﾀ}ﾅｼｯﾃﾉﾊ",
+      "en": "Staying completely silent even now"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "ﾅﾝｶ変じｬﾈｴｶｯﾃ｣",
+      "en": "feels kinda weird, you know?"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "............"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "哲平ﾉ表情が{微/ｶｽ}ｶﾆ{曇/ｸﾓ}ﾙ｡",
+      "en": "Teppei's expression clouded slightly."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "急ﾆ行方ｦｸﾗﾏｾﾙ､ﾄｲｳ状況が､亮太ﾉ",
+      "en": "The sudden disappearance probably"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｿﾚﾄ似ﾃｲﾃ嫌ﾅ気配ｦ感じﾀﾉだﾛｳ｡",
+      "en": "felt too much like Ryota's for comfort."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢･･･ﾓｳ一回掛ｹﾃﾐﾚば?",
+      "en": "...Why don't you try calling again?"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ｼﾗばｯｸﾚﾃﾙだｹﾅﾗ､哲平が",
+      "en": "If he's just playing dumb, he might"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "掛ｹﾚば出ﾙｶﾓｼﾚﾅｲｼ｣",
+      "en": "actually pick up for Teppei."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳッスﾈ｡",
+      "en": "Yeah, good point."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "ｻｽがﾆ白石ｻﾝ相手ﾆばｯｸﾚﾃﾝﾉ",
+      "en": "If he tried to ghost Shiraishi-san,"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "バレﾀﾗ後でボコﾗﾚｯｶﾗ｣",
+      "en": "he'd get beaten up later anyway."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "｢当ﾀﾘ前じｬ｡",
+      "en": "Obviously."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "ﾎﾅ､オレが掛ｹﾃﾐﾙﾜ｣",
+      "en": "Well, I'll give him a call."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "哲平ﾊ携帯ｦ取ﾘ出ｼﾃ､メモリーｶﾗ",
+      "en": "Teppei took out his phone and dialed"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "エイジﾉ番号ｦ呼び出ｼﾀ｡",
+      "en": "Eiji's number from memory."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｿﾉディスプレイｦタカﾆ見ｾﾃ聞ｸ｡",
+      "en": "He showed the screen to Taka and asked."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢番号､ｺﾉﾏﾏｶ?｣",
+      "en": "Same number as before?"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢ﾊｲ､変ﾜｯﾃﾅｲッス｡",
+      "en": "Yeah, hasn't changed."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ﾂｳｶ､携帯変ｴﾃﾈｴｼアイツ｣",
+      "en": "He didn't get a new phone or anything."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢ｵｼ･･･",
+      "en": "Alright..."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "ｱ､ホンマﾔ､コールﾊｼﾄﾝﾅ｣",
+      "en": "Oh, right, it's ringing."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｼばﾗｸ携帯ｦ耳ﾆｱﾃﾀﾏﾏ{思/ｼ}{案/ｱﾝ}顔ｦｼﾃ",
+      "en": "After holding the phone to his ear"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ｲﾀ哲平ﾉ顔がぱｯﾄ明ﾙｸﾅｯﾀ｡",
+      "en": "with a pensive look, Teppei lit up."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "出ﾀ､ﾄ口ﾉ動ｷだｹで示ｽ｡",
+      "en": "He mouthed that someone answered."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "｢コラ､エイジ!",
+      "en": "Hey, Eiji!"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "ｵ前どｺでﾅﾆﾔｯﾄﾝﾈﾝ!｣",
+      "en": "Where the hell have you been?!"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢ﾅｰﾝだ､マジで",
+      "en": "Man, so he really was just"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ばｯｸﾚﾃﾀだｹッスｶｧ｣",
+      "en": "ignoring us after all, huh."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢･････ﾁｮｯﾄ待ｯﾃ｣",
+      "en": "...Hold on a second."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "{安堵/ｱﾝど}ｽﾙタカﾉ向ｺｳで､哲平ﾉ表情がｽｳｯ",
+      "en": "Behind a relieved Taka, Teppei's"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ﾄ無ﾆ変ﾜﾙ｡",
+      "en": "expression went completely blank."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢ﾅ･･･ﾅﾝで･･･?｣",
+      "en": "W-Why...?"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･｣",
+      "en": "Eh...?"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "今ﾏで聞ｲﾀｺﾄﾓﾅｲｸﾗｲ､ｳﾜずｯﾀ",
+      "en": "It was a panicked, shaken voice, the"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "動揺ﾆ満ﾁﾀ声だｯﾀ｡",
+      "en": "likes of which I'd never heard before."
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "｢ﾅﾝで氷室ﾉオッサンが出ﾝﾈﾝ!?｣",
+      "en": "Why the hell is Detective Himuro here?!"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ･･･!?｣",
+      "en": "Detective Himuro...?!?"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "思ﾜず椅子ｦ蹴ｯﾃ立ﾁ上がﾙ｡",
+      "en": "I instinctively kicked my chair back."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "ｱﾏﾘﾆ異様ﾅ雰囲気ﾆ､周囲ﾆｲﾀ客ﾉ目が",
+      "en": "The atmosphere was so bizarre that"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "ｲｯｾｲﾆｺﾁﾗｦ向ｸ｡",
+      "en": "every customer turned to look."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "{厨房/ﾁｭｳぼｳ}ﾆｲﾀ奈々子ﾏで､ｷｮﾄﾝﾄｼﾀ顔ｦ",
+      "en": "Even Nanako peeked out from the"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "ﾉぞｶｾﾀ｡",
+      "en": "kitchen with a bewildered expression."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢哲平､出ﾙぞ!｣",
+      "en": "Teppei, let's go!"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "{呆然/ぼｳぜﾝ}ﾄｼﾀﾏﾏ氷室刑事ﾉ声ｦ聞ｲﾃｲﾙ",
+      "en": "I grabbed the stunned Teppei, who"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "ﾗｼｲ哲平ﾉ腕ｦ{掴/ﾂｶ}ﾝで､強引ﾆ店ｶﾗ外ﾍ",
+      "en": "was still listening to Himuro's voice,"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "走ﾘ出ﾀ｡",
+      "en": "and dragged him outside."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢どｺｯﾃ?",
+      "en": "Where?"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "山? {上/ｶﾐ}{遠羽/ﾄｵば}ﾉ?｣",
+      "en": "The mountains? Kami-Toba?"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "駆ｹだｼﾃ､ﾂﾏづｷｿｳﾆﾅﾘﾅがﾗﾓ",
+      "en": "Teppei kept talking to Detective Himuro"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "哲平ﾊ氷室刑事ﾄ話ｼﾃｲﾙ｡",
+      "en": "as we ran, almost tripping."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "｢恭ｻﾝ､氷室ｯﾃｱﾉ･･･",
+      "en": "Kyo-san, Himuro is that..."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "ｺﾉ前来ﾀ刑事ﾉオッサンでｽﾖﾈ･･･｣",
+      "en": "That detective who came by before, right?"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･｣",
+      "en": "Yeah..."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "ﾀだごﾄじｬﾅｲ､ｿﾝﾅ事ﾊ考ｴﾙﾏでﾓ",
+      "en": "This wasn't minor, I didn't even need"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ﾅｲが･･･｡",
+      "en": "to think about that, but..."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "（どｳｼﾃエイジﾉ携帯ﾆ",
+      "en": "(Why is Detective Himuro answering"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "氷室刑事が出ﾙﾝだ･･･?）",
+      "en": "Eiji's phone...!?)"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "ぴ､ﾄ携帯ｦ切ﾙ音がｼﾃ振ﾘ向ｸﾄ､哲平が",
+      "en": "With a click, the call ended, and as"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "音がｼｿｳﾅﾎど奥歯ｦｶﾐｼﾒﾃｳﾂﾑｲﾃ",
+      "en": "I turned, Teppei was biting his lip so"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "hard it looked like it might bleed."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "｢哲平･･･?｣",
+      "en": "Teppei...?"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "｢･･･上遠羽で･･･｣",
+      "en": "...Up in Kami-Toba..."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "{絞/ｼぼ}ﾘ出ｽﾖｳﾆ､ｿﾚだｹｦ{呟/ﾂぶﾔ}ｸ｡",
+      "en": "He muttered the words as if forcing them out."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢落ﾁ着ｹ､哲平!",
+      "en": "Calm down, Teppei!"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "上遠羽で何がｱｯﾀﾝだ!?｣",
+      "en": "What happened in Kami-Toba?!"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢･･･変死体が､見ﾂｶｯﾀﾃ｣",
+      "en": "...They found a dead body."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢ｼ･･･死体!?｣",
+      "en": "A... A body!?"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "｢{遺/ｲ}{留/ﾘｭｳ}{品/ﾋﾝ}ﾉ携帯が鳴ｯﾃ､",
+      "en": "The dead person's phone rang, and"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "オレﾉ名前ﾔｯﾀｶﾗ出ﾀﾝﾔｯﾃ",
+      "en": "since it showed my name, he answered,"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "氷室ﾉオッサンが言ｲﾖｯﾀ!｣",
+      "en": "or so Detective Himuro said!"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "叫びﾅがﾗ､哲平ﾊ俺ﾉ腕ﾆｼがﾐﾂｲﾀ｡",
+      "en": "Taka shouted, clinging to my arm."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "｢ﾅﾝﾔﾈﾝ･･･",
+      "en": "What is this..."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "ﾅﾝﾔｺﾚ､ﾅｱ恭ﾁｬﾝ!!｣",
+      "en": "What is this supposed to mean, Kyo-chan?!"
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢･･･行ｺｳ｡",
+      "en": "...Let's go."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "ﾄﾆｶｸ行ｯﾃ確ｶﾒﾅｲﾄ､",
+      "en": "We have to go check for ourselves."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "ﾏだﾜｶﾗﾅｲﾝだﾛ?｣",
+      "en": "We don't know for sure yet, right?"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢ﾜ･･ﾜｶﾗﾝｹど･･･｣",
+      "en": "W-We don't know, but..."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "｢行ｶﾅｲﾄ･･･",
+      "en": "We have to go..."
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "俺達が行ｯﾃﾔﾗﾅｲﾄ､",
+      "en": "If we don't go check on him,"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "どｳｼﾖｳﾓﾅｲだﾛ?｣",
+      "en": "what else can we do?"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢･････ｱｱ･･･",
+      "en": "...Yeah..."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "ｿﾔﾅ･････ｳﾝ｣",
+      "en": "You're right... Yeah."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "興奮ｻｾﾅｲﾖｳﾆ､ﾅﾙべｸ冷静ﾅ声で",
+      "en": "Speaking in as calm a voice as I"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "{諭/ｻﾄ}ｽﾖｳﾆ言ｳﾄ､哲平ﾊ少ｼずﾂ落ﾁ着ｷｦ",
+      "en": "could to keep him from panicking,"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "取ﾘ戻ｼﾃｷﾀ｡",
+      "en": "Teppei slowly regained his composure."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "｢･･･スマン､焦ｯﾀ｡",
+      "en": "...Sorry, I panicked."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ﾄﾆｶｸ行ｶﾅどｳｼﾖｳﾓﾅｲﾅ｣",
+      "en": "Either way, we've gotta go."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "｢ｱｱ､行ｺｳ｡",
+      "en": "Yeah, let's go."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "タカ､一緒ﾆ来ｲﾖ｣",
+      "en": "Taka, come with us."
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "｢ｳ､ｳス!｣",
+      "en": "Y-Yessir!"
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "俺達ﾊ､大急ぎで商店街ｦ抜ｹﾃ上遠羽ﾍﾄ",
+      "en": "We hurried through the shopping district"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "向ｶｯﾀ･･･｡",
+      "en": "and headed toward Kami-Toba..."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "哲平が氷室刑事ｶﾗ電話で聞ｲﾀﾄｲｳ場所ﾊ",
+      "en": "The spot Teppei heard from Detective Himuro"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "山道ﾍﾉ入ﾘ口ｶﾗ少ｼ外ﾚﾀ辺ﾘだｯﾀ｡",
+      "en": "was a little off the mountain path entrance."
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "坂道ｦ登ｯﾃｸﾙﾄ､木々が{生/ｵ}ｲ{茂/ｼげ}ﾘﾊじﾒﾀ",
+      "en": "Climbing the slope, we saw a crowd"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "辺ﾘﾆ人だｶﾘが見ｴﾙ｡",
+      "en": "gathered among the overgrown trees."
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "｢ｱ､{鑑/ｶﾝ}{識/ｼｷ}ﾉ人だ｡",
+      "en": "Ah, forensics is here."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "ｱﾚだﾛ｣",
+      "en": "That must be it."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢ｱｱ｣",
+      "en": "Yeah."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "駆ｹﾖﾙﾄ､{鑑識/ｶﾝｼｷ}ﾉ人達ﾉ中ｶﾗﾋｮｲﾄ",
+      "en": "As we rushed over, Detective Himuro"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "氷室刑事が顔ｦ出ｽ｡",
+      "en": "peered out from among the forensics crew."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "｢･････ﾖｵ｣",
+      "en": ".....Yo."
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "｢オッサン､エイジﾊ!?｣",
+      "en": "Old man, where's Eiji?!"
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "｢ｱｱ･･･",
+      "en": "Yeah..."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "ｿﾉ奥だ､確認ｼﾃﾔｯﾃｸﾚ｣",
+      "en": "He's just past here. Go confirm it."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "ｸｲ､ﾄ{顎/ｱご}で木々ﾉ向ｺｳｦ指ｽ｡",
+      "en": "He jerked his chin toward the trees."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "確認､ﾄ口でﾊ言ｯﾃｲﾙが､氷室刑事ﾓ",
+      "en": "He said to confirm, but Himuro"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "エイジﾉ顔ﾊ見ﾃｲﾙﾊずでｱﾙ｡",
+      "en": "must have already seen Eiji's face."
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "ﾓｳ本人だﾄ確信ｼﾃｲﾙﾉﾊ､ｲﾂﾓﾖﾘ",
+      "en": "I could tell he was certain it was him"
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "険ｼｲ目ﾂｷでﾜｶｯﾀ｡",
+      "en": "from his harsher-than-usual gaze."
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢･･･ﾜｶﾘﾏｼﾀ｣",
+      "en": "...Understood."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "駆ｹ出ｼｿｳﾆﾅｯﾃｲﾙ哲平ﾉ腕ｦ捕ﾏｴﾃ",
+      "en": "I caught Teppei's arm as he looked ready"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "{木立/ｺだﾁ}ﾉ中ﾍ入ﾙ･･･",
+      "en": "to bolt and stepped into the grove..."
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ｴ････?｣",
+      "en": "Eh...?"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢ﾅ･･･ﾅﾝﾔｱﾚ･･･｣",
+      "en": "Wh-What the hell is that...?"
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "踏ﾐ込ﾝだﾄｺﾛで､思ﾜず足ｦ止ﾒﾙ｡",
+      "en": "Stepping in, we instinctively stopped."
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "一瞬､何がどｳﾅｯﾃｲﾙﾉｶﾜｶﾗﾅｸﾃ",
+      "en": "For a second, I couldn't process what"
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "目ｦ{疑/ｳﾀが}ｯﾀ｡",
+      "en": "I was seeing and doubted my eyes."
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "ｿﾚﾊ間違ｲﾅｸエイジだｯﾀ｡",
+      "en": "It was without a doubt Eiji."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "服装ﾓ髪型ﾓ､死顔ﾄﾊｲｴｿﾉ{面立/ｵﾓだ}ﾁﾓ､",
+      "en": "His clothes, his hair, and his"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べ見ﾀ通ﾘﾉエイジﾆ違ｲﾅｶｯﾀ｡",
+      "en": "features were exactly as last night."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "ｼｶｼ､ｿﾉ姿ﾊどｳ見ﾃﾓ異様だｯﾀ｡",
+      "en": "Yet, his posture looked completely bizarre."
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢立ｯﾃﾙ･･･?｣",
+      "en": "He's standing...?"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢{縛/ｼば}ﾗﾚﾃﾝだﾖ｣",
+      "en": "He's tied up."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "{呟/ﾂぶﾔ}ｲﾀ{台詞/セリフ}ﾆ､横ﾔﾘが入ﾙ｡",
+      "en": "A voice chimed in at my muttered words."
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "横目で見ﾙﾄ森川だｯﾀ｡",
+      "en": "I glanced sideways to see Morikawa."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "ｲﾂﾓﾉﾖｳﾆ怒鳴ﾘﾂｹﾃ来ﾅｲﾉﾊ､",
+      "en": "The fact that he didn't yell at us"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "ｻｽがﾆ被害者ﾉ知ﾘ合ｲだｶﾗﾅﾉｶ､",
+      "en": "like usual showed he knew the victim,"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "ｿﾚﾄﾓ･･･現場が異常ｽぎﾙｶﾗｶ｡",
+      "en": "or perhaps... the scene was too abnormal."
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢縛ﾗﾚﾃﾙﾃ･･･ﾅﾝでﾔ!?",
+      "en": "Tied up... What the hell?!"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "どﾅｲﾅｯﾃﾝﾈﾝ､エイジﾊ!?｣",
+      "en": "What's going on with Eiji?!"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅｺﾄｺｯﾁが聞ｷﾀｲｸﾗｲだ｡",
+      "en": "That's what we want to know."
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "一体何ﾉ{真/ﾏ}{似/ﾈ}ﾅﾝだ､ｱﾚﾊ?｣",
+      "en": "What kind of sick joke is this?"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "（縛ﾗﾚﾃﾙ･･･",
+      "en": "(Tied up..."
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "本当ﾆ､木ﾆ縛ｯﾃｱﾙ･･･）",
+      "en": "He's really tied to a tree...)"
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "ロープが胸ﾉ前ｶﾗ腕ﾉ下ｦ通ｼﾃｱﾘ､",
+      "en": "Ropes crossed in front of his chest"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "木ﾉ幹ﾆ縛ﾘ付ｹﾗﾚﾃｲﾀ｡",
+      "en": "and under his arms, binding him tight."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢恭ﾁｬﾝ･･･",
+      "en": "Kyo-chan..."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "何ﾉﾏじﾅｲﾔﾈﾝ､ｺﾚ･･･｣",
+      "en": "What kind of black magic is this...?"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "............"
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "ﾏじﾅｲ･･･確ｶﾆ､ｿﾝﾅ風ﾆﾓ見ｴﾙ｡",
+      "en": "Black magic... It really looked like it."
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "でﾓどｳｼﾃ､ｺﾝﾅ･･･?",
+      "en": "But why would someone do this...?"
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "辺ﾘｦ見回ｼﾃﾐﾙ｡",
+      "en": "I looked around our surroundings."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ｿﾚﾎど山中深ｸﾆ踏ﾐ込ﾝだ場所でﾊﾅｲが",
+      "en": "We hadn't pushed deep into the mountain,"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "人目ﾆﾂｷﾔｽｲﾄｲｳﾎどじｬﾅｲ｡",
+      "en": "but it wasn't particularly visible either."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "近ｸｦ通ﾘｶｶｯﾃﾓ､気付ｶﾅｲで",
+      "en": "It wouldn't be strange to miss even if"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "見過ごｼﾃｼﾏｯﾃﾓ不思議じｬﾅｲ場所だ｡",
+      "en": "you happened to walk right past it."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "ｻﾎど山奥でﾓﾅｲが､人目ﾆﾂｷﾔｽｲ",
+      "en": "It wasn't deep in the mountains, but"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "場所でﾊﾅｲ･･･｡",
+      "en": "it wasn't in plain sight either..."
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "エイジﾉ死体ﾊ､木ﾉ{幹/ﾐｷ}ﾆロープで縛ﾘ",
+      "en": "Eiji's corpse was bound to the tree trunk"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "ﾂｹﾗﾚﾃｲﾀ｡",
+      "en": "with rope."
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "力無ｸｳﾅだﾚﾃ､両手ﾊだﾗﾘﾄ",
+      "en": "His head hung limply, and both arms"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "下がｯﾃｲﾙ｡",
+      "en": "dangled uselessly at his sides."
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "ﾅぜｺﾝﾅ異様ﾅ格好ﾆﾅｯﾃｲﾙﾝだ",
+      "en": "Why on earth was he posed in such"
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "ﾛｳ･･･｡",
+      "en": "a bizarre way...?"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "死体ﾊ木ﾆ縛ﾘﾂｹﾗﾚﾃｲﾙ｡",
+      "en": "The body was tied to a tree."
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "右側ｦ見ﾃﾐﾀ｡",
+      "en": "I looked to the right."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "落ﾁ葉ﾉﾂﾓｯﾀ坂がﾅだﾗｶﾆ続ｲﾃ",
+      "en": "A gentle slope covered in fallen"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "ｲﾙ｡",
+      "en": "leaves stretched out."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "遠ｸﾆﾊ民家ﾉ屋根ﾗｼｷﾓﾉﾓ見ｴﾙが､",
+      "en": "You could see the roofs of houses far"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "向ｺｳｶﾗｺｯﾁﾉ様子ﾊ見ｴﾅｲだﾛｳ｡",
+      "en": "away, but nobody could see us here."
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "落ﾁ葉ﾉﾂﾓｯﾀﾅだﾗｶﾅ坂ﾆﾅｯﾃｲﾙ｡",
+      "en": "It was a gentle slope of fallen leaves."
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "左側ﾉ様子ｦ見ﾃﾐﾀ｡",
+      "en": "I looked to the left."
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "俺達が上ｯﾃｷﾀ山道がｱﾙ｡",
+      "en": "The mountain path we took was there."
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "現場ﾊ少ｼカーブｼﾃ回ﾘ込ﾝだﾄｺﾛﾆ",
+      "en": "The scene was around a slight curve,"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "ｱﾙﾉで､坂ｶﾗﾊ見上げﾃﾓ死体ﾆ気付ｸ",
+      "en": "so looking up from the path, would you"
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "ｶどｳｶ･･･｡",
+      "en": "even notice the body...?"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "左手ﾆﾊ俺達が上ｯﾃｷﾀ山道がｱﾙ｡",
+      "en": "To the left was the mountain path we took."
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "{足下/ｱｼﾓﾄ}ｦ見ﾃﾐﾀ｡",
+      "en": "I looked down at my feet."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "落ﾁ葉がﾂﾓｯﾀ{腐/ﾌ}{葉/ﾖｳ}{土/ど}でｱﾙ｡",
+      "en": "It was rich soil covered in fallen leaves."
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "（{血痕/ｹｯｺﾝ}がﾅｲﾅ･･）",
+      "en": "(No bloodstains here...)"
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "辺ﾘﾆﾊ血が流ﾚﾀ跡ﾊ見ｱﾀﾗﾅｲ",
+      "en": "There didn't seem to be any traces"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "ﾖｳだｯﾀ｡",
+      "en": "of spilled blood around."
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "{足下/ｱｼﾓﾄ}ﾊ落ﾁ葉がﾂﾓｯﾃｲﾙ｡",
+      "en": "The ground was covered in fallen leaves."
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "血痕ﾊ見ｱﾀﾗﾅｶｯﾀ｡",
+      "en": "No bloodstains were found."
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "胸元ﾆ血ﾉ染ﾐが広がｯﾃｲﾙ｡",
+      "en": "A bloodstain spread across his chest."
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "何ｶで一突ｷﾆｻﾚﾀﾖｳで､ｵｿﾗｸｺﾚが",
+      "en": "It looked like a single stab wound,"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "致命傷だﾛｳ｡",
+      "en": "probably the fatal blow."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "凶器ﾊ残ｻﾚﾃｲﾅｲﾖｳだ｡",
+      "en": "The murder weapon wasn't left behind."
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "（･･･ｹど変だﾅ･･･）",
+      "en": "(...Still, this is strange...)"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "傷口ﾉ周ﾘ､特ﾆ下ﾉ部分だｹ､{微妙/びﾐｮｳ}ﾆ染ﾐが",
+      "en": "Around the wound, especially the lower"
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "薄ｸﾅｯﾃｲﾙ気がｽﾙ｡",
+      "en": "part, the stain felt slightly faded."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "普通ﾊ傷ﾆ近ｲ方が濃ｲﾊずだﾛｳﾆ･･･｡",
+      "en": "Normally, it should be darker closer to the wound..."
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "（水ﾆ濡ﾚﾃ血ﾉ染ﾐが薄ﾏｯﾀ",
+      "en": "(It looks like the bloodstain was"
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "ﾐﾀｲﾅﾝだｹど･･･ﾅぜだ･･?）",
+      "en": "diluted by water... But why...?"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "胸元ﾆ血ﾉ染ﾐが広がｯﾃｲﾙ｡",
+      "en": "A bloodstain spread across his chest."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ﾅぜｶ染ﾐﾊ傷口近ｸが薄ｸﾅｯﾃｲﾀ｡",
+      "en": "For some reason, the stain was fainter"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "身体ｦ木ﾆ縛ﾘ付ｹﾃｲﾙロープだ｡",
+      "en": "near the wound."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒﾆｿﾝﾅ風ﾆｻﾚﾃｲﾙﾉｶ理由が",
+      "en": "It was the rope binding the body to the tree."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "ﾏｯﾀｸﾜｶﾗﾅｲ･･･｡",
+      "en": "I couldn't fathom why it was done this way."
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "エイジﾉ身体ﾔ周囲ﾆﾊ､何ｶ白ｲ{粉末/ﾌﾝﾏﾂ}が",
+      "en": "Some white powder was scattered"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "ぶﾁﾏｹﾗﾚﾃｲﾀ｡",
+      "en": "around Eiji's body and the area."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢ｱﾉ白ｲﾉﾅﾝだ?｣",
+      "en": "What's that white stuff?"
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "ｺﾉ現場ｦ最ﾓ異様ﾅ光景ﾆ仕立ﾃﾃｲﾙﾉﾊ",
+      "en": "What made this scene look so bizarre"
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "ｵｿﾗｸｺﾉ{粉/ｺﾅ}だ｡",
+      "en": "was undoubtedly this powder."
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "木ﾆ縛ﾗﾚﾀ状態ﾄｲｳﾉﾓ妙だが､哲平が",
+      "en": "Being tied to a tree was odd, but"
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "{呪/ﾏじﾅ}ｲﾄ言ｯﾀ理由ﾊ粉ﾉ方だﾛｳ｡",
+      "en": "Teppei likely called it witchcraft because of this."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "ｱｷﾗｶﾆ自然ﾆ降ｯﾀﾓﾉでﾊﾅｲ｡",
+      "en": "It definitely wasn't naturally fallen snow."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢･･･{鑑識/ｶﾝｼｷ}ﾊ匂ｲｶﾗｼﾃ",
+      "en": "...Forensics says judging by the smell,"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ｵｼﾛｲだﾛｳｯﾃ言ｯﾃﾙﾝだがﾅ｣",
+      "en": "it's probably face powder."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢ｵｼﾛｲ?｣",
+      "en": "Face powder?"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｿﾝﾅﾓﾝが･･･｣",
+      "en": "Why would something like that..."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "エイジﾉ身体ﾔ周囲ﾆﾊ､ｵｼﾛｲが",
+      "en": "Face powder was scattered around"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "ぶﾁﾏｹﾗﾚﾃｲﾙ｡",
+      "en": "Eiji's body and the surroundings."
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "ｳﾂﾑｲﾀ顔ﾊ土気色ﾆ変色ｼﾃｲﾃ､死後",
+      "en": "His drooping face was discolored and pale,"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "ｶﾅﾘﾉ時間が経過ｼﾃｲﾙﾉがﾜｶﾙ｡",
+      "en": "showing quite a bit of time had passed since death."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "（半日ﾊ経ｯﾃｿｳだﾅ･･･）",
+      "en": "(About half a day has passed...)"
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "ﾂﾏﾘエイジが殺ｻﾚﾀﾉﾊ{夕/ﾕｳ}べだ｡",
+      "en": "Meaning Eiji was killed last night."
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "携帯メールで呼び出ｻﾚﾀ後､数時間ﾓ生ｷﾃ",
+      "en": "He hadn't lived for even a few hours"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "ｲﾅｶｯﾀ事ﾆﾅﾙ･･･｡",
+      "en": "after being called out by text..."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "ｳﾂﾑｲﾀ顔ﾊ土気色ﾆ変色ｼﾃｲﾃ､死後",
+      "en": "His drooping face was discolored and pale,"
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "ｶﾅﾘﾉ時間が経過ｼﾃｲﾙﾉがﾜｶﾙ｡",
+      "en": "showing quite a bit of time had passed since death."
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "（半日ﾊ経ｯﾃｿｳだﾅ･･･）",
+      "en": "(About half a day has passed...)"
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "ﾂﾏﾘエイジが殺ｻﾚﾀﾉﾊ{夕/ﾕｳ}べで､",
+      "en": "Meaning Eiji was killed last night,"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "亀山ｻﾝがエイジｦ駅で見ｶｹﾀ後､",
+      "en": "shortly after Kameyama-san saw him"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "数時間ﾓ生ｷﾃｲﾅｶｯﾀｺﾄﾆﾅﾙ｡",
+      "en": "at the station."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ､俺､昨日ﾉ夜",
+      "en": "Himuro-san, I told you earlier about"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "エイジｦ駅で見ﾀｯﾃ人ﾆ",
+      "en": "someone seeing Eiji at the station"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "話ﾀﾝでｽｹど･･･｣",
+      "en": "last night, but..."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "｢駅で?｣",
+      "en": "At the station?"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "亀山ｻﾝがエイジｦ目撃ｼﾀﾄｷﾉｺﾄｦ",
+      "en": "I gave him the details of when"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "詳ｼｸ告げﾃｵｸ｡",
+      "en": "Kameyama-san spotted Eiji."
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢でﾓ､上遠羽ﾆ来ﾙﾉﾆ",
+      "en": "Still, not many people would bother"
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "ﾜざﾜざ電車乗ﾙヤツﾊ少ﾅｲﾖﾅｧ｣",
+      "en": "taking the train to come to Kami-Toba."
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "｢でｽﾖﾈ･･･｣",
+      "en": "True, that..."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "ｳﾂﾑｲﾀ顔ﾊ土気色ﾆ変色ｼﾃｲﾃ､死後",
+      "en": "His drooping face was discolored and pale,"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "ｶﾅﾘﾉ時間が経過ｼﾃｲﾙﾉがﾜｶﾙ｡",
+      "en": "showing quite a bit of time had passed since death."
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "エイジが殺ｻﾚﾀﾉﾊ{夕/ﾕｳ}べで､",
+      "en": "Eiji was killed last night, meaning"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "携帯メールで呼び出ｻﾚﾀ後､数時間ﾓ生ｷﾃ",
+      "en": "he didn't live for even a few hours"
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "ｲﾅｶｯﾀ事ﾆﾅﾙ･･･｡",
+      "en": "after being called out by that text..."
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "腕ｶﾗﾊ血ﾉ気が失ｾ､力無ｸだﾗﾘﾄ",
+      "en": "The color had drained from his arms,"
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "下がｯﾃｲﾙ･･･｡",
+      "en": "and they hung limply..."
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "髪ﾊ特ﾆ乱ﾚﾃｲﾅｲが､ﾏぶｾﾗﾚﾀ粉ﾉ",
+      "en": "His hair wasn't particularly messy,"
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ｾｲで白ｸ汚ﾚﾃｲﾙ｡",
+      "en": "but it was whitened by the powder."
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "ズボンﾊ昨日見ﾀ通ﾘﾉﾓﾉだ｡",
+      "en": "His pants were the same ones I saw yesterday."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "縛ﾘﾂｹﾃｱﾙ木ﾊ､周ﾘﾆｱﾙﾉﾄ同じ",
+      "en": "The tree he was bound to was just a"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "普通ﾉ木だｯﾀ｡",
+      "en": "normal tree, like the others around."
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "特別ｺﾚだｹ違ｳ種類でﾓﾅｻｿｳだ｡",
+      "en": "It didn't seem to be a special species."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｺﾝﾅ･･･",
+      "en": "Why did he end up in..."
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "ｺﾝﾅ妙ﾅ格好ﾆﾅｯﾃﾝスｶ･･･?｣",
+      "en": "such a weird pose...?"
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "泣ｷｿｳﾅ声でタカが言ｳ｡",
+      "en": "Taka asked in a near-tearful voice."
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "立ｯﾀﾏﾏ木ﾆ縛ﾗﾚﾃ､周囲ﾆﾊｵｼﾛｲが",
+      "en": "Tied to a tree, standing, with face"
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "ぶﾁﾏｹﾃｱﾙ｡",
+      "en": "powder scattered all around."
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "ﾏﾙで･･･",
+      "en": "It was almost like..."
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "｢･･･{見/ﾐ}{立/ﾀ}ﾃ殺人ﾐﾀｲだ｣",
+      "en": "...It looks like a stylized murder."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "｢馬鹿ｶｵ前ﾊ｡",
+      "en": "Don't be an idiot."
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "現実ﾆｿﾝﾅ真似ｽﾙ奴が",
+      "en": "Do you seriously think someone would"
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "ｲﾙﾄ思ｳﾉｶ､本気で?｣",
+      "en": "actually pull that off in reality?"
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "｢ﾅﾝﾔ､ｿﾉ見立ﾃ殺人ﾃ｣",
+      "en": "What's a stylized murder?"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "｢歌ﾄｶ{俳句/ﾊｲｸ}ﾄｶﾉ文句通ﾘﾆ",
+      "en": "It's a bizarre murder where the body is"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "死体ｦ{装飾/ｿｳｼｮｸ}ｼﾃﾐｾﾙ{猟奇/ﾘｮｳｷ}殺人ﾉｺﾄだﾖ｣",
+      "en": "adorned to match poems or haiku."
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "｢･･･ﾏｱ､今回ばｯｶﾘﾊ",
+      "en": "...Well, this time, just like Morikawa"
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "森川ﾉ言ｳ通ﾘ､現実ﾆｿﾝﾅ事ｽﾙ",
+      "en": "says, I doubt any killer would actually"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "犯人ﾊｲﾅｲﾄ思ｳｹど･･･｣",
+      "en": "do something like that, but..."
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "推理小説でﾊｶﾅﾘ有名ﾅジャンルﾅﾉだが",
+      "en": "It's a famous genre in mystery novels,"
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "普通ﾊｿﾝﾅ{手/ﾃ}{間/ﾏ}{暇/ﾋﾏ}ｶｶﾙ真似ｦｼﾀがﾙ",
+      "en": "but normally no killer would bother"
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "殺人犯ﾅどｲﾅｲだﾛｳ｡",
+      "en": "with such a time-consuming stunt."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "｢当ﾀﾘ前だﾛｳが｡",
+      "en": "Obviously."
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "どｺﾉ世界ﾆｿﾝﾅ{呑/ﾉﾝ}{気/ｷ}ﾅ犯人がｲﾙﾝだ｣",
+      "en": "What killer in their right mind is that carefree?"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "｢ｹど､現ﾆエイジﾊｺﾝﾅﾝ",
+      "en": "Yeah, but Eiji actually ended up like this."
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "ﾅｯﾄﾙﾔﾝｹ｣",
+      "en": "Hah, it's just the work of some idiot"
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢ﾌﾝ､妙ﾅ事ｦｽﾚば捜査が{撹乱/ｶｸﾗﾝ}",
+      "en": "who thought pulling a weird stunt"
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "出来ﾙﾄ思ｯﾀ馬鹿ﾉ仕業だﾛｳﾖ｣",
+      "en": "would throw off the investigation."
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "｢･･･ｿﾚﾆ､",
+      "en": "...Besides, even if the situation"
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "状況ﾊ変だｹど何ﾆ見立ﾃﾃﾙﾉｶ",
+      "en": "is weird, we still have no clue what"
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "見当がﾂｶﾅｲｯﾃ事ﾊ違ｳﾝだﾛｳﾅ｣",
+      "en": "it's supposed to represent, right?"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "｢ﾎﾅ･･･",
+      "en": "So..."
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "何ﾉ意味ﾓﾅｲﾝｶ､ｺﾉﾌざｹﾀ",
+      "en": "Does this stupid setup mean nothing at all...?"
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "状態ﾆﾊ･･･?｣",
+      "en": "His tone sounded as if he just wanted"
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "ﾏﾙで､ﾅﾝでﾓｲｲｶﾗ理由ｦ教ｴﾃｸﾚ､",
+      "en": "anyone to give him a reason, any reason."
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ﾄ言ｲﾀげﾅ口調だｯﾀ｡",
+      "en": "(Can't blame him..."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "（無理ﾓﾅｲｹどﾅ･･･",
+      "en": "I feel the same way...)"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "俺でﾓｿｳ思ｳｸﾗｲだｼ･･･）",
+      "en": "Even so, nobody screamed or broke down crying."
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "ｿﾚでﾓ叫ﾝだﾘ泣ｷ崩ﾚﾀﾘﾊｼﾅｲ｡",
+      "en": "Teppei, Taka, and probably myself-we"
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "哲平ﾓタカﾓ､多分俺ﾓ､何ｶが{麻/ﾏ}{痺/ﾋ}ｼﾃ",
+      "en": "all seemed completely numb."
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "ｼﾏｯﾃｲﾙﾖｳだｯﾀ｡",
+      "en": "I thought we'd fall apart more, but"
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "ﾓｯﾄ取ﾘ乱ｽｶﾄ思ｯﾀﾉﾆ､予想ﾓﾂｶ",
+      "en": "seeing Eiji displayed in such an"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "ﾅｲ形で見ｾﾂｹﾗﾚﾀエイジﾉ姿ﾆ{唖然/ｱぜﾝ}ﾄ",
+      "en": "unimaginable way left us too stunned"
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "ｽﾙｱﾏﾘ取ﾘ乱ｽ暇ﾓﾅｶｯﾀﾉだﾛｳ｡",
+      "en": "to even process grief."
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "｢･･･ｺﾅｲだﾉエイジﾄｶ",
+      "en": "...That's definitely the guy named Eiji."
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "言ｳ奴ﾆ間違ｲﾅｲだﾛ｣",
+      "en": "Yeah, it's Eiji."
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "｢ｱｱ､エイジﾔ｣",
+      "en": "Then that's enough."
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗﾓｳｲｲ｡",
+      "en": "Step back."
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "下がｯﾃﾛ｣",
+      "en": "Before anyone could lose it, Morikawa"
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "ｿｼﾃ､誰ｶが取ﾘ乱ｽ前ﾆ､森川が俺達ｦ",
+      "en": "pushed us away from the body."
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "死体ｶﾗ遠ざｹﾀ｡",
+      "en": "Returning to the path before the grove,"
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "木立ﾉ前ﾉ道ﾍ戻ﾙﾄ氷室刑事が待ｯﾃｲﾀ｡",
+      "en": "Detective Himuro was waiting."
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "他ﾉ捜査員ｶﾗ少ｼ離ﾚﾀ場所ｶﾗ､小ｻｸ",
+      "en": "He motioned us over quietly from a"
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "手招ｷｼﾃｸﾙ｡",
+      "en": "spot a bit away from the other investigators."
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｽｶ?｣",
+      "en": "What is it?"
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢･･･ｵ前ﾗが捜ｼﾃﾙﾉ､",
+      "en": "...That guy you guys were looking for,"
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "亮太ｯﾃ言ｯﾀﾖﾅ､確ｶ｣",
+      "en": "Ryota, was it?"
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "｢亮太がﾅﾝﾅﾝスｶ!?｣",
+      "en": "What about Ryota?!"
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ口元ﾆ人差ｼ指ｦ当ﾃﾙ｡",
+      "en": "Detective Himuro put a finger to his lips."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "どｳﾔﾗ内緒で何ｶ教ｴﾃｸﾚﾖｳﾄｼﾃﾙ",
+      "en": "Looks like he's about to tell us"
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "ﾗｼｲ｡",
+      "en": "something in secret."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "｢哲平､落ﾁ着ｹｯﾃ･･･",
+      "en": "Teppei, calm down..."
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "ｿﾚがｺﾉ件ﾄ何ｶ?｣",
+      "en": "What does that have to do with this?"
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "｢携帯ﾅ､ｻｯｷ俺が出ﾀﾉ",
+      "en": "This phone here, the one I answered"
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "ｺﾚﾅﾝだｹど･･･｣",
+      "en": "earlier... It's this one..."
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "ｿｳ言ｯﾃ氷室刑事ﾊ､ビニール袋ﾆ入ｯﾀ",
+      "en": "With that, Detective Himuro showed us"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "携帯電話ｦ見ｾﾃｸﾚﾀ｡",
+      "en": "a cell phone inside a plastic bag."
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "｢ｱ･･･エイジﾉでｽ｣",
+      "en": "Ah... That's Eiji's."
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "｢ｺﾚﾆ､昨日ﾉ夜最後ﾆ入ｯﾃﾀ",
+      "en": "The sender of the last text message"
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "メールﾉ差出人が亮太ﾆﾅｯﾃﾙ｣",
+      "en": "received last night is Ryota."
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "｢ｴｯ!?｣",
+      "en": "Eh!?"
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢昨日ﾉ夜ｯﾃ･･･｣",
+      "en": "Last night...?"
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "｢ﾓｳﾁｮｲ寄ｯﾃｷﾅ｡",
+      "en": "Get a little closer."
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "･･･森川ﾆﾊ言ｳﾅﾖ｣",
+      "en": "...Don't tell Morikawa."
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "小声で言ｲﾅがﾗ､氷室刑事ﾊビニールﾆ",
+      "en": "Speaking in a low voice, Detective Himuro"
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "入ｯﾀﾏﾏﾉ携帯ｦ操作ｼﾃディスプレイﾆ",
+      "en": "operated the phone still inside the bag"
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "メールｦ表示ｽﾙ｡",
+      "en": "to display the message."
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "デジタル時計ﾊ残酷ﾅﾎどｱｯｻﾘﾄ､{夕/ﾕｳ}べ",
+      "en": "The digital clock cruelly and plainly showed"
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "エイジが店ｦ出ﾃ行ｯﾀ頃ﾉ時刻ｦ示ｼﾃｵﾘ",
+      "en": "the time around when Eiji left the shop"
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "ｿﾉ先ﾆｱﾙ名前ﾊ確ｶﾆ亮太だｯﾀ｡",
+      "en": "last night, and the name was indeed Ryota."
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "でﾓ､ｿﾉ内容ﾊ･･･",
+      "en": "But the content was..."
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "『大金が入ﾙ仕事がｱﾙｶﾗ､",
+      "en": "\"There's a job that pays big, you"
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "一口乗ﾗﾅｲｶ?",
+      "en": "want in?"
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "ﾀだｼ誰ﾆﾓ言ｳﾅﾖ』",
+      "en": "Just don't tell anyone.\""
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "『30分だｹ表で待ｯﾃﾙ』",
+      "en": "\"I'll wait outside for 30 minutes.\""
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "｢大金･･･!?｣",
+      "en": "Big money...?"
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ心当ﾀﾘﾊ?",
+      "en": "Any idea what this \"job\" could be?"
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "ｺﾉ仕事ﾄｶ言ｳﾉﾆ｣",
+      "en": "...No..."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "｢･･･ﾅｲ･･･",
+      "en": "We have no clue whatsoever."
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "ﾏﾙｯｷﾘ､見当ﾓﾂｶﾝ｣",
+      "en": "Figures..."
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "｢だﾛｳﾅｧ･･･｡",
+      "en": "I figured talk of big money was fishy."
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "大金ｳﾝﾇﾝﾅﾝﾃ話ﾊ",
+      "en": "So you think the message was just"
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "{眉唾/ﾏﾕﾂば}だﾄ思ｯﾀﾖ｣",
+      "en": "a lie to lure Eiji out?"
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "｢メールﾉ内容ﾊ､",
+      "en": "C-Come on, old man, you don't think"
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "エイジｦ誘ｲ出ｽﾀﾒﾉ嘘だﾄ",
+      "en": "Ryota did it, do you?!"
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "思ｯﾃﾙｯﾃｺﾄでｽｶ?｣",
+      "en": "I don't know, I don't even know"
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "｢ﾏ･･ﾏｻｶ､オッサン､",
+      "en": "what kind of guy this Ryota is."
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "亮太がﾔｯﾀﾄ{思/ｵﾓ}ﾃﾅｲﾔﾛﾅ?｣",
+      "en": "...But he's going to be put on a wanted list."
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "｢俺ﾊﾜｶﾗﾝﾖ､",
+      "en": "Kyo-chan!"
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "ｿﾉ亮太ｯﾃどﾝﾅ奴ﾅﾉｶ知ﾗﾝｼｻ｣",
+      "en": "They won't treat him as the killer right away."
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "｢･･･でﾓ手配ｻﾚﾙﾝでｼｮｳ｣",
+      "en": "If he were really the killer, he wouldn't"
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "｢恭ﾁｬﾝ!｣",
+      "en": "leave such a suspicious text behind."
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "｢ｲｷﾅﾘ犯人{扱/ｱﾂｶ}ｲﾊｻﾚﾅｲｻ｡",
+      "en": "Well, yeah."
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "本当ﾆ犯人ﾅﾗ､ｿﾝﾅ怪ｼｲメール",
+      "en": "Though a reference check can't be avoided."
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "残ｼﾀﾏﾏﾆﾊｼﾅｲだﾛｳ｣",
+      "en": "Damn it...!!"
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "｢ﾏｱﾈ｡",
+      "en": "What the hell is going on here?!"
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "ﾀだ参考人手配ﾊ{避/ｻ}ｹﾗﾚﾝﾅ｣",
+      "en": "...Just come along."
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "｢ｸｿｯ･･･!!",
+      "en": "Let's talk more at the precinct."
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "ｲｯﾀｲ何がどｳﾅｯﾃﾝﾈﾝ!｣",
+      "en": "At Detective Himuro's instruction, Taka"
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "｢･･･ﾄﾘｱｴず来ｲ｡",
+      "en": "called Hiroya over, and we were taken"
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "後ﾊ警察で話ｿｳ｣",
+      "en": "to the police station..."
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "氷室刑事ﾉ指示で､ｺﾉ場ﾆｲﾅｲヒロヤﾓ",
+      "en": "The interrogations were conducted"
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "タカﾆ呼び出ｼﾃﾓﾗｲ､俺達ﾊ警察ﾍﾄ",
+      "en": "individually, and unusually, I was first."
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "連ﾚﾃ行ｶﾚﾀ･･･",
+      "en": "......So?"
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "取ﾘ調べﾊ､1人ずﾂ行ﾜﾚﾙｺﾄﾆﾅﾘ､",
+      "en": "When that message arrived, we were"
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "珍ｼｸ俺が最初だｯﾀ｡",
+      "en": "probably still with Eiji."
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "｢･･････で?｣",
+      "en": "What was that?!"
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "｢ｱﾉメール､来ﾀﾄｷ多分､",
+      "en": "Don't make a fuss, let me talk in order..."
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "俺達エイジﾄ一緒ﾆｲﾏｼﾀ｣",
+      "en": "I summarized what happened at Hard"
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "｢ﾅﾝだﾄｫ?｣",
+      "en": "Rack last night."
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "｢騒ぐﾅﾖ､順番ﾆ話ｽｶﾗ･･･｣",
+      "en": "I couldn't mention the paper knife or"
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "俺ﾊ､{夕/ﾕｳ}べﾉハードラックでﾉ事ｦｶｲﾂﾏﾝ",
+      "en": "Shigeyoshi-san, but I told them everything"
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "で説明ｼﾀ｡",
+      "en": "else-how Eiji got a text, acted restless,"
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "ｻｽがﾆナイフﾉ事ﾔ{恵美/ｼげﾖｼ}ｻﾝﾉ事ﾏでﾊ話ｾ",
+      "en": "and left."
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "ﾅｲが､エイジﾆメールが来ﾃ､妙ﾆ落ﾁ着ｶ",
+      "en": "...Timing-wise, it checks out."
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "ﾅｲ様子で出ﾃ行ｯﾀ事ﾅどﾊｽべﾃ話ｽ｡",
+      "en": "This Eiji guy knew you guys were"
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "｢･･･時間的ﾆﾓ､",
+      "en": "looking for Ryota, right?"
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "間違ｲﾅｻｿｳだﾅ｣",
+      "en": "He knew."
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "｢ｱﾉエイジｯﾃﾉﾓ､",
+      "en": "But... he probably got tempted by"
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "ｵ前ｻﾝ達が亮太ｦ捜ｼﾃﾙ",
+      "en": "the mention of big money."
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "事ﾊ知ｯﾃﾀﾝだﾛ?｣",
+      "en": "Judging by how he acted last night,"
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "｢知ｯﾃﾏｼﾀﾖ｡",
+      "en": "I figured he was the type to keep a good"
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "でﾓ･･･多分､大金ｯﾃﾉﾆ",
+      "en": "deal to himself."
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "ﾂﾗﾚﾁｬｯﾀﾝでｼｮｳﾈ｣",
+      "en": "Do you already know the cause of death"
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べ聞ｲﾀ感じｶﾗｼﾃ､ｵｲｼｲ話ﾊ",
+      "en": "and the weapon?"
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "独ﾘじﾒｼﾀがﾙタイプﾗｼｲﾄ思ｯﾀｼ",
+      "en": "Cause of death is likely blood loss."
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "態度ｶﾗ見ﾃﾓｿｳﾅﾉだﾛｳ｡",
+      "en": "The fatal wound is the chest injury as seen."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "｢死因ﾄｶ凶器ﾄｶﾊﾓｳ､",
+      "en": "Though it's a bit strange."
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "判明ｼﾃﾙﾝでｽｶ?｣",
+      "en": "Strange? Ah, now that you mention it..."
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "｢死因ﾊ{失血/ｼｯｹﾂ}{死/ｼ}だﾛｳｯﾃｻ｡",
+      "en": "The stain was kind of faded, like it"
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "致命傷ﾊ見ﾀﾄｵﾘ胸ﾉ傷だ｡",
+      "en": "got wet with water..."
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ妙ﾅﾝだｹどﾅ｣",
+      "en": "Yeah, that's part of it."
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "｢妙? ｱｱ､ｿｳ言ｴば･･",
+      "en": "Anything else?"
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "ﾅﾝｶ薄ｸﾅｯﾃﾏｼﾀﾈ､染ﾐが｡",
+      "en": "There are signs he was stabbed again"
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "水ﾆ濡ﾚﾀﾐﾀｲﾆ･･･｣",
+      "en": "with something after being stabbed."
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "｢ﾝ､ｿﾚﾓｱﾙ｣",
+      "en": "After he died, too."
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "｢他ﾆﾓ何ｶ?｣",
+      "en": "With some thick, awl-like object."
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "｢刺ｻﾚﾀ後ｶﾗﾓｳ一回",
+      "en": "An awl-like object..."
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "何ｶで突ｷﾅｵｼﾀ跡がｱｯﾀ｣",
+      "en": "Neither that nor the actual weapon"
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "｢死ﾝだ後だﾅ､ｼｶﾓ｡",
+      "en": "has been found yet, right?"
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "何ｶ太ｲキリ状ﾉ物だｯﾃｻ｣",
+      "en": "None."
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "｢太ｲキリ状･･･｡",
+      "en": "Neither the blade nor the awl."
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "ｿﾚﾓ実際ﾉ凶器ﾓ､",
+      "en": "............"
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "どｯﾁﾓ見ﾂｶｯﾃﾅｲﾝでｽﾈ?｣",
+      "en": "What do you think this awl-like object is?"
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "｢ﾅｲﾖ｡",
+      "en": "...Are you sure the stain faded because"
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "刃物ﾉ方ﾓ､キリ状ﾉ物ﾓ｣",
+      "en": "it got wet with water?"
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "｢････････｣",
+      "en": "Yeah, that's certain."
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "｢何だﾄ思ｳ､キリ状ﾉ物ｯﾃ｣",
+      "en": "Then..."
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "｢･･･血ﾉ染ﾐが薄ｸﾅｯﾃﾀﾉﾊ",
+      "en": "An umbrella...?"
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "水ﾆ濡ﾚﾀｶﾗﾅﾉﾊ間違ｲﾅｲでｽｶ?｣",
+      "en": "What makes you say that?"
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "｢ﾝ､ｿﾚﾊ確ｶ｣",
+      "en": "No, just when you said awl-like object,"
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "だｯﾀﾗ････",
+      "en": "that's what came to mind..."
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "｢傘･･･でｽｶ?｣",
+      "en": "It was probably because of Ryusei's story."
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｿｳ思ｳﾝだ?｣",
+      "en": "The talk about borrowing an umbrella"
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "｢ｲｴ､キリ状ﾉ物ｯﾃ言ﾜﾚﾃ",
+      "en": "from Ryota was still stuck in my head..."
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "思ｲ浮ｶﾝだだｹﾅﾝでｽｹど･･｣",
+      "en": "But if it were an umbrella, they'd have"
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "多分､{涼雪/リャンスェ}ﾉ話ﾉｾｲだﾛｳﾅ｡",
+      "en": "had to wet it before stabbing him."
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "亮太ﾆ傘ｦ借ﾘﾀ､ﾄｲｳ話が頭ﾆ残ｯﾃ",
+      "en": "It hasn't rained in days."
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "ｲﾀｶﾗ･･･｡",
+      "en": "...Right."
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "｢ｹど､傘ﾅﾗﾜざﾜざ水ﾆﾂｹﾙｶ",
+      "en": "Of course..."
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "何ｶｼﾃｶﾗ突ｲﾀ事ﾆﾅﾙぞ｡",
+      "en": "Besides, if it rained, only the area"
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "ｺｺ数日雨ﾅﾝｶ降ｯﾃﾅｲﾝだ｣",
+      "en": "around the wound wouldn't be wet."
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｶ｡",
+      "en": "Then what does forensics say?"
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "ｿｳだﾖﾅ･･･｣",
+      "en": "They say it might be an icicle."
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "第一､ﾓｼ雨が降ｯﾃｲﾀﾗ､傷口ﾉ周ﾘだｹ",
+      "en": "The stain near the wound being faded,"
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "濡ﾚﾀﾘｽﾙﾜｹがﾅｲ｡",
+      "en": "they figure it melted."
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "｢じｬｱ､{鑑識/ｶﾝｼｷ}ﾊ何だｯﾃ",
+      "en": "Ah, I see..."
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "言ｯﾃﾙﾝでｽｶ?｣",
+      "en": "The body was found by someone from"
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "｢ﾂﾗﾗじｬﾅｲｶｯﾃ｡",
+      "en": "a nature conservation group patrolling..."
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "傷口ｱﾀﾘﾉ染ﾐが薄ｲﾉﾊ､",
+      "en": "If the murder happened last night, it"
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "ｿﾚが溶ｹﾀﾝじｬﾅｲｶﾄｻ｣",
+      "en": "wouldn't be strange for it to have melted"
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾅﾙﾎど･･･｣",
+      "en": "away by the time he was found."
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "｢発見者ﾊ山ｦ見回ｯﾃﾀ",
+      "en": "...An icicle?"
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "自然保護団体ﾉ人ﾅﾝだがﾈ･･｣",
+      "en": "You think so too?"
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "｢殺害が{夕/ﾕｳ}べﾅﾗ､見ﾂｶｯﾀ頃ﾆﾊ",
+      "en": "An icicle stuck in the wound, and it melted..."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "ﾓｳ溶ｹﾃﾅｸﾅｯﾃﾃﾓ不思議ﾊﾅｲ",
+      "en": "The stain faded because it got wet"
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "だﾛｳｯﾃ｣",
+      "en": "from the melted ice, that's all I can think."
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "｢･･･ﾂﾗﾗ?｣",
+      "en": "Anything else wouldn't leave it wet"
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "｢ﾔｯぱ､ｿｳ思ｳｶ?｣",
+      "en": "and faded like that."
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "｢傷口ﾆﾂﾗﾗが刺ｻｯﾃｲﾃ､",
+      "en": "Forensics said the same thing."
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "ｿﾚが溶ｹﾀ･･･｣",
+      "en": "Unless someone purposely wiped around"
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "｢染ﾐが薄ｸﾅｯﾃｲﾀﾉﾊ",
+      "en": "the wound with water."
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "溶ｹﾀ水ﾆ{濡/ﾇ}ﾚﾀｾｲだ､",
+      "en": "And the wound looks almost like"
+    },
+    {
+      "id": 510,
+      "kind": "say",
+      "jp": "ｿｳﾄｼｶ思ｴﾏｾﾝｹど｣",
+      "en": "it has mild frostbite."
+    },
+    {
+      "id": 511,
+      "kind": "say",
+      "jp": "ｿﾚ以外だﾄ､刺ｽ事ﾊ出来ﾃﾓ濡ﾚﾃ",
+      "en": "...Either way,"
+    },
+    {
+      "id": 512,
+      "kind": "say",
+      "jp": "染ﾐが薄ｸﾅｯﾀﾘﾊｼﾅｲだﾛｳ｡",
+      "en": "it's completely absurd..."
+    },
+    {
+      "id": 513,
+      "kind": "say",
+      "jp": "｢{鑑識/ｶﾝｼｷ}ﾓｿｳ言ｯﾃﾀﾅ｡",
+      "en": "The forensics team said so too."
+    },
+    {
+      "id": 514,
+      "kind": "say",
+      "jp": "ﾜざﾄ傷口ﾉ周ﾘだｹ水拭ｷｼﾀ",
+      "en": "Unless someone deliberately wiped"
+    },
+    {
+      "id": 515,
+      "kind": "say",
+      "jp": "ﾅﾝﾃ事がﾅｲ限ﾘﾊ｣",
+      "en": "just around the wound with water,"
+    },
+    {
+      "id": 516,
+      "kind": "say",
+      "jp": "｢ｿﾚﾆ傷口が､軽ｲ{凍傷/ﾄｳｼｮｳ}ﾐﾀｲﾆ",
+      "en": "And they said the wound looks like"
+    },
+    {
+      "id": 517,
+      "kind": "say",
+      "jp": "ﾅｯﾃﾙｯﾃｻ｣",
+      "en": "a mild frostbite."
+    },
+    {
+      "id": 518,
+      "kind": "say",
+      "jp": "｢･･･どｯﾁﾆｼﾛ",
+      "en": "Either way,"
+    },
+    {
+      "id": 519,
+      "kind": "say",
+      "jp": "非常識だﾄｼｶ思ｴﾅｲﾝでｽ",
+      "en": "I can only think of it as"
+    },
+    {
+      "id": 520,
+      "kind": "say",
+      "jp": "ｹどﾈ･･･｣",
+      "en": "completely absurd..."
+    },
+    {
+      "id": 521,
+      "kind": "say",
+      "jp": "｢でﾓｿﾚﾅﾗ､",
+      "en": "And if that's the case,"
+    },
+    {
+      "id": 522,
+      "kind": "say",
+      "jp": "ｺﾉ時間ﾆﾓｳ溶ｹﾃｲﾃﾓ",
+      "en": "it wouldn't be strange if it had"
+    },
+    {
+      "id": 523,
+      "kind": "say",
+      "jp": "不思議ﾊﾅｲだﾛｳ｣",
+      "en": "already melted away by now."
+    },
+    {
+      "id": 524,
+      "kind": "say",
+      "jp": "｢発見者ﾊ山ｦ見回ｯﾃﾀ",
+      "en": "The finder was someone from a nature"
+    },
+    {
+      "id": 525,
+      "kind": "say",
+      "jp": "自然保護団体ﾉ人ﾅﾝだがﾈ･･｣",
+      "en": "protection group patrolling the mountain..."
+    },
+    {
+      "id": 526,
+      "kind": "say",
+      "jp": "｢殺害が{夕/ﾕｳ}べﾅﾗ､見ﾂｶｯﾀ頃ﾆﾊ",
+      "en": "If it was killed last night, it wouldn't"
+    },
+    {
+      "id": 527,
+      "kind": "say",
+      "jp": "ﾓｳ溶ｹﾃﾅｸﾅｯﾃﾃﾓ不思議ﾊﾅｲ",
+      "en": "be strange for it to have melted away by"
+    },
+    {
+      "id": 528,
+      "kind": "say",
+      "jp": "だﾛｳｯﾃ｣",
+      "en": "the time it was found, or so he says."
+    },
+    {
+      "id": 529,
+      "kind": "say",
+      "jp": "｢でﾓ､ﾅﾝだｯﾃ",
+      "en": "Still, why go out of"
+    },
+    {
+      "id": 530,
+      "kind": "say",
+      "jp": "ﾜざﾜざｿﾝﾅ物で刺ｼ直ｽ",
+      "en": "your way to stab it again with"
+    },
+    {
+      "id": 531,
+      "kind": "say",
+      "jp": "必要が･･･｣",
+      "en": "something like that...?"
+    },
+    {
+      "id": 532,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ事言ｯﾀﾗ､",
+      "en": "If you put it that way,"
+    },
+    {
+      "id": 533,
+      "kind": "say",
+      "jp": "ｱﾉｵｼﾛｲﾄｶロープだｯﾃ",
+      "en": "even that white string or rope"
+    },
+    {
+      "id": 534,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒｶﾜｶﾗﾅｲじｬﾅｲｶ｣",
+      "en": "has no clear purpose either."
+    },
+    {
+      "id": 535,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝだﾖﾅ｡",
+      "en": "That's true too."
+    },
+    {
+      "id": 536,
+      "kind": "say",
+      "jp": "何がﾔﾘﾀｶｯﾀﾝだﾛｳﾅ",
+      "en": "What on earth was the killer"
+    },
+    {
+      "id": 537,
+      "kind": "say",
+      "jp": "犯人ﾊ｣",
+      "en": "trying to accomplish?"
+    },
+    {
+      "id": 538,
+      "kind": "say",
+      "jp": "｢ｻｱ･･･｣",
+      "en": "Who knows...?"
+    },
+    {
+      "id": 539,
+      "kind": "say",
+      "jp": "悔ｼｲが､現時点でﾊﾏｯﾀｸﾜｹがﾜｶﾗ",
+      "en": "It's frustrating, but at this point, I can"
+    },
+    {
+      "id": 540,
+      "kind": "say",
+      "jp": "ﾅｲﾄｼｶ言ｲﾖｳがﾅｲ｡",
+      "en": "only say we have no clue whatsoever."
+    },
+    {
+      "id": 541,
+      "kind": "say",
+      "jp": "理由がｱｯﾀﾉｶ､ﾅｶｯﾀﾉｶｽﾗ不明だ｡",
+      "en": "It's unclear if there was even a reason."
+    },
+    {
+      "id": 542,
+      "kind": "say",
+      "jp": "｢後ﾅｧ､現場ﾊ多分､",
+      "en": "Also, the crime scene probably"
+    },
+    {
+      "id": 543,
+      "kind": "say",
+      "jp": "ｱﾉ場所じｬﾅｲﾅ｣",
+      "en": "wasn't that place."
+    },
+    {
+      "id": 544,
+      "kind": "say",
+      "jp": "｢どｺｶｶﾗ運ばﾚﾃ",
+      "en": "Brought here from"
+    },
+    {
+      "id": 545,
+      "kind": "say",
+      "jp": "来ﾀﾝでｽｶ?｣",
+      "en": "somewhere else, you think?"
+    },
+    {
+      "id": 546,
+      "kind": "say",
+      "jp": "｢現場周辺ﾆ血痕がﾅｲｼ､",
+      "en": "There are no bloodstains around the site,"
+    },
+    {
+      "id": 547,
+      "kind": "say",
+      "jp": "{死/ｼ}{斑/ﾊﾝ}が移動ｼﾃﾙｶﾗ死ﾝでｶﾗ",
+      "en": "and the livor mortis has shifted, so"
+    },
+    {
+      "id": 548,
+      "kind": "say",
+      "jp": "動ｶｻﾚﾃﾙﾉﾊ間違ｲﾅｲ｣",
+      "en": "it was definitely moved after death."
+    },
+    {
+      "id": 549,
+      "kind": "say",
+      "jp": "｢･･･じｬｱ､",
+      "en": "...Then, does that mean"
+    },
+    {
+      "id": 550,
+      "kind": "say",
+      "jp": "ﾜざﾜざｱﾉ場所ﾍ運ぶ必要ﾓ",
+      "en": "there was a need to go out of"
+    },
+    {
+      "id": 551,
+      "kind": "say",
+      "jp": "ｱｯﾀｯﾃｺﾄでｽｶ｣",
+      "en": "the way to carry it to that spot?"
+    },
+    {
+      "id": 552,
+      "kind": "say",
+      "jp": "ﾏｽﾏｽ意味不明だ｡",
+      "en": "It just gets more and more confusing."
+    },
+    {
+      "id": 553,
+      "kind": "say",
+      "jp": "どｳｼﾃ山ﾍ運ばﾅｹﾚばﾅﾗﾅｶｯﾀﾉｶ｡",
+      "en": "Why did they have to carry it to the mountain?"
+    },
+    {
+      "id": 554,
+      "kind": "say",
+      "jp": "どｳｼﾃ死体ｦ飾ﾘﾀﾃﾙ必要が･･･｡",
+      "en": "Why did they need to dress up the corpse...?"
+    },
+    {
+      "id": 555,
+      "kind": "say",
+      "jp": "（単ﾅﾙ嫌がﾗｾﾔ{撹乱/ｶｸﾗﾝ}ﾆｼﾃﾊ､",
+      "en": "(Just as simple harassment or a decoy,"
+    },
+    {
+      "id": 556,
+      "kind": "say",
+      "jp": "手が込ﾐｽぎﾃﾙ気がｽﾙ･･･）",
+      "en": "this feels way too elaborate...)"
+    },
+    {
+      "id": 557,
+      "kind": "say",
+      "jp": "ｿﾚｶﾗ､ﾓｳ少ｼだｹエイジﾉ事ｦ聞ｶﾚﾀ",
+      "en": "After that, they asked me a bit more about Eiji,"
+    },
+    {
+      "id": 558,
+      "kind": "say",
+      "jp": "が､俺ﾊ知ﾘ合ｯﾃﾏだ数日ﾅﾉで話ｾﾙ事ﾊ",
+      "en": "but since we'd only met a few days ago, there"
+    },
+    {
+      "id": 559,
+      "kind": "say",
+      "jp": "ﾓｳｱﾏﾘﾅｶｯﾀ｡",
+      "en": "wasn't much left I could talk about."
+    },
+    {
+      "id": 560,
+      "kind": "say",
+      "jp": "次ﾊ哲平ﾉ番だﾄ言ﾜﾚﾃ､割ﾄ早々ﾆ解放",
+      "en": "They said Teppei was next, and I was released"
+    },
+    {
+      "id": 561,
+      "kind": "say",
+      "jp": "ｻﾚﾙ｡",
+      "en": "fairly quickly."
+    },
+    {
+      "id": 562,
+      "kind": "say",
+      "jp": "｢死体ｦﾋｷずｯﾀ跡ﾄｶｱｯﾀﾝでｽｶ?｣",
+      "en": "Were there any traces of dragging the body?"
+    },
+    {
+      "id": 563,
+      "kind": "say",
+      "jp": "｢ﾊずﾚ｣",
+      "en": "Incorrect."
+    },
+    {
+      "id": 564,
+      "kind": "say",
+      "jp": "｢現場周辺ﾆ血痕がﾅｲｼ､",
+      "en": "There are no bloodstains around the site,"
+    },
+    {
+      "id": 565,
+      "kind": "say",
+      "jp": "{死/ｼ}{斑/ﾊﾝ}が移動ｼﾃﾙｶﾗ死ﾝでｶﾗ",
+      "en": "and the livor mortis has shifted, so"
+    },
+    {
+      "id": 566,
+      "kind": "say",
+      "jp": "動ｶｻﾚﾃﾙﾉﾊ間違ｲﾅｲ｣",
+      "en": "it was definitely moved after death."
+    },
+    {
+      "id": 567,
+      "kind": "say",
+      "jp": "｢･･･じｬｱ､",
+      "en": "...Then, does that mean"
+    },
+    {
+      "id": 568,
+      "kind": "say",
+      "jp": "ﾜざﾜざｱﾉ場所ﾍ運ぶ必要ﾓ",
+      "en": "there was a need to go out of"
+    },
+    {
+      "id": 569,
+      "kind": "say",
+      "jp": "ｱｯﾀｯﾃｺﾄでｽｶ｣",
+      "en": "the way to carry it to that spot?"
+    },
+    {
+      "id": 570,
+      "kind": "say",
+      "jp": "ﾏｽﾏｽ意味不明だ｡",
+      "en": "It just gets more and more confusing."
+    },
+    {
+      "id": 571,
+      "kind": "say",
+      "jp": "どｳｼﾃ山ﾍ運ばﾅｹﾚばﾅﾗﾅｶｯﾀﾉｶ｡",
+      "en": "Why did they have to carry it to the mountain?"
+    },
+    {
+      "id": 572,
+      "kind": "say",
+      "jp": "どｳｼﾃ死体ｦ飾ﾘﾀﾃﾙ必要が･･･｡",
+      "en": "Why did they need to dress up the corpse...?"
+    },
+    {
+      "id": 573,
+      "kind": "say",
+      "jp": "（単ﾅﾙ嫌がﾗｾﾔ{撹乱/ｶｸﾗﾝ}ﾆｼﾃﾊ､",
+      "en": "(Just as simple harassment or a decoy,"
+    },
+    {
+      "id": 574,
+      "kind": "say",
+      "jp": "手が込ﾐｽぎﾃﾙ気がｽﾙ･･･）",
+      "en": "this feels way too elaborate...)"
+    },
+    {
+      "id": 575,
+      "kind": "say",
+      "jp": "ｿﾚｶﾗ､ﾓｳ少ｼだｹエイジﾉ事ｦ聞ｶﾚﾀ",
+      "en": "After that, they asked me a bit more about Eiji,"
+    },
+    {
+      "id": 576,
+      "kind": "say",
+      "jp": "が､俺ﾊ知ﾘ合ｯﾃﾏだ数日ﾅﾉで話ｾﾙ事ﾊ",
+      "en": "but since we'd only met a few days ago, there"
+    },
+    {
+      "id": 577,
+      "kind": "say",
+      "jp": "ﾓｳｱﾏﾘﾅｶｯﾀ｡",
+      "en": "wasn't much left I could talk about."
+    },
+    {
+      "id": 578,
+      "kind": "say",
+      "jp": "次ﾊ哲平ﾉ番だﾄ言ﾜﾚﾃ､割ﾄ早々ﾆ解放",
+      "en": "They said Teppei was next, and I was released"
+    },
+    {
+      "id": 579,
+      "kind": "say",
+      "jp": "ｻﾚﾙ｡",
+      "en": "fairly quickly."
+    },
+    {
+      "id": 580,
+      "kind": "say",
+      "jp": "｢死体周辺ﾆ血痕がﾅｶｯﾀｶﾗ",
+      "en": "Because there were no bloodstains"
+    },
+    {
+      "id": 581,
+      "kind": "say",
+      "jp": "でｽﾈ?｣",
+      "en": "around the corpse, right?"
+    },
+    {
+      "id": 582,
+      "kind": "say",
+      "jp": "｢ｿｳ､ﾖｸﾐﾃﾀﾅ｡",
+      "en": "Right, you were paying attention. Also,"
+    },
+    {
+      "id": 583,
+      "kind": "say",
+      "jp": "ｱﾄ､{死/ｼ}{斑/ﾊﾝ}が移動ｼﾃﾙｶﾗ死ﾝでｶﾗ",
+      "en": "the livor mortis has shifted, so it was"
+    },
+    {
+      "id": 584,
+      "kind": "say",
+      "jp": "動ｶｻﾚﾃﾙﾉﾊ間違ｲﾅｲ｣",
+      "en": "definitely moved after death."
+    },
+    {
+      "id": 585,
+      "kind": "say",
+      "jp": "｢･･･じｬｱ､",
+      "en": "...Then, does that mean"
+    },
+    {
+      "id": 586,
+      "kind": "say",
+      "jp": "ﾜざﾜざｱﾉ場所ﾍ運ぶ必要ﾓ",
+      "en": "there was a need to go out of"
+    },
+    {
+      "id": 587,
+      "kind": "say",
+      "jp": "ｱｯﾀｯﾃｺﾄでｽｶ｣",
+      "en": "the way to carry it to that spot?"
+    },
+    {
+      "id": 588,
+      "kind": "say",
+      "jp": "ﾏｽﾏｽ意味不明だ｡",
+      "en": "It just gets more and more confusing."
+    },
+    {
+      "id": 589,
+      "kind": "say",
+      "jp": "どｳｼﾃ山ﾍ運ばﾅｹﾚばﾅﾗﾅｶｯﾀﾉｶ｡",
+      "en": "Why did they have to carry it to the mountain?"
+    },
+    {
+      "id": 590,
+      "kind": "say",
+      "jp": "どｳｼﾃ死体ｦ飾ﾘﾀﾃﾙ必要が･･･｡",
+      "en": "Why did they need to dress up the corpse...?"
+    },
+    {
+      "id": 591,
+      "kind": "say",
+      "jp": "（単ﾅﾙ嫌がﾗｾﾔ{撹乱/ｶｸﾗﾝ}ﾆｼﾃﾊ､",
+      "en": "(Just as simple harassment or a decoy,"
+    },
+    {
+      "id": 592,
+      "kind": "say",
+      "jp": "手が込ﾐｽぎﾃﾙ気がｽﾙ･･･）",
+      "en": "this feels way too elaborate...)"
+    },
+    {
+      "id": 593,
+      "kind": "say",
+      "jp": "ｿﾚｶﾗ､ﾓｳ少ｼだｹエイジﾉ事ｦ聞ｶﾚﾀ",
+      "en": "After that, they asked me a bit more about Eiji,"
+    },
+    {
+      "id": 594,
+      "kind": "say",
+      "jp": "が､俺ﾊ知ﾘ合ｯﾃﾏだ数日ﾅﾉで話ｾﾙ事ﾊ",
+      "en": "but since we'd only met a few days ago, there"
+    },
+    {
+      "id": 595,
+      "kind": "say",
+      "jp": "ﾓｳｱﾏﾘﾅｶｯﾀ｡",
+      "en": "wasn't much left I could talk about."
+    },
+    {
+      "id": 596,
+      "kind": "say",
+      "jp": "次ﾊ哲平ﾉ番だﾄ言ﾜﾚﾃ､割ﾄ早々ﾆ解放",
+      "en": "They said Teppei was next, and I was released"
+    },
+    {
+      "id": 597,
+      "kind": "say",
+      "jp": "ｻﾚﾙ｡",
+      "en": "fairly quickly."
+    },
+    {
+      "id": 598,
+      "kind": "say",
+      "jp": "だﾝだﾝﾄ､実感が{湧/ﾜ}ｲﾃｷﾀﾉｶ急ﾆ息が",
+      "en": "As reality slowly sank in, a suffocating"
+    },
+    {
+      "id": 599,
+      "kind": "say",
+      "jp": "詰ﾏﾘｿｳﾅ気分がｺﾐ上げﾃｷﾀ｡",
+      "en": "feeling suddenly welled up inside me."
+    },
+    {
+      "id": 600,
+      "kind": "say",
+      "jp": "ﾀﾏﾗﾅｸﾅｯﾃ駆ｹ出ｽﾖｳﾆ表ﾆ出ﾃ､",
+      "en": "Unable to bear it, I rushed outside and"
+    },
+    {
+      "id": 601,
+      "kind": "say",
+      "jp": "{呆然/ぼｳぜﾝ}ﾄ警察署ﾉ前ﾉ道ｦ行ｯﾀﾘ来ﾀﾘﾄ",
+      "en": "walked back and forth dazed on the street"
+    },
+    {
+      "id": 602,
+      "kind": "say",
+      "jp": "歩ｷ回ｯﾃｲﾀ｡",
+      "en": "in front of the police station."
+    },
+    {
+      "id": 603,
+      "kind": "say",
+      "jp": "（死ﾝじｬｯﾀﾝだﾅ､エイジ・・・）",
+      "en": "(He really died, Eiji...)"
+    },
+    {
+      "id": 604,
+      "kind": "say",
+      "jp": "本当ﾆ､ﾓｳｺﾉ世ﾆｲﾅｲﾝだ｡",
+      "en": "He really isn't in this world anymore."
+    },
+    {
+      "id": 605,
+      "kind": "say",
+      "jp": "ｿﾚﾊﾏだ受ｹ入ﾚがﾀｲ事実ﾅﾉだが､",
+      "en": "It was still a hard fact to accept,"
+    },
+    {
+      "id": 606,
+      "kind": "say",
+      "jp": "じﾜじﾜﾄ染ﾐ込ﾑﾖｳﾆ心ﾆ充満ｼﾃｲｸ｡",
+      "en": "but it slowly seeped and filled my heart."
+    },
+    {
+      "id": 607,
+      "kind": "say",
+      "jp": "ｿﾚﾊﾄﾃﾓ重ｸﾃ､歩ｷ回ｯﾃｲﾀ足取ﾘﾓ",
+      "en": "It was so heavy, and my walking steps"
+    },
+    {
+      "id": 608,
+      "kind": "say",
+      "jp": "鈍ｸ{緩慢/ｶﾝﾏﾝ}ﾆﾅｯﾃｲｸﾖｳだｯﾀ｡",
+      "en": "became dull and sluggish."
+    },
+    {
+      "id": 609,
+      "kind": "say",
+      "jp": "･･･どﾚｸﾗｲｿｳｼﾃｲﾀﾉｶ､ﾌﾄ肩ｦ",
+      "en": "...How long had I been like that? Someone"
+    },
+    {
+      "id": 610,
+      "kind": "say",
+      "jp": "叩ｶﾚﾃ我ﾆ返ﾙ｡",
+      "en": "tapped me on the shoulder, bringing me back."
+    },
+    {
+      "id": 611,
+      "kind": "say",
+      "jp": "｢ｵ待ﾀｾ｣",
+      "en": "Kept you waiting."
+    },
+    {
+      "id": 612,
+      "kind": "say",
+      "jp": "｢･･･哲平｣",
+      "en": "...Teppei."
+    },
+    {
+      "id": 613,
+      "kind": "say",
+      "jp": "力ﾉﾅｲ､作ｯﾀ笑顔｡",
+      "en": "A powerless, forced smile."
+    },
+    {
+      "id": 614,
+      "kind": "say",
+      "jp": "気ﾉｾｲｶ､ｲﾂﾓﾖﾘ小ｻｸ見ｴﾀ｡",
+      "en": "Imagination or not, he looked smaller than usual."
+    },
+    {
+      "id": 615,
+      "kind": "say",
+      "jp": "｢タカ達ﾊ?｣",
+      "en": "Where are the others?"
+    },
+    {
+      "id": 616,
+      "kind": "say",
+      "jp": "｢ﾏだﾔ｡",
+      "en": "Not yet."
+    },
+    {
+      "id": 617,
+      "kind": "say",
+      "jp": "一応､恭ﾁｬﾝ待ｯﾃﾙ間ﾆ",
+      "en": "Well, while waiting for Kyo-chan, I"
+    },
+    {
+      "id": 618,
+      "kind": "say",
+      "jp": "{恵/シ}{美/ゲ}ﾉ事ﾊ口止ﾒｼﾄｲﾀｹどﾅ｣",
+      "en": "did tell them to keep Emi a secret though."
+    },
+    {
+      "id": 619,
+      "kind": "say",
+      "jp": "｢･･･ｿｯｶ｣",
+      "en": "...I see."
+    },
+    {
+      "id": 620,
+      "kind": "say",
+      "jp": "ﾏだ立ﾁ直ｯﾃｲﾙﾜｹﾊﾅｲだﾛｳﾆ､",
+      "en": "He couldn't possibly have bounced back yet,"
+    },
+    {
+      "id": 621,
+      "kind": "say",
+      "jp": "ｺｲﾂﾊﾓｳﾔﾗﾅｷｬｲｹﾅｲ事ｦﾔｯﾃ",
+      "en": "yet this guy was already doing what needed"
+    },
+    {
+      "id": 622,
+      "kind": "say",
+      "jp": "俺ﾆﾏで気ｦ{遣/ﾂｶ}ｯﾃｲﾙ｡",
+      "en": "to be done and even looking out for me."
+    },
+    {
+      "id": 623,
+      "kind": "say",
+      "jp": "･･･ｿﾚが強ｻﾅﾉｶ､ｿｳｼﾃｲﾅｲﾄ",
+      "en": "...Is that strength, or the utmost self-control"
+    },
+    {
+      "id": 624,
+      "kind": "say",
+      "jp": "壊ﾚﾃｼﾏｲｿｳﾅ精一杯ﾉ自制心ﾅﾉｶ､",
+      "en": "so he wouldn't break apart if he didn't?"
+    },
+    {
+      "id": 625,
+      "kind": "say",
+      "jp": "不意ﾆﾜｶﾗﾅｸﾅｯﾃｼﾏｯﾀ｡",
+      "en": "I suddenly stopped knowing."
+    },
+    {
+      "id": 626,
+      "kind": "say",
+      "jp": "｢ｱｲﾂﾗ､ﾏだｼばﾗｸ",
+      "en": "Those guys are gonna take"
+    },
+    {
+      "id": 627,
+      "kind": "say",
+      "jp": "ｶｶﾙﾔﾛｼ､先ﾆハードラック",
+      "en": "a while still, let's head to"
+    },
+    {
+      "id": 628,
+      "kind": "say",
+      "jp": "行ｯﾃﾖｶ｣",
+      "en": "Hard Luck first."
+    },
+    {
+      "id": 629,
+      "kind": "say",
+      "jp": "｢ｳﾝ･････｣",
+      "en": "Yeah..."
+    },
+    {
+      "id": 630,
+      "kind": "say",
+      "jp": "｢･･･恭ﾁｬﾝ?｣",
+      "en": "...Kyo-chan?"
+    },
+    {
+      "id": 631,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 632,
+      "kind": "say",
+      "jp": "｢泣ｸﾅﾖ｡",
+      "en": "Don't cry."
+    },
+    {
+      "id": 633,
+      "kind": "say",
+      "jp": "オレﾏで泣ｷｿｳﾔｶﾗ｣",
+      "en": "You'll make me cry too."
+    },
+    {
+      "id": 634,
+      "kind": "say",
+      "jp": "｢･･･ｳﾝ｣",
+      "en": "...Yeah."
+    },
+    {
+      "id": 635,
+      "kind": "say",
+      "jp": "ぽﾝ､ﾄ哲平ﾉ手が肩ﾆ掛ｶﾙ｡",
+      "en": "Thud, Teppei's hand rests on my shoulder."
+    },
+    {
+      "id": 636,
+      "kind": "say",
+      "jp": "支ｴﾃｲﾙﾉｶ支ｴﾗﾚﾃｲﾙﾉｶﾓ､ﾓｳ",
+      "en": "Whether I was supporting him or being"
+    },
+    {
+      "id": 637,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｶｯﾀ｡",
+      "en": "supported, I no longer knew."
+    },
+    {
+      "id": 638,
+      "kind": "say",
+      "jp": "｢ｹど･･･",
+      "en": "But..."
+    },
+    {
+      "id": 639,
+      "kind": "say",
+      "jp": "ｱﾘがﾄｳﾅ｣",
+      "en": "thanks."
+    },
+    {
+      "id": 640,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝで?｣",
+      "en": "...For what?"
+    },
+    {
+      "id": 641,
+      "kind": "say",
+      "jp": "｢エイジﾉﾀﾒﾆ泣ｲﾃｸﾚﾙ",
+      "en": "There's probably hardly anyone"
+    },
+    {
+      "id": 642,
+      "kind": "say",
+      "jp": "ヤツﾅﾝｶ､多分数ｴﾙｸﾗｲｼｶ",
+      "en": "else around here who would cry"
+    },
+    {
+      "id": 643,
+      "kind": "say",
+      "jp": "ｵﾗﾍﾝ｣",
+      "en": "for Eiji."
+    },
+    {
+      "id": 644,
+      "kind": "say",
+      "jp": "｢･･･････｣",
+      "en": "........."
+    },
+    {
+      "id": 645,
+      "kind": "say",
+      "jp": "風景がﾆじﾝだ｡",
+      "en": "The scenery blurred."
+    },
+    {
+      "id": 646,
+      "kind": "say",
+      "jp": "慌ﾃﾃ目ｦ閉じﾃ､ｿﾚ以上{霞/ｶｽ}ﾝでｼﾏﾜﾅｲ",
+      "en": "Panicking, I closed my eyes, trapping the"
+    },
+    {
+      "id": 647,
+      "kind": "say",
+      "jp": "ﾖｳﾆ涙ｦ閉じｺﾒﾙ｡",
+      "en": "tears so they wouldn't blur any further."
+    },
+    {
+      "id": 648,
+      "kind": "say",
+      "jp": "泣ｲﾃﾙ場合じｬﾅｲ｡",
+      "en": "This is no time to cry."
+    },
+    {
+      "id": 649,
+      "kind": "say",
+      "jp": "ｿﾝﾅ事ﾊ､全部終ﾜｯﾃｶﾗだｯﾃ出来ﾙﾝ",
+      "en": "I can do things like that after"
+    },
+    {
+      "id": 650,
+      "kind": "say",
+      "jp": "だｶﾗ･･･｡",
+      "en": "everything is completely over..."
+    },
+    {
+      "id": 651,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ{懐/ﾌﾄｺﾛ}で鳴ﾘ出ｼﾀ電話ﾉ音ﾆ､飛び",
+      "en": "The sudden ringing of the phone inside my"
+    },
+    {
+      "id": 652,
+      "kind": "say",
+      "jp": "上がﾘｿｳﾆﾅｯﾀ｡",
+      "en": "pocket made me feel like jumping up."
+    },
+    {
+      "id": 653,
+      "kind": "say",
+      "jp": "ﾀだ､ｵ陰で本格的ﾆ泣ｷ出ｻずﾆﾊｽﾝだ",
+      "en": "Still, thanks to that, I might have avoided"
+    },
+    {
+      "id": 654,
+      "kind": "say",
+      "jp": "ｶﾓｼﾚﾅｲ｡",
+      "en": "breaking down into full-on tears."
+    },
+    {
+      "id": 655,
+      "kind": "say",
+      "jp": "｢ｱ､京香ｻﾝだ｣",
+      "en": "Ah, it's Kyo-chan."
+    },
+    {
+      "id": 656,
+      "kind": "say",
+      "jp": "ディスプレイﾉ文字ｦ見ﾃ言ｲﾅがﾗ､電話ﾆ",
+      "en": "I said, looking at the display text,"
+    },
+    {
+      "id": 657,
+      "kind": "say",
+      "jp": "出ﾙ｡",
+      "en": "and answered the phone."
+    },
+    {
+      "id": 658,
+      "kind": "say",
+      "jp": "｢ﾓｼﾓｼ､真神でｽ｣",
+      "en": "Hello, this is Magami."
+    },
+    {
+      "id": 659,
+      "kind": "say",
+      "jp": "『ｱ､真神ｸﾝ?",
+      "en": "Ah, Magami-kun?"
+    },
+    {
+      "id": 660,
+      "kind": "say",
+      "jp": "ｱﾉﾈ､{涼雪/リャンスェ}ﾁｬﾝｯﾃ子が",
+      "en": "You see, a girl named Ryusue"
+    },
+    {
+      "id": 661,
+      "kind": "say",
+      "jp": "訪ﾈﾃｷﾃｸﾚﾃﾙﾝだｹど･･･』",
+      "en": "came to visit us, but..."
+    },
+    {
+      "id": 662,
+      "kind": "say",
+      "jp": "｢ｴｯ? {涼雪/リャンスェ}?｣",
+      "en": "Eh? Ryusue?"
+    },
+    {
+      "id": 663,
+      "kind": "say",
+      "jp": "『何ｶｱｯﾀﾉ?",
+      "en": "Something happen?"
+    },
+    {
+      "id": 664,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ心配ｼﾃﾙﾜﾖ』",
+      "en": "She seems kind of worried, you know."
+    },
+    {
+      "id": 665,
+      "kind": "say",
+      "jp": "｢ｱ･･･｣",
+      "en": "Ah..."
+    },
+    {
+      "id": 666,
+      "kind": "say",
+      "jp": "ｿｳｶ､{涼雪/リャンスェ}ﾓハードラックでエイジﾆ会ｯﾀ",
+      "en": "Right, Ryusue also met Eiji at Hard Luck,"
+    },
+    {
+      "id": 667,
+      "kind": "say",
+      "jp": "事がｱﾙｶﾗ警察が行ｯﾀﾉｶﾓ｡",
+      "en": "so maybe the police went there too."
+    },
+    {
+      "id": 668,
+      "kind": "say",
+      "jp": "｢ｽぐ戻ﾘﾏｽ｡",
+      "en": "I'll head back right away."
+    },
+    {
+      "id": 669,
+      "kind": "say",
+      "jp": "事務所でｽｶ?｣",
+      "en": "At the office?"
+    },
+    {
+      "id": 670,
+      "kind": "say",
+      "jp": "『ｳｳﾝ､成美ﾉ所ﾅﾉﾖ｡",
+      "en": "Nah, at Narumi's place."
+    },
+    {
+      "id": 671,
+      "kind": "say",
+      "jp": "ｻｯｷ掛ｹﾀﾗ通じﾅｸﾃ､",
+      "en": "When I called earlier it didn't go through,"
+    },
+    {
+      "id": 672,
+      "kind": "say",
+      "jp": "ｺｯﾁﾓ放ｯﾃｵｹﾅｶｯﾀｼ』",
+      "en": "and I couldn't just leave this alone."
+    },
+    {
+      "id": 673,
+      "kind": "say",
+      "jp": "｢ﾜｶﾘﾏｼﾀ｡",
+      "en": "Understood."
+    },
+    {
+      "id": 674,
+      "kind": "say",
+      "jp": "じｬｱ､ｽぐ行ｷﾏｽ｣",
+      "en": "Then, I'm heading over right now."
+    },
+    {
+      "id": 675,
+      "kind": "say",
+      "jp": "『ｳﾝ､ﾜｶｯﾀ｡",
+      "en": "Yeah, understood."
+    },
+    {
+      "id": 676,
+      "kind": "say",
+      "jp": "待ｯﾃﾃﾓﾗｳﾜﾈ』",
+      "en": "I'll have her wait."
+    },
+    {
+      "id": 677,
+      "kind": "say",
+      "jp": "｢{涼雪/リャンスェ}がどｳｼﾀｯﾃ?｣",
+      "en": "What did Ryusue want?"
+    },
+    {
+      "id": 678,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ心配ｼﾃ来ﾃｸﾚﾀ",
+      "en": "It seems she came by"
+    },
+    {
+      "id": 679,
+      "kind": "say",
+      "jp": "ﾗｼｲﾝだﾖ｡",
+      "en": "because she was worried."
+    },
+    {
+      "id": 680,
+      "kind": "say",
+      "jp": "エイジﾉ事聞ｲﾀﾝじｬﾅｲｶﾅ｣",
+      "en": "She probably heard about Eiji."
+    },
+    {
+      "id": 681,
+      "kind": "say",
+      "jp": "｢京香ｻﾝﾄ一緒ﾆ､",
+      "en": "She's at Secundum"
+    },
+    {
+      "id": 682,
+      "kind": "say",
+      "jp": "セクンドゥムﾆｲﾙｯﾃ｣",
+      "en": "together with Kyo-chan."
+    },
+    {
+      "id": 683,
+      "kind": "say",
+      "jp": "｢ﾎﾅ､行ｯﾀｯﾀ方がｴｴﾅ｣",
+      "en": "Then we'd better go."
+    },
+    {
+      "id": 684,
+      "kind": "say",
+      "jp": "｢ｳﾝ､戻ﾛｳ｣",
+      "en": "Yeah, let's head back."
+    },
+    {
+      "id": 685,
+      "kind": "say",
+      "jp": "ハードラックﾊﾋﾄﾏず後回ｼﾆｼﾃ､俺達ﾊ",
+      "en": "Putting Hard Luck on hold for now,"
+    },
+    {
+      "id": 686,
+      "kind": "say",
+      "jp": "セクンドゥムﾍﾄ向ｶｯﾀ｡",
+      "en": "we headed toward Secundum."
+    }
+  ]
+}

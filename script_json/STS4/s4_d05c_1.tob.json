@@ -1,0 +1,1817 @@
+{
+  "source": "STS4.DAT/s4_d05c_1.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･病院前待合ｾ",
+      "en": "- Meet Outside the Hospital"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･哲平ﾉ部屋",
+      "en": "- Teppei's Room"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･隠ﾚﾙ",
+      "en": "- Hide"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･奈々子ｦ茶化ｽ",
+      "en": "- Tease Nanako"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･踊ﾙ陣堂",
+      "en": "- Dancing Jindo"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･追ｲｶｹﾃゾンビ",
+      "en": "- Chase Me, Zombie"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･ｵ前ﾓｼｶｼﾃ怖ｲﾉｶ?",
+      "en": "- Wait, Are You Scared?"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･怖ｲﾝだﾛｳﾄｶﾗｶｳ",
+      "en": "- Tease About Being Scared"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "病院ﾆ着ｸﾄ､奈々子ﾊ大人ｼｸ外で待ｯﾃ",
+      "en": "When we arrived at the hospital, Nanako"
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "quietly waited outside."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "待ｯﾃｲﾀﾉﾊｲｲが･･･",
+      "en": "Waiting there was fine, but..."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢ｱ､見習ｲｰ｣",
+      "en": "\"Hey, rookie.\""
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "｢･･･ｵ前､",
+      "en": "\"What..."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "ﾅﾝだｿﾉ{足下/ｱｼﾓﾄ}ﾉ{鞄/ｶばﾝ}ﾊ｣",
+      "en": "is with that bag at your feet?\""
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "｢奏ﾁｬﾝﾁﾆ泊ﾏﾙｯﾃ言ｯﾃｷﾀ",
+      "en": "\"I said I was staying at Kana's,"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "ｶﾗ着替ｴﾄｶ教科書ﾄｶ｡",
+      "en": "so I brought clothes and textbooks."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "明日､学校ｱﾙﾓﾝ｣",
+      "en": "I've got school tomorrow, you know.\""
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳ･･･｣",
+      "en": "\"Oh, right...\""
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "{網/ｱﾐ}だﾉ{縄/ﾅﾜ}だﾉじｬﾅｲﾅﾗｲｲｶ･･･｡",
+      "en": "At least it's not nets or ropes... I guess."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ｼｶｼ､ｺｺｶﾗ学校行ｸ気ﾅﾉｶ､ｺｲﾂ｡",
+      "en": "Still, does she plan to go to school from here?"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢早ｸ行ｺｳﾖ､見習ｲｰ｣",
+      "en": "\"Let's go already, rookie.\""
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢ｱｱ<w>･<w>･<w>･<w>ｯﾃ､俺が持ﾂﾉｶﾖ!｣",
+      "en": "\"Yeah... Wait, I have to carry it?!\""
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "当然ﾉﾖｳﾆ手ぶﾗで歩ｷ出ｽ奈々子｡",
+      "en": "Nanako started walking off empty-handed."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "ﾀﾒ息ｦ吐ｲﾃ{鞄/ｶばﾝ}ｦ手ﾆ､後ｦ追ｯﾀ｡",
+      "en": "Sighing, I grabbed the bag and followed."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "入ｯﾃｽぐﾉロビーﾆﾊ､ﾏばﾗだがﾏだ",
+      "en": "The lobby just inside had only a sparse"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "外来ﾉ患者ｻﾝが何人ｶｲﾀﾉで聞ｷﾄがﾒ",
+      "en": "few outpatients, so we slipped inside"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ﾗﾚﾙ事ﾊﾅｸ中ﾆ入ﾚﾀ｡",
+      "en": "without being questioned."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ｼｶｼ､ｻｽがﾆ正面ｶﾗエレベーターで",
+      "en": "Still, taking the front elevator up felt"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "上がﾙﾉﾓ気が引ｹﾀﾉで､旧病棟ﾉ壁際ﾉ",
+      "en": "a bit too risky, so we sneaked up"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "階段ｶﾗｺｯｿﾘ上ﾆ上がﾙ･･･｡",
+      "en": "the stairs by the old ward wall..."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢ﾔﾎｰ､哲平ﾁｬ･･･｣",
+      "en": "\"Yahoo, Teppei-cha...\""
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "<fs 80>｢でｶｲ声ｦ出ｽﾅｧｯ!!｣<fs>",
+      "en": "\"Don't yell so loud!!\""
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "病室ﾆ入ﾙﾅﾘ､ｲﾂﾓﾉ調子で喋ﾘ出ｽ",
+      "en": "The moment we entered the room, I had to"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "奈々子ｦ押ｻｴﾂｹﾙ｡",
+      "en": "shut Nanako up before she started yacking."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>漫才ﾉ{慰問/ｲﾓﾝ}ｶ{何/ﾅﾝ}ｶｶ?｣",
+      "en": "\"Are we... here to do a comedy routine?\""
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢何ﾉﾀﾒﾆだ｡",
+      "en": "\"What for?"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄカーテン引ｸぞ｣",
+      "en": "I'm drawing the curtain, okay?\""
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "幸ｲ､哲平ﾉ病室ﾉ人達ﾊ､ｲﾅｶｯﾀﾘ",
+      "en": "Luckily, the other patients in Teppei's room"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "眠ｯﾃｲﾀﾘで､ｺﾁﾗﾉ様子ｦ気ﾆｼﾃ",
+      "en": "were either absent or asleep, so no one"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ｲﾙ人ﾊｲﾅｲﾖｳだｯﾀが｡",
+      "en": "seemed to pay us any mind."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ看護婦ｻﾝﾄｶが入ｯﾃｸﾙﾄ",
+      "en": "Even so, if a nurse suddenly walked in,"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "怒ﾗﾚﾙだﾛｳｶﾗﾅ｡",
+      "en": "we'd definitely catch hell for it."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢どｼﾀﾝ?",
+      "en": "\"What's up?"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "面会時間以外ﾆ来ﾙﾔﾅﾝﾃ",
+      "en": "Coming here outside visiting hours..."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "ﾖｲ子ﾉ恭ﾁｬﾝﾗｼｸﾓﾅｲ｣",
+      "en": "That's not like good old Kyo-chan.\""
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢･･･俺だｯﾃ好ｷで来ﾀ",
+      "en": "\"It's not like I wanted"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ﾜｹじｬﾅｸﾃだﾅ･･･｣",
+      "en": "to come here either, you know...\""
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢ｱﾉﾈｪ､ゾンビ捕ﾏｴﾆ来ﾀﾉ｣",
+      "en": "\"Well, you see, we came to catch a zombie.\""
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>陣堂?｣",
+      "en": "\"...... Jindo?\""
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ゾンビで理解ｽﾙﾅ｣",
+      "en": "\"Don't make sense of it with zombies.\""
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢他ﾆ何がｵﾝﾈﾝ｡",
+      "en": "\"What else could it be?"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "チャレンジャーﾔﾅｧ､恭ﾁｬﾝ｣",
+      "en": "You're quite the challenger, Kyo-chan.\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢俺ﾉ発案ﾅﾜｹﾅｲだﾛ｡",
+      "en": "\"It wasn't my idea, you know."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "止ﾒﾀﾝだﾖ､俺ﾊ｣",
+      "en": "I tried to stop her, I really did.\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢だﾒ､捕ﾏｴﾙﾉ｣",
+      "en": "\"Nope, we're catching him.\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "｢･･･状況ﾊﾖｫﾜｶｯﾀ｡",
+      "en": "\"...I get the situation loud and clear."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ｹどオレ､今ｱﾝﾏｼ戦力ﾆﾅﾗﾝで｣",
+      "en": "Though I'm not much for fighting right now.\""
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢逆だ､馬鹿｡",
+      "en": "\"The opposite, idiot."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ｿﾝﾅ足で来ﾙﾅｯﾃ言ｯﾄｶﾅｲﾄ",
+      "en": "If I didn't tell her not to come with that leg,"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "1人ででﾓ実行ｼｶﾈﾝﾄ思ｯﾀｶﾗだ｣",
+      "en": "I figured she'd try it alone.\""
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ｱ､バレﾀ?",
+      "en": "\"Ah, you caught me?"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "今晩見ﾆ行ｯﾃﾐﾖｯｶﾅｰﾄｶ",
+      "en": "I was actually thinking of checking it out"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "思ｯﾄｯﾀﾝﾔｹどｻｧ｣",
+      "en": "tonight, you know, haha.\""
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢ﾔﾒﾛ､頼ﾑｶﾗ!",
+      "en": "\"Stop it, I'm begging you!"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "･･･非常ﾆ不本意ﾅﾝだｹど､",
+      "en": "...It's totally against my will, but"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "俺達が見張ｯﾃ来ﾙｶﾗ･･･｣",
+      "en": "we're gonna keep watch ourselves...\""
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢何が不本意ﾅﾉ?｣",
+      "en": "\"What's against your will?\""
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢主ﾆ組ﾏﾅｷｬｲｹﾅｲﾉが",
+      "en": "\"Mostly the fact that my partner"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ｵ前だｯﾃ事だ｣",
+      "en": "has to be you.\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢仕方ﾅｲじｬﾝ｡",
+      "en": "\"Can't be helped."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "哲平ﾁｬﾝ{怪我人/ｹがﾆﾝ}ﾅﾝだｶﾗ｣",
+      "en": "Teppei's an injured person, after all.\""
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢オレﾊぜﾋﾄﾓ参加ｼﾀｲﾈﾝ",
+      "en": "\"I'd love to join in with all my heart,"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ｹどﾅｧ｣",
+      "en": "but you see...\""
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢ｾﾝでｲｲｯ!｣",
+      "en": "\"You will not!\""
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "確ｶﾆ､何ｦｼでｶｽｶﾜｶﾗﾝ奈々子ﾖﾘ､",
+      "en": "True, Teppei with his crutches sounded better"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "{松/ﾏﾂ}{葉/ば}{杖/づｴ}でﾓ哲平ﾉ方がマシだﾄﾊ思ｳが｡",
+      "en": "than Nanako, who'd pull who-knows-what."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "だｶﾗｯﾃｿﾝﾅ無茶ｻｾﾗﾚﾙｶ｡",
+      "en": "Not that I'd let him do anything reckless."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "･･･第一､ｺｺﾏで来ﾃ待ｯﾃﾛﾄ言ｯﾃﾓ",
+      "en": "...Above all, telling her to wait here wouldn't"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "奈々子が言ｳ事ｦ聞ｸﾜｹがﾅｲ｡",
+      "en": "make Nanako listen anyway."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢ﾁｪ､ｼｬｱﾅｲﾅｧ｡",
+      "en": "\"Tch, can't be helped then."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝ怒ｯﾀﾗ怖ｲｶﾗ､",
+      "en": "Kyo-chan is scary when he's mad,"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "大人ｼｭｳｼﾃﾏｽ｣",
+      "en": "so I'll be a good girl.\""
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "｢ｼﾃﾃｸﾚ､頼ﾑｶﾗ｣",
+      "en": "\"Please do, I'm begging you.\""
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢捕ﾏｴﾀﾗ見ｾﾃｱげﾙｶﾗﾈ｣",
+      "en": "\"I'll show you when we catch him, okay?\""
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "<fs 120>｢ﾂﾚﾃ来ﾖｳﾄｽﾙﾅｧｯ!!｣<fs>",
+      "en": "\"Don't try to drag him here!!\""
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ｻｽがﾆ現物ﾊﾁｮｯﾄ｡",
+      "en": "\"Well, the real thing might be a bit much."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "他ﾉ人{退/ﾋ}ｸﾄ思ｳｼ､多分匂ｳｼ｣",
+      "en": "People would freak out, and it'd probably smell.\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢{退/ﾋ}ｸじｬｽﾏﾅｲだﾛ｡",
+      "en": "\"Freaking out is putting it mildly."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "話だｹﾆｼﾄｹ､話だｹﾆ｣",
+      "en": "Keep it to talk, just talk.\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢じｬｱどｳｽﾝﾉ?",
+      "en": "\"Then what'll we do"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "捕ﾏｴﾀ後ﾊ｣",
+      "en": "after we catch him?\""
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢警察呼ぶﾆ決ﾏｯﾃﾙだﾛ｡",
+      "en": "\"Call the police, obviously."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ｿﾚだｹﾊ頼ﾑ､俺達が通報ｽﾙﾄ",
+      "en": "Do me that favor, because us reporting it"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ｲﾛｲﾛﾏずｲｶﾗ｣",
+      "en": "would cause all sorts of trouble.\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳﾔﾅ｡",
+      "en": "\"Ah, right. Gotcha."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ｵｯｼｬ､ﾎﾅ待ｯﾃﾙﾜ｣",
+      "en": "Alrighty, I'll be waiting.\""
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢ｳﾝ｡",
+      "en": "\"Yeah."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｸﾚぐﾚﾓ遅ｲｶﾗｯﾃ見ﾆ来ﾀﾘ",
+      "en": "And seriously, don't go wandering around"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ｽﾙﾅﾖ､本当ﾆ｣",
+      "en": "just because it's late, okay?\""
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢ﾍｰｲ｡",
+      "en": "\"Roger that."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝﾗﾓ無茶ｽﾝﾅﾖ｣",
+      "en": "You guys don't do anything reckless either.\""
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢大丈夫だﾖｰ｣",
+      "en": "\"We'll be fine.\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "･<w>･<w>･<w>ｵ前が一番心配ﾅﾝだ､ｵ前が｡",
+      "en": "...You're the one I'm most worried about."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ﾋﾄﾏず哲平ﾉ部屋ｦ出ﾃ､ｲｯﾀﾝ1階ﾆ",
+      "en": "Leaving Teppei's room, we went back down"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "戻ﾙﾄ反対側ﾉ階段ｶﾗ2階ﾆ上がﾘﾅｵｽ｡",
+      "en": "to the first floor and took the opposite stairs."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "中央廊下ｦ横切ﾙﾄ､ナースステーションﾉ",
+      "en": "Crossing the central hallway would take us"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "真ﾝ前ｦ通ﾙ事ﾆﾅﾙﾀﾒ､大回ﾘｼﾅｲﾄ",
+      "en": "right past the nurse station, so we had to"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "見ﾂｶｯﾃｼﾏｳﾉだ｡",
+      "en": "make a wide detour to avoid being seen."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢ｶﾅﾘ遅ｸﾏで待ﾀﾅｷｬ",
+      "en": "\"We'll probably have to wait"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ｲｹﾅｲだﾛｳｶﾗﾅ･･･｣",
+      "en": "pretty late...\""
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｱﾚがｿﾉ鏡?｣",
+      "en": "\"Hey, is that the mirror over there?\""
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢ｿｳ<w>･<w>･<w>･<w>ｯﾃ､出ﾙﾅｯ!!｣",
+      "en": "\"Yeah... I mean, get down!!\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒﾆ面倒ﾅ移動ｦｼﾀﾝだﾄ",
+      "en": "What did I even bother taking"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "思ｯﾃﾝだ･･･｡",
+      "en": "such a troublesome route for..."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢見ﾂｶｯﾀﾗ追ｲ出ｻﾚﾙだﾛ｡",
+      "en": "\"You'll get kicked out if we're seen."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "隠ﾚﾃﾛ､ｺﾉ辺ﾆ｣",
+      "en": "Hide around here, quick.\""
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｯｶ｣",
+      "en": "\"Ah, okay.\""
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "廊下ﾉ角ﾆﾋｿﾝで､周ﾘﾉ様子ｦｳｶがｳ｡",
+      "en": "Hiding in the corner of the hall, we checked our surroundings."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘナースステーションが間近ﾆｱﾙﾉが",
+      "en": "Having the nurse station so close"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "気がｶﾘだﾅ｡",
+      "en": "was definitely nerve-wracking."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢奈々子､ｱｿｺｶﾗ誰ｶ出ﾃｷﾀﾗ､",
+      "en": "\"Nanako, if someone comes out from there,"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "ｺｯﾁﾉトイレﾆ逃げ込ﾝで隠ﾚﾛﾖ｣",
+      "en": "slip into this restroom and hide, okay?\""
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾜｶｯﾀ｣",
+      "en": "\"Un, got it.\""
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､鏡ｦ見張ﾘﾂﾂ､人が来ﾀﾗ",
+      "en": "For now, we decided to keep watch on the mirror,"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "隠ﾚﾙﾄｲｳﾉｦｸﾘ返ｼﾃ待ﾂ事ﾆｼﾀ｡",
+      "en": "hiding whenever someone approached."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ﾈｴ､ゾンビｯﾃ",
+      "en": "\"...Say, do zombies"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "ｶﾏﾚﾙﾄ{伝/ｳ}{染/ﾂ}ﾙﾓﾉ?｣",
+      "en": "spread if they bite you?\""
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢ﾊｱ?｣",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ｼばﾗｸ隠ﾚﾃｲﾙﾄ､奈々子が背後で",
+      "en": "After hiding for a while, Nanako piped up"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "妙ﾅ事ｦ{喋/ｼｬべ}ﾘ出ｽ｡",
+      "en": "with something strange from behind."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ映画で見ﾀﾖ｣",
+      "en": "\"I saw it in a movie once.\""
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢･･･ｶﾏﾚﾀ事ﾅｲｶﾗ",
+      "en": "\"...I've never been bitten, so"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲｹど､多分{伝/ｳ}{染/ﾂ}ﾗﾝだﾛ｣",
+      "en": "I wouldn't know, but probably not.\""
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾉ?",
+      "en": "\"Really?"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "一応､傷薬持ｯﾃｷﾀｹど｣",
+      "en": "I brought some first aid ointment just in case.\""
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢本当ﾆ襲ﾜﾚﾀﾗ､",
+      "en": "\"If you actually get attacked,"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "薬ﾇｯﾃﾙ{暇/ヒマ}ﾊﾅｲﾄ思ｳが｣",
+      "en": "I doubt you'll have time to apply ointment.\""
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "｢ｿｯｶｰ｣",
+      "en": "\"Oh, I see.\""
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "ﾅﾝﾉ心配ｦｼﾃﾙﾝだｶ･･･｡",
+      "en": "What on earth is she worried about...?"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "｢ﾈｴ､夜ﾉ病院ﾄｶ学校ｯﾃ",
+      "en": "\"Say, why are hospitals and schools"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ﾅﾝでｺﾝﾅﾆ気持ﾁ悪ｲﾉ?｣",
+      "en": "so creepy at night?\""
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢俺ﾆ聞ｶﾚﾃﾓ･･･｡",
+      "en": "\"Don't ask me..."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ｹど､ｿｳｲｳ場所じｬﾅｸﾀｯﾃ",
+      "en": "Though even in places that aren't like that,"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "夜中ｯﾃ不気味ﾅ感じｽﾙだﾛ｣",
+      "en": "the middle of the night feels spooky.\""
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢自分ﾉ部屋ﾄｶ平気じｬﾝ｣",
+      "en": "\"Your own room is fine, though.\""
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢ｿﾘｬ慣ﾚﾃﾙｶﾗだﾛ｡",
+      "en": "\"Well, that's 'cause you're used to it."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "夜ﾉ劇場ﾄｶ､夜ﾉ山道ﾄｶでﾓ",
+      "en": "A night theater or a mountain path at night"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "十分怖ｲﾄ思ｳｹど｣",
+      "en": "would be plenty scary too, I'd say.\""
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢ｿｳだﾈｪ･･･｡",
+      "en": "\"True enough..."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "サイバリアﾊ夜中でﾓ平気だﾅｧ｣",
+      "en": "Cyberia is fine even at night, though.\""
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢だﾛ?｣",
+      "en": "\"Right?\""
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "退屈ﾅﾉｶ､奈々子ﾊﾔﾀﾗﾄ口数が多ｲ｡",
+      "en": "Maybe she was bored; Nanako talked a lot."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "今ﾉﾄｺﾛ､2度ﾎどナースﾉ姿ｦ見ｶｹﾃ",
+      "en": "Aside from hiding twice when nurses walked by,"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "隠ﾚﾀ以外､何ﾉ動ｷﾓﾅｲｼﾅ･･･｡",
+      "en": "nothing had happened yet..."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ﾈｪ､見習ｲ｡",
+      "en": "\"...Say, rookie."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "肉ﾏﾝﾄｱﾝﾏﾝどｯﾁ好ｷ?｣",
+      "en": "Which do you like, meat buns or red bean buns?\""
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢ﾅﾝだｲｷﾅﾘ｡",
+      "en": "\"Why so sudden?"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "持ｯﾃｷﾀﾄｶ言ｳﾅﾖ｣",
+      "en": "Don't tell me you brought some.\""
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢今持ｯﾃﾅｲﾖ｣",
+      "en": "\"I don't have any right now.\""
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "｢じｬｱ何だ?｣",
+      "en": "\"Then what?\""
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "｢ｱﾝﾏﾝｯﾃ､ﾅﾝで上ﾆ",
+      "en": "\"Why do red bean buns have"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "赤ｲ点打ｯﾃｱﾙﾉ?｣",
+      "en": "a red dot on top?\""
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢ｻｱ?",
+      "en": "\"Beats me?"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "だｶﾗﾅﾝでｺｺでｿﾝﾅ",
+      "en": "Why are you bringing up stuff"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "話題が････｣",
+      "en": "like that right now...\""
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "｢ｴｰ､じｬｱﾈ･･･",
+      "en": "\"Geez, then... why do people from"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "関西ﾉ人ｯﾃﾅﾝでｱﾝﾅﾆ",
+      "en": "Why do people from Kansai have to"
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "歩ｸﾉ速ｲﾉ?｣",
+      "en": "the Kansai region walk so fast?\""
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "ゾンビﾄ何ﾉ関係がｱﾙﾉｶｻｯぱﾘ",
+      "en": "This conversation was getting completely detached"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾝ話ﾆ･･･｡",
+      "en": "from any relation to zombies."
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "｢ﾅｱ､ｵ前ﾓｼｶｼﾃ･･･｣",
+      "en": "\"Hey, don't tell me you...\""
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢ﾏ､前見ﾃﾃﾖｰ!",
+      "en": "\"Ma, look ahead!"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "出ﾃｷﾀﾗどｰｽﾙﾉｯ?｣",
+      "en": "What'll you do if someone comes out?\""
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>実ﾊ怖ｲﾝだﾛ｣",
+      "en": "\"...You're actually scared, aren't you?\""
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢前見ﾃｯﾃばｰ!｣",
+      "en": "\"Look ahead, I said!\""
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ口数が多ｲﾄ思ｯﾀﾗ･･･｣",
+      "en": "\"I figured she was talking so much because...\""
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "勢ｲﾖｸ来ﾃﾐﾀﾓﾉﾉ､夜中ﾉ病院が",
+      "en": "We came here full of momentum, but"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "ｱﾝﾏﾘ不気味ﾅﾓﾝだｶﾗ､話ｼﾃﾅｲﾄ",
+      "en": "the night hospital was so spooky she couldn't"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "落ﾁ着ｶﾅｲﾝだﾛｳ｡",
+      "en": "calm down unless she kept talking."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ｿｳｶ｡",
+      "en": "\"...I see."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "奈々子でﾓ怖ｲﾓﾉｯﾃｱﾙﾝだﾅｧ｣",
+      "en": "So even Nanako has things she's scared of.\""
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢だｯﾃ暗ｲﾝだﾓﾝ･･･｣",
+      "en": "\"Well, it's so dark...\""
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "ぶﾂぶﾂ文句ｦ言ｲﾅがﾗ､無理矢理前ｦ",
+      "en": "Muttering complaints, she pushed my back"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "向ｶｾﾖｳﾄ俺ﾉ背中ｦ押ｼﾃｸﾙ｡",
+      "en": "to force me to face forward again."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀﾜｶｯﾀ｡",
+      "en": "\"Alright, alright."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "見張ｯﾃﾃﾔﾙｶﾗ｣",
+      "en": "I'll keep watch.\""
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "｢ゾンビが出ﾀﾗ勝ｯﾃﾈ｣",
+      "en": "\"Win if a zombie appears, okay?\""
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "｢･･･頑張ﾚﾄｶ守ﾚﾄｶじｬﾅｸﾃ",
+      "en": "\"...Instead of telling me to do my best,"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘKOｼﾛｯﾃｶ､ｵｲ｣",
+      "en": "you jump straight to telling me to KO it?\""
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "｢だｯﾃ負ｹﾀﾗ",
+      "en": "\"Cuz if we lose,"
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "奈々子食べﾗﾚﾁｬｳｶﾓｼﾝﾅｲﾓﾝ｣",
+      "en": "Nanako might get eaten, you know.\""
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢多分食ﾜﾅｲｶﾗ安心ｼﾛ｣",
+      "en": "\"She probably won't eat you, so relax.\""
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "｢本当ﾆ?｣",
+      "en": "\"Really?\""
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "｢食ﾜﾅｲｯﾃ｣",
+      "en": "\"She won't eat you.\""
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢絶対?｣",
+      "en": "\"For sure?\""
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢大丈夫だｶﾗ落ﾁ着ｹﾖ｣",
+      "en": "\"You'll be fine, so calm down.\""
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"....................\""
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "｢見習ｲｯﾃｻｱ･･･｣",
+      "en": "\"Rookie...\""
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢ﾅﾝだﾖ?｣",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"....................\""
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"....................\""
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"....................\""
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝだﾖ?｣",
+      "en": "\"...What?\""
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢･････ｯｿ､ｿｳｶ｣",
+      "en": "\".....Oh, I see.\""
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "ｲｶﾝ､笑ｲがｺﾐ上げﾃｸﾙ｡",
+      "en": "Damn, a laugh was bubbling up inside me."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "｢ﾅﾝで笑ｯﾃﾝﾉﾖｰ!｣",
+      "en": "\"Why are you laughing?!\""
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "｢ｵ､ｵ前､怖ｲﾝだﾛ?｣",
+      "en": "\"Y-You're scared, aren't you?\""
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "｢ｺ､怖ｸﾅｲﾓﾝ!｣",
+      "en": "\"N-Not scared at all!\""
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢嘘ﾂｹ､怖ｲｶﾗびびｯﾃ",
+      "en": "\"Liar. You're so scared you're babbling"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "どｳでﾓｲｲ話ｼﾃﾙﾝだﾛ｣",
+      "en": "about random nonsense.\""
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ど･･どｳでﾓﾖｸﾅｲﾓﾝ!",
+      "en": "\"N-Not random nonsense!"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "見習ｲ､気ﾆﾅﾝﾅｲﾉ!?",
+      "en": "Aren't you curious, rookie!?"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "ﾅﾝでｱﾝﾏﾝだｹ点がｱﾙﾉ!?｣",
+      "en": "Why do red bean buns have a dot!?\""
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "｢ｲﾔ､知ﾗﾅｲｯﾃ｣",
+      "en": "\"No idea.\""
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ｼｶﾓ､今ｺﾉ状況でﾊどｳ考ｴﾀｯﾃ",
+      "en": "And in this situation, no matter how you look at it,"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "果ﾃｼﾅｸどｳでﾓｲｲｼ｡",
+      "en": "it was endlessly irrelevant."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢ﾅﾝでピンクﾄｶ紫じｬﾅｸﾃ",
+      "en": "\"Why aren't they pink or purple,"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "赤ﾅﾉ? ピザﾏﾝﾉ立場ﾊ?｣",
+      "en": "why red? What about pizza buns?\""
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢だｶﾗ知ﾗﾅｲｯﾃ!",
+      "en": "\"Like I said, I don't know!"
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "ｼｶﾓどｳでﾓｲｲだﾛ､ｿﾝﾅ･･｣",
+      "en": "And who cares about that...\""
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢ﾖｸﾅｲﾉ!",
+      "en": "\"I care!"
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "奈々子ﾊ怖ｲﾝじｬﾅｸﾃ",
+      "en": "Nanako isn't scared,"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "ｿﾚが知ﾘﾀｲだｹﾅﾉ!｣",
+      "en": "she just wants to know that!\""
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢ﾜ､ﾜｶｯﾀｶﾗ声落ﾄｾ｡",
+      "en": "\"O-Okay, keep your voice down."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "見ﾂｶｯﾀﾗどｳｽﾙﾝだﾖ｣",
+      "en": "What'll we do if we're found?\""
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "｢嘘だｰ､怖がｯﾃﾙﾄ思ｯﾃﾙでｼｮ!",
+      "en": "\"Liar, you think I'm scared!"
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "だｶﾗ知ﾗﾅｲﾄｶ言ｳﾝだｰ!｣",
+      "en": "That's why you're saying you don't know!\""
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "｢本当ﾆ知ﾗﾅｲﾝだｯﾃ!",
+      "en": "\"I really don't know!"
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "頼ﾑｶﾗﾓｳﾁｮｯﾄ小ｻｲ声で･･｣",
+      "en": "Please, lower your voice a bit...\""
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､今度奈々子が",
+      "en": "\"Fine, next time Nanako"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "作ｯﾃｷﾃｱげﾙｶﾗ!｣",
+      "en": "will make them for you!\""
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｿｳﾅﾙ!?｣",
+      "en": "\"How did it come to this!?\""
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢奈々子ﾈｪ､前ｶﾗｱﾝﾏﾝｯﾃ",
+      "en": "\"Nanako's thought for a while now"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ｺｳだｯﾀﾗｲｲﾉﾆｯﾃ思ｯﾃﾀ",
+      "en": "that red bean buns should be like--\""
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "ｺﾄがｱｯﾃ･･･｣",
+      "en": "be like that..."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ﾔﾒﾛ､頼ﾑｶﾗ!",
+      "en": "\"Stop it, I'm begging you!"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "ｿﾚだｹﾊ{勘弁/ｶﾝべﾝ}ｼﾃｸﾚ､",
+      "en": "Spare me from that, I was wrong!\""
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "俺が悪ｶｯﾀｶﾗ!｣",
+      "en": "I was wrong, okay!"
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "ｺｲﾂﾉ理想ﾉｱﾝﾏﾝﾅﾝﾃ､絶対人類が",
+      "en": "Her ideal bun must exist in a dimension"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "到達ｼﾁｬｲｹﾅｲ次元ﾆｱﾙﾆ決ﾏｯﾃﾙ｡",
+      "en": "mankind should never reach."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢だﾒ､作ﾙﾉ!",
+      "en": "\"No, I'm making them!"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "だｯﾃｱﾝﾏﾝｯﾃワニﾉ･･｣",
+      "en": "Because red bean buns are like croc--\""
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢ワニｯﾃ何だ､ワニｯﾃ!?｣",
+      "en": "\"What's a croc, a crocodile!?\""
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"............................\""
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>奈々子?｣",
+      "en": "\"...Nanako?\""
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢･･･ｱ･･･････｣",
+      "en": "\"...Ah.........\""
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "｢ｱｱｱ､ｱﾚ見習ｲ､ｱﾚ｣",
+      "en": "\"Th-That, rookie, look!\""
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢ﾊ?｣",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "奈々子ﾊ{唖然/ｱぜﾝ}ﾄｼﾀ顔で俺ﾉ向ｺｳｦ",
+      "en": "Nanako was frozen with a dumbfounded look"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "指ｻｼﾃ固ﾏｯﾃｲﾀ｡",
+      "en": "as she pointed past me."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "｢ｱﾚ?｣",
+      "en": "\"That?\""
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ぞﾝびﾉﾋﾄ｣",
+      "en": "\"...The zombie person.\""
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･｣",
+      "en": "\"Eh...\""
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "――鏡ﾉ",
+      "en": "――Inside"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "中ﾆ､見覚ｴﾉ<w>･<w>･<w>･",
+      "en": "the mirror, a familiar"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ｱﾙ姿が､<w>ﾕﾗﾕﾗﾄ",
+      "en": "figure swayed gently"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "          <w>･<w>･<w>･<w>右ﾆ",
+      "en": "to the right,"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "  ",
+      "en": ""
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "  ",
+      "en": ""
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "左ﾆ<w>･<w>･<w>･<w>｡",
+      "en": "and to the left..."
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "･･･ﾏﾙで､踊ﾙﾖｳﾆ",
+      "en": "...as if dancing,"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "｢じ<w>･<w>･<w>･｣",
+      "en": "\"Ji...\""
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "揺ﾚﾅがﾗ､<w>暗闇ﾆ――",
+      "en": "swaying into the darkness――"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "<fs 140>｢陣堂ｯ･･･!!｣<fs>",
+      "en": "\"Jindo...!!\""
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "ｶｸ､ﾄ力無ｸ首が{頷/ｳﾅず}ｲﾀ｡",
+      "en": "His head gave a weak, limp nod."
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "眼がｱｯﾀ<w>･<w>･<w>･<w>ﾖｳﾅ気がｼﾀ｡",
+      "en": "I felt like our eyes had met."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "思ﾜず{金縛/ｶﾅｼば}ﾘﾆでﾓｱｯﾀﾖｳﾆ､",
+      "en": "Before I knew it, I was frozen in place"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ｿﾉ場ﾆ凍ﾘﾂｲﾃｼﾏｳ｡",
+      "en": "as if bound by a spell."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "確ｶﾆ陣堂だｯﾀ｡",
+      "en": "It was definitely Jindo."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "陣堂だｯﾀ､ｹど､ｱﾚﾊ･･･",
+      "en": "It was Jindo, but that was..."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "｢ｿ･･･｣",
+      "en": "\"Th-...\""
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "硬直ｼﾃｲﾀ奈々子が､背後で動ｸ",
+      "en": "I sensed a sudden movement behind"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "気配がｼﾀ｡",
+      "en": "where Nanako stood frozen."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢奈々子､下がｯ･･･｣",
+      "en": "\"Nanako, get ba--\""
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "<fs 110>｢ｿｺﾉゾンビﾉ人､待ﾁﾅｻｰｲ!!｣<fs>",
+      "en": "\"Zombie person right there, stop right now!!\""
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "<fs 120>｢ﾄｯ､飛び出ｽﾅｱｱｯ!!｣<fs>",
+      "en": "\"D-Don't jump out, you idiot!!\""
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "ｻｯｷﾏでびびｯﾃﾀクセﾆ､ｲざﾄﾅｯﾀﾗ",
+      "en": "She was shaking in her boots until just now,"
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "ﾅﾝだｿﾉ行動力ﾊ｡",
+      "en": "yet when it counts, what is that drive?"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "俺ﾊ{慌/ｱﾜ}ﾃﾃ奈々子ｦ押ｻｴﾂｹﾀ｡",
+      "en": "Panicking, I grabbed and held Nanako down."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢旧病棟ﾉ方ｶﾗ哲平ﾉ部屋ﾆ",
+      "en": "\"Go back to Teppei's room through"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "戻ｯﾃ隠ﾚﾃﾛ!!｣",
+      "en": "the old ward and hide!!\""
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢ｴｴｯ!?｣",
+      "en": "\"Eh!?\""
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢ｲｲｶﾗ早ｸ!!｣",
+      "en": "\"Just go, hurry!!\""
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "奈々子ｦ強引ﾆ押ｼ戻ｼﾃ､陣堂ﾉ姿が",
+      "en": "Pushing Nanako back roughly, I bolted out"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "消ｴﾀ中央廊下ﾆ飛び出ｽ｡",
+      "en": "into the central corridor where Jindo vanished."
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "（･<w>･<w>･<w>どｺﾍ行ｸﾝだ･･!?）",
+      "en": "(...Where'd he go...!?)"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "暗闇ﾉ奥で､陣堂がﾊｵｯﾃｲﾙ白衣が",
+      "en": "Deep in the darkness, the lab coat Jindo wore"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "一瞬だｹ浮ｶび上がｯﾃ見ｴﾀ｡",
+      "en": "floated into view for a split second."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "ﾋﾗﾘﾄ､右手ﾉ方ﾍ揺ﾚﾃ消ｴﾙ｡",
+      "en": "Fluttering, it swayed to the right and vanished."
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "（ｱｯﾁｶ･･･!!）",
+      "en": "(That way...!?)"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "<fs 90>｢誰でｽｶ!?<fs>",
+      "en": "\"Who's there!?"
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "<fs 90>今ﾉ騒ぎﾊ･･･｣<fs>",
+      "en": "What was that commotion...\""
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "背後ｶﾗ､飛び出ｼﾃｷﾀﾗｼｲ看護婦ﾉ",
+      "en": "From behind, I heard the voice of a nurse"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "声がｽﾙ｡",
+      "en": "who must have rushed out."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "（げ､ﾔばｲ･･･!）",
+      "en": "(Crap, bad...!)"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "前ｶﾗﾓ誰ｶが来ﾙ足音が聞ｺｴﾙ｡",
+      "en": "I heard footsteps approaching from ahead too."
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "巡回ﾆ出ﾀ別ﾉ看護婦ｶﾓ･･･｡",
+      "en": "Maybe another nurse out on patrol..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "（ｴ､ｴｰﾄ<w>･<w>･<w>･）",
+      "en": "(U-Um...)"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "ﾊｻﾏﾚﾀﾗ逃げﾗﾚﾅｲ｡",
+      "en": "If I get caught between them, I can't escape."
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "俺ﾊ､ﾄｯｻﾆ真横ﾆｱｯﾀ扉ｦ開ｹﾃ",
+      "en": "On impulse, I shoved open the door right beside me"
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "部屋ﾉ中ﾆ転がﾘ込ﾝだ｡",
+      "en": "and tumbled inside the room."
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "source": "STS3.DAT/s3_ryota2a_1.to",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･1以上",
+      "en": "- 1 or more"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･0",
+      "en": "- 0"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･今日ﾊ8日目",
+      "en": "- Today is Day 8"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･今日ﾊｿﾚ以外",
+      "en": "- Any other day"
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "･･････････｡",
+      "en": "..........."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "･･････････････｡",
+      "en": ".............."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "（･････ｱﾚ･･･）",
+      "en": "(...Oh...)"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "ぼﾝﾔﾘﾄ目ｦ開ｸﾄ､ｲﾂﾓﾄ違ｳ風景が",
+      "en": "Opening my eyes lazily, a different"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "広がｯﾃｲﾀ｡",
+      "en": "scenery than usual spread out before me."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "（････ｺｺ･･･",
+      "en": "(...Where...)"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "ｿｳｶ､哲平ﾝﾁだ････）",
+      "en": "Ah, that's right, Teppei's place...)"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "どｳﾔﾗ柏木邸ﾆｲﾙﾗｼｲﾄ気づｲﾃ､",
+      "en": "Realizing I was at the Kashiwagi Residence,"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "身ｦ起ｺｼﾅがﾗ働ｶﾅｲ頭で{夕/ﾕｳ}べﾉ事ｦ",
+      "en": "I sat up and tried to recall last night"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "思ｲ出ｿｳﾄｽﾙ｡",
+      "en": "with a sluggish brain."
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "（･････････）",
+      "en": "(.........)"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "･･･ﾎﾄﾝど何ﾓ覚ｴﾃｲﾅｶｯﾀ｡",
+      "en": "...I barely remembered anything."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "スピリットで飲ﾐ始ﾒﾀ辺ﾘｶﾗ後ﾉ記憶が､",
+      "en": "My memories from around when we started"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "完璧ﾆ欠落ｼﾃｲﾙ｡",
+      "en": "drinking spirits were completely missing."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "ﾀだ､成美ｻﾝﾉ『起ｷﾀﾗ自宅じｬﾅｲ』ﾄ",
+      "en": "However, Narumi's prediction that"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ｲｳ予言だｹﾊ妙ﾆﾊｯｷﾘ覚ｴﾃｲﾀ｡",
+      "en": "\"You won't wake up at home\" stuck vividly."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "（思ｲｯｷﾘ当ﾃﾗﾚﾀﾅｧ･･･）",
+      "en": "(She totally nailed it...)"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "路上ﾄｶでﾊﾅｶｯﾀﾉﾊ幸ｲだが､どｳ",
+      "en": "It was a relief I wasn't out on the street,"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "ﾔｯﾃｺｺﾏで戻ｯﾃｷﾀﾉｶﾏﾙｯｷﾘ",
+      "en": "but having no clue how I got back here"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲﾉﾊﾁｮｯﾄ怖ｲ｡",
+      "en": "was a little terrifying."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "昨日ﾊ哲平ﾓｶﾅﾘ酔ｯﾃﾀﾊずだｶﾗ､",
+      "en": "Teppei had been pretty drunk too,"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "下手ｦｽﾙﾄ､ご隠居ﾆｽごｲ迷惑ｦｶｹﾀﾘ",
+      "en": "so who knows, maybe we caused Gozo"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ｼﾃﾙﾝじｬﾅｲだﾛｳｶ｡",
+      "en": "a ton of trouble."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "（ﾄｯﾄﾄ起ｷﾖｳ･･･）",
+      "en": "(Better get up already...)"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "枕元ﾆ自分が着ﾃｲﾀ服が置ｲﾃｱｯﾀﾉで",
+      "en": "My clothes were placed by the pillow,"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "急ｲで着替ｴ､部屋ｦ出ﾙ｡",
+      "en": "so I hurriedly changed and left the room."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "座敷ｦﾉぞｸがご隠居ﾊ見ｱﾀﾗﾅｲ｡",
+      "en": "Peeking into the tatami room, Gozo wasn't there."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず洗面所ｦ借ﾘﾃ顔ｦ洗ｯﾃｶﾗ､",
+      "en": "I borrowed the washroom to wash my face,"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "庭ﾆ出ﾃﾐﾀ･･･",
+      "en": "then stepped out into the garden..."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ｱ､ご隠居｣",
+      "en": "\"Ah, Gozo.\""
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ご隠居ﾊ裏ﾉ縁側ﾆｲﾀ｡",
+      "en": "Gozo was out on the back veranda."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "俺ﾉ顔ｦ見ﾃ､ﾆｺﾆｺﾄ近寄ｯﾃ来ﾙ｡",
+      "en": "Seeing my face, he walked over with a smile."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢ｵｵ､ｵﾊﾖｳ真神ｸﾝ｡",
+      "en": "\"Oh, morning, Magami."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "気分ﾊどｳｶﾈ?｣",
+      "en": "How are you feeling?\""
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ﾊｲ､大丈夫でｽ｡",
+      "en": "\"I'm fine, thanks."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ｽﾐﾏｾﾝ､ｵ世話ﾆﾅｯﾃ｣",
+      "en": "Sorry for taking you up on your hospitality.\""
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢俺､{夕/ﾕｳ}べどｳﾔｯﾃ来ﾀﾉｶ",
+      "en": "\"I don't remember how I got back here"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲﾝでｽｹど､何ｶご迷惑ｦ･･･｣",
+      "en": "last night, did I cause any trouble...?\""
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢ｲﾔｲﾔ､普通ﾆ",
+      "en": "\"Nah, you just came back"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "タクシーで戻ｯﾃｷﾀだｹだ｡",
+      "en": "in a regular taxi."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "昨日ﾊ哲平ﾉ方が酔ｯﾄｯﾀｼﾅｧ｣",
+      "en": "Teppei was way drunker yesterday, though.\""
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "\"Is that right?\""
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "｢ｵ陰でﾏだ寝ﾄﾙﾖ｡",
+      "en": "\"Thanks to that, he's still asleep."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "ｽﾏﾝﾅ､ｻﾝざﾝﾂｷ合ﾜｾﾃ｣",
+      "en": "Sorry for dragging you into this so much.\""
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢ｲｴ､ｿﾝﾅ事･･･｣",
+      "en": "\"No, not at all...\""
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ｺｺﾍ来ﾃ､ﾓｳ半年ﾆﾅﾙｼ",
+      "en": "\"It's been half a year since he came here"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "だｲぶ落ﾁ着ｲﾃ来ﾄｯﾀﾝだがﾅ､",
+      "en": "and he'd finally calmed down quite a bit,"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ｻｽがﾆ今度ﾊｺﾀｴﾀﾖｳだ･･･｣",
+      "en": "but this really seems to have hit him hard...\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "ご隠居ﾊ､ｼﾝﾐﾘﾄｼﾀ口調で言ｯﾀ｡",
+      "en": "Gozo said in a subdued tone."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "どｳﾔﾗ､亮太がｽでﾆ死ﾝでｲﾀ事ﾊﾓｳ",
+      "en": "It seemed he already knew that"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "知ｯﾃｲﾙﾗｼｲ｡",
+      "en": "Ryota was already dead."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ﾓｳニュースでﾓ流ﾚﾃﾙだﾛｳｼﾅ･･･｡",
+      "en": "It was probably all over the news by now..."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｱｲﾂﾊどｳﾓ､",
+      "en": "\"Whenever that guy loses"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "タガが外ﾚﾙﾄ身ﾉ危険ｦｶｴﾘﾐﾅｸ",
+      "en": "his restraint, he has a bad habit"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ﾅﾙ悪ｲ癖がｱﾙﾝでﾅ｣",
+      "en": "of disregarding his own safety.\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢･･･ｿｳﾐﾀｲでｽﾈ｣",
+      "en": "\"...Seems that way.\""
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ｽﾏﾝが､気が落ﾁ着ｸﾏでﾊ",
+      "en": "\"Sorry, but keep an eye on him"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "見張ｯﾃｲﾃﾔｯﾃｸﾚ｣",
+      "en": "until he settles down.\""
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢ﾜｼﾉ目が届ｶﾝﾄｺﾛでﾓ､",
+      "en": "\"Even where my eyes can't reach,"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "君ﾉ言ｳ事ﾅﾗ聞ｸだﾛｳｶﾗﾅ｣",
+      "en": "he'll probably listen to what you say.\""
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢･･･ﾊｲ｣",
+      "en": "\"...Right.\""
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ｺｺ数日ﾉｳﾁﾆ､何度ｶタガがﾊじｹ飛び",
+      "en": "I've seen him come close to snapping"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ｿｳﾆﾅﾙﾉﾊ見ﾃｲﾙ｡",
+      "en": "several times over the past few days."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ｿﾚだｹﾆ､ご隠居が心配ｽﾙ気持ﾁﾊｽごｸ",
+      "en": "Because of that, I understood Gozo's worry"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ﾖｸﾜｶｯﾀ･･･｡",
+      "en": "very well..."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢･･･ｱﾉ､",
+      "en": "\"...Um,"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "1ﾂだｹ聞ｲﾃﾓｲｲでｽｶ｣",
+      "en": "can I ask you one thing?\""
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｶﾏﾜﾝﾖ｣",
+      "en": "\"Go ahead.\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢ご隠居ﾊどｳｼﾃ哲平ｦ･･･",
+      "en": "\"Why did you let Teppei..."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "ｿﾉ､ｺｺﾆ置ｺｳﾄ?｣",
+      "en": "I mean, stay here?\""
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｱｱ･･･",
+      "en": "\"Ah..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ﾏｱ､哲平ﾉ方ｶﾗ置ｲﾃｸﾚﾄ",
+      "en": "Well, Teppei was the one who asked"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "言ｲ出ｼﾀﾝだがﾈ･･･｣",
+      "en": "if he could stay, but...\""
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢放ﾘ出ｼﾀﾗ､多分長ｸﾊ",
+      "en": "\"I figured if I cast him out, he probably"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "生ｷﾃｵﾗﾝだﾛｳﾄ思ｯﾃﾅ｣",
+      "en": "wouldn't live long.\""
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ご隠居ﾊ､昔ｦ思ｲ出ｼﾃｲﾙﾉｶ",
+      "en": "Perhaps reminiscing about the past,"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "想ｲｦ{馳/ﾊ}ｾﾙﾖｳﾆ目ｦ閉じﾀ｡",
+      "en": "Gozo closed his eyes as if to dwell on it."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｲｳ奴ﾊ見ﾚばﾜｶﾙ｡",
+      "en": "\"...You can tell guys like that at a glance."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "昔､大勢見ﾃｷﾀｶﾗﾅ･･･｣",
+      "en": "I've seen plenty of them in the past...\""
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢実際､ﾜｼが隠居ｽﾙ前ﾅﾗ",
+      "en": "\"In fact, if it were before I retired,"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "哲平ﾓｱﾉ場で死ﾝでｵｯﾀだﾛｳ｡",
+      "en": "Teppei would've died right there."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ｳﾁﾉ部下ﾊ気ﾉ早ｲﾉが多ｸﾃﾅ｣",
+      "en": "A lot of my subordinates are quick-tempered.\""
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "............."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "･･･ｿｳﾔｯﾃ､何度ﾓ命ｦ狙ﾜﾚﾃﾊ､",
+      "en": "Targeted on his life over and over, how many"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "逆ﾆ返ﾘ{討/ｳ}ﾁﾆｱｯﾃ死ﾝでｲｸ三下ｦ何人ﾓ",
+      "en": "underlings had he seen die while turning"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "見ﾃｷﾀﾝだﾛｳﾅ･･･｡",
+      "en": "the tables on them...?"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢本当ﾉ事ｦ言ｳﾄﾅ､",
+      "en": "\"To tell you the truth,"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "哲平ｼｶｵﾗﾝﾉだﾖ･･･｣",
+      "en": "Teppei is the only one left...\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢ﾜｼﾉ所ﾍ来ﾃ､生ｷ残ｯﾀ",
+      "en": "\"The only gunrunner who survived"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "鉄砲玉ﾊﾅ｣",
+      "en": "and came to my place.\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ｴ････｣",
+      "en": "\"Eh...\""
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "｢ｿﾚで､惜ｼｸﾅｯﾀ｡",
+      "en": "\"Because of that, I came to cherish him."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "突ｷ放ｾばｵｿﾗｸ中崎ﾆ消ｻﾚﾙ､",
+      "en": "If I cast him off, Nakazaki would likely erase him,"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｾｯｶｸ生ｷ延びﾀﾓﾉが･･･ﾄ｣",
+      "en": "someone who managed to survive against the odds...\""
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢ｿｳｼﾀﾗ､何でﾓｽﾙｶﾗ",
+      "en": "\"Then he started saying he'd do anything"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "置ｲﾃｸﾚﾄ言ｲ出ｼﾀﾝでﾅ､",
+      "en": "if I let him stay, so I decided"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "手元ﾆ置ｸ事ﾆｼﾀﾝだﾖ｣",
+      "en": "to keep him close by.\""
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢･･･ｿｳでｽｶ･･･｣",
+      "en": "\"...I see...\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "ご隠居ﾆﾄｯﾃﾊ､{弔/ﾄﾑﾗ}ｲﾉ意味ﾓｱｯﾀﾉ",
+      "en": "For Gozo, it might have also meant"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｶﾓｼﾚﾅｲﾅ･･･｡",
+      "en": "mourning for the dead..."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ｺﾚﾏで死ﾝでｲｯﾀ奴ﾗﾉ分､哲平だｹﾊ",
+      "en": "Deciding that for the sake of those who died,"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "死ﾅｾﾅｲﾖｳﾆｼﾖｳﾄ｡",
+      "en": "at least Teppei shouldn't be allowed to die."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､",
+      "en": "\"Sorry for asking"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "立ﾁ入ｯﾀ事ｦ聞ｲﾃ｣",
+      "en": "such an intrusive question.\""
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢ﾅﾆ､ｶﾏﾜﾝﾖ｡",
+      "en": "\"Nonsense, don't worry about it."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "君ﾊﾓｳ身内ﾐﾀｲﾅﾓﾝだ､",
+      "en": "You're practically family already,"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "哲平がｱﾚだｹ世話ﾆﾅｯﾄﾙﾝだｶﾗ｣",
+      "en": "considering how much Teppei relies on you.\""
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢ｴｴ･･･ｱﾘがﾄｳござｲﾏｽ｣",
+      "en": "\"Yeah... Thank you very much.\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "身内ｶ･･･｡",
+      "en": "Family..."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "複雑ﾅ出会ｲ方ｦｼﾃ住ﾏﾜｾﾀﾆｼﾃﾓ､",
+      "en": "Even with our complicated meeting and living situation,"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "ご隠居ﾊﾓｳ哲平ﾉ事ｦ家族だﾄ思ｯﾃﾙﾝ",
+      "en": "Gozo must already consider Teppei"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "だﾛｳﾅ｡",
+      "en": "to be family."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢･･･ﾏだ起ｷﾃ来ﾝﾅ､ｱｲﾂﾊ｣",
+      "en": "\"...He still hasn't woken up, that guy.\""
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "哲平ﾉ部屋ﾉ方ｦ見ﾃ､ご隠居が{呟/ﾂぶﾔ}ｸ｡",
+      "en": "Looking towards Teppei's room, Gozo muttered."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "障子ﾊ閉ﾏｯﾀﾏﾏで､室内で人が動ｸ気配ﾓ",
+      "en": "The shoji door remained closed, and there was"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ｼﾅｲ｡",
+      "en": "no sign of movement inside."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢ｲｲでｽﾖ｡",
+      "en": "\"That's fine."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "ﾕｯｸﾘ休ﾏｾﾃﾔｯﾃ下ｻｲ｣",
+      "en": "Let him rest well.\""
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢俺ﾊｿﾉ間ﾆ氷室ｻﾝ達ﾆ",
+      "en": "\"In the meantime, I'll go ask Himuro"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "何ｶﾜｶｯﾀｶ聞ｷﾆｲｯﾃﾐﾏｽ｣",
+      "en": "and the others if they've found anything.\""
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢ｿｳｶﾈ｡",
+      "en": "\"Is that so."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "じｬｱ起ｷﾀﾗ連絡ｻｾﾖｳ｣",
+      "en": "Well, I'll have him contact you when he wakes.\""
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｵ願ｲｼﾏｽ｡",
+      "en": "\"Yes, please do."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ･･･｣",
+      "en": "Well then...\""
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ご隠居ﾆ{挨拶/ｱｲｻﾂ}ｼﾃ､一度柏木邸ｦ出ﾀ｡",
+      "en": "Bowing to Gozo, I left the Kashiwagi Residence."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･）",
+      "en": "(Now then...)"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず警察ﾄ･･･成美ｻﾝﾉ様子ﾓ気ﾆ",
+      "en": "First the police... and I'm also worried"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "ﾅﾙﾅ｡",
+      "en": "about how Narumi is doing."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "（ｱ､ｿｳだ諏訪ｻﾝ･･･）",
+      "en": "(Ah, that's right, Suwa-san...)"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "{捜/ｻが}ｽﾉ協力ｼﾃｸﾚﾃﾀｶﾗﾅ､ニュース見ﾃ",
+      "en": "She helped me search, so she might"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "驚ｲﾃﾙｶﾓ｡",
+      "en": "be shocked seeing the news."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "心配ｻｾﾃﾀﾗ悪ｲｼ､{挨拶/ｱｲｻﾂ}ｼﾆ行ｯﾀ方が",
+      "en": "It'd be bad to leave her worried, so it's best"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ｲｲだﾛｳ｡",
+      "en": "to go say hello."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "（後ﾊ一度､家ﾆﾓ･･･ｱ､駄目だ）",
+      "en": "(After that, once home... ah, no good.)"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "確ｶチラシが来ﾃﾀ配管工事ｯﾃ今日だｯﾀ",
+      "en": "The plumbing work notice said it was"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "ﾊずだﾖﾅ｡",
+      "en": "supposed to be today, right?"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "前ﾉ道ｦ通ﾚﾅｲﾊずだｶﾗ面倒だｼ､昼頃",
+      "en": "It'll be a pain since I can't use the front road,"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "終ﾜｯﾃﾙｶ見ﾆ行ｯﾃｶﾗﾆｽﾙｶ｡",
+      "en": "so I'll check if it's done around noon first."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "（･･･ﾄﾘｱｴず､哲平が起ｷﾃ",
+      "en": "(...For now, I'll do what I can before"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ｸﾙﾏでﾆ出来ﾙ事ﾊﾔｯﾃｵｺｳ･･）",
+      "en": "Teppei wakes up...)"
+    }
+  ]
+}

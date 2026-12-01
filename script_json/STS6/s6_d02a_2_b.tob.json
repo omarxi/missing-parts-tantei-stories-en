@@ -1,0 +1,1619 @@
+{
+  "source": "STS6.DAT/s6_d02a_2_b.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ダメﾙｰﾄ古物",
+      "en": "- Antique Shop Bad Route"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ダメﾙｰﾄ下町",
+      "en": "- Downtown Bad Route"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ダメﾙｰﾄ戻古物",
+      "en": "- Return to Antique Shop Bad Route"
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": " ",
+      "en": ""
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": " ",
+      "en": ""
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": " ",
+      "en": ""
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "         <fs 110>9月24日<fs>",
+      "en": "<fs 110>September 24th<fs>"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "｢････ﾜｯ!!｣",
+      "en": "...Woah!!"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "ｳﾄｳﾄｼｶｹﾀﾄｺﾛﾆ､急ﾆ懐ｶﾗ",
+      "en": "Just as I was dozing off, a phone in"
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "電子音が鳴ﾘ響ｲﾃ驚ｲﾀ｡",
+      "en": "my pocket suddenly rang, startling me."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "｢ﾓ･･ﾓｼﾓｼ!?｣",
+      "en": "H-hello!?"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "『･･･恭ﾁｬﾝ?",
+      "en": "...Kyo-chan? It's me..."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "オレﾔｹど･･･』",
+      "en": "Are you awake?"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ｱ､哲平･･･｣",
+      "en": "Ah, Teppei..."
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "がﾀﾝ､ﾄ椅子が傾ｲﾀﾖｳﾅ音がｼﾃ､",
+      "en": "With a clatter like a chair tipping, I"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "奥ｶﾗ成美ｻﾝが飛ﾝでｸﾙ｡",
+      "en": "heard Narumi rush over from the back."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢成美ｻﾝ､寝ﾃﾀﾝじｬ",
+      "en": "Narumi, weren't you supposed to be"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "ﾅｲﾝでｽｶ!?｣",
+      "en": "sleeping!?"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "｢哲平ﾅﾉ?",
+      "en": "Is that Teppei?"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ﾈｴ､電話哲平?｣",
+      "en": "Hey, is that Teppei on the phone?"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "･･･駄目だ､人ﾉ話ﾅﾝｶ聞ｲﾃﾅｲ｡",
+      "en": "No use. She's not listening at all."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "ｲﾂﾉ間ﾆ起ｷ出ｼﾃ来ﾃﾀﾝだｶ･･｡",
+      "en": "How long has she been awake...?"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢成美ｯﾃば!",
+      "en": "Narumi, stop it!"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "大人ｼｸｼﾃﾙ約束でｼｮ!｣",
+      "en": "You promised to be quiet!"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "慌ﾃﾃ京香ｻﾝが追ｲｶｹﾃｷﾃ､",
+      "en": "Kyoka rushed over in a panic to try"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "成美ｻﾝｦ押ｻｴﾙ｡",
+      "en": "and restrain Narumi."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "不満ｿｳﾅ顔ｦｼﾃｲﾀが､京香ｻﾝﾆ",
+      "en": "She looked dissatisfied, but after"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "何ｶ言ｲ含ﾒﾗﾚﾃｲﾙﾗｼｸ､携帯ﾆ",
+      "en": "Kyoka whispered something to her, she"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "手ｦ出ｼﾃﾊ来ﾅｶｯﾀ｡",
+      "en": "didn't try to grab the phone again."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "『ﾈｰｻﾝ､起ｷﾄﾝｶ?』",
+      "en": "Hey, are you awake, sister?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢今飛ﾝでｷﾀ･･･｡",
+      "en": "I just ran over here..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ご隠居ﾊ?｣",
+      "en": "How's the old man?"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "『･･････悪ｲ｡",
+      "en": "...It's bad. He's in a,"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ｶﾅﾘ､ヤバｲｯﾃ･･･』",
+      "en": "very critical state..."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "......"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "何ﾄ返事ｦｼﾃｲｲﾉｶ､",
+      "en": "I didn't know how to respond to that"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｶｯﾀ･･･｡",
+      "en": "...I just didn't know."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "『ﾄﾘｱｴず､一晩ﾊ保ｯﾀｼ",
+      "en": "He made it through the night and I"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "出来ﾙ限ﾘﾉ事ﾊｼﾀｹど､",
+      "en": "did everything I could, but it really"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "後ﾊ本人ﾉ体力次第ﾔｯﾃ･･･』",
+      "en": "depends on his own strength now..."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "『意識ﾓ､ﾏだ戻ｯﾃﾍﾝｶﾗ",
+      "en": "He hasn't regained consciousness yet,"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "どｳﾅﾙｶﾜｶﾗﾝ･･･』",
+      "en": "so who knows what will happen..."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢･･････ｿｳｶ｣",
+      "en": "...I see."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾓｳ､出来ﾙ治療ﾊ他ﾆﾅｲﾄｲｳ",
+      "en": "He must have done everything possible"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "ﾄｺﾛﾏでﾔｯﾃｸﾚﾀﾝだﾛｳ｡",
+      "en": "that medicine can offer."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "ｿﾚでﾓ､意識ﾓ戻ﾗずｺﾉﾏﾏ",
+      "en": "Still, he hasn't woken up, and he"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "駄目ｶﾓｼﾚﾅｲﾝだ･･･｡",
+      "en": "might not make it..."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢･･･恭介･･･｣",
+      "en": "...Kyosuke..."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢駄目ﾖ､終ﾜﾙﾏで待ﾁﾅｻｲ｣",
+      "en": "No, you must wait until it's over!"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ｽがﾙﾖｳﾅ成美ｻﾝﾉ声｡",
+      "en": "Narumi's voice was full of despair."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "俺ﾊﾄﾘｱｴず､ﾏだ大丈夫だﾄ",
+      "en": "I gestured to her that everything was"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ｲｳ事だｹ身振ﾘで伝ｴﾀ｡",
+      "en": "still okay, for the time being."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢･･･哲平､ｵ前今どｺ?｣",
+      "en": "...Teppei, where are you now?"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "『オレﾊ浜ﾔｹど･･･』",
+      "en": "I'm at the beach..."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "『ﾓｯｶｲ頼ﾝだｹど､ﾔｯぱ",
+      "en": "And I'll say it again, the doctor said"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ｺｺﾉ場所だｹﾊ言ｳﾅﾃ､センセが』",
+      "en": "not to tell anyone this location."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｿｯｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ､居場所ﾊ教ｴﾃﾓﾗｴﾅｲ",
+      "en": "He still wouldn't tell me where he is."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ﾗｼｲ｡",
+      "en": "It's my fault, so I can't blame him..."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "ｿﾚﾊ自分ﾉｾｲだｼ仕方ﾅｲｹど･･･｡",
+      "en": "...I'm more worried about Teppei."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "（･･･哲平ﾉ方が心配ﾅﾝだﾖﾅ）",
+      "en": "His tone was tense, almost aggressive."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "口調が､堅ｲﾄｲｳｶ殺気立ｯﾀ雰囲気で",
+      "en": "It sounded like he was in danger and"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "見張ｯﾃｲﾅｲﾄ危険ｿｳﾅ感じがｽﾙ｡",
+      "en": "needed to stay on guard."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢･･･ｵ前だｹでﾓ会ｴﾅｲ?｣",
+      "en": "...Can I at least see you?"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "『ｱｱ･･･ｿﾚﾊ､大丈夫ﾔ｡",
+      "en": "Yeah... that's fine."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ｺｯﾁ出ﾃｷﾃｸﾚﾙｶ?』",
+      "en": "Can you come out here?"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｽぐ行ｸ｡",
+      "en": "Yeah, I'm heading over."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "･･･1人で無茶ｼﾀﾘｽﾙﾅﾖ｣",
+      "en": "...Don't do anything reckless alone."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "『･･･ｳﾝ』",
+      "en": "...Yeah."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢じｬｱ､行ｸｶﾗ",
+      "en": "Okay, I'm coming,"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "ﾜｶﾙﾄｺﾏで出ﾃｷﾄｲﾃ｣",
+      "en": "wait somewhere I can find you."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "『ﾜｶｯﾀ､ﾎﾅ』",
+      "en": "Got it, see ya."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "電話ｦ切ﾙﾄ､ｽぐﾆ成美ｻﾝが",
+      "en": "As soon as I hung up, Narumi was"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "詰ﾒ寄ｯﾃｷﾀ｡",
+      "en": "right on top of me."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢どｳﾅﾉ!?",
+      "en": "How is he!?"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "目ﾊ覚ﾒﾀﾉ?｣",
+      "en": "Has he woken up?"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢ｲｴ､ﾏだ････｣",
+      "en": "No, not yet..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢どｳｼﾃﾖｫ!",
+      "en": "Why not!?"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "医者でｼｮ､診ｾﾀﾝでｼｮ!?｣",
+      "en": "You're a doctor, you checked him!"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢落ﾁ着ｷﾅｻｲｯﾃば!",
+      "en": "Calm down!"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "真神ｸﾝﾆ怒ﾗﾅｲﾉ!｣",
+      "en": "Don't yell at Magami!"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢治ﾙﾉ?",
+      "en": "Will he get better?"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "ﾈｴ､治ﾙﾝでｼｮ?｣",
+      "en": "Hey, he'll get better, right?"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "京香ｻﾝﾉ制止ﾓ今度ﾊ聞ｶず､",
+      "en": "Ignoring Kyoka's attempts to stop her,"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "成美ｻﾝﾊ俺ﾆ掴ﾐｶｶﾗﾝ勢ｲで",
+      "en": "Narumi pressed me hard enough that"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "問ｲﾂﾒﾃｸﾙ｡",
+      "en": "she seemed ready to attack."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢･････ﾜｶﾗﾅｲ､ｿｳでｽ｣",
+      "en": "...I don't know, to be honest."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "......"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢出来ﾙ限ﾘﾉ事ﾊｼﾀｹど､",
+      "en": "I did all I could, but the rest is"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "後ﾊご隠居ﾉ体力次第だｯﾃ･･･｣",
+      "en": "down to the old man's strength..."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "......"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢････ﾅﾝで･･･?｣",
+      "en": "...Why...?"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "急ﾆ､力が抜ｹﾀﾖｳﾆ成美ｻﾝﾊ",
+      "en": "Suddenly, Narumi's strength left her,"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "放心ｼﾃ､ｿﾉﾏﾏ座ﾘ込ﾝでｼﾏｯﾀ｡",
+      "en": "and she sank down in a daze."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢成美!｣",
+      "en": "Narumi!"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｪ･･･?",
+      "en": "Why...?"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ｵじｲﾁｬﾝ･･どｳｼﾃﾖｫ･･｣",
+      "en": "Grandpa... why..."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢ﾅ､泣ｶﾅｲﾉ､",
+      "en": "Don't cry, it'll be okay,"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "大丈夫ﾖｷｯﾄ､ﾈ?｣",
+      "en": "alright?"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢だｯﾃ･･･だｯﾃｪ･･･｣",
+      "en": "But... but..."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "子どﾓﾉﾖｳﾆ泣ｷじｬｸﾙ成美ｻﾝｦ",
+      "en": "Kyoka desperately tried to comfort"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "京香ｻﾝﾊ必死でﾅぐｻﾒﾙ｡",
+      "en": "Narumi as she sobbed like a child."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢真神ｸﾝ､ﾜﾀｼﾂｲﾃﾙｶﾗ､",
+      "en": "Magami, I'll stay here, go and"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "白石ｸﾝﾉ所行ｯﾃﾗｯｼｬｲ｣",
+      "en": "meet with Shiraishi."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｡",
+      "en": "Ah, alright."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "ｵ願ｲｼﾏｽ･･･ｱ｣",
+      "en": "I'll leave it to you... ah."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "店ｶﾗ出ﾖｳﾄｽﾙﾄ､表ｶﾗ氷室刑事が",
+      "en": "As I tried to leave, Himuro entered"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "入ｯﾃｷﾀ｡",
+      "en": "from the outside."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ､出掛ｹﾃﾀﾝでｽｶ?｣",
+      "en": "Himuro, were you out?"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "｢ｲﾔ､外で家ﾆ電話ｼﾃﾀだｹ｣",
+      "en": "No, just calling home from outside."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶｱｯﾀﾉｶ?｣",
+      "en": "Did something happen?"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢成美ｻﾝが､ﾏﾀﾁｮｯﾄ･･",
+      "en": "Narumi is a bit... unstable again."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "俺､哲平ﾆ状況聞ｷﾆ枕ヶ碕ﾏで",
+      "en": "I'm heading to Makuragasaki to check"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "行ｯﾃｷﾏｽ｣",
+      "en": "in with Teppei."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､ｽﾏﾝが",
+      "en": "I see. Sorry, but I'm heading back"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "俺ﾓ一回家ﾆ戻ｯﾃｸﾙﾜ｡",
+      "en": "home for a bit too."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "ﾁびﾁｬﾝ大丈夫ｶ?｣",
+      "en": "Is the kid okay?"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "｢ｴｴ､大丈夫でｽ｡",
+      "en": "Yes, she's fine."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "行ｯﾃﾗｯｼｬｲ｣",
+      "en": "Take care."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ･･･｣",
+      "en": "See you then..."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "一緒ﾆ店ｦ出ﾃ､氷室刑事ﾊ車ｦ拾ｯﾃ",
+      "en": "We left the store together, and"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "家ﾉ方ﾍﾄ帰ｯﾃ行ｸ｡",
+      "en": "Himuro hailed a cab to head home."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "俺ﾊ急ｲで枕ヶ碕ﾆ向ｶｯﾀ｡",
+      "en": "I rushed toward Makuragasaki."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "息が切ﾚﾙﾎど走ｯﾃ枕ヶ碕ﾆ辿ﾘ着ｸ｡",
+      "en": "I arrived at Makuragasaki out of breath."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "朝ﾓ早ｲ時間だｹﾆ､ｲﾂﾓ以上ﾆｼﾝﾄ",
+      "en": "It was early in the morning and,"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ｼﾃｲﾃ不気味ﾅ雰囲気だｯﾀ･･･｡",
+      "en": "eerily quiet as always..."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢･･･恭ﾁｬﾝ!｣",
+      "en": "...Kyo-chan!"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢ｱ､哲平!｣",
+      "en": "Ah, Teppei!"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "路地ﾉ方ｶﾗ､哲平が顔ｦ出ｽ｡",
+      "en": "Teppei poked his head out of an alley."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "{憔悴/ｼｮｳｽｲ}ｼﾃｲﾙ上ﾆ､刺々ｼｲﾎど堅ｲ",
+      "en": "He was haggard, and his expression"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "表情だｯﾀ｡",
+      "en": "was jagged and hard."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢･･･ｵ前､大丈夫ｶ?",
+      "en": "...Are you alright?"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "全然寝ﾃﾅｲだﾛ｣",
+      "en": "You haven't slept at all, have you?"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "｢だｯﾃ寝ﾚﾝﾔﾛ｡",
+      "en": "I couldn't sleep, could I?"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝｶﾃ､顔色変ﾔで｣",
+      "en": "You look pretty pale yourself."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢･･････ｿｯｶ｣",
+      "en": "...I guess so."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ﾏｱ､確ｶﾆ眠ﾚﾀﾓﾝじｬﾅｶｯﾀ",
+      "en": "Well, it certainly hasn't been a night"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "ｹど･･･｡",
+      "en": "for sleeping..."
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳﾔ｡",
+      "en": "Oh, right."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "白虎ﾉ方ﾆﾊﾓｳ連絡ｼﾃﾅ｣",
+      "en": "I've already contacted the Byakko."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "｢ﾈｰｻﾝﾄｶﾉ方ﾆﾊﾓｳ",
+      "en": "They've already assigned guards to"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "護衛が回ｯﾃｸﾚﾄﾙｶﾗ｣",
+      "en": "your sister and the others."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "｢ｿｳｶ･･･",
+      "en": "I see..."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ｿﾘｬ安心だｹど･･･｣",
+      "en": "That's a relief, but..."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢大丈夫ﾔ､ｱﾝﾏ目立ﾀﾝﾖｳﾆ",
+      "en": "It's fine, I told them to keep it"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "ﾄﾊ言ｳﾃﾙｶﾗ･･･多分｣",
+      "en": "low-key... probably."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ不安ﾅﾝだが･･･｡",
+      "en": "I'm a bit worried about that..."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "でﾓｺﾉ状況じｬ仕方ﾅｲｶ｡",
+      "en": "But given the situation, no choice."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢恭ﾁｬﾝﾗﾉ方ﾆﾊ､",
+      "en": "I'll have the Byakko contact their"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "白虎ﾉ兄ｻﾝﾆ連絡ｼﾃ護衛",
+      "en": "people to guard you as well."
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "ﾂｹﾃﾓﾗｳｼｻ｣",
+      "en": "I see."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢･･･ｲﾔ､ｱﾘがﾀｲｹど",
+      "en": "...Thanks, but"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "ｿﾚ目立ﾀﾅｲｶ･･?｣",
+      "en": "won't that be noticeable...?"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "｢目立ﾀﾝﾖｳﾆ言ｳﾄｸｯﾃ｡",
+      "en": "I told them to be discreet."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "成美ﾈｰｻﾝﾄｶ､放ｯﾄｸﾝ怖ｲｼ｣",
+      "en": "I'm worried about leaving Narumi alone."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢ﾏｱﾅ･･･｣",
+      "en": "I suppose so..."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢家ﾉ前ﾉ血ﾉ始末ﾄｶ､",
+      "en": "The blood in front of the house is"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "タクﾉｵｯﾁｬﾝﾉ口止ﾒﾓ",
+      "en": "gone, and I silenced old man Taku,"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "ｽﾝどﾙｶﾗ心配ｲﾗﾝで｣",
+      "en": "so you don't need to worry."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "｢･･･手荒ﾅ事ｼﾃﾅｲだﾛｳﾅ｣",
+      "en": "...You didn't do anything rough,"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "｢大丈夫ﾔ､ご隠居ﾉ恩人ﾔｼ",
+      "en": "right?"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "若頭が丁重ﾆ頼ﾝどｯﾀｶﾗ｣",
+      "en": "Don't worry, the young leader asked"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "them politely since they are his benefactors."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "正直､相手ﾊｲｷﾅﾘ狙撃ｼﾃｸﾙ",
+      "en": "......"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "ﾖｳﾅ連中だｼ､警察ﾆﾓ言ｴﾅｲｶﾗ",
+      "en": "Honestly, since the culprits are snipers,"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "白虎会が味方ﾅﾉﾊｶﾅﾘ心強ｲｹど｡",
+      "en": "and we can't tell the police, the"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "･･･ﾏｽﾏｽ､一般市民ﾉ生活が",
+      "en": "Byakko are a huge help, but..."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "遠ﾉｲﾃｲｸ実感がｱﾙﾉが哀ｼｲが｡",
+      "en": "It's sad to realize how far my life as a"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "｢オレ､ｼばﾗｸｺｺﾆ",
+      "en": "normal citizen has drifted."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "残ﾙｶﾗﾅ｣",
+      "en": "I'm going to stay here for a while."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "｢ｴ? ｱｱ･･ｿｳだﾅ､",
+      "en": "Eh? Ah, I see, that might be"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "ｿﾉ方が安全ｶ･･･｣",
+      "en": "safer..."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "1人で家ﾆ戻ﾙﾉﾊ危険だﾛｳｼ､",
+      "en": "Returning home alone is dangerous,"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "ご隠居ﾓ心配だﾛｳｼﾅ･･･｡",
+      "en": "and I'm worried about the old man..."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢ｹど､無茶ｽﾙﾅﾖ?｣",
+      "en": "But, don't do anything reckless, okay?"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢大丈夫､手ﾊ考ｴﾃﾙ｣",
+      "en": "Don't worry, I have a plan."
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "｢ﾅﾝだ手ｯﾃ!?",
+      "en": "What do you mean, a plan!?"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "ｵ前､ﾅﾝｶﾄﾝでﾓﾅｲ事",
+      "en": "Are you planning to do something"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "考ｴﾃﾅｲｶ!?｣",
+      "en": "crazy again!?"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "｢心配ｾﾝでﾓ､本気でヤバｿｳ",
+      "en": "Don't worry, if it gets too"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "ﾔｯﾀﾗｽぐ逃げﾙｯﾃ｣",
+      "en": "dangerous, I'll run away immediately."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "｢･･･本当だﾛｳﾅ｣",
+      "en": "...You promise?"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢大丈夫､死ﾅﾍﾝｶﾗ｣",
+      "en": "Don't worry, I'm not gonna die."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "......"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "ｱﾏﾘ安心出来ﾅｲﾝだが･･･｡",
+      "en": "That doesn't make me feel better..."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "無理ﾆ止ﾒﾙﾄ､姿消ｼﾃﾏで何ｶｼｿｳで",
+      "en": "If I stop him, he might just disappear"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "怖ｲｼﾅｧ･･･｡",
+      "en": "and do something, which is scary..."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "｢ﾄﾆｶｸ､何ｶｱｯﾀﾗ",
+      "en": "In any case, if anything happens,"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "ﾁｬﾝﾄ連絡ｽﾙｶﾗ｣",
+      "en": "I'll contact you for sure."
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢ｿｳｼﾃｸﾚﾖ｡",
+      "en": "You do that. If I find out anything,"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "俺ﾓ何ｶﾜｶｯﾀﾗ教ｴﾙｼ｣",
+      "en": "I'll let you know."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ｱｱ､頼ﾑﾜ｡",
+      "en": "Yeah, leave it to me."
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "ﾎﾅ･･･｣",
+      "en": "Alright..."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "｢ﾝ､じｬｱﾅ｣",
+      "en": "See ya."
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "ｽｯﾄ手ｦ挙げﾃ来ﾀﾉで､ｿﾉ手ﾉﾋﾗｦ",
+      "en": "He raised his hand, so I slapped it"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "ぱﾝﾄ叩ｲﾃﾔﾙﾄｿﾉﾏﾏ駆ｹ去ｯﾃｲｯﾀ｡",
+      "en": "and he ran off."
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "（･･･ﾏだ､大丈夫ｶﾓﾅ）",
+      "en": "...Maybe he's still okay."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "無意識ｶﾓｼﾚﾅｲｹど､ｲﾂﾓ通ﾘﾉ行動ｦ",
+      "en": "It might be unconscious, but as long"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "ｼﾃﾙｳﾁﾊ､ﾏだ安心だﾅ･･･｡",
+      "en": "as he acts like usual, he's okay..."
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "（ﾄﾘｱｴず､一度戻ﾛｳ･･）",
+      "en": "(For now, I'll head back...)"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "急ｲでセクンドゥムﾏで戻ｯﾃｷﾀ｡",
+      "en": "I hurried back to Secundum."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "護衛､ﾄｶｲｳ人ﾊﾏだ現ﾚﾃｲﾅｲﾉｶ",
+      "en": "Maybe the guards haven't arrived yet,"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "辺ﾘﾆ人気ﾊﾅｶｯﾀ｡",
+      "en": "as there was no one around."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢ﾀだｲﾏ戻ﾘﾏｼﾀｰ｣",
+      "en": "I'm back."
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢･････ﾖｫ｣",
+      "en": "Hey."
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢ｱ､氷室ｻﾝ｣",
+      "en": "Ah, Himuro."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "店ﾆﾊ氷室刑事がｽでﾆ戻ｯﾃ来ﾃｲﾀ｡",
+      "en": "Himuro was already back at the store."
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "｢京香ｻﾝﾄ成美ｻﾝﾊ?｣",
+      "en": "Where are Kyoka and Narumi?"
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "｢2階｡",
+      "en": "Upstairs."
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "ﾁびﾁｬﾝが寝ｶｼﾂｹﾃﾙ｣",
+      "en": "She's tucking her in."
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "｢大丈夫ｿｳでｼﾀ?｣",
+      "en": "Did she seem alright?"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢静ｶﾆﾅｯﾀｶﾗ､",
+      "en": "It's quiet now, so I guess so?"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "大丈夫ﾅﾝじｬﾅｲﾉ?",
+      "en": "She was making a huge scene earlier."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "ｻｯｷﾏで派手ﾆ暴ﾚﾃﾀｹど｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "｢ｴｯ?｣",
+      "en": "...Ah, Magami."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "｢･･･ｱ､真神ｸﾝ｣",
+      "en": "As I was surprised, Kyoka came"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "驚ｲﾃｲﾙﾄ､京香ｻﾝが2階ｶﾗ",
+      "en": "down from upstairs."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "下ﾘﾃｷﾀ｡",
+      "en": "Kyoka, are you alright?"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "｢京香ｻﾝ､大丈夫でｽｶ?｣",
+      "en": "Yes, she's finally calmed down."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾔｯﾄ落ﾁ着ｲﾀﾜ｡",
+      "en": "She fell asleep..."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "眠ｯﾃｸﾚﾀｼ･･･｣",
+      "en": "Is the room not destroyed?"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢部屋壊ﾚﾃﾅｲｶ?",
+      "en": "It was making quite a sound."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "ｽごｲ音ｼﾃﾀｹど｣",
+      "en": "I cleaned it up."
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "｢片付ｹﾃｷﾏｼﾀ｡",
+      "en": "She was throwing things around..."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "物ﾄｶ投げﾙﾝだﾓﾝ･･･｣",
+      "en": "...She's getting worse."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "｢･･･悪化ｼﾃﾏｽﾈ｣",
+      "en": "It's no wonder, but..."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "｢無理ﾓﾅｲｹどﾈ･･･｡",
+      "en": "Oh, right, Magami, Koji called."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "ｱ､ｿｳｿｳ真神ｸﾝ､",
+      "en": "Ah... right!"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "浩司ｻﾝｶﾗ電話がｱｯﾀﾉﾖ｣",
+      "en": "That's right..."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･ｱ､ｿｳｶ!｣",
+      "en": "I was supposed to go pick him up"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "ｿｳだｯﾀ･･･｡",
+      "en": "yesterday..."
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "本当ﾅﾗ､昨日出迎ｴﾆ行ｸﾊず",
+      "en": "The situation was so bad that I"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "だｯﾀﾝだ･･･｡",
+      "en": "totally forgot about it."
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "ｱﾝﾏﾘﾅ状況だｯﾀﾝで､今ﾏで",
+      "en": "Magami, can you go?"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ｽｯｶﾘ頭ｶﾗ飛ﾝでｼﾏｯﾃﾀ｡",
+      "en": "Sure, I can, but what about you?"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢真神ｸﾝ､行ｯﾃｷﾃｸﾚﾙ?｣",
+      "en": "I can't leave Narumi alone."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｲｲでｽｹど",
+      "en": "Jun says he wants to meet, but..."
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "京香ｻﾝﾊ?｣",
+      "en": "Why don't you go?"
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "｢成美置ｲﾃ行ｸﾜｹﾆｲｶﾅｲﾜ｡",
+      "en": "Eh? No, I..."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾊ会ｲﾀがｯﾃﾙｯﾃ",
+      "en": "I'll stay here, so you go ahead"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "言ｳｹど･･･｣",
+      "en": "and visit her too."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢行ｯﾃｸﾚば?｣",
+      "en": "She's probably sleeping now."
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "｢ｴ? ｲｴ､ﾜﾀｼﾊ･･･｣",
+      "en": "Yeah, I guess so..."
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢俺が残ｯﾃﾙｶﾗ､",
+      "en": "The piano girl would be happy to"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "ﾁびﾁｬﾝﾓ行ｯﾃﾔﾚﾖ｣",
+      "en": "see you too, wouldn't she?"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢どｳｾ寝ﾃﾙﾝだﾛ､今｣",
+      "en": "...I see. Can I ask you to do that?"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾏｱ･･･｣",
+      "en": "Once she falls asleep, she won't wake"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "｢ピアノﾉｵ嬢ﾁｬﾝﾓ喜ぶ",
+      "en": "up for a while, so I think it's okay..."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "だﾛｳｼｻｧ｣",
+      "en": "Alright, I'll be careful."
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢･･････ｿｳでｽﾈ｡",
+      "en": "Thank you, I'll be back as soon as I"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "じｬｱ､ｵ願ｲｼﾃｲｲでｽｶ?｣",
+      "en": "can."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "｢一度寝ﾀﾗ､当分起ｷﾅｲ子だｶﾗ",
+      "en": "Take care."
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "大丈夫だﾄﾊ思ｳﾝでｽｹど･･･｣",
+      "en": "Leaving Narumi to Himuro, Kyoka and I"
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢ｱｱ､気ｦ付ｹﾄｸﾖ｣",
+      "en": "headed to the event venue."
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､ｿﾚじｬ",
+      "en": "We told Koji the old man got sick"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "ﾅﾙべｸ早ｸ戻ﾘﾏｽｶﾗ｣",
+      "en": "and collapsed."
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "｢ﾝ､行ｯﾃﾗｯｼｬｲ｣",
+      "en": "So, since Narumi is worried and not"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､ﾄ成美ｻﾝﾊ氷室刑事ﾆ任ｾ､",
+      "en": "well, I'm staying with her..."
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "俺ﾄ京香ｻﾝﾊイベント会場ﾍ向ｶｯﾀ｡",
+      "en": "Ah, I see."
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢浩司ｻﾝﾆﾊ､ご隠居ｻﾝﾊ",
+      "en": "Well, we can't tell the truth."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "病気で倒ﾚﾀｯﾃ話ｼﾃｱﾙｶﾗ｣",
+      "en": "Right. Shall we go?"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "｢ｿﾚで､成美ﾓ心配ｼﾃ",
+      "en": "Yes."
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "具合が悪ｲｶﾗ､ﾜﾀｼがﾂｲﾃ",
+      "en": "She felt sick, so I stayed with"
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "ﾀﾝだｯﾃ･･･｣",
+      "en": "her... or so they say.\""
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳﾅﾝでｽｶ｡",
+      "en": "\"Ah, is that so?"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "ﾏｱ､本当ﾉ事ﾊ言ｴﾏｾﾝﾖﾈ｣",
+      "en": "Well, you can't tell the truth, right?\""
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢でｼｮ｡",
+      "en": "\"Right."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "じｬｱ､行ｷﾏｼｮｳｶ｣",
+      "en": "Shall we get going, then?\""
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "｢ｴｴ｣",
+      "en": "\"Yeah.\""
+    }
+  ]
+}

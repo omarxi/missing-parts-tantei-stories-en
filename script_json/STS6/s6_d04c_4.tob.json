@@ -1,0 +1,797 @@
+{
+  "source": "STS6.DAT/s6_d04c_4.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ABルート逮捕",
+      "en": ".AB Route Arrest"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･Cルート逮捕",
+      "en": ".C Route Arrest"
+    },
+    {
+      "id": 2,
+      "kind": "say",
+      "jp": "｢所長!!",
+      "en": "Chief!!"
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "今ﾏでどｺﾆ･･･｣",
+      "en": "Where have you been until..."
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "｢今ﾏでｯﾃ､会ｯﾀだﾛ前ﾆﾓ｡",
+      "en": "What do you mean, until? We met before."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "ｺﾉ辺ﾆｲﾀﾖ俺｣",
+      "en": "I've been hanging around this area."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "｢じｬｱどｳｼﾃ帰ｯﾃｷﾃ",
+      "en": "Then why didn't you come back"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "ｸﾚﾅｶｯﾀﾉ!?｣",
+      "en": "home with me!?"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "｢ｲﾔｰ､ｿﾚが何故ｶ運悪ｸ",
+      "en": "Well, as luck would have it,"
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "俺が帰ﾙﾄｲｯﾂﾓｵ前ｲﾅｸﾃｻｰ｣",
+      "en": "whenever I came back, you weren't there."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "｢嘘ばｯｶﾘ!!｣",
+      "en": "That's a total lie!!"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢だ･･だｯﾃ､真神ｸﾝが",
+      "en": "W-Well, Magami-kun"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾓﾝ････｣",
+      "en": "told me so..."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ｵ父ｻﾝ､ﾜﾀｼ達が巻ｷ込ﾏﾚ",
+      "en": "Dad, you said you wouldn't come back"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "ﾅｲﾖｳﾆﾜざﾄ帰ｯﾃｺﾅｲｯﾃ･･｣",
+      "en": "so we wouldn't get dragged into this..."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢･････ｽﾏﾝﾈ｣",
+      "en": "...Sorry about that."
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "涙声ﾆﾅｯﾀ京香ｻﾝが問ｲﾂﾒﾙﾄ､",
+      "en": "When Kyoka-san pressed him, her voice in tears,"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "所長ﾊﾊぐﾗｶｽﾖｳﾅ態度ｦ止ﾒﾀ｡",
+      "en": "the Chief stopped trying to brush it off."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢ｿｯｶｧ･･ｿｺﾏで来ﾃﾀｶ｡",
+      "en": "Is that so... You figured it out that far."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ｵ前ｻﾝ､思ｯﾀﾖﾘ頭ｲｲﾅｧ｣",
+      "en": "You're smarter than I thought."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢所長･･･｣",
+      "en": "Chief..."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢ﾏ､ｺｺﾆｲﾙ時点で",
+      "en": "Well, if you're here,"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "ｿﾚｸﾗｲ気付ｲﾃﾙｶ｡",
+      "en": "you must've figured at least that much."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "ｳﾝ､ｿｰだﾅｧ｣",
+      "en": "Yeah, I suppose so."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ｵ父ｻﾝ･････｣",
+      "en": "Dad..."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "｢ﾓｳ､ｵ父ｻﾝﾓｳ･･･",
+      "en": "Just where... where are you"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "どｺﾆﾓ･･･｣",
+      "en": "going to go now...?"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢行ｶﾅｸﾃｲｲじｬﾅｲでｽｶ｣",
+      "en": "You don't have to go, do you?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢所長がｲﾅｸﾃﾓ､俺達ﾓｳパーツﾆﾊ",
+      "en": "Even without the Chief, they've already"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "目ｦ付ｹﾗﾚﾃﾙﾝでｽｶﾗ｣",
+      "en": "got their eyes on us as accomplices."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢･･･ﾗｼｲﾅｧ｣",
+      "en": "...Seems like it."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ｵ前､ｵ気ﾆ入ﾘﾐﾀｲだﾓﾝﾅ､",
+      "en": "You seem to be a favorite of that"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ｱﾉ陰険中国人ﾉ｣",
+      "en": "sneaky Chinaman, after all."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢全然嬉ｼｸﾅｲでｽが､",
+      "en": "I'm not the least bit happy about it,"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ｿｳﾗｼｲでｽ｣",
+      "en": "but it seems so."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢<fs 95>･･･ｵ父ｻﾝ･････<fs>｣",
+      "en": "...Dad..."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ｱｰ､ｿﾚﾊｿｳﾄ氷室ｫ｣",
+      "en": "Anyway, Himuro."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "｢ｻｯｷ警察無線で不思議がどｰﾉ",
+      "en": "You were talking about something weird"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾝだｹど手配掛ｹﾀﾉ?｣",
+      "en": "on the police radio earlier, did you put out a bulletin?"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢一応･･部下ﾆﾊ頼ﾝでｷﾏｼﾀｹど｣",
+      "en": "I asked my subordinates to, just in case..."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢じｬ､俺､先ﾆ戻ﾙﾜ｣",
+      "en": "Well, I'll be heading back first."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "<fs 110>｢ｵ父ｻﾝ!!｣<fs>",
+      "en": "Dad!!"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢家ﾆだﾖ｡",
+      "en": "Home, I mean."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "見ﾂｶﾙﾄ面倒だｶﾗﾅｧ､",
+      "en": "It'd be a pain if I got found out,"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ｲﾛｲﾛﾄ｣",
+      "en": "for various reasons."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢家･･･?",
+      "en": "Home...?"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "帰ｯﾃｸﾙﾉ? 本当ﾆ?｣",
+      "en": "You're coming back? Really?"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ﾝｰ､ﾏｱ久ｼぶﾘﾆ",
+      "en": "Hmm, well, for the first time in a while,"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "1週間ｸﾗｲ同じ飯続ｲﾃﾓ",
+      "en": "I thought it might be nice to eat the"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ｲｲｶﾅｧﾄ思ｯﾃｻ｣",
+      "en": "same meal for a week straight."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢ど､どｳｾﾜﾀｼが作ﾙﾄ",
+      "en": "W-Well, whenever I cook, it always"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "ｲﾂﾓ大量ﾆﾅﾙﾜﾖｯ!!｣",
+      "en": "turns out to be way too much!!"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｶ｡",
+      "en": "...Is that so."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘﾏだ手加減出来ﾝﾉｶ",
+      "en": "So you still can't make small portions,"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ｵ前ﾊ･･･｣",
+      "en": "huh, you..."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢････だｯﾃ････｣",
+      "en": "...Well..."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ﾝじｬ､カレーﾅ｡",
+      "en": "Then, make it curry."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "甘ｸｽﾝﾅﾖ｣",
+      "en": "Don't make it too sweet."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ｱ･･ｳ､ｳﾝ!｣",
+      "en": "O-Okay, got it!"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "｢ﾖｼ･･ｵｵ､ｿｳだ｡",
+      "en": "Alright... Oh, that's right."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "俺ﾉ時計どｺ?｣",
+      "en": "Where's my watch?"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢引ｷ出ｼ･･｡",
+      "en": "In the drawer."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "事務所ﾉ机ﾉ｣",
+      "en": "On the agency desk."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢ｿｰｶ､サンキュ｡",
+      "en": "I see, thanks."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "じｬﾅ｣",
+      "en": "See ya."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢ｱ････｣",
+      "en": "Ah..."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ﾋﾗﾋﾗﾄ手ｦ振ｯﾃ､誠司所長ﾊ",
+      "en": "Waving his hand casually, Chief Seiji"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ｻｯｻﾄ部屋ｦ出ﾃ行ｯﾀ｡",
+      "en": "promptly left the room."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "･･･呆然ﾄ､後ﾛ姿ｦ見送ﾙ｡",
+      "en": "...We blankly watched his retreating back."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢･･･ｱ｣",
+      "en": "...Ah."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｽｶ?｣",
+      "en": "What is it?"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢ｲﾔ･･･鳴海ｻﾝ先ﾆ帰ｯﾃﾓ",
+      "en": "Well... Narumi-san might be able to go home,"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "俺達多分､今日ﾊ帰ﾚﾝぞ･･･｣",
+      "en": "but we probably won't be able to today..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢ｱ･･･ｿｳ言ｴば･･･｡",
+      "en": "Ah... Come to think of it..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "事情聴取･･･｣",
+      "en": "The questioning..."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢一晩でｽﾑﾄｲｲﾅｧ･･･｣",
+      "en": "I hope it wraps up in a single night..."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "押ｻｴﾂｹﾗﾚﾃｲﾙ塩武社長ﾄ､",
+      "en": "I look at President Shiotake being held down,"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "座ﾘ込ﾝだﾏﾏﾉ庄司ｻﾝｦ見ﾂﾒﾙ｡",
+      "en": "and Shoji-san sitting slumped on the floor."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "･･･終ﾜﾘｿｳﾆﾅｲ気がｽﾙ｡",
+      "en": "It feels like this won't end anytime soon."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢ｵ･･<fs 110>ｵ父ｻﾝﾉ馬鹿ｰ!!<fs>｣",
+      "en": "You... you idiot dad!!"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "閉じﾀ扉ﾉ向ｺｳﾆ､京香ｻﾝが叫ぶ｡",
+      "en": "Kyoka-san shouted toward the closed door."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "遠ｸｶﾗ､サイレンﾉ音が近づｲﾃ",
+      "en": "From far away, the sound of a siren"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "来ﾃｲﾀ･･･｡",
+      "en": "was drawing closer..."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢ｵ･･ｵ父ｻﾝ､今ﾏでどｺﾆ･･!｣",
+      "en": "Dad... where have you been until now...!"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢ｲﾔｰ､ｹｯｺｳ近ｸﾆﾊ",
+      "en": "Well, I was actually hanging around"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ｲﾀﾝだｹどｻｰ｡",
+      "en": "pretty close by."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ﾅｱ､青少年?｣",
+      "en": "Right, young man?"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴ､ﾏｱ･･･｣",
+      "en": "Y-Yes, well..."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "確ｶﾆ､ｼｮｯﾁｭｳｺﾉ辺ｳﾛﾂｲﾃﾀ",
+      "en": "It's true he was hanging around"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ﾐﾀｲでﾊｱﾙｹど･･･｡",
+      "en": "this area all the time, but..."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ﾀﾏﾆ帰ｯﾃｷﾃﾓ何故ｶ偶然",
+      "en": "Even when I come back, by some chance"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "運悪ｸｵ前ｲﾅｲﾝだﾓﾝﾅｰ｣",
+      "en": "bad luck you're never around, you see."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢嘘ばｯｶﾘ!!",
+      "en": "That's a total lie!!"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ﾜﾀｼがｲﾅｲ時ﾆだｹｺｯｿﾘ",
+      "en": "You must've snuck back only when"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "戻ｯﾃﾀﾝじｬ･･･｣",
+      "en": "I wasn't here..."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢ｿﾚﾊｿｳﾄ､氷室ｻｧ｣",
+      "en": "Anyway, Himuro."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "｢ｻｯｷ警察無線で不思議がどｰﾄｶ",
+      "en": "You were talking about something weird"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "言ｯﾃﾀｹど､ｵ前応援ﾄｶ呼ﾝだ?｣",
+      "en": "on the police radio, did you call for backup?"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢一応･･･部下ﾆ手配ﾊ",
+      "en": "I asked my subordinates to handle"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "頼ﾝでｷﾏｼﾀｹど･･･｣",
+      "en": "it, just in case..."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "｢ｱﾉ､警察無線ｯﾃ所長｣",
+      "en": "Um, that police radio, Chief..."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "｢細ｶｲ事ﾊ気ﾆｼﾅｲ｡",
+      "en": "Never mind the details."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "じｬ､俺先ﾆ戻ﾙｶﾗ｣",
+      "en": "Well, I'm heading back first."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "<fs 110>｢ｵ父ｻﾝ!?｣<fs>",
+      "en": "Dad!?"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢今見ﾂｶﾙﾄ面倒だﾛ､",
+      "en": "It'd be a pain if I got found out now,"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ｲﾛｲﾛﾄｻｧ｣",
+      "en": "for various reasons."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢･･･俺ﾊ課長ﾆ何ﾃ言ｴば",
+      "en": "...What should I tell the section chief?"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "ｲｲﾝでｽｶ｣",
+      "en": "Is that really okay?"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢適当ﾆ誤魔化ｾ｡",
+      "en": "Just make something up."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "特技ﾉ1ﾂだﾛ､ｵ前ﾉ｣",
+      "en": "It's one of your special skills."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢じｬ､京香頼ﾑぞｰ｣",
+      "en": "Well then, I'm counting on you, Kyoka."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢ﾁｮ･･ﾁｮｯﾄｵ父ｻﾝ!!",
+      "en": "W-Wait a minute, Dad!"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "ｵ父ｻﾝｯﾃばｰ!!｣",
+      "en": "Dad, I'm talking to youー!"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "｢･･･大丈夫｡",
+      "en": "...It's fine."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "今日ﾊﾁｬﾝﾄ家帰ﾙ｣",
+      "en": "Today I'm really going home."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢じｬﾅ｣",
+      "en": "See ya."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "ﾋﾗﾋﾗﾄ手ｦ振ｯﾃ､所長ﾊｻｯｻﾄ",
+      "en": "Waving his hand casually, the Chief"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "部屋ｦ出ﾃ行ｯﾃｼﾏｯﾀ･･･｡",
+      "en": "promptly left the room..."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢･･･鳴海ｻﾝﾊ帰ｯﾃﾓﾅｧ｣",
+      "en": "...Narumi-san can go home, but..."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢俺達多分､今日ﾊ家帰ﾚﾝぞ｡",
+      "en": "We probably can't go home today."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "ｺﾉ状態じｬ･･･｣",
+      "en": "In this state..."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢･･･････ｿ､ｿｳでｽﾈ｣",
+      "en": "...Y-You're right."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "どｳ考ｴﾃﾓ､事情聴取ﾆ一晩ﾊｶｶﾙ",
+      "en": "No matter how you look at it, questioning"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "ﾖｳﾅ気がｽﾙ･･･｡",
+      "en": "feels like it'll take all night..."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "遠ｸｶﾗ､サイレンﾉ音が近づｲﾃ",
+      "en": "From far away, the sound of a siren"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "来ﾃｲﾀ･･･｡",
+      "en": "was drawing closer..."
+    }
+  ]
+}

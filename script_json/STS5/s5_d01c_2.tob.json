@@ -1,0 +1,653 @@
+{
+  "source": "STS5.DAT/s5_d01c_2.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･柏木邸戻ﾙ",
+      "en": "Return to Kashiwagi Residence"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･自宅戻ﾙ",
+      "en": "Return home"
+    },
+    {
+      "id": 2,
+      "kind": "say",
+      "jp": "<fs 120>｢ﾀだｲﾏｰ｣<fs>",
+      "en": "\"I'm home.\""
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "｢ｵｵ､遅ｶｯﾀﾅ｡",
+      "en": "\"Oh, you're late."
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "･･･ﾅﾝだ､ｿﾉ格好ﾊ｣",
+      "en": "...Wait, what's with that look?\""
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "｢ｴｯ､ﾃ恭ﾁｬﾝ､",
+      "en": "\"Ehh, Kyosuke,"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "オレﾗﾀｲがｲﾅ格好ﾔで｣",
+      "en": "you're all banged up, y'know.\""
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "｢ｱ･･･｣",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "ﾖｸ見ﾙﾄ､全身ﾆアザﾄｶ{擦/ｽ}ﾘ傷が",
+      "en": "Looking closely, my whole body is covered"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "ﾂｲﾃｲﾙ｡",
+      "en": "in bruises and scrapes."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "どｻｸｻﾆ紛ﾚﾃ､ｹｯｺｳ蹴ﾗﾚﾀﾘ",
+      "en": "I guess I did get kicked around pretty"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "ｼﾀｶﾗﾅ･･･｡",
+      "en": "much in the commotion..."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄコンビニﾉ前で",
+      "en": "\"Some delinquents picked a fight"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "不良ﾆ絡ﾏﾚﾏｼﾃ｣",
+      "en": "with us right outside the convenience store.\""
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢･･･無茶ﾅｺﾄﾊ",
+      "en": "\"You didn't do anything"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ｼﾄﾗﾝだﾛｳﾅ?｣",
+      "en": "reckless, did you?\""
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "｢ｼﾃﾏｾﾝﾃ､",
+      "en": "\"Course not, man,"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝ一緒ﾔｯﾀｶﾗ｣",
+      "en": "Kyosuke was right there with me.\""
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴﾏｱ･･･｣",
+      "en": "\"W-Well, yeah...\""
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ乱闘ﾆﾅｯﾀｹど｡",
+      "en": "Though it turned into a bit of a brawl."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "ﾏｱ､大怪我ｼﾀﾜｹじｬﾅｲｼ｡",
+      "en": "Well, it's not like I'm badly hurt."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢･･･ｱﾚ､成美ｻﾝﾊ?｣",
+      "en": "\"...By the way, where's Narumi?\""
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "｢ｿﾚが､酔ｲﾂぶﾚﾃｼﾏｯﾃﾅ｣",
+      "en": "\"Well, she went and got totally drunk.\""
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢･･････寝ﾄﾙﾝでｽﾈ｣",
+      "en": "\"...She's fast asleep, huh.\""
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢無理矢理起ｺｼﾃﾔｯﾃﾓ",
+      "en": "\"Even if we tried to force her awake,"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "暴ﾚ出ｽだｹだｶﾗﾅｧ｣",
+      "en": "she'd just start rampaging anyway.\""
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢ｱﾉ人ﾊ･･･｣",
+      "en": "\"That woman...\""
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "多分､アイス買ｲﾆ行ｹｯﾃ言ｯﾀ事ﾓ",
+      "en": "She probably doesn't even remember"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲﾝじｬﾅｲだﾛｳｶ･･･｡",
+      "en": "telling me to go buy ice cream..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "｢･･･冷凍庫入ﾚﾄｷﾏｽﾜ｡",
+      "en": "\"...I'll stuff her in the freezer."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝ､どｰｽﾙ?｣",
+      "en": "What about you, Kyosuke?\""
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢今日ﾊ帰ﾙ･･･｣",
+      "en": "\"I'm heading home...\""
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "｢ｿｰｶ?",
+      "en": "\"Is that so?"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "寝ﾙ前ﾆ風呂入ｯﾃ､傷口",
+      "en": "Take a bath before bed and disinfect"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "消毒ｼﾄｹﾖ｣",
+      "en": "those cuts.\""
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢ｳﾝ････｣",
+      "en": "\"Yeah...\""
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ､ﾓﾉｽごｸ疲ﾚﾀ･･･｡",
+      "en": "Man, I'm so exhausted..."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "急ﾆ身体が痛ｸﾅｯﾃｷﾀﾖｳﾅ気が",
+      "en": "I feel like my body's suddenly starting"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ｽﾙｼ｡",
+      "en": "to ache all over."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "俺ﾊ､ご隠居ﾆ夕食ﾉ礼ｦ言ｯﾃ､",
+      "en": "I thanked Gozo for the meal and"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "柏木邸ｦ後ﾆｼﾀ･･･｡",
+      "en": "left the Kashiwagi Residence..."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ﾊｰ･･･疲ﾚﾀ｣",
+      "en": "\"Man... I'm beat.\""
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ﾘ､ﾄﾘｱｴず風呂ﾆ湯ｦﾀﾒﾙ｡",
+      "en": "Back in my room, I immediately run a bath."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "哲平ﾆ言ﾜﾚﾀ通ﾘ､傷ﾉ手当ﾃだｹﾊｼﾃ",
+      "en": "Just like Teppei said, I really should"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ｵｲﾀ方がﾖｻｿｳだ･･･｡",
+      "en": "take care of these cuts..."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "（･･･ｳﾜ､ｹｯｺｳﾋどｲﾅ）",
+      "en": "([...Whoa, these are pretty bad.])"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "夢中だｯﾀｶﾗ気がﾂｶﾅｶｯﾀｹど､",
+      "en": "I hadn't noticed while I was distracted,"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "服ｦ脱ｲでﾐﾙﾄｶﾅﾘﾉ数ﾉアザが",
+      "en": "but stripping off my clothes revealed"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "出来ﾃｲﾀ｡",
+      "en": "quite a few bruises."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "（ｼﾐﾙだﾛｳﾅｰ･･･）",
+      "en": "([...This is gonna sting...])"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "覚悟ｦ決ﾒﾃ入ｯﾀが､ﾔｯぱﾘｼﾐﾀ｡",
+      "en": "I braced myself and got in, and it stung."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴずｿｰｯﾄ身体ｦ洗ｯﾃ､消毒ｦ",
+      "en": "For now, I gently wash my body and"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ｼﾃｵｸ｡",
+      "en": "apply antiseptic."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "･･･ｿｳ言ｴば､哲平ﾊﾎﾄﾝど無傷",
+      "en": "...Come to think of it, Teppei seemed"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "だｯﾀﾖｳﾅ気がｽﾙ｡",
+      "en": "almost completely unscathed."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "慣ﾚﾃﾝだﾛｳﾅ､ｱｱｲｳ状況｡",
+      "en": "He must be used to that kind of situation."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ﾌｧ･･･｡",
+      "en": "\"Phew..."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "眠ｲｹどメールだｹ見ﾄｺ｣",
+      "en": "I'm sleepy, but I should check my mail.\""
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "{欠伸/ｱｸび}ｦｼﾅがﾗ､パソコンｦ立ﾁ上げﾙ｡",
+      "en": "Yawning, I boot up my PC."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "｢ﾝｰﾄ･･･｣",
+      "en": "\"Let's see...\""
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "メールﾊｺﾚｸﾗｲｶ･･･｡",
+      "en": "That's about it for mail..."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ休ﾓｳｶﾅ｡",
+      "en": "Guess I'll turn in soon."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "（どｳｾ､ﾓｳテレビﾓ",
+      "en": "(Besides, the TV probably isn't"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾔｯﾃﾅｲだﾛｳｼ･･･）",
+      "en": "broadcasting anything anymore anyway...)"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸﾂｹﾃﾐﾙﾄ､見覚ｴﾉ",
+      "en": "Idly turning it on, a familiar large"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ｱﾙ大ｷﾅビルが映ｯﾃｲﾀ｡",
+      "en": "building appeared on screen."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢ｱ､コンティニューﾉ･･｣",
+      "en": "\"Ah, that's Continue's...\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "『Aim』ﾄｲｳイベントが行ﾜﾚﾙ予定ﾉ",
+      "en": "It was the newly built skyscraper where"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "新ｼｸ建設ｻﾚﾀビルだｯﾀ｡",
+      "en": "the event called 'Aim' was scheduled."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "『･･･ウィングホールﾆﾃ",
+      "en": "('The event will be held"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "イベントが行ﾜﾚﾏｽ』",
+      "en": "at the Wing Hall.')"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "『9月30日ｦｵ楽ｼﾐﾆ!",
+      "en": "('Look forward to September 30th!"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ｿﾚでﾊ､ｵ休ﾐﾅｻｲ』",
+      "en": "Well then, good night.')"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "放映ﾊ終ﾜｯﾀﾄｺﾛﾗｼｲ｡",
+      "en": "Looks like the broadcast just ended."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "どｳﾔﾗコンティニューﾉイベントｦ",
+      "en": "They must have been featuring"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "紹介ｼﾃﾀﾐﾀｲだﾅ｡",
+      "en": "Continue's event."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "テレビｦ消ｼﾃ､ベッドﾆ横ﾆﾅﾙ｡",
+      "en": "I turn off the TV and lie down in bed."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢30日ｶｧ･･･｣",
+      "en": "\"The 30th, huh...\""
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾊ､ｿﾚﾖﾘ少ｼ前ﾆ戻ﾙｯﾃ",
+      "en": "Jun said she'd be back a little"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "言ｯﾃﾀｯｹ｡",
+      "en": "before then."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "明日､唯ﾁｬﾝﾉｺﾄﾓ京香ｻﾝﾆ",
+      "en": "Tomorrow, I should tell Kyoka"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "教ｴﾃｱげﾖｳ｡",
+      "en": "about Yui too."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "（楽ｼﾐﾆﾅｯﾃｷﾀﾅｧ･･･）",
+      "en": "(I'm starting to get excited...)"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ｿﾝﾅｺﾄｦ考ｴﾃｲﾙｳﾁﾆ､",
+      "en": "As I was thinking about such things,"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｳﾄｳﾄｼﾃｷﾀ｡",
+      "en": "I began to drift off."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "半分寝ぼｹﾅがﾗ明ｶﾘｦ消ｼ､",
+      "en": "Half-asleep, I turned off the light"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ眠ﾘﾆ落ﾁﾀ･･･｡",
+      "en": "and fell right into slumber..."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ﾌｰﾝ､ﾔばｿｳﾅウィルスが出回ｯﾃﾙ",
+      "en": "Man, looks like some nasty virus"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ﾐﾀｲだﾅｧ･･･｡",
+      "en": "is making the rounds..."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢･･････ﾝ?｣",
+      "en": "\"...Hm?\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢何だﾖ､エースｯﾃ!?｣",
+      "en": "\"What the hell is Ace?!\""
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ｳﾜｯ､ｼｶﾓ問答無用で作動ｼﾃ",
+      "en": "Whoa, this virus is even activating"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "ﾅｲｶｺﾉウィルス・・・｡",
+      "en": "without asking..."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "俺ﾊ何ﾓｼﾃﾅｲﾉﾆ､パソコンﾊ何ｶ",
+      "en": "I didn't do a thing, but it feels like"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "必死で読ﾐ込ﾝでﾙﾖｳﾅ気がｽﾙ･･｡",
+      "en": "the PC is frantically loading something..."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "（メールﾉ内容ｶﾗｼﾃ､ウィルス対策ﾉ",
+      "en": "(Judging from the mail contents, it seems"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "マガジン取ｯﾀ人狙ｲ打ﾁﾆｼﾃﾙﾐﾀｲ",
+      "en": "to be targeting people who subscribed"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "だﾅｧ･･･）",
+      "en": "to the antivirus magazine...)"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "･･･だﾄｼﾀﾗ､GYBO社ﾉ方ﾓ",
+      "en": "...If so, then GYBO's side"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "ﾓｳﾔばｲﾝじｬｱ･･･｡",
+      "en": "might be in deep trouble too..."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "対策メール早ｸ来ﾙﾄｲｲﾝだｹど･･･｡",
+      "en": "I hope the countermeasure email comes soon..."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "（ﾌｰﾝ､ウィルスｶ･･）",
+      "en": "(Hmm, viruses, huh...)"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ｳﾁﾆﾓ時々変ﾅﾉｶﾗメール来ﾙｹど､",
+      "en": "I sometimes get weird emails at home too,"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "ウィルスﾆ感染ｼﾀ事ﾊﾅｲｶﾗﾅ･･｡",
+      "en": "but I've never actually been infected..."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "今ﾉﾄｺﾛ大丈夫だ､ｱﾘがﾄｳ､ﾄ",
+      "en": "I replied that everything's fine"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "返事ｦ出ｼﾃｵｲﾀ｡",
+      "en": "for now, thanks."
+    }
+  ]
+}

@@ -1,0 +1,1103 @@
+{
+  "source": "STS5.DAT/s5_homenet.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "活動内容",
+      "en": "Activities"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "捜索隊",
+      "en": "Search Team"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "募集",
+      "en": "Recruitment"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･クリックｽﾙ",
+      "en": "- Click"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･ｼﾅｲ･･･",
+      "en": "- Don't..."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "（ｴｯﾄ･･･）",
+      "en": "(Umm...)"
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "（ｺﾉサイトﾅﾝだｯｹ･･･）",
+      "en": "(What was this site called...)"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "《迷宮ﾉ入口》",
+      "en": "《Entrance to the Labyrinth》"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "『ｺｺﾊ世間ｦ騒がｾﾀ怪事件ﾆ",
+      "en": "\"A bulletin board to discuss the bizarre"
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "ﾂｲﾃ語ﾘ合ｳ掲示板でｽ｡",
+      "en": "cases that have shaken society."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "書ｷ込ﾐﾊマナーｦ守ｯﾃどｳぞ』",
+      "en": "Please mind your manners and post away.\""
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "―じｬｱ､ｱﾉ倉庫ｯﾃ今ﾓﾏだ",
+      "en": "--So, is that warehouse still"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "閉鎖ｻﾚﾃﾝだ｡",
+      "en": "closed off?"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "―ｿｳﾗｼｰﾈ｡",
+      "en": "--Seems so."
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "―ﾅﾝｶｺﾉ前ﾉ連続殺人以来",
+      "en": "--Ever since that serial murder case,"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "入ﾚﾅｸﾅｯﾀﾝだｯﾃ｡",
+      "en": "nobody's been able to get in."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "―ｴ､じｬｱｿﾉ前ﾊ入ﾚﾀﾉｶ｡",
+      "en": "--Eh, you could get in before that?"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "―オレ入ｯﾀ事ｱﾙﾓﾝﾈ｡",
+      "en": "--I've actually been inside, you know."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "―マジ?",
+      "en": "--Seriously?"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "どｳﾅｯﾃﾝﾉ､中｡",
+      "en": "What's it like inside?"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "―ゴミだﾗｹ（笑）",
+      "en": "--Total junk pile (lol)."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "ヤンキーﾉﾀﾏﾘ場ﾆﾅｯﾃﾀﾗｼｲ｡",
+      "en": "Looked like a hangout for punks."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "―ﾅﾝだｿﾘｬ､じｬｱ事件ﾉ証拠",
+      "en": "--You're kidding. Then there can't"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "ﾅﾝｶ残ｯﾃﾈｴﾅ｡",
+      "en": "be any evidence left from the case."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "―保管ｼﾃﾀｯぽｲ荷物ﾊ残ｯﾀ",
+      "en": "--Apparently, the stuff they stored"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "ﾏﾝﾏだｯﾀﾗｼｲｹど｡",
+      "en": "there was left completely untouched."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "―荷物ｯﾃ､ｱﾉ会社薬品会社だﾛ｡",
+      "en": "--Stuff? Wasn't that a chemical company?"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ﾔばｲ変化ﾄｶｼﾀﾗどｰｽﾝだ｡",
+      "en": "What if there's dangerous cargo?"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "―ｴ､ﾔばｲ?",
+      "en": "--Eh, dangerous?"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "ﾅﾝｶラベル拾ｯﾀﾉﾏだ持ｯﾃﾙﾖ｡",
+      "en": "I picked up a label, still have it."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "―ﾔばｲｯﾃ! 何ﾉラベル?",
+      "en": "--Dangerous! What label?"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "―ｴｰﾄ｢アルプロスタトロン｣ｯﾃ",
+      "en": "--Um, it says 'Alprostatron'."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "書ｲﾃｱﾙ｡ﾅﾆｺﾚ｡",
+      "en": "What is this?"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "―ﾊｱ? ﾅﾝでｿﾝﾅﾓﾝが｡",
+      "en": "--Huh? Why would they have that?"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "―薬品じｬﾅｲﾉ?",
+      "en": "--Isn't it a chemical?"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "―薬品ﾊ薬品だｹど､ｱﾉ会社",
+      "en": "--A chemical, yeah, but that company"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "化学薬品ﾉ会社じｬﾝ｡",
+      "en": "made industrial chemicals, right?"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ﾅﾝで医療薬品ﾉラベルが落ﾁﾃﾝだ｡",
+      "en": "Why's a medical drug label there?"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "―ｻｱ? 医療薬品ﾓ扱ｯﾃﾀﾝじｬ",
+      "en": "--Who knows? Maybe they handled"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ﾅｲﾉｶﾅ?",
+      "en": "medical drugs too?"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "―潰ﾚﾙ前会社ﾉサイトで概要見ﾀｺﾄ",
+      "en": "--I checked their overview site before"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "ｱﾙｹど､ﾝﾅｺﾄ書ｲﾃﾅｶｯﾀぜ｡",
+      "en": "they went under, didn't say anything."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "―変ﾅﾉ｡ｱﾔｼｲﾅ､ｿﾚ･･･｡",
+      "en": "--Weird. Kinda sketchy..."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "【次ﾉページﾍ】",
+      "en": "[To Next Page]"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "（ｱﾚ････）",
+      "en": "(Huh...)"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "次ﾉページﾊリンクが切ﾚﾃｲﾙﾗｼｸ",
+      "en": "The next page link seemed broken"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "表示ｻﾚﾅｶｯﾀ･･･｡",
+      "en": "and wouldn't load..."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ･･･ｱｱ､",
+      "en": "(What is this... Ah,"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "推理小説ﾉファンサイトｶ）",
+      "en": "a mystery novel fan site)"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "《僕ﾉ密室ﾍﾖｳｺｿ》",
+      "en": "《Welcome to My Locked Room》"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "『ｻﾃ､ﾐﾅｻﾝ｡",
+      "en": "\"Well, everyone."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "今宵ﾊバラバラ殺人ﾆﾂｲﾃﾉ",
+      "en": "Tonight I will be giving a lecture"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "講義ｦ行ｲﾏｽ』",
+      "en": "on dismemberment murders.\""
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "『ガイドﾆｿｯﾃ密室ﾉ奥ﾍﾄ",
+      "en": "\"Please follow the guide deep"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ｵ進ﾐ下ｻｲ･･･』",
+      "en": "into the locked room...\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "■次ﾍ→■",
+      "en": "[Next->]"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "《バラバラ殺人講座》",
+      "en": "《Dismemberment Murder Course》"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "『バラバラ殺人ﾆﾊｲｸﾂﾓﾉ",
+      "en": "\"There are several patterns"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "パターンが存在ｼﾏｽ』",
+      "en": "to dismemberment murders.\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "『ｿﾉ1･･･",
+      "en": "\"Pattern 1..."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "被害者ﾉ身元ｦ隠ｼﾀｶｯﾀ』",
+      "en": "They wanted to hide the victim's identity.\""
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "『ｺﾚﾊ最ﾓ代表的ﾅパターン",
+      "en": "\"This is the most representative pattern,"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "ｲﾜﾕﾙ｢顔ﾉﾅｲ死体｣ﾄｲｳ",
+      "en": "belonging to the so-called 'faceless"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ジャンルﾉﾓﾉでｽ』",
+      "en": "corpse' genre.\""
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "『死体が本当ﾆ死ﾝだﾄｻﾚﾙ本人ｶ",
+      "en": "\"They cut off the face and hands"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "どｳｶﾜｶﾗﾅｸｽﾙﾀﾒ､顔ﾔ手ｦ",
+      "en": "to make it impossible to tell if the body"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "切断ｼﾃ隠ｼﾃｼﾏｳﾄｲｳﾓﾉでｽﾈ』",
+      "en": "really belongs to the supposed victim.\""
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "『ｿﾉ2･･･",
+      "en": "\"Pattern 2..."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "死体ﾉ一部が必要だｯﾀ』",
+      "en": "A part of the corpse was needed.\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "『ｺﾚﾊ､死体ﾉ一部ｦ重ﾘだﾄｶ",
+      "en": "\"This pattern involves cutting off a part"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "何ﾗｶﾉ偽装ﾆ用ｲﾙﾀﾒ切断ｼﾀ",
+      "en": "to use as a weight or for some other"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "ﾄｲｳパターンでｽ』",
+      "en": "kind of disguise.\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "『探偵小説ﾆｵｲﾃﾊ王道でｽが",
+      "en": "\"While classic in detective fiction,"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "現実ﾉ事件ﾆﾊ滅多ﾆﾅｲﾓﾉﾉ",
+      "en": "it's rare in real-life cases, yet a"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "代表ﾄｲｴﾙでｼｮｳ』",
+      "en": "prime example nonetheless.\""
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "『ｿﾉ3･･･",
+      "en": "\"Pattern 3..."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "死因ｱﾙｲﾊ本当ﾉ動機ｦ隠ｽﾀﾒ』",
+      "en": "To hide the cause of death or motive.\""
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "『ﾀﾄｴば頭部ﾆｱﾙ打撲ﾉ跡ｦ",
+      "en": "\"For instance, cutting off the head"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "隠ｼﾀｲが為ﾆ､首ｦ切ｯﾃｼﾏｳﾄｶ",
+      "en": "to hide signs of blunt force trauma"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ｿｳｲｳパターンでｽﾈ』",
+      "en": "to the skull, that kind of pattern.\""
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "『ｿﾉ2ﾄ合ﾜｾﾃ､欲ｼｶｯﾀﾉﾊ",
+      "en": "\"Combined with pattern 2, they wanted"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "死体ﾉ一部だがｿﾚｦ悟ﾗﾚﾅｲﾖｳ",
+      "en": "a body part and dismembered the rest"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "バラバラﾆｼﾀ､ﾄｲｳﾉﾓｱﾘﾏｽ』",
+      "en": "to hide that fact.\""
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "■次ﾍ→■",
+      "en": "[Next->]"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "『･･･どｳでｽ｡",
+      "en": "\"Well, what do you think?"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ざｯﾄ並べﾀだｹでﾓｺﾝﾅﾆ",
+      "en": "Just laying them out like this"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｱﾙﾝでｽ』",
+      "en": "there are quite a few.\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "『他ﾆどﾝﾅパターンがｱﾙｶﾊ",
+      "en": "\"What other patterns might exist"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "今夜ﾉ宿題ﾆｼﾏｼｮｳ』",
+      "en": "will be tonight's homework.\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "『思ｲﾂｲﾀ方ﾊ､密室ﾏで",
+      "en": "\"If you think of any, email me"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "メールｦ下ｻｲ｡",
+      "en": "at the locked room."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "ｿﾚでﾊ､ﾏﾀｵ会ｲｼﾏｼｮｳ』",
+      "en": "Until next time, then.\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "（･･･ﾝｰﾄ･･･）",
+      "en": "(...Hmm...)"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ開ｲﾀページﾊ上遠羽青年団ﾉ",
+      "en": "The page I randomly opened was for the"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "ホームページだｯﾀ｡",
+      "en": "Karuizawa Youth Association."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "《青年団ﾄﾊ》",
+      "en": "《About the Youth Association》"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "『鎌倉時代ﾆ地域ﾉ行事ﾔ氏神ﾉ祭ﾘｦ行ｳﾄ",
+      "en": "\"Originating in the Kamakura period,"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "共ﾆ､仕事ﾉ教育等ｦ受ｹﾙﾀﾒﾆ自主的ﾆ",
+      "en": "young men's groups were formed to hold local"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "作ﾗﾚﾀ｢若衆組｣が原形だｿｳでｽ』",
+      "en": "events, worship guardian deities, and train.\""
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "『我が上遠羽青年団ﾊ昭和34年ﾆ設立ｻﾚ､",
+      "en": "\"Established in Showa 34, our association"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "以後地域ﾉ祭ﾘﾔ行事ﾆ参加ｼﾀﾘ､独自ﾉ",
+      "en": "takes part in local festivals and plans"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "イベントｦ企画ｼﾀﾘﾄ･･･』",
+      "en": "unique events...\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "『活気ｱﾙ町作ﾘｦ目指ｼﾃｲﾏｽ｡",
+      "en": "\"Aiming for a vibrant town."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｺﾚﾗﾉ活動ﾊ主ﾆ､上遠羽市民会館ﾆﾃ",
+      "en": "These activities are mainly planned"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "打ﾁ合ﾜｾｦｼﾃｲﾏｽ』",
+      "en": "at the Karuizawa Civic Center.\""
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "《活動報告》",
+      "en": "《Activity Report》"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "『福祉団体コンティニュー開催",
+      "en": "\"Welfare group Continue hosting"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "チャリティーイベント｢Aim｣",
+      "en": "Charity event 'Aim'"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ボランティアスタッフ参加』",
+      "en": "Volunteer staff participation\""
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "『上遠羽青年団ﾊ｢Aim｣ｦ",
+      "en": "\"The Youth Association supports"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "総力ｦ挙げﾃ応援ｼﾏｽ』",
+      "en": "'Aim' with all our might.\""
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "『ﾐﾅｻﾝﾓ募金ﾆご協力下ｻｲ｡",
+      "en": "\"Please cooperate with donations."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "詳ｼｸﾊ<co 77f>ｺﾁﾗ<co>』",
+      "en": "Details <co 77f>here<co>\""
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "《青年団員募集ﾉｵ知ﾗｾ》",
+      "en": "《Youth Association Member Recruitment》"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "『13歳ｶﾗ28歳ﾏでﾉ男女｡",
+      "en": "\"Men and women aged 13 to 28."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "職業ﾅどﾊ問ｲﾏｾﾝ､月2回ﾉ",
+      "en": "Occupation doesn't matter. Those who can"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "定例会ﾆﾅﾙべｸ出席出来ﾙ方』",
+      "en": "attend the twice-monthly meetings.\""
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "《第3次捜索隊員追加募集》",
+      "en": "《♪rd Search Team Additional Recruitment》>"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "『登山知識がｱﾘ､",
+      "en": "\"Must have mountaineering knowledge"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "方向感覚ﾆ自信がｱﾙ方』",
+      "en": "and confidence in your sense of direction.\""
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "『未確認生物ｦ愛ﾄ熱意ｦ持ｯﾃ",
+      "en": "\"Gather, heroes who seek"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "探ｼ求ﾒﾗﾚﾙ勇者ﾖ集ｴ!!",
+      "en": "cryptids with love and passion!!"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "年齢性別職業一切不問』",
+      "en": "All ages, genders, and jobs welcome.\""
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "《ﾂﾁﾉｺ捜索隊レポート》",
+      "en": "《Tsuchinoko Search Team Report》"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "『ｺﾉﾀび､ﾂﾁﾉｺ捜索隊ﾉ",
+      "en": "\"This time, the Tsuchinoko search team's"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "活動レポートがメールマガジンﾄｼﾃ",
+      "en": "activity report will be issued"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "発行ｻﾚﾙ事ﾆﾅﾘﾏｼﾀ』",
+      "en": "as an email magazine.\""
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "『購読ご希望ﾉ方ﾊ下記ﾉ",
+      "en": "\"If you wish to subscribe,"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ﾂﾁﾉｺアイコンｦ元気ﾖｸ",
+      "en": "enthusiastically click"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "クリック!!』",
+      "en": "the Tsuchinoko icon!!\""
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "ﾂﾁﾉｺ捜索隊ｯﾃ､ｱﾉ何度ﾓ",
+      "en": "The Tsuchinoko search team is that group"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "遭難ｼﾏｸｯﾃﾙ集団だﾖﾅ･･･｡",
+      "en": "that gets lost over and over again..."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "･･･ｱﾏﾘﾆﾓ気ﾆﾅﾙﾉで､",
+      "en": "...I was way too curious,"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "思ﾜずクリックｼﾃｼﾏｯﾀ･･･｡",
+      "en": "and ended up clicking it..."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "どﾝﾅメールが来ﾙﾝだﾛｳ･･･｡",
+      "en": "What kind of email will arrive..."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "ﾓﾉｽごｸ気ﾆﾅﾙｹど･･･｡",
+      "en": "I'm super curious, but..."
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "ｻｽがﾆ､メールマガジンﾏでﾊﾅｧ｡",
+      "en": "Signing up for the email mag is too far."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "ﾔﾒﾃｵｺｳ･･･｡",
+      "en": "Let's stop here..."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "（京香ｻﾝﾉｵ母ｻﾝﾉ事",
+      "en": "(Let's look into"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "調べﾃﾐﾖｳ･･･）",
+      "en": "Kyoka's mother...)"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "続報ﾄｶﾅｲｶﾅｧ･･･｡",
+      "en": "I wonder if there are any follow-ups..."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "前ﾆ見ﾂｹﾀニュース記事ﾍﾓｳ一度",
+      "en": "I jump back to the news article"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "飛ﾝでﾐﾙ｡",
+      "en": "I found earlier."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "（･･･ｺｺﾊ迷宮入ﾘ事件ばｯｶﾘ",
+      "en": "(...Since this site only collects"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "集ﾒﾃﾙサイトだｶﾗ･･･）",
+      "en": "unsolved cases...)"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "ｺﾉサイトﾉリンクｶﾗ別ﾉ似ﾀﾖｳﾅ",
+      "en": "Let's look for similar sites from"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "サイトｦ探ｼﾃﾐﾙｶ｡",
+      "en": "this site's links."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "リンクページｶﾗ､似ﾀﾖｳﾅ事件サイトｦ",
+      "en": "I'll pick a similar case site from"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "選ﾝで飛ﾝでﾐﾙ｡",
+      "en": "the link page and check it out."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "（･･･ﾝｰﾄ･･通ﾘ魔殺人･･",
+      "en": "(...Hmm... Random jackings..."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "ｱ､ｺﾚﾓｿｳｶﾅ･･･?）",
+      "en": "Ah, is this one too...)"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "ｲｸﾂ目ｶﾉサイトﾆ､清香ｻﾝﾉ事件ｦ",
+      "en": "On one of the sites, I found a page"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "載ｾﾃｲﾙﾄｺﾛがｱｯﾀ｡",
+      "en": "featuring Kyoka's case."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ･･別ﾉ記事だﾅ･･）",
+      "en": "(This is... a different article...)"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "『遠羽市主婦通ﾘ魔殺人ﾊ1週間が",
+      "en": "\"One week has passed with no progress"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "経過ｼﾃﾓ捜査ﾆ進展ﾊ見ﾗﾚﾅｲ』",
+      "en": "in the housewife random jack case.\""
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "『初動捜査ﾆ問題がｱｯﾀﾉでﾊﾄﾉ",
+      "en": "\"Voices pointing out flaws in the initial"
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "指摘ﾉ声ﾓ上がｯﾃｵﾘ･･･』",
+      "en": "investigation are rising...\""
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "（どｳﾔﾗ捜査が難航ｼﾃﾀｯﾃ",
+      "en": "(Seems like a follow-up about"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "続報ﾗｼｲﾅ･･･）",
+      "en": "the investigation hitting a wall...)"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ｺｳｲｳ報道がｻﾚﾃﾀｯﾃ事ﾊ､",
+      "en": "If this was being reported, did it mean"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "表向ｷﾆﾊ容疑者ﾓ見ﾂｶｯﾃﾅｶｯﾀ",
+      "en": "no suspects had been found"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "ｺﾄﾆﾅｯﾃﾀﾉｶ｡",
+      "en": "publicly?"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "･･･ｿﾚﾄﾓ､犯人だﾄ目星ｦ付ｹﾃ",
+      "en": "...Or was the chief the only one eyeing"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "捜査ｼﾃﾀﾉが所長だｹで､本部ﾉ方針でﾊ",
+      "en": "a suspect while headquarters had a"
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀｯﾃｺﾄｶ･･･?",
+      "en": "different policy...?"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "（ﾅﾝｶ変だﾅ･･･）",
+      "en": "(Something's weird...)"
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "（所長が自分ﾉ疑ｯﾃﾙ人間ｦ",
+      "en": "(I can't believe the chief wouldn't tell"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "誰ﾆﾓ告げﾅｶｯﾀﾄﾊ思ｴﾅｲｼ･･）",
+      "en": "anyone who he suspected...)"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "目星ﾊﾂｲﾃﾀﾉﾆ､ｱｴﾃ発表ｼﾅｶｯﾀ",
+      "en": "If he had a suspect and purposely stayed quiet,"
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "ﾄｼﾀﾗ､ｿﾝﾅ状況だｯﾀｯﾃ事ｸﾗｲ",
+      "en": "Detective Himuro surely knew"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ知ｯﾃｿｳだｹど･･･｡",
+      "en": "about that kind of situation, but..."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "（ｿﾝﾅｺﾄ聞ｲﾃﾅｲｼﾅ･･）",
+      "en": "(He never mentioned it...)"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "･･･妙ﾆ不自然ﾅﾓﾉｦ感じﾙ･･･｡",
+      "en": "...It feels strangely unnatural."
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "ﾓｳ少ｼ詳ｼｲ記事ﾊﾅｲｶﾄ探ｼﾃﾐﾀが",
+      "en": "I looked for more detailed articles, but"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "他ﾆﾊ見ﾂｶﾗﾅｶｯﾀ｡",
+      "en": "couldn't find any others."
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "（･･･ﾔｯぱﾘ･･",
+      "en": "(...As I thought..."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "普通ﾉ事件じｬﾅｲ気がｽﾙﾅ･･）",
+      "en": "I feel like this isn't an ordinary case...)"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "ﾋﾄﾏず事件サイトｦ閉じﾀ｡",
+      "en": "I closed the case site for now."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ﾓｳ少ｼ情報ｦ集ﾒﾃ考ｴﾃﾐﾀ方が",
+      "en": "It might be best to gather a bit more"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "ﾖｻｿｳだ｡",
+      "en": "info before thinking further."
+    }
+  ]
+}

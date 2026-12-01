@@ -1,0 +1,2015 @@
+{
+  "source": "STS4.DAT/s4_seiji.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･所長ファイルﾉ整理ｦｽﾙ",
+      "en": "Organize the Chief's Files"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ﾔﾒﾙ",
+      "en": "Cancel"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ﾔﾒﾙ",
+      "en": "Cancel"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･整理ｽﾙ",
+      "en": "Organize"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･『12月ﾉ記録』",
+      "en": "- 12 Month Record"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･『追跡調査』",
+      "en": "- Pursuit Investigation"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･『監視報告』",
+      "en": "- Surveillance Report"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･『名簿』",
+      "en": "- Directory"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･『重要リスト』",
+      "en": "- Important List"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･『無題』",
+      "en": "- Untitled"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･『取材記録』",
+      "en": "- Interview Record"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･『大図解』",
+      "en": "- Detailed Diagram"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･『極秘報告書』",
+      "en": "- Top Secret Report"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･『未処理』",
+      "en": "- Unprocessed"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "･『スクラップ』",
+      "en": "- Scrap"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "･『保存用』",
+      "en": "- For Storage"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "･『覚ｴ書ｷ』",
+      "en": "- Memo"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "･『一覧表』",
+      "en": "- List"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "･『秘蔵品』",
+      "en": "- Treasured Item"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "･『調査報告書』",
+      "en": "- Investigation Report"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "･『報告済ﾐ資料』",
+      "en": "- Reported Data"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "･『未整理』",
+      "en": "- Unorganized"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "どｳｼﾖｳ･･･",
+      "en": "What should I do..."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "所長ﾉファイルﾉ整理ｦ手伝ｵｳｶ?",
+      "en": "Should I help organize the boss's files?"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "（ファイル整理ｼﾖｳ･･･）",
+      "en": "(I should sort the files...)"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "依頼ﾉ件ﾓﾏだ片付ｲﾃｲﾅｲｶﾗ",
+      "en": "The current case isn't settled yet either,"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "早ｸ他ﾆ行ｺｳ･･･｡",
+      "en": "I need to get going soon..."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "右上ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The top-right shelf had three folders"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が3冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "真中ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The middle shelf had three folders"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が3冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "右下ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The bottom-right shelf had one folder"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が1冊ｱｯﾀ｡",
+      "en": "marked with an unknown file sticky note."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "中上ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The upper-middle shelf had one folder"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が1冊ｱｯﾀ｡",
+      "en": "marked with an unknown file sticky note."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "真ﾝ中ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The exact center shelf had one folder"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が1冊ｱｯﾀ｡",
+      "en": "marked with an unknown file sticky note."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "中下ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The lower-middle shelf had two folders"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が2冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "左上ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The top-left shelf had two folders"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が2冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "左中ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The middle-left shelf had three folders"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が3冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "左下ﾉ段ﾆﾊ不明ファイルﾉ{付箋/ﾌｾﾝ}が",
+      "en": "The bottom-left shelf had two folders"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "貼ｯﾃｱﾙ物が2冊ｱｯﾀ｡",
+      "en": "marked with unknown file sticky notes."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "どﾉファイルｦ見ﾖｳｶ?",
+      "en": "Which folder should I look at?"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "今日ﾊｺﾉ辺ﾆｼﾃｵｺｳ･･･",
+      "en": "I'll call it a day for now..."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "一瞬､所長ﾉファイルｦ見ﾃﾐﾖｳｶﾄ",
+      "en": "For a split second, I thought about checking"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "思ｯﾀが･･･｡",
+      "en": "the boss's files, but..."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "（気ﾆﾅﾙｶﾗｯﾃ､",
+      "en": "(Just because I'm curious doesn't mean"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ｿﾚばｯｶﾘﾔｯﾃﾗﾚﾅｲﾖﾅ･･）",
+      "en": "I can go snooping through all of them...)"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ｺﾚﾊ何ｶﾅ･･･｣",
+      "en": "\"What could this be...\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "開ｲﾃﾐﾙﾄ､細ｶｲ字がびｯｼﾘﾄ並ﾝで",
+      "en": "Opening it, I found it packed with tiny"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "handwritten text."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "（ｴｰﾄ･･･12月1日､",
+      "en": "(Let's see... December 1st,"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "田中ﾊ市内ﾉホテルﾆ{偽/ぎ}{名/ﾒｲ}で宿泊･･）",
+      "en": "Tanaka stayed at a local hotel under an alias...)"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "誰ｶﾉ尾行記録ｶ?",
+      "en": "Is this a tailing record of someone?"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｺﾚﾊ､ﾏﾄﾓﾅ資料ｯぽｲぞ･･｡",
+      "en": "This actually looks like a legitimate case file..."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "（だが､真理子ﾊｿﾚｦ突ｷ止ﾒ､",
+      "en": "(Then Mariko tracks him down, takes a knife,"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ナイフｦ手ﾆ部屋ﾍﾄﾑｶｲ･･･ｯﾃ",
+      "en": "and heads to his room... Wait,"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "大変ﾅ事態じｬﾅｲｶ!）",
+      "en": "isn't this a serious situation!)"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "（ｿｼﾃ室内ﾍ踏ﾐ込ﾑが､ｱﾛｳｺﾄｶ",
+      "en": "(And she forces her way inside, only to find"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ｿｺﾆﾊ{既/ｽで}ﾆ死体ﾄﾅｯﾀ彼ﾉ姿が･･･",
+      "en": "his lifeless body waiting for her..."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "待ﾃ次回!）",
+      "en": "Tune in next time!)"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "･･･ｲﾔ､ﾅﾝだ待ﾃ次回ｯﾃ｡",
+      "en": "...Wait, what do you mean 'tune in next time'?"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ﾖｸ見ﾙﾄ､ｿﾉ下ﾆ『ｱｶﾂｷﾉ白ｲバラ』",
+      "en": "Looking closer, I saw a show title called"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "ﾄｶｲｳ番組名ﾄ放映時間が書ｲﾃｱｯﾀ｡",
+      "en": "'Dawn White Rose' and its broadcast time."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢テ・・テレビドラマｶ･･･｣",
+      "en": "\"A... A TV drama...\""
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ﾅﾝでｿﾝﾅﾓﾉﾉ内容が､詳ｼｸ記録ｻﾚﾃ",
+      "en": "Why on earth would the details of something"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "残ｼﾃｱﾙﾝだ･･･｡",
+      "en": "like that be kept in such meticulous records..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "俺ﾊｿﾉファイルｦ閉じﾃ棚ﾆ戻ｼﾀ｡",
+      "en": "I closed the file and put it back on the shelf."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ何ｶﾅ･･･",
+      "en": "(What is this..."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ｹｯｺｳ重ﾀｲｹど）",
+      "en": "It's pretty heavy, though.)"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "手ﾆ取ｯﾀファイルｦ開ｲﾃﾐﾙ｡",
+      "en": "I picked up the file and opened it."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "（･･･地図?）",
+      "en": "(...A map?)"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "どｺﾉ街ﾅﾉｶ地名ﾊ書ｲﾃﾅｲが､",
+      "en": "No specific town name was written on it,"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "地図が{挟/ﾊｻ}ﾝでｱｯﾀ｡",
+      "en": "but a map was tucked inside."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "ﾄｺﾛどｺﾛﾆ赤ｲ印がﾂｲﾃｲﾙ｡",
+      "en": "Red marks were scattered here and there."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "印ﾆﾊ番号が振ｯﾃｱﾘ､ｲｸﾂｶﾊ",
+      "en": "The marks were numbered, and several of them"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "一カ所ﾆ集中ｼﾃｲﾀ｡",
+      "en": "were concentrated in a single spot."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "（ｺﾉ数字ﾊ･･･?）",
+      "en": "(What are these numbers...?)"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ファイルｦﾒｸﾙﾄ､ｿﾉ数字ﾆ対応ｼﾀ",
+      "en": "Flipping through the file, I found a list"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "一覧表ﾗｼｷ物が見ﾂｶｯﾀ｡",
+      "en": "that corresponded to the numbers."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "両方ｦ照ﾗｼ合ﾜｾﾃﾐﾙ｡",
+      "en": "I tried cross-referencing both of them."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "（リキ､ジロー､マサ､ジョン､",
+      "en": "(Riki, Jiro, Masa, John,"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "クロ､リュウ・・・ｯﾃｺﾚ犬ｶ",
+      "en": "Kuro, Ryu... Are these dog names"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "何ｶﾉ名前ｶﾅｧ･･･）",
+      "en": "or something...)"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "名前ﾉ横ﾆﾊ､最後ﾆどｺで目撃だﾄｶ､",
+      "en": "Next to the names were notes on where they were"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "{生/ｾｲ}{家/ｶ}ﾊどｺだﾄｶｲｳ{記/ｷ}{述/じｭﾂ}がｱﾙ｡",
+      "en": "last sighted, or where they were born."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "（ｱ･･死亡確認ｯﾃマークが",
+      "en": "(Oh... Some of them even have"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "入ｯﾃﾙﾉﾓｲﾙ･･･）",
+      "en": "death confirmed marks next to them...)"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "迷ｲ犬ﾉ調査でﾓｼﾃﾀﾉｶﾅ･･･?",
+      "en": "Were they investigating lost dogs or something...?"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､ｿﾉファイルﾊ棚ﾆ戻ｼﾀ｡",
+      "en": "Anyway, I returned that file to the shelf."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ファイルｦ抜ｷ出ｼﾃ､開ｲﾃﾐﾙ｡",
+      "en": "I pulled out a file and opened it."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "『ボウフラﾉ生態ﾆﾂｲﾃ』",
+      "en": "'On the Ecology of Mosquito Larvae'"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "見ﾅｶｯﾀ事ﾆｼﾃ､即座ﾆファイルｦ閉じ､",
+      "en": "Pretending I saw nothing, I instantly shut it"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "棚ﾆ戻ｼﾀ｡",
+      "en": "and put it back on the shelf."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "ﾅﾝでｿﾝﾅレポートがｺｺﾆ･･｡",
+      "en": "Why on earth would a report like that be here..."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "（ｺﾚﾊｯﾄ･･･）",
+      "en": "(Now what's this...)"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "開ｲﾃﾐﾀファイルﾊ､紙が少ｼ日ﾆ焼ｹﾃ",
+      "en": "The pages of the file I opened were discolored,"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾉｶ変色ｼﾃｲﾀ｡",
+      "en": "perhaps slightly sun-bleached."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "古ｲ資料ﾅﾉｶﾓ知ﾚﾅｲ｡",
+      "en": "It might be an old document."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "（木原剛三･･･ｴｯ!?）",
+      "en": "(Gozo Kihara... Huh!?)"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ知ｯﾀ名前が飛び込ﾝでｷﾃ､声ｦ",
+      "en": "A familiar name suddenly jumped out at me,"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｱげｿｳﾆﾅﾙ｡",
+      "en": "and I almost gasped out loud."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ﾖｸ読ﾑﾄ､福祉団体コンティニューﾉ創始者",
+      "en": "Reading closer, it was a roster of founders"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "名簿だｯﾀ｡",
+      "en": "for the welfare organization Continue."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "（ﾅﾝだ･･｡",
+      "en": "(Oh... Of course"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "木原剛三ｻﾝﾊ{発足/ﾎｯｿｸ}当時ﾉ出資者",
+      "en": "Gozo Kihara is listed since he was an investor"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "だｶﾗ載ｯﾃﾃ当然だﾖﾅ･･･）",
+      "en": "at the time of its establishment...)"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "相談役ﾉ所ﾆ､諏訪ｻﾝﾉ名前ﾓｱｯﾀ｡",
+      "en": "Suwa's name was also listed under advisors."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ｹど､ﾅﾝでコンティニューﾉ名簿がｺｺﾆ",
+      "en": "Still, why would Continue's roster"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "ｱﾙﾝだﾛｳ｡",
+      "en": "be here of all places?"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "（ﾝ･･･?）",
+      "en": "(Hm...?)"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "ﾖｸ見ﾙﾄ､剛三氏ﾉ名前ﾉ横ﾆ､小ｻｸ印が",
+      "en": "Looking closer, there was a small mark"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "ﾂｹﾗﾚﾃｲﾀ｡",
+      "en": "beside Gozo's name."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "どｳｼﾃだﾛｳ･･･｡",
+      "en": "I wonder why..."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ｺﾉ当時ﾊ木原邸ﾉ事件ﾅﾝﾃ影ﾓ形ﾓ起ｷﾃ",
+      "en": "Not a trace of the Kihara residence incident"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀﾜｹだｼ･･･｡",
+      "en": "had occurred at this time yet..."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "（第一ｱﾉ事件ﾊ､何ﾓｶﾓ",
+      "en": "(Besides, that whole incident happened"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "所長が{失踪/ｼｯｿｳ}ｼﾀ後ﾆ起ｷﾀ事だ･･･）",
+      "en": "after the boss went missing...)"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "所長ﾊ剛三氏ﾆ､何ｶ疑惑でﾓ抱ｲﾃｲﾀﾝだ",
+      "en": "Could the boss have harbored some suspicion"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "ﾛｳｶ｡",
+      "en": "toward Gozo?"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "ｿｳ想像出来ﾙ根拠ﾊ､ｱﾉ事件ﾉ最後ﾆ",
+      "en": "The grounds to imagine that"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "十分転がﾘだｼﾃｷﾀ･･･｡",
+      "en": "piled up nicely by the end of that incident..."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "（ｺﾉファイルﾊﾁｮｯﾄ",
+      "en": "(I should keep this file"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "記憶ﾆﾄﾒﾃｵｺｳ･･･）",
+      "en": "in mind for a moment...)"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "ファイルｦ閉じﾃ棚ﾆ戻ｼﾀ｡",
+      "en": "I closed the file and returned it to the shelf."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ何ｶﾅ･･･）",
+      "en": "(What is this...)"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "ファイルｦ抜ｷ出ｼﾃ開ｲﾃﾐﾀ｡",
+      "en": "I pulled out the file and opened it."
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "ﾅぜｶ近隣ﾉ神社ﾉ場所がリストアップｻﾚﾃ",
+      "en": "For some reason, the locations of nearby shrines"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "were listed out."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "（ﾅ､ﾅﾝで神社･･･?）",
+      "en": "(Wh-Why shrines...?)"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "『遠羽市周辺･{巫/ﾐ}{女/ｺ}所在地』",
+      "en": "'Shinwa Area - Shrine Maiden Locations'"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "･･･････････所長･･｡",
+      "en": "...................Boss..."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "誰ﾉどｳｲｳ依頼でｿﾝﾅ事ﾆ｡",
+      "en": "Whose request and what kind led to this?"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "忘ﾚﾖｳ･･･｡",
+      "en": "I'll forget I saw this..."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "（ｴｯﾄ､ｺﾚﾊ･･･）",
+      "en": "(Let's see, what is this...)"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "『12月6日｡",
+      "en": "'December 6th."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "録画ﾆ使用ｼﾀビデオが京香ﾉ秘蔵品だｯﾀ",
+      "en": "The video used for recording must have been"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ﾗｼｸ泣ｷﾅがﾗ怒ﾗﾚﾙ』",
+      "en": "Kyoka's prized possession; she yells while crying.'"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "･･･日記?",
+      "en": "...A diary?"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "ｼｶﾓ､ﾅﾝﾃ内容だ･･･｡",
+      "en": "And what kind of content is this..."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "『平謝ﾘﾆ謝ﾙが､許ｼﾃｸﾚｿｳﾆﾅｲ｡",
+      "en": "'I apologized profusely, but she won't forgive me."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "上様ﾆｶｹﾙｱﾉ情熱ﾊ末恐ﾛｼｲ物がｱﾙ｡",
+      "en": "Her passion for her idol is terrifyingly intense."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "どｳｼﾀﾓﾉｶﾄ{義/ﾈｴ}{姉/ｻﾝ}ﾆ電話ｼﾀ』",
+      "en": "Wondering what to do, I called her older sister.'"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "ﾅ､泣ｷ入ﾚﾃﾙｼ･･･｡",
+      "en": "He's literally begging for mercy..."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "『12月7日｡",
+      "en": "'December 7th."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "京香が留学ｽﾙﾄ言ｲ出ｼﾀ｡",
+      "en": "Kyoka announced she's studying abroad."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "･･･電話ｽﾙﾝじｬﾅｶｯﾀ』",
+      "en": "...I shouldn't have called.'"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "見ﾃﾊｲｹﾅｲ物ｦ見ﾃｼﾏｯﾀﾖｳﾅ｡",
+      "en": "It felt like I'd seen something I shouldn't have."
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "今現在ﾉ京香ｻﾝｦ見ﾙ限ﾘ､和解ﾊ出来ﾃﾙ",
+      "en": "Judging by Kyoka-san's current state,"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "ﾖｳだｹど･･･｡",
+      "en": "they seem to have made up, though..."
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ｽﾐﾔｶﾆファイルｦ棚ﾆ戻ｼﾀ｡",
+      "en": "I promptly returned the file to the shelf."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "抜ｷ出ｼﾀファイルﾊ､他ﾉ物ﾖﾘ少ｼ",
+      "en": "The file I pulled out felt a little thinner"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "薄ｲﾖｳﾅ気がｼﾀ｡",
+      "en": "than the others."
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "（何ｶﾅ･･･?）",
+      "en": "(What could this be...?)"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "何ｶ折ﾘﾀﾀﾝで{挟/ﾊｻ}ﾏｯﾃｲﾙ｡",
+      "en": "Something folded was tucked inside."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "開ｲﾃﾐﾙﾄ､地図だｯﾀ｡",
+      "en": "When I opened it, it was a map."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ｼｶﾓ､山ﾉ中ﾉ地図だ｡",
+      "en": "Furthermore, a map deep in the mountains."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "（ど･･どｺﾉ山だ･･･?）",
+      "en": "(Wh-Whose mountain is this...?)"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "地図自体ﾊﾉどｶﾅﾓﾉで､ハイキングコース",
+      "en": "The map itself is pretty casual, noting"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "だﾄｶ牧場だﾄｶが記入ｻﾚﾃｲﾙ｡",
+      "en": "hiking trails and ranches."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "アスレチック場ﾅﾝﾃﾉﾓｱﾙ｡",
+      "en": "There's even an athletic course."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "（･･･ビーナスブリッジ・・ｯﾃ",
+      "en": "(...Venus Bridge... I feel like"
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "ﾅﾝｶ聞ｲﾀ事ｱﾙﾅ｡",
+      "en": "I've heard that somewhere before."
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "どｺｶﾉ観光名所だｯﾀｯｹ･･）",
+      "en": "Wasn't it some tourist spot...)"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "ﾃ､事ﾊ上遠羽じｬﾅｲﾅ｡",
+      "en": "Well, this isn't Upper Shinwa."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "ｱｿｺﾆﾊｿﾝﾅ名所どｺﾛｶ､牧場ﾓ",
+      "en": "There certainly weren't any tourist spots"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀﾊずだｼ｡",
+      "en": "or ranches around there."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "ｹど､ﾅﾝで山ﾉ地図ﾅﾝｶ挟ﾏｯﾃﾙﾝ",
+      "en": "Still, why would a mountain map"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "だﾛｳ｡",
+      "en": "be tucked in here?"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "（他ﾆ書ｲﾃｱﾙﾉﾊ･･･）",
+      "en": "(What else is written...)"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "ﾅぜｶハーブﾉ種類だｯﾀ｡",
+      "en": "For some reason, it was just types of herbs."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "･･･ﾜｹがﾜｶﾗﾅｲ｡",
+      "en": "...I have no idea what's going on."
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "首ｦﾋﾈﾘﾅがﾗファイルｦ棚ﾆ戻ｽ｡",
+      "en": "Scratching my head, I put the file back."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "｢ｺﾚﾊ･･･｣",
+      "en": "\"What is this...\""
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "取ﾘ出ｼﾀファイルｦ開ｲﾃﾐﾀ｡",
+      "en": "I took out the file and opened it."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "全ページﾆﾜﾀｯﾃ､びｯｼﾘﾄ図解入ﾘで",
+      "en": "Spanning every page were densely illustrated"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "昭和ﾆ活躍ｼﾀ2人組ﾉ女性アイドルﾉ歌ﾄ",
+      "en": "songs and choreography of a 2-member female"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "振ﾘ付ｹが書ｲﾃｱｯﾀ｡",
+      "en": "idol group popular in the Showa era."
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "捜査資料でﾊﾅｲﾄ信じﾃ棚ﾆ戻ｽ｡",
+      "en": "Believing this isn't investigative data, I return it."
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "開ｲﾃﾐﾀ資料ﾆﾊ､ずｲぶﾝ白紙ﾉページが",
+      "en": "The documents I opened had a surprisingly large"
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "多ｶｯﾀ｡",
+      "en": "number of blank pages."
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "（新ｼｲﾉｶﾅ･･･?）",
+      "en": "(Is this new...?)"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "ぱﾗぱﾗﾒｸｯﾃｲｸﾄ､最後ﾉページﾆ",
+      "en": "Flipping through the pages, I found"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "1行メモがｱｯﾀ｡",
+      "en": "a single-line memo on the last page."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "『ｱぶﾘだｼ』",
+      "en": "'Invisible Ink'"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･所長･<w>･<w>･｣",
+      "en": "\"<w>.<w>.<w>.<w>.<w>.<w>Boss<w>.<w>.\""
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "何が書ｲﾃｱﾙﾉｶ無茶苦茶気ﾆﾅﾙが､",
+      "en": "I am dying to know what is written here,"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "捜査資料でﾊﾅｲだﾛｳ｡",
+      "en": "but it surely isn't investigative material."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "ｺﾝﾅ報告書出ｻﾚﾀﾗ､俺が依頼者ﾅﾗ",
+      "en": "If I were a client handed a report like this,"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "ｺﾉ場で暴ﾚﾙ｡",
+      "en": "I would riot right here."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､気持ﾁﾆ余裕ﾉｱﾙ時ｺｯｿﾘ",
+      "en": "For now, I'll secretly reveal it when I have"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "ｱぶﾘ出ｼﾃﾐﾙ事ﾆｼﾃ､棚ﾆ戻ｽ｡",
+      "en": "some spare time, and put it back."
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ何だﾛｳ･･）",
+      "en": "(What could this be...)"
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "抜ｷ出ｼﾀファイルｦ開ｸ｡",
+      "en": "I pulled out the file and opened it."
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "細ｶｲ字が並ﾝでｲﾙ｡",
+      "en": "Rows of tiny text are written."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "（･･･ｱｱ､家出人ﾉ捜査ｶ）",
+      "en": "(...Ah, a runaway search case)"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "ｺﾚﾊどｳﾔﾗ､ﾏﾄﾓﾅ捜査資料ﾗｼｲ｡",
+      "en": "This actually seems like proper detective work."
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "家出ｼﾀﾏﾏ戻ﾗﾅｲ息子ｦ{捜/ｻが}ｼﾃ欲ｼｲ",
+      "en": "It looks like a request to search for a son"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "ﾄｲｳ依頼ﾉﾖｳだ｡",
+      "en": "who ran away from home and hasn't returned."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "ずｯﾄ読ﾐ進ﾝでｲｸﾄ､遠羽市内ﾉ各所で",
+      "en": "Reading further down, records of questioning"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "聞ｷ込ﾐﾅどｦｼﾀ記録が続ｲﾃｲﾙ｡",
+      "en": "at various locations in Shinwa continue."
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "（････ｱﾚ?）",
+      "en": "(...Huh?)"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ｿﾚﾊ{唐突/ﾄｳﾄﾂ}ﾆ終ﾜｯﾃｼﾏｯﾀ｡",
+      "en": "It ended abruptly."
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "見ﾂｹﾀﾄﾓ何ﾄﾓ書ｶﾚずﾆ､ｲｷﾅﾘ",
+      "en": "Without noting whether he was found or not,"
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "記録が{途/ﾄ}{絶/だ}ｴﾃｲﾀ｡",
+      "en": "the records suddenly cut off."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "（どｳｼﾀﾝだﾛｳ･･･｡",
+      "en": "(What on earth happened..."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "捜査ﾉ打ﾁ切ﾘでﾓ申ｼ渡ｻﾚﾀﾉｶﾅ）",
+      "en": "Were they told to drop the investigation?)"
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "ｿﾚﾅﾗｿｳﾄ書ｲﾃｱｯﾃﾓﾖｻｿｳﾅ",
+      "en": "You'd think they'd at least write"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "ﾓﾉﾅﾝだｹど･･･｡",
+      "en": "if that were the case..."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "ぱﾗぱﾗﾄ最後ﾉ方ﾏでﾒｸｯﾃﾐﾙ｡",
+      "en": "I flicked through to the very end."
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "（･･･『ハーメルン』･･･?）",
+      "en": "(...'Hamelin'...)"
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "最後ﾉページﾆ､ｿﾚだｹ走ﾘ書ｷｻﾚﾃ",
+      "en": "Just that much was hastily scribbled"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "on the final page."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "どｳｲｳ意味だﾛｳ･･･｡",
+      "en": "What does that mean..."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "ハーメルンｯﾃｲｳﾄ､笛ｦ吹ｲﾃネズミｦ",
+      "en": "Hamelin is that story about playing a flute"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "海ﾆ誘ｯﾃｲｸ話･･だｯﾀｯｹ?",
+      "en": "to lure rats into the sea... right?"
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "（･･･ｿﾚが一体何ﾉ関係が?）",
+      "en": "(...What on earth does that have to do with this?)"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "ﾜｹがﾜｶﾗﾅｲｹﾚど､ﾅﾝﾄﾅｸ",
+      "en": "I have no idea, but it somehow"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "気ﾆﾅﾙ｡",
+      "en": "bothers me."
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "ｺﾚﾊ覚ｴﾃｵｺｳﾄ､ファイルﾉ場所ｦ確認",
+      "en": "Determined to remember this, I put the file"
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "ｼﾅがﾗ棚ﾆ戻ｼﾀ｡",
+      "en": "back while checking its spot."
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ファイルｦ手ﾆﾄｯﾃ開ｲﾃﾐﾙ｡",
+      "en": "I took the file in my hand and opened it."
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "（ｱ､切ﾘ抜ｷだ･･･）",
+      "en": "(Ah, newspaper clippings...)"
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "新聞ﾉ切ﾘ抜ｷがスクラップｻﾚﾃ､",
+      "en": "Newspaper clippings were neatly scraped"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "貼ﾘ付ｹﾃｱｯﾀ｡",
+      "en": "together and pasted in."
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "（何ﾉ記事ｦ保存ｼﾃﾀﾉｶﾅ･･）",
+      "en": "(What kind of articles were they saving...)"
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "『水族館ﾆエイﾉ赤ﾁｬﾝ誕生』",
+      "en": "'Baby Stingray Born at Aquarium'"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "･･････ﾅﾝでエイ?",
+      "en": "...Why a stingray?"
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "他ﾉﾓ､どｺｶﾉ動物園ﾆ猿が生ﾏﾚﾀ",
+      "en": "Others included a monkey being born"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "だﾄｶカルガモが引ｯ越ｼﾀだﾄｶ｡",
+      "en": "at some zoo or mallards moving away."
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒﾆスクラップｼﾃｱｯﾀﾉｶ",
+      "en": "It's a mystery why these"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "謎だ･･･｡",
+      "en": "were being scraped together."
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ･･･）",
+      "en": "(This is...)"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "ファイルｦ開ｸﾄ､どｯｻﾘ別ﾉ用紙が",
+      "en": "When I opened the file, a bundle of other papers"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "{挟/ﾊｻ}ﾏｯﾃｲﾀ｡",
+      "en": "was crammed inside."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "･･･全部スピリットﾉ領収書だｯﾀ｡",
+      "en": "...They were all Spirit bar receipts."
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "（所長､飲ﾐ過ぎ･･･）",
+      "en": "(Boss, you're drinking too much...)"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "人ﾉ事ﾊ言ｴﾅｲﾉで､黙ｯﾃ棚ﾆ戻ｼﾀ｡",
+      "en": "I can't talk, so I quietly put it back."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "（ｴｰﾄ､ｺﾚﾊ･･･）",
+      "en": "(Let's see, this is...)"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "抜ｷ出ｼﾃﾐﾀファイルｦ開ｲﾃ､目ｦ通ｽ｡",
+      "en": "I opened the extracted file and looked over it."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "『石ﾊ5ﾂｱﾙﾗｼｲ｡",
+      "en": "'There seem to be 5 stones."
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "最ﾓ大ｷﾅ物が壊ﾚﾀ時ｿﾉ安定ﾊ",
+      "en": "When the largest one breaks, its stability"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "失ﾜﾚﾙだﾛｳ』",
+      "en": "will be lost.'"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "（･･･ﾅﾝﾉ話だ?）",
+      "en": "(...What is this about?)"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "『だがｿﾉ崩壊ｦ待ﾂ波が",
+      "en": "'But the question is where the wave"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "どｺｶﾗ来ﾙﾉｶが問題だ』",
+      "en": "awaiting that collapse will come from.'"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "『ｱﾏﾘ遠ｸﾅｲｺﾄﾊ明白だが､",
+      "en": "'It is obvious it is not too far away,"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "どｳｼﾃﾓ源が見ﾂｶﾗﾅｲ』",
+      "en": "yet the source cannot be found no matter what.'"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "（ﾅﾝだﾛｳ､ｺﾚ･･･）",
+      "en": "(What could this be...)"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "ｻｯぱﾘ意味がﾜｶﾗﾅｲ｡",
+      "en": "I have absolutely no idea what this means."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "どｳﾔﾗ捜査資料でﾊﾅｲﾗｼｸ､ｿﾝﾅ",
+      "en": "It didn't seem like an investigative file,"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "意味不明ﾉ走ﾘ書ｷだｹが続ｲﾃｲﾀ｡",
+      "en": "just incomprehensible scribbles continuing."
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "日記･･･でﾓﾅｻｿｳだｼ､どｳ解釈",
+      "en": "It doesn't even look like a diary,"
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "ｽﾚばｲｲﾝだｶ･･･｡",
+      "en": "how am I supposed to interpret this..."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "読ﾝだだｹでﾊﾜｶﾗﾅｲﾖｳﾅﾉで､",
+      "en": "Since I couldn't understand it just by reading,"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ﾋﾄﾏず棚ﾆ戻ｼﾀ･･･｡",
+      "en": "I put it back on the shelf for now..."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "ファイルｦ開ｲﾃ､目ｦ通ｼﾃﾐﾙ｡",
+      "en": "I opened the file and tried looking through it."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "（･･･不思議飲料新製品一覧?）",
+      "en": "(...Mysterious new beverage product list?)"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "『ライチﾐｯｸｽ･･･普通",
+      "en": "'Lychee Mix... Normal"
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": " ﾐﾙｸスイカ・・・・普通",
+      "en": "Milk Watermelon... Normal"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": " アロエシェイク・・・ﾏずｲ』",
+      "en": "Aloe Shake... Yucky'"
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "『ラズベリーソーダ・・ﾏずｲ",
+      "en": "'Raspberry Soda... Yucky"
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": " インド風ｼﾙｺ･･･悪夢』",
+      "en": "Indian-style Zenzai... Nightmare'"
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "（･･･何ﾔｯﾃﾝだ所長･･･）",
+      "en": "(...What are you doing, Boss...)"
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "捜査ﾄﾊ関係ﾅｲﾄ思ｳが､違ｳ意味で",
+      "en": "I doubt this has to do with the investigation,"
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "門外不出だﾅ､ｺﾚﾊ｡",
+      "en": "but this must never leave this room."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "万が一ﾆﾓ奈々子ﾆだｹﾊ見ﾂｶﾗﾅｲﾖｳﾆ",
+      "en": "I'd better make sure Nanako never"
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "気ｦﾂｹﾖｳ･･･｡",
+      "en": "lays eyes on this under any circumstances..."
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ファイルｦ開ｲﾃﾐﾀ｡",
+      "en": "I opened the file."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "（････絵?）",
+      "en": "(...A drawing?)"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "『ﾜﾀｼﾉｵﾄｳｻﾝ｡",
+      "en": "'My Daddy."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": " ｻｸﾗぐﾐ ﾅﾙﾐｷｮｳｶ』",
+      "en": "Cherry Group - Narumi Kyoka'"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "･･･京香ｻﾝが子供ﾉ頃ﾆ書ｲﾀ絵",
+      "en": "...It seems to be a drawing"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "だｯﾀﾗｼｲ｡",
+      "en": "Kyoka-san made when she was a kid."
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "ｿﾝﾅﾉ事務所ﾉ資料棚ﾆ置ｲﾄｶﾅｲで",
+      "en": "Instead of leaving something like this"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "家ﾆｼﾏｯﾄｹばｲｲﾉﾆ･･･｡",
+      "en": "in the office shelf, she should keep it at home..."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "（･･･ｼｶｼ､ｺﾚ所長ﾅﾉｶ）",
+      "en": "(...Still, is this really the boss?)"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "俺ﾆﾊ{特撮/ﾄｸｻﾂ}ヒーロー物ﾆ出ﾃ来ﾙ",
+      "en": "To me, it looks like some kind of villain"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "悪ﾉ怪人が変身ｼｿｺﾅｯﾀ状態ｶ何ｶﾆ",
+      "en": "from a tokusatsu hero show who failed"
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "見ｴﾙﾝだｹど｡",
+      "en": "to transform properly or something."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "ﾏ､ﾏｱ幼稚園児ﾆ写実性ｦ求ﾒﾃﾓ",
+      "en": "W-Well, you can't expect realism"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "仕方ﾅｲﾖﾅ･･･｡",
+      "en": "from a kindergartener..."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "でﾓ多分､所長ﾉ髪ﾉ毛が7色ﾅﾉﾊ子供ﾉ",
+      "en": "But the boss having seven-colored hair"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "独創性だﾛｳ｡",
+      "en": "is probably a child's creative license."
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "･･･ｿｳ信じﾀｲ･･･｡",
+      "en": "...I want to believe that..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "（ｺﾉファイルﾊ･･･?）",
+      "en": "(What is this file...?)"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "『妖怪ｽﾈｺｽﾘ』",
+      "en": "'The Snekosuri Youkai'"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "『姿ﾊ耳ﾄ尾ﾉﾅｲ猫ﾉﾖｳで､",
+      "en": "'It looks like a cat without ears or a tail,"
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "夜道ﾅどﾆ出現ｼ､人ﾉ{足下/ｱｼﾓﾄ}ﾆｽﾘ寄ｯﾃ",
+      "en": "appearing on night roads and rubbing against people's"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "驚ｶｾﾙだｹﾉｲﾀずﾗ妖怪』",
+      "en": "feet just to startle them as a mischievous youkai.'"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "ｺﾚﾊ､依頼がｱｯﾃ調べﾀﾉｶ､単ﾅﾙ",
+      "en": "Was this researched because of a client request,"
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "所長ﾉ趣味ﾅﾉｶどｯﾁﾅﾝだﾛｳ･･･｡",
+      "en": "or is it just the boss's personal hobby..."
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "判断出来ﾅｶｯﾀﾉで､ｿｯﾄ棚ﾆ戻ｼﾀ｡",
+      "en": "I couldn't tell, so I quietly put it back."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "取ﾘ出ｼﾀファイルｦ開ｲﾃﾐﾙ｡",
+      "en": "I took out the file and opened it."
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "調査日時ﾔ､試ﾐﾀ回数､結果ﾅどが細ｶｸ",
+      "en": "Investigation dates, number of attempts, results,"
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "記録ｻﾚﾃｲﾀ｡",
+      "en": "and other details were meticulously recorded."
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "｢･･･『ババ抜ｷ必勝法』･･･｣",
+      "en": "\"...'Foolproof Old Maid Strategy'...\""
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "本気でコレﾉ調査ｦ依頼ｼﾀ人がｲﾙﾉｶ｡",
+      "en": "Did someone seriously request an investigation for this?"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "昔ｶﾗﾁｮｯﾄ変ﾅ依頼が来ﾙ事務所だｯﾀ",
+      "en": "This agency has been getting weird requests"
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "ﾝだﾅｧ･･･｡",
+      "en": "since the old days, huh..."
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ･･･?）",
+      "en": "(What is this...?)"
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "開ｲﾀファイルﾆﾊ､ﾅﾝだｶﾜｶﾗﾅｲ",
+      "en": "The opened file contained an address book"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "住所録が入ｯﾃｲﾀ｡",
+      "en": "of some unknown origin."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "何ﾉ住所だﾄｶｲｳ{記/ｷ}{述/じｭﾂ}ﾊｲｯｻｲﾅｲ｡",
+      "en": "There was no description of what addresses these were."
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "ｼｶﾓ住所だｹで名前ﾊ書ｶﾚﾃｲﾅｶｯﾀ｡",
+      "en": "Moreover, only addresses were given with no names."
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "（日本全国ﾆ散ｯﾃﾙﾐﾀｲだｹど､",
+      "en": "(They seem scattered all over Japan,"
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "ﾅﾝﾉ住所録ｶﾅ､ｺﾚ･･･）",
+      "en": "but whose address book is this...)"
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "･･･ﾖｸ見ﾙﾄ､{原本/げﾝぽﾝ}でﾊﾅｲﾖｳだﾄｲｳ",
+      "en": "...Looking closely, I realized"
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "事ﾆ気がﾂｲﾀ｡",
+      "en": "it didn't seem to be the original."
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "コピーｼﾀ時紙がずﾚﾃｲﾀﾉだﾛｳ｡",
+      "en": "The paper probably shifted when it was copied."
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "ﾜｸ線ﾉ辺ﾘが､{微妙/びﾐｮｳ}ﾆ紙ﾉ{縁/ﾌﾁ}ﾆ対ｼﾃ斜ﾒﾆ",
+      "en": "The frame lines run slightly diagonal"
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "走ｯﾃｲﾙ｡",
+      "en": "against the edge of the paper."
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "（どｺｶﾗ取ｯﾃｷﾀﾉｶﾅ･･）",
+      "en": "(Where did they get this from...)"
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "ｿｼﾃ､何ﾉﾀﾒﾆ･･･?",
+      "en": "And what for...?"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "ページｦﾒｸｯﾃｲｸﾄ､ｲｸﾂｶﾉ住所ﾆﾊ",
+      "en": "Flipping through the pages, several addresses"
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "線が引ｶﾚﾃｲﾀ｡",
+      "en": "had lines drawn through them."
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "線ﾉ引ｶﾚﾀ住所ﾉ後ﾛﾆﾊ､丸ﾄｶバツﾄｶ",
+      "en": "Marks like circles and crosses were also"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "印ﾓﾂｲﾃｲﾙ｡",
+      "en": "drawn behind the lined-out addresses."
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "（一体何ﾅﾝだﾛｳ･･･）",
+      "en": "(What on earth is this...)"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ｺﾚだｹでﾊﾜｶﾗﾅｲだﾛｳﾅ｡",
+      "en": "You can't tell just from this."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "ﾋﾄﾏず棚ﾆ戻ｿｳ･･･｡",
+      "en": "I'll put it back on the shelf for now..."
+    }
+  ]
+}

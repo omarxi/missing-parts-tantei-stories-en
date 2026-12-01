@@ -1,0 +1,3227 @@
+{
+  "source": "STS6.DAT/s6_akehara.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "不思議ビバレーツﾉｺﾄ",
+      "en": "Strange Vivalet"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "コンティニューﾉｺﾄ",
+      "en": "Continue"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･評判ﾆﾂｲﾃ",
+      "en": "About the reputation"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･海外ﾆﾓ商品が出回ｯﾃﾀｶ",
+      "en": "Did products go overseas?"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･コンティニューﾍﾉ援助ﾆﾂｲﾃ",
+      "en": "About the continued support"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "不思議ビバレーツﾉｺﾄ",
+      "en": "Strange Vivalet"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･コンティニューﾉ理事ﾆﾂｲﾃ",
+      "en": "About the board members"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･最近ﾉ活動内容ﾆﾂｲﾃ",
+      "en": "About recent activities"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･イベントスタッフﾆﾂｲﾃ",
+      "en": "About the event staff"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･木原剛三ﾉ評判",
+      "en": "Gozo Kihara's reputation"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "コンティニューﾉｺﾄ",
+      "en": "Continue"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢朱原ｻﾝ､ｽﾐﾏｾﾝｹど･･｣",
+      "en": "Mr. Akahara, excuse me..."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "｢ｱ､ﾅﾝでｽｶ?｣",
+      "en": "Oh, what is it?"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "（何ｶﾗ聞ｺｳｶﾅ･･･）",
+      "en": "(Where should I start...)"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "｢ｺﾉイベントﾉスポンサーﾉ",
+      "en": "The sponsor of this event,"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "不思議ビバレーツｯﾃ､コンティニューﾆ",
+      "en": "Fushigi Beverages, has been funding"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "元々出資ｼﾃﾙ会社でｽﾖﾈ｣",
+      "en": "Continue from the start, right?"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｿｳでｽﾈｪ｡",
+      "en": "Yes, that's right."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "でﾓ前ﾊ､不思議じｬﾅｸｯﾃ",
+      "en": "But before, it wasn't Fushigi,"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ｿﾉ親会社がｼﾃﾀﾝでｽﾖﾈ｣",
+      "en": "it was their parent company."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢ｿｳでｽ､木原グループが｣",
+      "en": "Yes, the Kihara Group."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢ｱﾉ不正発覚ﾉ後､どｳﾅﾙｶﾄ",
+      "en": "After the fraud was found, I wondered"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "思ｯﾀﾗ不思議ｻﾝが出資引ｷ継ぐｯﾃ",
+      "en": "what would happen. Fushigi took"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "言ｯﾃｸﾚﾀﾝでﾎｯﾄｼﾏｼﾀｹど･･｣",
+      "en": "over the funding. It was a relief..."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶﾈｪ､現状見ﾙﾄ",
+      "en": "But looking at the current status,"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "実質木原グループ乗ｯﾄｯﾀﾖｳﾅ",
+      "en": "it's basically a takeover of the"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "形ﾆﾅｯﾃﾙﾉが気ﾆﾅﾙﾝでｽﾖﾈ｣",
+      "en": "Kihara Group. That concerns me."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢･･･ｿｳでｽﾖﾈ｣",
+      "en": "...I suppose so."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢ｱｯﾄ･･ｲﾔ､ｺｺだｹﾉ",
+      "en": "Anyway... please, keep this just"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "話ﾆｼﾃ下ｻｲﾖ?｣",
+      "en": "between us, okay?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢一応相手ﾊスポンサー様ﾅﾝで､",
+      "en": "They are a sponsor, so even as a"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "報道屋ﾄﾊｲｴ､ｱﾝﾏﾘ突ｯ込ﾝだ話",
+      "en": "reporter, I can't really dig too"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "出来ﾏｾﾝｶﾗ｣",
+      "en": "deep into those kinds of things."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾜｶｯﾃﾏｽﾖ｣",
+      "en": "Yes, I understand."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "でﾓ､ﾔｯぱﾘｻｽがﾆ報道カメラマンだﾅ｡",
+      "en": "Still, you are a pro cameraman."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "不思議ビバレーツがﾁｮｯﾄ{胡散/ｳｻﾝ}{臭/ｸｻ}ｲｯﾃ",
+      "en": "You can smell that Fushigi is a bit"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ｲｳﾉﾊ感じﾃﾙﾝだ････｡",
+      "en": "shady too..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢ﾔｯぱﾘ､日本国内でﾓ",
+      "en": "So, do people in Japan also think"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "不思議ｯﾃ変だﾄ思ﾜﾚﾃﾝでｽｶ?｣",
+      "en": "that Fushigi is strange?"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "｢･･･一般的ﾆﾊｿｳでﾓ",
+      "en": "Well, not generally..."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ﾅｲでｽﾈ･･･｣",
+      "en": "I guess not."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢俺ﾊﾁｮｯﾄ､変ﾅ気が",
+      "en": "I just have a strange feeling"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ｼﾏｽｹど･･･｣",
+      "en": "about it..."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ﾊﾊｯ､ｻｽが探偵ｻﾝだﾅｧ｣",
+      "en": "Ha, leave it to a detective."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "･･･似ﾀﾖｳﾅ感想ﾓﾀﾚﾃﾙﾅｧ｡",
+      "en": "...Similar thoughts are being held."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢不思議ビバレーツｯﾃ",
+      "en": "Is Fushigi Beverages expanding"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "海外展開ﾓｼﾃﾙﾝでｽｶ?｣",
+      "en": "overseas as well?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ﾏだｼﾃﾏｾﾝｹどﾈ｡",
+      "en": "No, not yet. Although the president"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "社長ｻﾝﾊ狙ｯﾃﾙﾖｳﾅ事",
+      "en": "was saying things that sounded like"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "言ｯﾃﾏｼﾀｹど･･･｣",
+      "en": "he was aiming for that..."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢ﾍｴ･･行ｹｿｳﾅﾝでｽｶ?｣",
+      "en": "Oh... are they going to go?"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢ｳｰﾝ･･･｡",
+      "en": "Hmm..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "微妙ﾅﾝでｽﾖﾈ･･･｣",
+      "en": "It's tricky..."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢不思議ﾉ商品ｯﾃ､ﾎﾗ･･",
+      "en": "Fushigi's products are, you know..."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "マニア受ｹｯﾃｲｳｶ､変ﾜｯﾀﾉが",
+      "en": "they're kind of niche and weird,"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "多ｲじｬﾅｲでｽｶ｣",
+      "en": "aren't they?"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴﾏｱ･･･｣",
+      "en": "Y-yes, well..."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢飲ﾝだ事ｱﾘﾏｽ?",
+      "en": "Have you ever drunk one?"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "インド風ｼﾙｺﾄｶ･･･｣",
+      "en": "Indian style shiruko or something..."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢ｱﾘﾏｾﾝ､幸ｲ･･･｣",
+      "en": "No, fortunately..."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ｱﾊﾊ､本当ﾆｱﾚだｹﾊ",
+      "en": "Haha, you really should not drink"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "飲ﾏﾅｲ方がｲｲでｽﾖ｣",
+      "en": "those, honestly."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "どｺｶで見ｶｹﾃﾓ､見ﾅｶｯﾀ",
+      "en": "Even if I see them somewhere, I'll"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｺﾄﾆｼﾖｳ･･･｡",
+      "en": "pretend I didn't."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢コンティニューﾍﾉ資金援助ｯﾃ",
+      "en": "What kind of companies fund Continue"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "日本でﾊどｳｲｳ企業が･･･｣",
+      "en": "here in Japan..."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢ｱｱ､今一番多ｲﾉﾊﾔｯぱﾘ",
+      "en": "Ah, the one that funds the most is"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "不思議ビバレーツﾅﾝでｽｹど･･｣",
+      "en": "still Fushigi Beverages, but..."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢･･･ｿｳ言ｴば､",
+      "en": "Speaking of which, there was someone"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "コンティニューﾉ奨学生で",
+      "en": "who was a scholarship student at"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "不思議ﾆ引ｷ抜ｶﾚﾀ人ﾓｲﾀﾅｧ｣",
+      "en": "Continue who was poached by Fushigi."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢引ｷ抜ｶﾚﾀ?｣",
+      "en": "Poached?"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢ｴｴ･･元ﾊﾈ､カサギ製薬ｯﾃ",
+      "en": "Yes... originally, they got a job"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "会社ﾆ就職ｼﾀﾝでｽﾖ｣",
+      "en": "at a company called Kasagi Pharma."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "｢カサギ・・・?",
+      "en": "Kasagi...?"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ｿﾚｯﾃ､ｺﾉ前倒産ｼﾀ･･｣",
+      "en": "That's the company that went bust..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ｿｳ､ｿﾚでｽ｡",
+      "en": "That's the one."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "カサギが{傾/ｶﾀﾑ}ｷだｼﾀ頃､どｳｽﾙﾝ",
+      "en": "When Kasagi started to fail,"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "だﾛｳﾄ思ｯﾃﾀﾗ･･･｣",
+      "en": "I wondered what they would do..."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢不思議ｻﾝが引ｷ抜ｲﾃｸﾚﾀ",
+      "en": "It seems Fushigi poached them."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ﾐﾀｲﾅﾝでｽﾖﾈ｡",
+      "en": "With an extraordinary salary, too."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "ｿﾚﾓ破格ﾉ給料で｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢ｿｳ･･ﾅﾝでｽｶ｣",
+      "en": "Yes, that's what it was."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "破格ﾉ給料ｯﾃﾉがﾅﾝｶ",
+      "en": "The 'extraordinary salary' part"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ﾋｯｶｶﾙﾅｧ･･｡",
+      "en": "really bothers me..."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "（ｱ､ﾓｼｶｼﾃ･･）",
+      "en": "(Oh, could it be...)"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "ｻｯｷ浩司ｻﾝが言ｯﾃﾀ､朱原ｻﾝが",
+      "en": "Is this the Kasagi story Koji was"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "話ｼﾃﾀカサギﾉ話ｯﾃｺﾚﾉ事ｶ｡",
+      "en": "talking about? Akahara's story."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ｹｯｺｳ気ﾆﾅﾙ内容だｯﾀﾅ｡",
+      "en": "It was quite interesting."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "聞ｲﾃｵｲﾃ良ｶｯﾀ･･･｡",
+      "en": "Glad I asked..."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢コンティニューﾉ理事ﾉ人ｯﾃ",
+      "en": "Besides Mrs. Sandy, what kind of"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ミセス・サンディ以外ﾆﾊどｳｲｳ人が",
+      "en": "people are on the board at"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ｲﾗｯｼｬﾙﾝでｽｶ?｣",
+      "en": "Continue?"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ｲﾔｧ､ﾔｯぱﾘｵ金持ﾁが",
+      "en": "Well, there are a lot of rich"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "多ｲでｽﾖ｣",
+      "en": "people."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢大企業ﾉ社長ﾄｶ､財閥ﾉ御曹司ﾄｶ｡",
+      "en": "Presidents of large corporations,"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｱﾄ政治家ﾄｶﾈ｣",
+      "en": "heirs to conglomerates, politicians."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢ﾍｴ･･｡",
+      "en": "Wow..."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "大物ばｯｶﾘでｽﾈ｣",
+      "en": "A lot of big names."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "｢ｿｳｿｳ､日本ﾊ平和だｯﾃ",
+      "en": "Exactly. It shows how peaceful"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "事でｽﾖ｣",
+      "en": "Japan is."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Huh?"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢だｯﾃ､ｺﾉイベントｿｳｲｳ人が",
+      "en": "Because people like that gather at"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ぞﾛぞﾛ集ﾏﾙﾝでｽｶﾗﾈ｣",
+      "en": "this event one after another."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "｢海外じｬ､戦争でﾓ起ｷﾙﾉｶｯﾃ",
+      "en": "Overseas, you'd need enough security"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ｸﾗｲﾉ警備動員ｼﾅｷｬ無理でｽﾖ､",
+      "en": "to prevent a war just to handle"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "ｿﾝﾅﾉ｣",
+      "en": "that sort of thing."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾅﾙﾎど･･･｡",
+      "en": "Ah, I see..."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "一応地元ﾉ警察ｶﾗﾊ警備が",
+      "en": "The local police are supposed to"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "出ﾙﾗｼｲでｽｹど｣",
+      "en": "provide security though."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢警察だｹでｼｮ?",
+      "en": "Just the police?"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "テロ対策本部ﾄｶ出来ﾙﾜｹでﾓﾅｼ､",
+      "en": "There's no counter-terrorism unit,"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ日本ﾊｲｲﾅｧ｣",
+      "en": "so Japan is really something."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢･･･ｿｳでｽﾈ｣",
+      "en": "...That's true."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "テロｶｧ･･･｡",
+      "en": "Terrorism, huh..."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "ｿｳだﾖﾅ､起ｺｽﾅﾗ絶好ﾉ機会",
+      "en": "True, this would be a perfect time"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "だﾛｳﾅｧ･･･｡",
+      "en": "to commit one..."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢コンティニューｯﾃｺｺ最近ﾊ",
+      "en": "What kind of activities has Continue"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "どｳｲｳ活動ｻﾚﾃﾙﾝでｽｶ?｣",
+      "en": "been doing lately?"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢ｺｳｲｳﾉが多ｲでｽﾖ｡",
+      "en": "These kinds of things."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "だﾝだﾝ規模が大ｷｸﾅｯﾁｬｯﾃ",
+      "en": "The scale has been growing"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "大変でｽｹどﾈ｣",
+      "en": "and it's been tough though."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢ｺﾝﾅでｶｲ会場でﾔﾙﾉﾊ",
+      "en": "This is the first time we've held"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "ｻｽがﾆ初ﾒﾃだｼ･･･｣",
+      "en": "it at such a big venue..."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢ｴｴ､1万人規模ﾉ会場ﾊ",
+      "en": "Yes, it's the first time in a"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "初ﾒﾃでｽﾈ｣",
+      "en": "10,000-person venue."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢ﾖｸ借ﾘﾗﾚﾀﾅｧﾄ思ｲﾏｼﾀﾖ｡",
+      "en": "I was surprised we could rent it."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "借ﾘﾗﾚﾃﾓｵ客ｻﾝ集ﾏﾙﾉｶﾅﾄｶ",
+      "en": "I was worried if we could even get"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "心配でｼﾀｼ･･･｣",
+      "en": "enough customers..."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｹｯｺｳ集ﾏﾘｿｳでｽﾖ｡",
+      "en": "It looks like we'll get a crowd."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "テレビで毎日ニュースﾆﾅｯﾃﾙｼ｣",
+      "en": "It's on TV news every day."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "｢でｽﾖﾈｪ､夕べニュース見ﾃ",
+      "en": "Yeah, I was surprised to see it on"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "びｯｸﾘｼﾏｼﾀﾖ｣",
+      "en": "the news last night."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "ﾌｳﾝ･･関係者でﾓ驚ｸｸﾗｲﾉ",
+      "en": "Hmm... even those involved are"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "反響ﾅﾝだ･･･｡",
+      "en": "surprised at the reaction..."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "｢朱原ｻﾝﾊ､木原剛三ｻﾝﾄ",
+      "en": "Have you ever met Gozo Kihara,"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "ｵ会ｲﾆﾅｯﾀ事ﾊ?｣",
+      "en": "Mr. Akahara?"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "｢ｲﾔｧ､ｿﾚが残念ﾅがﾗ",
+      "en": "Actually, unfortunately, I have"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ﾅｲﾝでｽﾖ､ぼｸﾊ｣",
+      "en": "not, I haven't."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢少ｼ前イギリスﾆ来ﾗﾚﾀ",
+      "en": "He came to England a little while ago,"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ｿｳﾅﾝでｽｹど､ﾀﾏﾀﾏ他ﾉ国ﾆ",
+      "en": "but I happened to be away in another"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "行ｯﾃﾀﾓﾝでｽｶﾗ｣",
+      "en": "country at the time."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢スタッフﾉ雰囲気ﾄｶ",
+      "en": "How is the staff's atmosphere"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "どｳでｽｶ?｣",
+      "en": "holding up?"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢ｿﾚがﾈｪ､でｶｲイベントﾅﾝで",
+      "en": "Well, since it's such a huge event,"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ｳﾁﾉスタッフﾐﾝﾅ緊張ｽﾙﾔﾗ",
+      "en": "all our staff are totally nervous and"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "舞ｲ上がｯﾁｬｳﾔﾗで･･･｣",
+      "en": "flustered..."
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢ボランティアで来ﾃｸﾚﾃﾙ子達ﾉ方が",
+      "en": "The kids who came to volunteer are"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "落ﾁ着ｲﾃﾙｸﾗｲﾅﾝでｽﾖ｣",
+      "en": "actually calmer than them."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "Really?"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "｢慣ﾚﾃﾝでｽﾈｪ､今時ﾉ子ﾊ｡",
+      "en": "They're used to it, kids these days."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "コンサートスタッフﾉバイトｼﾀｺﾄ",
+      "en": "So many of them say they've worked"
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "ｱﾘﾏｽﾄｶｯﾃ子ｲｯぱｲｲﾃ｣",
+      "en": "part-time as concert staff."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢ﾍｴ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "｢ｵ陰で助ｶｯﾃﾙ",
+      "en": "It seems to be helping us out,"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "ﾐﾀｲでｽｹどﾈ｣",
+      "en": "though."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "正規ﾉスタッフﾓ慣ﾚﾃﾅｲﾉｶ､",
+      "en": "Even the regular staff aren't used to"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ｺﾝﾅ大規模ﾅﾉﾊ･･･｡",
+      "en": "something on this massive scale..."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "｢･･･････ﾈｴ､",
+      "en": "...Hey,"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ﾅﾝﾉｵ話ｼｼﾃﾙﾉｫ?｣",
+      "en": "what are you guys talking about?"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "退屈ﾆﾅｯﾀﾉｶ､ﾏどｶﾁｬﾝが",
+      "en": "Growing bored, little Madoka tugs"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "朱原ｻﾝﾉ服ﾉ袖ｦ引ｯ張ﾙ｡",
+      "en": "at Akehara's sleeve."
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "｢ｺﾗｺﾗ､邪魔ｼﾁｬ駄目だぞ｡",
+      "en": "Now, now, don't be a nuisance."
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝﾊｵ仕事中ﾅﾝだｶﾗ｣",
+      "en": "Big brother is working right now."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｴ､ｲｲでｽﾖ｡",
+      "en": "Ah, no, it's fine."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ｱﾘがﾄｳござｲﾏｼﾀ｣",
+      "en": "Thank you very much."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ?",
+      "en": "Is that so?"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "ｽﾐﾏｾﾝﾈ､ﾏﾀ遊びﾆ来ﾃ",
+      "en": "Sorry about that. Come play with us"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "ﾔｯﾃ下ｻｲ｣",
+      "en": "again sometime."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｳｶがｲﾏｽ｣",
+      "en": "Yes, I will."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "｢ｱﾉ､前ﾆ電話でｳｶがｯﾀ､",
+      "en": "Um, about that email from Professor"
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "陣堂先生ﾉメールﾉ事ﾅﾝでｽｹど･･｣",
+      "en": "Jindo we talked about on the phone..."
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｱﾚでｽｶ!",
+      "en": "Ah, that thing!"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "ｳｰﾝ･･ﾏだパソコンﾆ残ｯﾃﾙ",
+      "en": "Hmm... It should still be on my PC..."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "ﾊずでｽｹど･･･｣",
+      "en": "supposed to have, but..."
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "｢ﾅﾝﾅﾗ､探ｼﾃﾐﾏｽｹど､",
+      "en": "If you'd like, I can look for it."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "ｲﾘﾏｽｶ?｣",
+      "en": "Would you like me to?"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢ｱ､ぜﾋｵ願ｲｼﾏｽ｡",
+      "en": "Oh, please, I'd appreciate it."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ｵ手数でｽｹど･･･｣",
+      "en": "Sorry for the trouble..."
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢ｲｴｲｴ､ｶﾏｲﾏｾﾝﾖ｡",
+      "en": "No, it's fine."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱﾁｮｯﾄ探ｼﾃｵｷﾏｽ｣",
+      "en": "I'll go look for it then."
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "｢ﾖﾛｼｸｵ願ｲｼﾏｽ｣",
+      "en": "Thanks, I appreciate it."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "｢ｱﾉ､どｳでｽｶ?",
+      "en": "So, how is it going?"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "スタッフ内部で何ｶ問題ﾄｶ･･｣",
+      "en": "Any problems with the staff?"
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｶﾅﾘ大騒ぎﾆﾊ",
+      "en": "Ah, it caused quite a commotion,"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "ﾅﾘﾏｼﾀｹど･･･｣",
+      "en": "but..."
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢でﾓ､ﾅﾝﾄｶイベントﾊ開催",
+      "en": "The event can still be held, so"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "出来ﾙｯﾃ事ﾅﾝで大丈夫でｽﾖ｣",
+      "en": "everything is fine."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･ｿﾚﾅﾗ",
+      "en": "Is that so... well, that's good"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "ﾖｶｯﾀでｽｹど･･･｣",
+      "en": "to hear..."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶﾈ､取ﾘ乱ｼﾃﾙ場合じｬ",
+      "en": "It's not the time to be panicking,"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "ﾅｲｯﾃ事でｶｴｯﾃ引ｷ締ﾏｯﾀ",
+      "en": "so it actually helped everyone"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "ｸﾗｲﾅﾝでｽﾖ｣",
+      "en": "tighten up."
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "｢ｴｴ､怪我ﾉ功名ｯﾃ言ｳ",
+      "en": "Yeah, it was a blessing in"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "ﾔﾂﾅﾝでｽｶﾈｪ･･･｣",
+      "en": "disguise..."
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢ｹど､嘉納ｸﾝﾊｻｽがでｽﾖﾈ｡",
+      "en": "But Kano-kun was great."
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "ﾐﾝﾅｵﾛｵﾛｼﾃﾀ所ﾆﾃｷぱｷ",
+      "en": "Everyone was lost, but he gave"
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "指示出ｼﾃｸﾚﾃ助ｶﾘﾏｼﾀﾖ｣",
+      "en": "instructions and saved us."
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢ﾍｴ､浩司ｻﾝが?｣",
+      "en": "Oh, Koji was?"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢ﾔｯぱﾘ､ｱﾝﾅでｶｲ企業ﾉ",
+      "en": "As expected of someone who was a"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "会長秘書だｯﾀだｹｱﾘﾏｽﾖ｣",
+      "en": "chairman's secretary for that"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳでｽﾖﾈ｣",
+      "en": "company."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "ｿｳｶ､ｿｳ言ｴば浩司ｻﾝｯﾃ",
+      "en": "Yeah, that's right."
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "木原グループでﾓｶﾅﾘ有能ﾅ人",
+      "en": "Come to think of it, Koji was a"
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "だｯﾀﾝだﾖﾅｧ･･･｡",
+      "en": "very capable man at Kihara."
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢どｳﾓ､ｱﾘがﾄｳござｲﾏｼﾀ｣",
+      "en": "Thank you very much."
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "｢ｲﾔｲﾔ､ﾏﾀﾈ｣",
+      "en": "No problem, see you later."
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝ､ｱﾉｻ･･｣",
+      "en": "Madoka-chan, say..."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "｢ﾅｰﾆ､ｵﾆｲﾁｬﾝ?｣",
+      "en": "What is it, big brother?"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ｴｯﾄﾈ､ﾏどｶﾁｬﾝ誰ｶがﾈ",
+      "en": "Listen, have you ever heard anyone"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "『失ｸｼﾀ{欠片/ｶｹﾗ}』がどｳｶｼﾀﾄｶｯﾃ",
+      "en": "talking about a 'lost piece'?"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ｵ話ｼﾃﾙﾉ聞ｲﾀ事ﾅｲｶﾅ｣",
+      "en": "Ever heard it?"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "｢ｶｹﾗ･･･････｣",
+      "en": "Fragment..."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "｢･････････ｱ｣",
+      "en": "...Ah."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "ｷｮﾄﾝﾄｼﾃｲﾀ顔ﾆ､ﾌﾄ困ｯﾀ",
+      "en": "Her blank expression suddenly turned"
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "ﾖｳﾅ表情が浮ｶﾝだ｡",
+      "en": "into a troubled one."
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢ｼ･･知ｯﾃﾙﾉ?｣",
+      "en": "D-Do you know about it?"
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢････････ﾝﾄﾈ｣",
+      "en": "...Um."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ﾓじﾓじﾄ､ルークﾉ頭ﾆ頬ｦｽﾘ寄ｾﾃ",
+      "en": "Fidgeting, she pressed her cheek"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "口ごﾓﾙ｡",
+      "en": "against Luke's head and trailed off."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "･･･ﾅﾝﾄﾅｸ､ｺﾉ表情ﾆﾊ見覚ｴが",
+      "en": "...I felt like I'd seen that"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "ｱｯﾀ｡",
+      "en": "expression before."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢････････内緒ﾅﾉ｣",
+      "en": "...It's a secret."
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝﾄﾈ､ﾏどｶﾉ｣",
+      "en": "...It's between Luke and me."
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢内緒ﾅﾉｶｧ･･･｣",
+      "en": "A secret, huh..."
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢･･･ｵ兄ﾁｬﾝﾓﾏぜﾃ",
+      "en": "...Can you let Big Brother in on"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ｸﾚﾅｲｶﾅｧ?｣",
+      "en": "it too?"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢････････言ﾜﾅｲ?｣",
+      "en": "...You won't tell?"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "｢ｳﾝ､誰ﾆﾓ言ﾜﾅｲﾖ｣",
+      "en": "Nope, I won't tell anyone."
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "｢･･･パパﾄﾈ､ママﾆﾓ",
+      "en": "...It's a secret from Daddy and"
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "内緒ﾅﾝだﾖ｣",
+      "en": "Mommy, too."
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､約束ｽﾙﾖ｣",
+      "en": "Got it, I promise."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "｢････････じｬｱ｣",
+      "en": "...Well then."
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢ｵ兄ﾁｬﾝだｹだﾖ?｣",
+      "en": "Just you, big brother, okay?"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "｢ｳﾝ｣",
+      "en": "Yeah."
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢ｱﾉﾈ････････｣",
+      "en": "Well then..."
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾈ､ﾙｰｸﾝﾄｺｯｿﾘ",
+      "en": "Madoka went on an adventure with"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "探検ｼﾀﾉ｣",
+      "en": "Luke in secret."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢探検? ホテルﾉ中?｣",
+      "en": "Adventure? Inside the hotel?"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･ママ達寝ﾃﾙ間ﾆ｣",
+      "en": "Yeah... while mom was asleep."
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "･･･ﾅﾙﾎど､ﾏﾀ夜中ﾆ出歩ｲﾀ",
+      "en": "I see, you wandered off in the"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "ﾜｹだ｡",
+      "en": "middle of the night again."
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "｢･･････ｿｼﾀﾗﾈ｣",
+      "en": "And then..."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢欠片ﾉｵ話ｼﾃﾀﾉ｣",
+      "en": "They were talking about pieces."
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･誰が?｣",
+      "en": "Eh... who?"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢知ﾗﾅｲｵじﾁｬﾝﾄﾈ､",
+      "en": "The old man I don't know, and the"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ｵばｱﾁｬﾝﾉ車､押ｼﾃﾙｵ兄ﾁｬﾝ｣",
+      "en": "big brother pushing grandma's chair."
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢･････ｼ･･庄司ｻﾝ･･?｣",
+      "en": "...Shoji-san...?"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿｳ｣",
+      "en": "Yeah, that's him."
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢ﾅ･･ﾅﾝﾃ言ｯﾃﾀｶ､",
+      "en": "Do you remember what they said?"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "覚ｴﾃﾙ?｣",
+      "en": "Wait... what?"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "｢ﾅｸｼﾀｶｹﾗが､",
+      "en": "He told them that the lost piece"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "見ﾂｶﾘﾏｼﾀﾖｯﾃ教ｴﾃ",
+      "en": "had been found."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "ｱげﾃﾀﾖ｣",
+      "en": "He told them."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "｢知ﾗﾅｲｵじｻﾝﾆ?｣",
+      "en": "To a mister you didn't know?"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿｳ｣",
+      "en": "Yeah, that's right."
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢ｿﾉ､知ﾗﾅｲｵじｻﾝｯﾃ､",
+      "en": "What kind of person was"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "どﾝﾅ人だｯﾀ?｣",
+      "en": "that unfamiliar mister?"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "｢････････････｣",
+      "en": "..."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "｢･･･････ﾝﾄﾈ･･｣",
+      "en": "...Um..."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢黒ｲ服で､ｵﾋげがｱｯﾀ｣",
+      "en": "He had black clothes and a mustache."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "｢･･･ﾔｾﾃﾀ? 太ｯﾃﾀ?｣",
+      "en": "...Was he skinny? Fat?"
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "｢ﾔｾﾃﾀ｣",
+      "en": "Skinny."
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "｢でﾓﾈ､ｿﾉｵじﾁｬﾝﾊ声が",
+      "en": "But you know, that mister's voice"
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "ﾁｯﾁｬｸﾃ何言ｯﾃﾙｶﾜｶﾝﾅ",
+      "en": "was so quiet I couldn't tell what"
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "ｶｯﾀﾉ｣",
+      "en": "he was saying."
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢･････････ｿｯｶ｣",
+      "en": "...I see."
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "･･･庄司ｻﾝが･･･｡",
+      "en": "...Shoji-san was..."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "ミセス・サンディﾉ真後ﾛﾆｲﾂﾓ",
+      "en": "Even though he was always standing"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "立ｯﾃｲﾀ人ﾅﾉﾆ･･･｡",
+      "en": "right behind Mrs. Sandy..."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢･･･庄司ｻﾝｻ､",
+      "en": "Shoji... do you remember what"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ｿﾉｵじｻﾝﾉｺﾄ何ﾃ呼ﾝでﾀｶ",
+      "en": "he called that mister?"
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲｶﾅ｣",
+      "en": "I don't remember."
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "｢････････ｴｯﾄﾈ｣",
+      "en": "...Um..."
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "｢･･･ｸﾗﾀｻﾝ?｣",
+      "en": "...Kurata-san?"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "｢････････!｣",
+      "en": "...!"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "･･･人相ｶﾗｼﾃ､似ﾃﾙﾖｳﾅ気ﾊ",
+      "en": "...Judging by his looks, I had a"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "ｼﾀｹど･･･｡",
+      "en": "feeling they were similar, but..."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢ｸﾗﾄｻﾝ､じｬﾅｶｯﾀｶﾅ｣",
+      "en": "Wasn't it Kurato-san?"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳだｯﾀ｣",
+      "en": "Ah, that's it."
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ･･ｿｳﾅﾉｶ････｡",
+      "en": "As I thought... it was him...."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "（･･夜中ﾉホテルで倉戸ﾄ",
+      "en": "(...If he was having a secret meeting"
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "密談ｼﾃｲﾀﾝﾅﾗ･･･）",
+      "en": "with Kurata in the hotel at night...)"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "･･･疑ｳ余地ﾊ､ﾓｳﾅｲｶ･･｡",
+      "en": "...There's no room for doubt left."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "（庄司孝太郎ﾊ･･･俺達ﾉ敵だ）",
+      "en": "(Kotaro Shoji is... our enemy.)"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "｢どｳ､ﾏどｶﾁｬﾝ｡",
+      "en": "So, Madoka-chan."
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "ｺｺﾉ人達､優ｼｲ?｣",
+      "en": "Are the people here nice?"
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢ｳﾝ!",
+      "en": "Yeah!"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "ｵﾓｼﾛｲﾖｰ｣",
+      "en": "They're fun!"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "｢ｿｯｶ､ﾖｶｯﾀﾈ｣",
+      "en": "I see, that's good."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "｢････････ﾝﾄﾈ｣",
+      "en": "...Um."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "｢でﾓﾈ､ｱﾉｵじﾁｬﾝ怖ｲ｣",
+      "en": "But you know, that mister is scary."
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "｢ｴ? 誰ﾉ事?｣",
+      "en": "Eh? Who do you mean?"
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢･･･ｱﾉ､太ｯﾀｵじﾁｬﾝ｣",
+      "en": "...Um, that fat mister."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "｢塩武社長ｻﾝ?｣",
+      "en": "President Shiomi?"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "｢ｿﾉ人････｣",
+      "en": "That person..."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢何ｶ言ﾜﾚﾀﾉ?｣",
+      "en": "Did he say something to you?"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "｢････ﾅﾝｶ､ﾆﾗﾑﾉ｣",
+      "en": "...He kind of glared at me."
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "｢ﾆﾗﾑ?｣",
+      "en": "Glared?"
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "｢パパがﾈ､ｷｯﾄﾁｯﾁｬｲ子",
+      "en": "Daddy said he probably just really"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "嫌ｲﾅﾝだﾛｳｯﾃ｣",
+      "en": "dislikes little kids."
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳﾅﾝだ･･･｣",
+      "en": "Ah, is that so..."
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "子どﾓが嫌ｲﾅﾉｶﾅ｡",
+      "en": "He must hate children."
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "だｶﾗｯﾃ､ｺﾝﾅ小ｻｲ子怖がﾗｾ",
+      "en": "Even so, he didn't need to scare such"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "ﾅｸﾃﾓｲｲﾉﾆ･･･｡",
+      "en": "a little kid..."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ､変ﾜｯﾀ事ﾅｶｯﾀ?｣",
+      "en": "Did anything unusual happen?"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "｢変ﾜｯﾀｺﾄ?｣",
+      "en": "Unusual?"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊﾁｮｺﾝﾄ首ｦ傾げﾀ｡",
+      "en": "Madoka tilted her head cutely."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "｢････････ｴﾍﾍｪ｣",
+      "en": "...Hehehee."
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "｢ﾝ? 何ｶｵﾓｼﾛｲ事ｱｯﾀ?｣",
+      "en": "Hm? Something funny happen?"
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "｢ﾝﾄﾈｪ･･････｣",
+      "en": "Um..."
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "｢ｵばｱﾁｬﾝﾉ車押ｼﾃﾙ",
+      "en": "The big brother pushing Grandma's"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝがﾈ････｣",
+      "en": "chair..."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "｢庄司ｻﾝ?｣",
+      "en": "Shoji-san?"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｱﾉﾈ･･･",
+      "en": "Yeah, um..."
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "ホテルﾉ一番上ﾉ喫茶店でﾈ､",
+      "en": "At the cafe on the very top floor,"
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "ｺｯｿﾘパフェ食べﾃﾙﾉ見ﾁｬｯﾀ｣",
+      "en": "I saw him secretly eating a parfait."
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "｢･･･････パフェ?｣",
+      "en": "...A parfait?"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "｢ｿｳｰ｡",
+      "en": "Yup."
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "でﾓﾈｪ､イチゴ落ｯｺﾄｼﾁｬｯﾀﾉ｣",
+      "en": "But you know, he dropped a strawberry."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "｢ｽｯごｸ哀ｼｿｳﾅ顔ｼﾃﾃ､",
+      "en": "He had such a super sad expression,"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄｶﾜｲｿｳだｯﾀﾖ｣",
+      "en": "I felt kind of bad for him."
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｯｶ････｣",
+      "en": "I-I see..."
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "･･･庄司ｻﾝがﾅｧ･･･｡",
+      "en": "...Shoji-san, huh."
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "ｲﾏｲﾁ､想像出来ﾅｲ絵だﾅ･･･｡",
+      "en": "That's a bit hard to picture..."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "｢何ｶ面白ｲ事ｱｯﾀ?｣",
+      "en": "Did anything fun happen?"
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "｢ｱﾉﾈｱﾉﾈ､ｽｯごｲﾝだﾖ!",
+      "en": "Oh, guess what, it was amazing!"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "潤ｵ姉ﾁｬﾝがﾈｪ､ピアノﾆ触ﾗｾﾃ",
+      "en": "Jun big sis let me touch the piano!"
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "ｸﾚﾀﾝだﾖｰ｣",
+      "en": "he gave it to me."
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢ﾍｴ･･教ｴﾃﾓﾗｯﾀﾉ?｣",
+      "en": "Oh, he taught you?"
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "｢ｿｳｰ｡",
+      "en": "Yeah. I told him he could pet"
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "ﾏどｶがﾈ､ﾙｰｸﾝ{撫/ﾅ}でﾃﾓｲｲﾖｯﾃ",
+      "en": "Luke, so he let me touch it."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "言ｯﾀﾗｵ礼ﾆｯﾃ触ﾗｾﾃｸﾚﾀﾉ｣",
+      "en": "As a thank you."
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "｢････ｿｳｶ｣",
+      "en": "...I see."
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝ､成美ｻﾝﾉ所でﾓヘルシング",
+      "en": "Jun-chan seemed to enjoy petting"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "撫でﾃ喜ﾝでﾀﾐﾀｲだｼﾅｧ｡",
+      "en": "Helsing at Narumi's place too."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢ｿﾚﾆﾈｪ､唯ｵ姉ﾁｬﾝﾓ",
+      "en": "And also, big sister Yui said"
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ､ｶｯｺｲｲｯﾃ｣",
+      "en": "Luke is cool."
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "｢誉ﾒﾃｸﾚﾀﾝだ?｣",
+      "en": "She praised him?"
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "｢ｳﾝ!",
+      "en": "Yeah!"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "唯ｵ姉ﾁｬﾝﾓﾈ､ｵ部屋ﾆ",
+      "en": "Big sister Yui also has many"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "ｵ人形ｲｯぱｲ持ｯﾃﾙﾝだｯﾃ｣",
+      "en": "dolls in her room."
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "｢ｿｯｶ｣",
+      "en": "I see."
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "･･･ｿｳ言ｴば､ﾀｸｻﾝｱｯﾀﾅ｡",
+      "en": "...Come to think of it, she had"
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "唯ﾁｬﾝﾉ部屋ﾆﾓ､ﾇｲぐﾙﾐ｡",
+      "en": "a lot. Stuffed animals in Yui's room."
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "｢ﾈｴﾈｴ､ｵﾆｰﾁｬﾝ｡",
+      "en": "Hey, big brother."
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝﾉｵﾄﾓだﾁ､足治ｯﾀ?｣",
+      "en": "Is your friend's leg healed?"
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "｢ｱｱ､哲平ﾉｺﾄ?",
+      "en": "Ah, you mean Teppei?"
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "ｳﾝ､ﾓｳｽｯｶﾘ元気だﾖ｣",
+      "en": "Yeah, he's totally fine now."
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "｢ｿｯｶｧ｣",
+      "en": "I see."
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "｢心配ｼﾃｸﾚﾃﾀﾉ?",
+      "en": "Were you worried about him?"
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "ｱﾘがﾄｳ､ﾏどｶﾁｬﾝ｣",
+      "en": "Thank you, Madoka-chan."
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "｢ﾝ･･･････｣",
+      "en": "..."
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "｢･･････だｯﾃ｣",
+      "en": "...Well, yeah."
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "照ﾚｸｻｶｯﾀﾉｶ､ﾏどｶﾁｬﾝﾊ",
+      "en": "Maybe she was embarrassed,"
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ赤ｸﾅｯﾀ｡",
+      "en": "she turned a bit red."
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "｢ﾏどｶ､ｽｯごｸ元気ﾆ",
+      "en": "Madoka is totally fine now..."
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "ﾅｯﾀﾓﾝ････｣",
+      "en": "I'm sure he's fine too."
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢ﾏどｶだｹ元気ﾆﾅｯﾃﾀﾗ",
+      "en": "If only Madoka got better,"
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝﾉｵﾄﾓだﾁ､ｶﾜｲｿｳだﾖ｣",
+      "en": "your friend would be sad."
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "｢･･･ｱﾘがﾄ｡",
+      "en": "...Thanks."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "大丈夫だﾖ､ｽごｸ元気だｶﾗ｣",
+      "en": "He's fine, he's very healthy."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "｢ﾖｶｯﾀﾈｰ｣",
+      "en": "That's good."
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "ｲｲ子だﾅｧ､ﾏどｶﾁｬﾝ･･･｡",
+      "en": "You're a good girl, Madoka-chan..."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "｢ｱﾉﾈｪ､ｵ兄ﾁｬﾝ知ｯﾃﾙ?｣",
+      "en": "Hey, big brother, do you know?"
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "｢ﾝ? 何ｦ?｣",
+      "en": "Hm? Know what?"
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "｢ｺｺﾉホテルﾉﾈ､",
+      "en": "The cafe at the top of this hotel,"
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "一番上ﾉ喫茶店ｽｯごｸ美味ｼｲﾝだﾖ｣",
+      "en": "it's super delicious."
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢ﾍｴ､ｿｳﾅﾉ?｣",
+      "en": "Oh, really?"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ケーキがｲｯぱｲｱﾙﾝだﾖ｣",
+      "en": "Yeah, they have lots of cakes."
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､ｲｲﾈｪ｣",
+      "en": "I see, that's nice."
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "･･･ｹど､無茶苦茶高ｲﾝじｬﾅｲだ",
+      "en": "...But that's going to be"
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "ﾛｳｶ･･･｡",
+      "en": "ridiculously expensive, isn't it?"
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "多分､俺ﾊ食ｳ機会ﾅｲだﾛｳﾅ･･･｡",
+      "en": "I'll probably never eat there..."
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵ兄ﾁｬﾝ･･･｣",
+      "en": "Hey, big brother..."
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "｢ﾝ?｣",
+      "en": "Hm?"
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "｢京香ｵﾈｴﾁｬﾝﾊ､",
+      "en": "Is big sister Kyoka coming"
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "ﾓｳ来ﾅｲﾉｫ?｣",
+      "en": "anymore?"
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢ｱｱ､京香ｻﾝﾊﾈ･･･",
+      "en": "Ah, Kyoka-san..."
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄｵ仕事がｱｯﾃﾈ｣",
+      "en": "She has some work to do."
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢でﾓ､大丈夫だﾖ｡",
+      "en": "But don't worry."
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "イベントﾉｱﾙ日ﾆﾊ来ﾙﾖ｣",
+      "en": "She'll come on the day of the event."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "｢ﾎﾝﾄ?｣",
+      "en": "Really?"
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "｢ｳﾝ､来ﾃｸﾚﾙｯﾃ",
+      "en": "Yeah, she said she would."
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾖ｣",
+      "en": "Come by."
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "｢････････ｴﾍﾍｪ｣",
+      "en": "...Hehehee."
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "安心ｼﾀﾗｼｲ･･･｡",
+      "en": "Looks like she's relieved."
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "笑ｯﾃｸﾚﾙﾏで､ﾊﾗﾊﾗｽﾙﾅｧ",
+      "en": "It always keeps me on edge until"
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "ｲﾂﾓﾉ事だｹど･･･｡",
+      "en": "she smiles, though..."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵ兄ﾁｬﾝ･･･｣",
+      "en": "Hey, Big Brother..."
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾉパパ､ｶｯｺｲｲｶﾅ?｣",
+      "en": "Is Madoka's daddy cool?"
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "｢ｴ･･･ｳﾝ､",
+      "en": "Eh... yeah,"
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "ｶｯｺｲｲﾄ思ｳﾖ｣",
+      "en": "I think he's cool."
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "｢ど､どｳｶｼﾀﾉ?｣",
+      "en": "W-What's the matter?"
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶﾈ､スタッフﾉ",
+      "en": "Well, the staff big sis's"
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "ｵﾈｰﾁｬﾝ達ﾊﾈ､ﾐﾝﾅ",
+      "en": "all say he's cool, but..."
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "ｶｯｺｲｲｯﾃ言ｳﾝだｹどﾈ｣",
+      "en": "she says it's cool, but..."
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝﾄ､",
+      "en": "Between you and Luke,"
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "どｯﾁがｶｯｺｲｲｶﾅｧ｣",
+      "en": "who is cooler?"
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "｢ｴｯ!?｣",
+      "en": "Eh!?"
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "･･･ｿ､ｿﾚﾊ難問だ｡",
+      "en": "...T-that's a tough question."
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "どｯﾁがｶｯｺｲｲｯﾃ言ｯﾀ方が",
+      "en": "Whichever I say is cooler..."
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "ｲｲﾝだ､ｺﾉ場合･･･｡",
+      "en": "is what I should say, right?"
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "｢ﾑ･･難ｼｲﾈｪ･･･｡",
+      "en": "Hmm... that's difficult."
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "どｯﾁﾓｶｯｺｲｲｶﾗﾅｧ｣",
+      "en": "Both are cool, I think."
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾏどｶﾓｿｳ思ｳﾉ｣",
+      "en": "Yeah, Madoka thinks so too."
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳｶ･･･｣",
+      "en": "I-I see..."
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "ﾖｶｯﾀ､ｳｶﾂﾅ事言ﾜﾅｸﾃ･･｡",
+      "en": "Good, I didn't say anything rash..."
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "｢でﾓﾈｪ､ｵ兄ﾁｬﾝが",
+      "en": "But when I said that big brother"
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "一番ｶｯｺｲｲﾖｯﾃ言ｯﾀﾗﾈ､",
+      "en": "is the coolest one..."
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "ﾐﾝﾅ笑ｳﾝだﾖ｣",
+      "en": "everyone laughed."
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "｢･･･ｴ?｣",
+      "en": "...Eh?"
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "｢ﾅﾝで笑ｳﾉｶﾅｧ?｣",
+      "en": "Why were they laughing?"
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "どｳ返事ｽﾚばｲｲﾝだ･･･｡",
+      "en": "What should I answer..."
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "｢ｵ兄ﾁｬﾝ､ｱﾉﾈｰ｣",
+      "en": "Big brother, you know..."
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "｢ﾝ?｣",
+      "en": "Hm?"
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "｢潤ｵﾈｰﾁｬﾝﾊ",
+      "en": "Big sister Jun didn't"
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "笑ﾜﾅｶｯﾀﾝだﾖ｣",
+      "en": "laugh."
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "｢･･･ﾅ､何ｦ?｣",
+      "en": "What did she say?"
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "｢ｵ兄ﾁｬﾝが一番ｶｯｺｲｲﾖｯﾃ",
+      "en": "I said that you are the coolest,"
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "言ｯﾀﾗ『ｳﾝ､ｿｳﾈ』ｯﾃ｣",
+      "en": "and she said, 'Yeah, that's true'."
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "｢････････ｿ､ｿｯｶ｣",
+      "en": "...I-I see."
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "･･･思ﾜず嬉ｼｶｯﾀ自分が",
+      "en": "I found myself feeling happy,"
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ可愛ｲ｡",
+      "en": "how sweet."
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "ｹどﾏｧ､ﾏどｶﾁｬﾝ相手ﾆ言ｯﾀ",
+      "en": "But I mean, she was talking to"
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "事だｼﾅｧ･･･｡",
+      "en": "Madoka-chan..."
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵﾆｰﾁｬﾝ｣",
+      "en": "Hey, big brother."
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "｢ﾝ? ﾅﾆ?｣",
+      "en": "Hm? What?"
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "｢喧嘩強ｲﾉ?｣",
+      "en": "Are you strong in a fight?"
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "｢ﾍ?｣",
+      "en": "Huh?"
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "｢睦美ｵﾈｰﾁｬﾝが､",
+      "en": "Big sister Mutsumi said that"
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "強ｸﾅｸｯﾁｬ男じｬﾅｲｯﾃ｣",
+      "en": "men should be strong."
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳ･･･",
+      "en": "I-I see..."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "ｲﾔｧ､俺ﾊｿﾉ･･･｣",
+      "en": "Well, I..."
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "｢睦美ｵﾈｰﾁｬﾝﾊ､",
+      "en": "Big sister Mutsumi said that you are"
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝﾉｵﾄﾓだﾁﾖﾘ",
+      "en": "stronger than your other friends."
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝﾉが強ｲｯﾃ｣",
+      "en": "Is that really true?"
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "｢･･････本当?｣",
+      "en": "...Really?"
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "｢･･･ｴｰﾄ･･ﾏｱ､ﾈ｣",
+      "en": "...Er... well, yeah."
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "ｱﾙ意味､嘘じｬﾅｲﾖﾅ･･｡",
+      "en": "In a sense, that's not a lie..."
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "ｼｶｼ､睦美ﾁｬﾝ一体子どﾓ相手ﾆ",
+      "en": "Still, what on earth is Mutsumi"
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "何ﾉ話ｦ･･･｡",
+      "en": "talking to a kid about...?"
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "｢ｿｰﾅﾝだｧ｡",
+      "en": "Is that so."
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ強ｲﾝだﾈｰ｣",
+      "en": "Big Brother is strong, huh."
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "微妙ﾆ『強ｲ』ﾉ意味が違ｳだﾛｳﾄﾊ",
+      "en": "I doubt she meant 'strong' in the same"
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "思ｳｹどﾅ･･･｡",
+      "en": "sense, though..."
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "｢ﾈｪﾈｪ､ｵ兄ﾁｬﾝ｣",
+      "en": "Hey, hey, Big Brother."
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "｢ﾝ? ﾅﾆ?｣",
+      "en": "Hm? What is it?"
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "｢･････････ｱﾉﾈ｣",
+      "en": "...Um."
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "｢････････････｣",
+      "en": "..."
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "｢･･･････覚ｴﾃﾙ?｣",
+      "en": "...Do you remember?"
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "｢････････････｣",
+      "en": "..."
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "｢･･････････約束｣",
+      "en": "...A promise."
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "｢ﾔ､約束ｯﾃ･･･｣",
+      "en": "A-a promise...?"
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､例ﾉ･･･｡",
+      "en": "Could it be that..."
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "大ｷｸﾅｯﾀﾗｯﾃﾔﾂｶ･･｡",
+      "en": "The 'when I grow up' thing?"
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "｢･･･覚ｴﾃﾙ?｣",
+      "en": "...Do you remember?"
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "｢ｳ､ｳﾝ､覚ｴﾃﾙﾖ｣",
+      "en": "Y-yeah, I remember."
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "｢ﾎﾝﾄ? ﾖｶｯﾀｧ!｣",
+      "en": "Really? I'm so glad!"
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "珍ｼｸﾏどｶﾁｬﾝﾊ､即座ﾆ笑顔ﾆ",
+      "en": "Rarely, Madoka-chan immediately"
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "ﾅｯﾀ｡",
+      "en": "broke into a smile."
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "ﾖｶｯﾀ覚ｴﾃﾃ･･･｡",
+      "en": "Glad she remembered..."
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "｢じｬｱﾈ､じｬｱﾈ､",
+      "en": "Well then, when Madoka grows up,"
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "ﾏどｶが大ｷｸﾅｯﾀﾗﾈ｣",
+      "en": "okay?"
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "｢ｲｰｯぱｲｵ花持ｯﾃ",
+      "en": "Bring lots of flowers to come"
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "迎ｴﾆ来ﾃﾈ! ﾈ?｣",
+      "en": "get me! Okay?"
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "｢ｳ､ｳﾝ､ｲｲﾖ｡",
+      "en": "Y-yeah, okay."
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "･･･バラﾉ花束ﾄｶ?｣",
+      "en": "A bouquet of roses, or something?"
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "｢ﾏどｶ､チューリップがｲｲｰ｣",
+      "en": "Madoka wants tulips!"
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "｢チューリップﾈ､ﾜｶｯﾀ｣",
+      "en": "Tulips, got it."
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "･･･大量ﾉチューリップ抱ｴﾃ",
+      "en": "...Carrying a lot of tulips to"
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "迎ｴﾆ行ｸﾉｶ･･･｡",
+      "en": "go get her..."
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "ｿﾉ頃俺､30過ぎﾃﾝだｹど･･｡",
+      "en": "I'll be over 30 by then..."
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "（･･･ｲﾔ､ｿﾉ前ﾆﾏどｶﾁｬﾝ",
+      "en": "(...No, before that, Madoka-chan"
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "忘ﾚﾃﾙだﾛ多分･･･）",
+      "en": "will probably forget me...)"
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "何ｦ真面目ﾆ心配ｼﾃﾝだ､俺･･｡",
+      "en": "Why am I worrying seriously about this?"
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "｢ｱ､ｱﾉﾈｰ､",
+      "en": "Hey, I'm talking to Luke right now,"
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "今ﾙｰｸﾝﾄｵ話ｼｼﾃﾙｶﾗ",
+      "en": "so I'll see you later."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "ﾏﾀﾈｰ｣",
+      "en": "Bye."
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "｢ｱｧ､ｿｳﾅﾝだ｡",
+      "en": "Oh, is that so. See you."
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "ﾏﾀﾈ｣",
+      "en": "Bye."
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "ﾅﾝｶ遊ﾝでﾙ最中ﾗｼｲ･･･｡",
+      "en": "Seems she's in the middle of a game..."
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "｢･･･ママｧ､抱ｯｺｰ｣",
+      "en": "...Mom, carry me."
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "｢ｱﾗ､ﾅｧﾆ疲ﾚﾀﾉ?｣",
+      "en": "Oh, are you tired?"
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ少ｼ疲ﾚﾃｲﾙﾖｳだ｡",
+      "en": "Madoka-chan looks a bit tired."
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "ｺｺ数日ずｯﾄﾊｼｬｲでﾀｼﾅ･･｡",
+      "en": "She's been so excited for days..."
+    },
+    {
+      "id": 510,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､どｳﾓ･･｣",
+      "en": "Well, see you then..."
+    },
+    {
+      "id": 511,
+      "kind": "say",
+      "jp": "｢ｱ､ｽﾐﾏｾﾝ｡",
+      "en": "Oh, sorry. See you then."
+    },
+    {
+      "id": 512,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ｣",
+      "en": "Well then."
+    },
+    {
+      "id": 513,
+      "kind": "say",
+      "jp": "｢･･･ｵ兄ﾁｬﾝ､今日ﾊ",
+      "en": "...Big brother, are you not"
+    },
+    {
+      "id": 514,
+      "kind": "say",
+      "jp": "ｵ仕事ｼﾅｲﾉ?｣",
+      "en": "working today?"
+    },
+    {
+      "id": 515,
+      "kind": "say",
+      "jp": "｢ｴ･･ｲﾔ､ｼﾃﾙﾖ｣",
+      "en": "Eh... no, I am."
+    },
+    {
+      "id": 516,
+      "kind": "say",
+      "jp": "｢ｿｯｶｰ､頑張ｯﾃﾈｰ｣",
+      "en": "I see, good luck!"
+    },
+    {
+      "id": 517,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｱﾘがﾄｳ･･･｣",
+      "en": "Yeah, thank you..."
+    },
+    {
+      "id": 518,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾄばｯｶﾘ話ｼﾃﾙ",
+      "en": "I shouldn't be only talking to"
+    },
+    {
+      "id": 519,
+      "kind": "say",
+      "jp": "場合じｬﾅｲﾖﾅ､確ｶﾆ･･･｡",
+      "en": "Madoka-chan, really..."
+    },
+    {
+      "id": 520,
+      "kind": "say",
+      "jp": "｢ｿｳだ､ママが探ｼﾃﾀﾖ｡",
+      "en": "Oh yeah, mom was looking for you."
+    },
+    {
+      "id": 521,
+      "kind": "say",
+      "jp": "入口ﾉ所で｣",
+      "en": "At the entrance."
+    },
+    {
+      "id": 522,
+      "kind": "say",
+      "jp": "｢ｴ････････｣",
+      "en": "Eh..."
+    },
+    {
+      "id": 523,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 524,
+      "kind": "say",
+      "jp": "｢･･････ｴﾍﾍｪ｣",
+      "en": "...Hehe."
+    },
+    {
+      "id": 525,
+      "kind": "say",
+      "jp": "･･･黙ｯﾃ遊びﾆ出ﾀﾅ､ｺﾉ顔ﾊ｡",
+      "en": "...She snuck out to play, I know"
+    },
+    {
+      "id": 526,
+      "kind": "say",
+      "jp": "｢ﾁｬﾝﾄ､どｺﾆｲﾙｯﾃ",
+      "en": "that face."
+    },
+    {
+      "id": 527,
+      "kind": "say",
+      "jp": "言ﾜﾅｷｬ駄目だぞ?｣",
+      "en": "You have to tell them where you are,"
+    },
+    {
+      "id": 528,
+      "kind": "say",
+      "jp": "｢ﾊｧｰｲ｣",
+      "en": "okay?"
+    },
+    {
+      "id": 529,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･｣",
+      "en": "Okay."
+    },
+    {
+      "id": 530,
+      "kind": "say",
+      "jp": "｢･･･ｱ､ｽﾐﾏｾﾝ｡",
+      "en": "Wait... oh, sorry."
+    },
+    {
+      "id": 531,
+      "kind": "say",
+      "jp": "何ｶメールが･･･｣",
+      "en": "I got an email..."
+    },
+    {
+      "id": 532,
+      "kind": "say",
+      "jp": "携帯ﾆメールが入ｯﾀﾗｼｲ｡",
+      "en": "Looks like an email on her phone."
+    },
+    {
+      "id": 533,
+      "kind": "say",
+      "jp": "仕事ﾉ用件ｶﾅ･･･｡",
+      "en": "Work-related, maybe?"
+    },
+    {
+      "id": 534,
+      "kind": "say",
+      "jp": "話ｼ聞ｸﾉﾊﾏﾀﾆｽﾙｶ｡",
+      "en": "I'll ask later."
+    },
+    {
+      "id": 535,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱﾈ､ﾏどｶﾁｬﾝ｣",
+      "en": "See you later, Madoka-chan."
+    },
+    {
+      "id": 536,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾏﾀﾈｰ｣",
+      "en": "Yeah, see you later!"
+    }
+  ]
+}

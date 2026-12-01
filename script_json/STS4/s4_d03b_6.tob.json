@@ -1,0 +1,3743 @@
+{
+  "source": "STS4.DAT/s4_d03b_6.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･クマ付ﾏどｶ付",
+      "en": "- With Bear, With Madoka"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･クマ付ﾏどｶﾅｼ",
+      "en": "- With Bear, No Madoka"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･クマ無ﾏどｶ付",
+      "en": "- No Bear, With Madoka"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･クマ無哲平",
+      "en": "- No Bear, Teppei"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･クマ無3階",
+      "en": "- No Bear, 3F"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･クマ無4階",
+      "en": "- No Bear, 4F"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･クマ無他ﾉ階",
+      "en": "- No Bear, Other Floor"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･ﾊﾔｶｯﾀ",
+      "en": "- Was Early"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･ｵｿｶｯﾀ",
+      "en": "- Was Late"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･ﾊﾔｶｯﾀ",
+      "en": "- Was Early"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･ｵｿｶｯﾀ",
+      "en": "- Was Late"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢･･･ﾏどｶﾁｬﾝ､",
+      "en": "...Madoka-chan,"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "ｵ部屋ﾆ戻ｯﾃﾐﾖｳｶ｣",
+      "en": "let's head back to your room."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ﾓｼｶｼﾀﾗ入ﾚ違ｲﾆﾅｯﾃ",
+      "en": "Maybe we just missed each other,"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ先ﾆ帰ｯﾃﾙｶﾓｼﾚﾅｲｶﾗ｣",
+      "en": "and Luke is already back."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢でﾓ････｣",
+      "en": "But..."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢ﾓｳ暗ｸﾅﾙｶﾗ､ママが心配ｽﾙｼ｡",
+      "en": "It's getting late, and Mom is worried."
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "ﾓｼ帰ｯﾃﾅｶｯﾀﾗ､ｵ兄ﾁｬﾝﾏﾀ",
+      "en": "If he's not back, big bro will"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "{捜/ｻが}ｼﾆ行ｯﾃｱげﾙｶﾗ､ﾈ?｣",
+      "en": "go help you look for him again, okay?"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢･････････ｳﾝ｣",
+      "en": "...Okay."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "{渋々/ｼぶｼぶ}ﾄｲｳ感じだｯﾀが､ﾏどｶﾁｬﾝﾊ",
+      "en": "She looked a bit reluctant, but"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "{頷/ｳﾅず}ｲﾃｸﾚﾀ｡",
+      "en": "Madoka-chan gave a small nod."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "ｹど､今ﾆﾓ泣ｷｿｳﾅ顔ｦｼﾃｲﾙ｡",
+      "en": "Yet, she still looked like she might cry."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "（困ｯﾀﾅ･･･一体どｺﾆ",
+      "en": "(Man... Where on earth"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ｲｯﾁｬｯﾀﾝだﾛｳ･･･）",
+      "en": "could they have gone...)"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ルークﾓ､陣堂先生ﾓ｡",
+      "en": "Both Luke and Mr. Jindo."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "べｿｦｶｸﾏどｶﾁｬﾝﾉ手ｦ引ｲﾃ､病室ﾍ",
+      "en": "I took tearful Madoka-chan by the hand"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "戻ﾙ･･･｡",
+      "en": "and headed back to the room..."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢･･･ｱｯ､ﾏどｶ!｣",
+      "en": "...Ah, Madoka!"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ﾙﾄ､ﾔｯぱﾘ心配ｼﾃｲﾀﾗｼｲ",
+      "en": "As we returned, Lizzie-san rushed over,"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "リジーｻﾝが飛ﾝでｷﾀ｡",
+      "en": "having clearly been worried."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ママー､ﾙｰｸﾝｲﾀﾉｰ｣",
+      "en": "Mama, I found Luke-kun!"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "｢ｱﾗ､本当･･･ﾖｶｯﾀﾜﾈｪ｣",
+      "en": "Oh, really... I'm so glad."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢真神ｻﾝ､ｲﾂﾓｽﾐﾏｾﾝ｡",
+      "en": "Magami-san, thank you so much."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ﾏﾀｵ世話ﾆﾅｯﾃｼﾏｯﾃ･･･｣",
+      "en": "Sorry to keep troubling you..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢ｲｲｴ､見ﾂｶｯﾃﾖｶｯﾀでｽﾈ｣",
+      "en": "No problem, I'm glad we found him."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "{恐縮/ｷｮｳｼｭｸ}ｽﾙリジーｻﾝﾆ､笑顔で答ｴﾙﾄ",
+      "en": "I smiled back at the flustered Lizzie-san,"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝがﾁｮｯﾄ得意ｿｳﾆ言ｳ｡",
+      "en": "and Madoka-chan chimed in proudly."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢ｵ兄ﾁｬﾝﾈｰ､",
+      "en": "Big bro here,"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "探偵ｻﾝだｶﾗ{捜/ｻが}ｽﾉ上手ﾅﾝだｯﾃ｡",
+      "en": "he's a detective so he's great at searching."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝﾓｽぐ見ﾂｶｯﾀﾓﾝﾈ｣",
+      "en": "That's why we found Luke-kun right away!"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ｴｪ? 探偵ｻﾝｯﾃ･･･｣",
+      "en": "Eh? A detective..."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢ｱ､本当ﾅﾝでｽ｡",
+      "en": "Ah, it's true."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "俺､探偵事務所ﾆ勤ﾒﾃﾏｼﾃ｣",
+      "en": "I work at a detective agency."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "｢ﾏｱ､ｿｳだｯﾀﾝでｽｶ?",
+      "en": "My, is that right?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "ﾃｯｷﾘ学生ｻﾝだﾄ思ｯﾃﾏｼﾀ｣",
+      "en": "I took you for a student."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢ｲﾔ､年ﾊ大差ﾅｲでｽﾖ｡",
+      "en": "Well, not much age difference."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ﾏだ23だｼ{駆/ｶ}ｹ出ｼﾅﾝでｽｹど｣",
+      "en": "I'm only 23 and still a rookie, though."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢でﾓﾈ､ｽごｲﾝだﾖｰ｡",
+      "en": "But he's amazing!"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝがﾏどｶﾉ事呼ﾝでﾙﾉ",
+      "en": "Big bro noticed when Luke-kun"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝが気がﾂｲﾃﾈ｣",
+      "en": "was calling out to Madoka."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢ルークが?｣",
+      "en": "Luke did?"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢ｿｳだﾖ､ｿﾚでﾈ､",
+      "en": "Yeah! And then,"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ｱｯﾁﾉ方じｬﾅｲｶﾅｰｯﾃ見ﾀﾗ",
+      "en": "he looked over that way and"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝがｲﾀﾝだﾖ｣",
+      "en": "there Luke-kun was!"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "（･･･ｿｳｲｳ事ﾆｼﾃｵｲﾃ下ｻｲ）",
+      "en": "(...Let's just go with that story)"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ｷｮﾄﾝﾄｽﾙリジーｻﾝﾆ目で合図ｽﾙﾄ､",
+      "en": "I gave a subtle look to puzzled Lizzie-san,"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "納得ｼﾀﾖｳﾆ{微笑/ﾎﾎｴ}ﾝでｸﾚﾀ｡",
+      "en": "and she gave me an understanding smile."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾉ､じｬｱﾏどｶﾓ一緒ﾆ",
+      "en": "Is that so? So Madoka found him"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "見ﾂｹﾀﾉﾈ｣",
+      "en": "together with him, then."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿｳﾅﾉｰ｣",
+      "en": "Yup, that's right!"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "嬉ｼｿｳﾆ言ｲﾅがﾗ､ﾏどｶﾁｬﾝﾊ熊ﾄ",
+      "en": "Smiling happily, Madoka-chan climbed"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "一緒ﾆベッドﾆﾊｲ上がﾙ｡",
+      "en": "onto the bed with the bear."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢･･･ｱﾗ､どｳｼﾀﾉｺﾚ?｣",
+      "en": "...Oh, what happened here?"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ルークﾉ右目が無ｸﾅｯﾃｲﾙ事ﾆ気付ｲﾃ",
+      "en": "Noticing Luke's missing right eye,"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "リジーｻﾝが首ｦｶｼげﾙ｡",
+      "en": "Lizzie-san tilted her head."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ､{怪/ｹ}{我/が}ｼﾃﾙﾉ･･･｣",
+      "en": "Luke-kun got hurt..."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ不安ｿｳﾅ顔で､ﾏどｶﾁｬﾝﾊ",
+      "en": "With a slightly uneasy expression,"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "俺ｦ見上げﾙ｡",
+      "en": "Madoka-chan looked up at me."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢見ﾂｹﾀ時､ﾓｳｿｳﾅｯﾃ",
+      "en": "He was already like that when"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ﾀﾝでｽﾖ･･･｡",
+      "en": "I found him..."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "部屋ﾆ落ﾁﾃﾀﾘｼﾏｾﾝﾖﾈ｣",
+      "en": "It wasn't dropped in the room, was it?"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｴｴ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "見ﾅｶｯﾀでｽｹど･･･｣",
+      "en": "I didn't see it, but..."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ､治ﾙﾝでｼｮ?｣",
+      "en": "Luke-kun will get better, right?"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "会話ｦ聞ｲﾃﾏどｶﾁｬﾝがﾏﾀ泣ｷｿｳﾅ",
+      "en": "Hearing our exchange, Madoka-chan"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "顔ﾆﾅﾙ｡",
+      "en": "looked ready to cry again."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢ｱ､ｳﾝ治ｾﾙﾖ｣",
+      "en": "Ah, yeah, he can be fixed."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢若林先生ﾆ診ﾃﾓﾗｯﾀﾗ治ﾙ?｣",
+      "en": "Will Dr. Wakabayashi fix him?"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｰﾄ､若林先生ﾊ",
+      "en": "U-Um, Dr. Wakabayashi is a"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "人間ﾉｵ医者ｻﾝだｶﾗ熊ﾊ･･･｣",
+      "en": "human doctor, so for a bear..."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢じｬｱ､熊ﾉｵ医者ｻﾝﾆ",
+      "en": "Then do we have to take him"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "連ﾚﾃｯﾃｱげﾅｲﾄ駄目?｣",
+      "en": "to a bear doctor?"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳだﾈ･･･｣",
+      "en": "R-Right..."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "熊ﾉｵ医者ｻﾝ･･･｡",
+      "en": "A bear doctor..."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "ﾄ､ｲｳﾖﾘ人形ﾉ修理が出来ﾙ人ｶ｡",
+      "en": "Or rather, someone who repairs dolls."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ｿﾉ前ﾆ､右目ﾉパーツｦ{捜/ｻが}ｽｶ､どｺｶｶﾗ",
+      "en": "Before that, I need to find the right eye"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "調達ｼﾅｲﾄ駄目だﾅ｡",
+      "en": "part or source a replacement."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢･･･熊ﾉｵ医者ｻﾝｯﾃ",
+      "en": "...Where is this bear"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "どｺﾆｲﾙﾉｫ･･･?｣",
+      "en": "doctor, anyway...?"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｯﾄ､ｿﾚﾊﾈ･･･｣",
+      "en": "U-Um, well that is..."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ﾏﾀ泣ｷｿｳﾆﾅﾙﾏどｶﾁｬﾝｦ､困ｯﾀ",
+      "en": "Lizzie-san tried to calm tearful Madoka"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "顔でリジーｻﾝがﾅだﾒﾖｳﾄｽﾙ｡",
+      "en": "with a troubled expression."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "･･･ｺｺﾊﾔｯぱﾘ､ｱﾉ人ﾆ頼ﾙｼｶ",
+      "en": "...I suppose I'll have to rely"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ﾅｲだﾛｳﾅ｡",
+      "en": "on that person here."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢だ､大丈夫!",
+      "en": "D-Don't worry!"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ知ｯﾃﾙｶﾗ｣",
+      "en": "Big bro knows a guy."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢本当?｣",
+      "en": "Really?"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ぱｯﾄﾏどｶﾁｬﾝが飛びﾂｸﾖｳﾆｺｯﾁｦ",
+      "en": "Madoka-chan eagerly turned to look"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "見ﾙ｡",
+      "en": "at me."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "リジーｻﾝﾓ驚ｲﾀ顔ｦｽﾙが､ｿﾁﾗﾆﾊ",
+      "en": "Lizzie-san looked surprised, but I waved"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "後で説明ｼﾏｽ､ﾄｺｯｿﾘ下ﾉ方で手ｦ",
+      "en": "my hand low out of sight to say"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "振ｯﾃｵｲﾀ｡",
+      "en": "I'd explain later."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｴｰﾄでﾓ､",
+      "en": "Yeah, though it's"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ遠ｲｶﾗﾙｰｸﾝ連ﾚﾃ行ｯﾃ",
+      "en": "a bit far, so we'll have to take"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "ｱげﾅｲﾄ駄目ﾅﾝだｹど｣",
+      "en": "Luke-kun there."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "実際ﾆﾊ歩ｲﾃｲｹﾙ距離だｹど｡",
+      "en": "Though it was actually walkable."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが一緒ﾆ行ｷﾀｲﾄｶ言ｲ出ｽﾄ",
+      "en": "If Madoka-chan said she wanted to go"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "大変ﾅﾉで遠ｲ事ﾆｼﾃｵｸ｡",
+      "en": "too, it'd be trouble, so it was far away."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝ､入院ｽﾙﾉ?｣",
+      "en": "...Is Luke-kun going to the hospital?"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢ｳｰﾝ､診察ｼﾃﾓﾗﾜﾅｲﾄ",
+      "en": "Hmm, won't know till he's checked,"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲｹど､寂ｼｲ?｣",
+      "en": "but will you be lonely?"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢･･･････寂ｼｲ｣",
+      "en": "...A little."
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ｼｮげﾀ様子で､ﾏどｶﾁｬﾝﾊ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "Looking downcast, Madoka-chan nodded."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "ﾔばｲ､ﾏﾀ泣ｲﾁｬｳｶﾅ､ﾄ思ｯﾃ",
+      "en": "Oh no, is she gonna cry again, I thought,"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "俺ﾊリジーｻﾝﾄ顔ｦ見合ﾜｾﾀ｡",
+      "en": "as I exchanged glances with Lizzie-san."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢･･･でﾓ､{我慢/がﾏﾝ}ｽﾙ｣",
+      "en": "...But, I'll endure it."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "ｼｶｼ､ﾏどｶﾁｬﾝﾊｵずｵずﾄ俺ﾆ",
+      "en": "However, Madoka-chan hesitantly"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "ルークｦ差ｼ出ｼﾀ｡",
+      "en": "held out Luke to me."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢預ｶﾗｾﾃｸﾚﾙ?｣",
+      "en": "Will you let me hold onto him?"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･｡",
+      "en": "Yeah..."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ､一緒ﾆ{捜/ｻが}ｼﾃｸﾚﾀｶﾗ｣",
+      "en": "Big bro helped search with me, after all."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "どｳﾔﾗ､信用ｼﾃｸﾚﾃｲﾙﾗｼｲ｡",
+      "en": "Seems she trusted me."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "ｶﾅﾘ責任重大だﾅ､ｺﾚﾊ｡",
+      "en": "That's a pretty heavy responsibility."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "（頼ﾐﾏｽﾖ､成美ｻﾝ･･･）",
+      "en": "(I'm counting on you, Narumi...)"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "普段ﾊﾄﾓｶｸ､女ﾉ子ﾔ子供ﾆﾊｹｯｺｳ",
+      "en": "She might be a handful normally, but she's"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "優ｼｲｶﾗｿﾉ点ﾊ俺ﾓ信用ｼﾃﾙﾝだｹど｡",
+      "en": "nice to kids, so I trust her on that."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳ｡",
+      "en": "Thanks."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "ﾁｬﾝﾄ治ｼﾃﾓﾗｳｶﾗﾈ｣",
+      "en": "I'll make sure he gets fixed right."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "｢ｳﾝ!",
+      "en": "Yeah!"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "ﾏどｶ､泣ｶﾅｲで待ｯﾃﾙｶﾗｯﾃ",
+      "en": "Tell the bear doctor Madoka will"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "熊ﾉｵ医者ｻﾝﾆ言ｯﾃﾈ｣",
+      "en": "wait without crying."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､言ｯﾄｸﾖ｡",
+      "en": "Got it, I'll tell him."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ待ｯﾃﾃﾈ｣",
+      "en": "Just wait a little longer, okay?"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "｢ﾊｰｲ､ばｲばｲｵ兄ﾁｬﾝ｣",
+      "en": "Okay, bye-bye big bro!"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "{名/ﾅ}{残/ごﾘ}惜ｼｿｳﾅﾏどｶﾁｬﾝﾆ答ｴﾃ､",
+      "en": "Answering the reluctant Madoka-chan,"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ルークｦ預ｶﾙ｡",
+      "en": "I took custody of Luke."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "ドアﾉ所ﾏで送ｯﾃｸﾚﾀリジーｻﾝが､",
+      "en": "Lizzie-san, who saw me to the door,"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ﾓﾉ問ｲﾀげﾅ顔ｦｼﾃｲﾀ｡",
+      "en": "wore a questioning look."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ｿﾘｬｿｳだﾛｳﾅ｡",
+      "en": "Can't blame her."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢知ﾘ合ｲﾆ､アンティークショップﾉ",
+      "en": "I know an antique shop manager,"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "店長がｲﾙﾝで､同じパーツが手ﾆ入ﾙｶ",
+      "en": "so I'll go ask if we can get"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "聞ｲﾃﾐﾏｽﾖ｣",
+      "en": "the same parts."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳ言ｳ意味だｯﾀﾝでｽﾈ｣",
+      "en": "Ah, so that's what you meant."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "小声で耳打ﾁｽﾙ俺ﾆ､リジーｻﾝﾊﾎｯﾄ",
+      "en": "Lizzie-san nodded in relief at my whisper."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "ｼﾀﾖｳﾆ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "You've helped us with everything,"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢何ｶﾗ何ﾏでｼﾃｲﾀだｲﾃ､",
+      "en": "truly..."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "本当ﾆ･･･｣",
+      "en": "Ah, it's fine."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｲﾝでｽﾖ｡",
+      "en": "Don't worry about it."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "気ﾆｼﾅｲで下ｻｲ｣",
+      "en": "Well then, I'll be taking him."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ､ｵ預ｶﾘｼﾏｽ｣",
+      "en": "Yes, please take care of him."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾖﾛｼｸｵ願ｲｼﾏｽ｣",
+      "en": "I greeted Lizzie-san, hugged the bear,"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "リジーｻﾝﾆ{挨拶/ｱｲｻﾂ}ｼﾃ､熊ｦ抱ｲﾃ病室ｦ",
+      "en": "and left the room."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "出ﾀ｡",
+      "en": "Hello there."
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "As I knocked and peeked into the room,"
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "ノックｼﾃ病室ｦﾉぞｲﾃﾐﾙﾄ､ﾁｮｳど",
+      "en": "Lizzie-san happened to be"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "中ｶﾗ出ﾃ来ﾙﾄｺﾛだｯﾀリジーｻﾝが",
+      "en": "coming out and poked her head out."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "顔ｦ出ｼﾀ｡",
+      "en": "Ah, Magami-san... Oh!"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢ｱ､真神ｻﾝ･･･ｱﾗ!｣",
+      "en": "I found this dropped in the backyard,"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "｢ｺﾚ､裏庭ﾆ落ﾁﾃﾀﾝでｽｹど",
+      "en": "but... Where is Madoka-chan?"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "･･･ﾏどｶﾁｬﾝﾊ?｣",
+      "en": "That's strange..."
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "｢変でｽﾈ･･･",
+      "en": "She went out to look for Luke, too,"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "ｱﾉ子ﾓルークｦ探ｼﾆ行ｯﾃﾀ",
+      "en": "so she should be..."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "ﾊずﾅﾝでｽｹど･･･｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "Yes, she said she'd look for him"
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "｢ｴｴ､診察ﾉ前ﾆ",
+      "en": "since she left him with Mr. Jindo"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "陣堂先生ﾆ預ｹﾀｶﾗ探ｼﾃ来ﾙ",
+      "en": "before her checkup..."
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾝでｽｹど･･･｣",
+      "en": "With Mr. Jindo?"
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢陣堂先生ﾆ?｣",
+      "en": "She hasn't returned yet,"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "｢戻ｯﾃｺﾅｲﾝで､",
+      "en": "so I was about to go look for her."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "{捜/ｻが}ｼﾆ行ｺｳﾄ思ｯﾃﾀﾝでｽ｣",
+      "en": "Sorry, but could you wait"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝｹど､ﾁｮｯﾄ",
+      "en": "here for a bit?"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "待ｯﾃﾃｱげﾃ下ｻｲﾏｽｶ?｣",
+      "en": "Ah, sure."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｲでｽﾖ｣",
+      "en": "With that, Lizzie-san trotted"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､ﾄリジーｻﾝﾊ小走ﾘﾆ部屋ｦ",
+      "en": "out of the room."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "出ﾃ行ｯﾀ｡",
+      "en": "She really went looking, huh, Madoka."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ{捜/ｻが}ｼﾃﾀﾝだﾅ､ﾏどｶﾁｬﾝ｡",
+      "en": "If she sees his right eye is gone,"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "右目が無ｸﾅｯﾃﾙﾉ見ﾀﾗ､泣ｷ出ｼ",
+      "en": "she might burst into tears..."
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "ﾁｬｳﾝじｬﾅｲｶﾅｧ･･･｡",
+      "en": "(Doesn't look like it's in the room...)"
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "（部屋ﾆﾊﾅｲﾐﾀｲだｼ･･･）",
+      "en": "I casually checked around the shelves,"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "ｿﾚﾄﾅｸ棚ﾉ上ﾅﾝｶｦ見回ｼﾃﾐﾀが､",
+      "en": "but the missing right eye wasn't there."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "取ﾚﾀ右目ﾊﾅｲﾖｳだｯﾀ｡",
+      "en": "After waiting a short while,"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "ｼばﾗｸ待ｯﾃｲﾙﾄ､リジーｻﾝﾊｽぐﾆ",
+      "en": "Lizzie-san quickly brought Madoka back."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ連ﾚﾃ戻ｯﾃｷﾀ｡",
+      "en": "Sorry to keep you waiting."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "｢ｵ待ﾀｾｼﾏｼﾀ｡",
+      "en": "Look, Madoka. Big bro brought"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "ﾎﾗ､ﾏどｶ｡ｵ兄ﾁｬﾝが",
+      "en": "him back for you."
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "届ｹﾃ下ｻｯﾀﾜﾖ｣",
+      "en": "Luke-kun!"
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ!｣",
+      "en": "Madoka came running, having"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "どｳﾔﾗ{既/ｽで}ﾆ泣ｷじｬｸｯﾃｲﾀﾗｼｲ",
+      "en": "apparently been crying already."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが飛ﾝでｸﾙ｡",
+      "en": "Here you go, Madoka-chan."
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾏどｶﾁｬﾝ｣",
+      "en": "It's Luke-kun!"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝだｰ!",
+      "en": "Thank you, big bro!"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ､ｱﾘがﾄｰ!｣",
+      "en": "She hugged the bear and rubbed her cheek."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "受ｹ取ｯﾀ熊ｦ抱ｷｼﾒﾃ､{頬/ﾎｵ}ずﾘｽﾙ｡",
+      "en": "...However, she soon noticed the change."
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "･･･が､ｽぐﾆ{異変/ｲﾍﾝ}ﾆ気付ｲﾃｼﾏｯﾀ｡",
+      "en": "...Luke-kun, what happened!?"
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝ､どｳｼﾀﾉ!?",
+      "en": "Big bro, Luke-kun is hurt!"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "ｵﾆｲﾁｬﾝ､ﾙｰｸﾝ{怪/ｹ}{我/が}ｼﾃﾙﾖｫ!｣",
+      "en": "Ah, well..."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢ｱ､ｳﾝ･･･",
+      "en": "He was already hurt when"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝが見ﾂｹﾀ時､ﾓｳ",
+      "en": "big bro found him..."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "{怪/ｹ}{我/が}ｼﾃﾀﾝだﾖ･･･｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢ｴｴｰ?",
+      "en": "Why, why is that?"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "どｳｼﾃ､どｳｼﾃｰ?｣",
+      "en": "Ah, figures it'd come to this..."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "ﾔ､ﾔｯぱﾘｺｳﾅｯﾀｶ･･･｡",
+      "en": "Madoka-chan whimpered and"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ半べｿｦｶｲﾃ､ルークｦ",
+      "en": "clutched Luke tight."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "抱ｷｼﾒﾙ｡",
+      "en": "Umm... Even Luke doesn't"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･･ルークﾓ",
+      "en": "remember how he got hurt."
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "どｳｼﾃ{怪/ｹ}{我/が}ｼﾀｶ覚ｴﾃﾅｲﾝだｯﾃ｣",
+      "en": "Is that true, Luke-kun?"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾉ､ﾙｰｸﾝ?",
+      "en": "What should I do... Will he heal?"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "どｳｼﾖｳ･･治ﾙﾉ､{怪/ｹ}{我/が}治ﾙ?｣",
+      "en": "Umm..."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ･･･｣",
+      "en": "As long as we have the right eye part,"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "右目ﾉパーツｻｴｱﾚば､ﾂｹ直ｽﾉﾊ",
+      "en": "putting it back should be easy, but..."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ｽぐ出来ﾙﾊずだｹど･･･｡",
+      "en": "(...Should I ask her?)"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "（･･･聞ｲﾃﾐﾙｶ）",
+      "en": "What should I do... Luke-kun..."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢どｳｼﾖｫ･･･ﾙｰｸﾝ･･･｣",
+      "en": "Oh, that's right, an acquaintance"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "｢ｿｳだ､ｵ兄ﾁｬﾝﾉ友達ﾆ",
+      "en": "of mine is a bear doctor."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "熊ﾉｵ医者ｻﾝがｲﾙﾖ｣",
+      "en": "...Really?"
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "｢･･･本当?｣",
+      "en": "Yeah, if you let him take a look,"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿﾉ人ﾆ診ﾃﾓﾗｯﾀﾗ",
+      "en": "he might get better."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "治ﾙｶﾓ知ﾚﾅｲﾖ｣",
+      "en": "She wouldn't get an antique shop,"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "{骨董屋/ｺｯﾄｳﾔ}ﾄｶ言ｯﾃﾓﾜｶﾗﾅｲだﾛｳｶﾗ､",
+      "en": "so I'll make up a mystery job for now."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "ｺﾉ場だｹ謎ﾉ職業ﾆｼﾃｼﾏｳ｡",
+      "en": "Well, Narumi won't mind for a kid."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ﾏｱ､子供相手ﾅﾗ成美ｻﾝﾓ怒ﾙﾏｲ｡",
+      "en": "Really!? Will he fix him?"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "｢本当!? 治ｼﾃｸﾚﾙ?",
+      "en": "Is that person better than Dr. Wakabayashi?"
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "ｿﾉﾋﾄ､若林先生ﾖﾘ上手?｣",
+      "en": "M-Madoka, Dr. Wakabayashi"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "｢ﾏ､ﾏどｶ､若林先生ﾊ",
+      "en": "is a human doctor."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "人間ﾉｵ医者ｻﾝﾅﾉﾖ｣",
+      "en": "Does Luke-kun need to be seen"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝﾊ､熊ﾉｵ医者ｻﾝﾆ",
+      "en": "by a bear doctor?"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "診ﾃﾓﾗﾜﾅｲﾄ､だﾒ?｣",
+      "en": "Yeah, so will you leave him"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢ｳﾝ､だｶﾗｵ兄ﾁｬﾝﾆ",
+      "en": "with big bro?"
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "預ｹﾃｸﾚﾙ?｣",
+      "en": "..."
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "..."
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "...For how long?"
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢･････どﾚｸﾗｲ?｣",
+      "en": "Hard to let go, naturally."
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "ｻｽがﾆ手放ｽﾉﾊ{辛/ﾂﾗ}ｲﾉだﾛｳ｡",
+      "en": "Madoka-chan hugged Luke tighter"
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ､ｻｯｷﾖﾘ強ｸルークｦ",
+      "en": "than before and looked up at me."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "抱ｷｼﾒﾃ俺ｦ見上げﾙ｡",
+      "en": "Well, we won't know until"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ､ｿﾚﾊ診察ｼﾃﾐﾅｲﾄ",
+      "en": "he's examined, but..."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲﾝだｹど･･･｣",
+      "en": "Does he need to stay?"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "｢入院ｽﾙ?｣",
+      "en": "I'll ask him to make sure"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢ﾅﾙべｸｼﾅｲでｽﾑﾖｳﾆ",
+      "en": "he doesn't have to if possible."
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "頼ﾝでﾐﾃｱげﾙﾖ｣",
+      "en": "Um, that bear doctor..."
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢ｱﾉ､熊ﾉｵ医者ｻﾝｯﾃ･･･｣",
+      "en": "My acquaintance is the"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢知ﾘ合ｲﾆアンティークショップﾉ",
+      "en": "manager of an antique shop."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "店長がｲﾙﾝでｽ｣",
+      "en": "Ah, is that so..."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "Lizzie-san, who had been perplexed,"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "{困惑/ｺﾝﾜｸ}ｼﾃｲﾀリジーｻﾝが､ﾔｯﾄ納得ｼﾀ",
+      "en": "finally nodded in understanding."
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "ﾖｳﾆ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "Must've wondered what was going on."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "ｿﾘｬ､何事ｶﾄ思ｳﾖﾅ｡",
+      "en": "What's an antique?"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "｢ｱﾝﾃｰｸｯﾃ何?｣",
+      "en": "Ah, well, it's someone who specializes"
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｴｯﾄ､ﾙｰｸﾝﾐﾀｲﾅ子ｦ",
+      "en": "in looking after kids like Luke-kun."
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "専門ﾆ見ﾃｸﾚﾙ人だﾖ｣",
+      "en": "Will that person"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢ｿﾉ人だｯﾀﾗ､",
+      "en": "fix Luke-kun?"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ治ｼﾃｸﾚﾙ?｣",
+      "en": "Y-Yup, he'll be fine."
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢ｳ､ｳﾝ､大丈夫だﾖ｣",
+      "en": "She said it might be antique spirits before."
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "前ﾆスピリットでアンティークｶﾓ",
+      "en": "It's pretty sad for Luke-kun"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲｯﾃ言ｯﾃﾀｼ｡",
+      "en": "to stay hurt, right?"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "｢{怪/ｹ}{我/が}ｼﾀﾏﾝﾏじｬ､",
+      "en": "...Yeah..."
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝﾓ{可哀想/ｶﾜｲｿｳ}だｼ､ﾈ?｣",
+      "en": "Don't worry, he'll definitely heal."
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "｢･･････ｳﾝ････｣",
+      "en": "..."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "｢大丈夫､ｷｯﾄ治ﾙｶﾗ｣",
+      "en": "...Well..."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "...Madoka will endure it..."
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "｢･･････じｬｱ･･･｣",
+      "en": "It must have been a very tough choice"
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢･･･ﾏどｶ､{我/が}{慢/ﾏﾝ}ｽﾙ･･･｣",
+      "en": "for Madoka-chan, as she sadly"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾆﾄｯﾃﾊｽごｸ{辛/ﾂﾗ}ｲ決断",
+      "en": "held out the bear."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ﾅﾉだﾛｳ､落ﾁ込ﾝだ様子で熊ｦ差ｼ出ｼ",
+      "en": "Thanks, I'll make sure"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "ﾃｸﾚﾀ｡",
+      "en": "he gets fixed up."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳ､ｷｯﾄ",
+      "en": "Yup, really, really,"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "治ｼﾃﾓﾗｯﾃｱげﾙｶﾗﾈ｣",
+      "en": "make sure you fix him! Promise?"
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "｢ｳﾝ､本当ﾆ本当ﾆ､",
+      "en": "Yup, I promise."
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "絶対治ｼﾃﾈ? 約束だﾖ｣",
+      "en": "She still looked tearful, but she"
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢ｳﾝ､約束ｽﾙﾖ｣",
+      "en": "handed over the bear for now."
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "べｿｦｶｲﾀﾏﾏだｯﾀが､ﾄﾘｱｴず熊ﾊ",
+      "en": "Thank you so much..."
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "預ｹﾃｸﾚﾀ｡",
+      "en": "Helping us out with everything..."
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､本当ﾆ･･･｡",
+      "en": "No, don't worry about it."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "何ｶﾗ何ﾏでｵ世話ﾆﾅｯﾃ･･･｣",
+      "en": "Well then..."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢ｲｴ､気ﾆｼﾅｲで下ｻｲ｡",
+      "en": "Big bro, please okay?"
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ･･･｣",
+      "en": "Yeah, see you later, Madoka-chan."
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "｢ｵﾆｲﾁｬﾝ､ｵ願ｲﾈ?｣",
+      "en": "Saying goodbye to the anxious Madoka-chan,"
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾏﾀﾈ､ﾏどｶﾁｬﾝ｣",
+      "en": "I took the bear and left the room..."
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "不安ｿｳﾅﾏどｶﾁｬﾝﾆ別ﾚｦ告げﾃ､",
+      "en": "...Ah, Madoka!"
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "熊ｦ預ｶｯﾃ病室ｦ出ﾙ･･･｡",
+      "en": "As we returned, Lizzie-san rushed over,"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "｢･･･ｱｯ､ﾏどｶ!｣",
+      "en": "having clearly been worried."
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ﾙﾄ､ﾔｯぱﾘ心配ｼﾃｲﾀﾗｼｲ",
+      "en": "Mama, I found Luke-kun!"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "リジーｻﾝが飛ﾝでｷﾀ｡",
+      "en": "Oh, really... I'm so glad."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "｢ママー､ﾙｰｸﾝｲﾀﾉｰ｣",
+      "en": "Magami-san, thank you so much."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢ｱﾗ､本当･･･ﾖｶｯﾀﾜﾈｪ｣",
+      "en": "Sorry to keep troubling you..."
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "｢真神ｻﾝ､ｲﾂﾓｽﾐﾏｾﾝ｡",
+      "en": "No problem, I'm glad we found him."
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "ﾏﾀｵ世話ﾆﾅｯﾃｼﾏｯﾃ･･･｣",
+      "en": "But..."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "｢ｲｲｴ､見ﾂｶｯﾃﾖｶｯﾀでｽﾈ｣",
+      "en": "Luke-kun is hurt..."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "｢でﾓﾈ･･･",
+      "en": "Eh? Oh, really?"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ､{怪/ｹ}{我/が}ｼﾃﾙﾉ･･･｣",
+      "en": "With a slightly uneasy expression,"
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢ｴ? ｱﾗ､本当｣",
+      "en": "Madoka-chan looked up at me."
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ不安ｿｳﾅ顔で､ﾏどｶﾁｬﾝﾊ",
+      "en": "He was already like that when"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "俺ｦ見上げﾙ｡",
+      "en": "I found him..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢見ﾂｹﾀ時､ﾓｳｿｳﾅｯﾃ",
+      "en": "It wasn't dropped in the room, was it?"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "ﾀﾝでｽﾖ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "部屋ﾆ落ﾁﾃﾀﾘｼﾏｾﾝﾖﾈ｣",
+      "en": "I didn't see it, but..."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "｢ｴｴ･･･｡",
+      "en": "Luke-kun will get better, right?"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "見ﾅｶｯﾀでｽｹど･･･｣",
+      "en": "Hearing our exchange, Madoka-chan"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ､治ﾙﾝでｼｮ?｣",
+      "en": "looked ready to cry again."
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "会話ｦ聞ｲﾃﾏどｶﾁｬﾝがﾏﾀ泣ｷｿｳﾅ",
+      "en": "Ah, yeah, he can be fixed."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "顔ﾆﾅﾙ｡",
+      "en": "Will Dr. Wakabayashi fix him?"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "｢ｱ､ｳﾝ治ｾﾙﾖ｣",
+      "en": "U-Um, Dr. Wakabayashi is a"
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢若林先生ﾆ診ﾃﾓﾗｯﾀﾗ治ﾙ?｣",
+      "en": "human doctor, so for a bear..."
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｰﾄ､若林先生ﾊ",
+      "en": "Then do we have to take him"
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "人間ﾉｵ医者ｻﾝだｶﾗ熊ﾊ･･･｣",
+      "en": "to a bear doctor?"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "｢じｬｱ､熊ﾉｵ医者ｻﾝﾆ",
+      "en": "R-Right..."
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "連ﾚﾃｯﾃｱげﾅｲﾄ駄目?｣",
+      "en": "A bear doctor..."
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳだﾈ･･･｣",
+      "en": "Or rather, someone who repairs dolls."
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "熊ﾉｵ医者ｻﾝ･･･｡",
+      "en": "Before that, I need to find the right eye"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "ﾄ､ｲｳﾖﾘ人形ﾉ修理が出来ﾙ人ｶ｡",
+      "en": "part or source a replacement."
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ｿﾉ前ﾆ､右目ﾉパーツｦ{捜/ｻが}ｽｶ､どｺｶｶﾗ",
+      "en": "...Where is this bear"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "調達ｼﾅｲﾄ駄目だﾅ｡",
+      "en": "doctor, anyway...?"
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢･･･熊ﾉｵ医者ｻﾝｯﾃ",
+      "en": "U-Um, well that is..."
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "どｺﾆｲﾙﾉｫ･･･?｣",
+      "en": "Lizzie-san tried to calm tearful Madoka"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｯﾄ､ｿﾚﾊﾈ･･･｣",
+      "en": "with a troubled expression."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "ﾏﾀ泣ｷｿｳﾆﾅﾙﾏどｶﾁｬﾝｦ､困ｯﾀ",
+      "en": "...I suppose I'll have to rely"
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "顔でリジーｻﾝがﾅだﾒﾖｳﾄｽﾙ｡",
+      "en": "on that person here."
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "･･･ｺｺﾊﾔｯぱﾘ､ｱﾉ人ﾆ頼ﾙｼｶ",
+      "en": "D-Don't worry!"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "ﾅｲだﾛｳﾅ｡",
+      "en": "Big bro knows a guy."
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "｢だ､大丈夫!",
+      "en": "Really?"
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ知ｯﾃﾙｶﾗ｣",
+      "en": "Madoka-chan eagerly turned to look"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "｢本当?｣",
+      "en": "at me."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "ぱｯﾄﾏどｶﾁｬﾝが飛びﾂｸﾖｳﾆｺｯﾁｦ",
+      "en": "Lizzie-san looked surprised, but I waved"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "見ﾙ｡",
+      "en": "my hand low out of sight to say"
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "リジーｻﾝﾓ驚ｲﾀ顔ｦｽﾙが､ｿﾁﾗﾆﾊ",
+      "en": "I'd explain later."
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "後で説明ｼﾏｽ､ﾄｺｯｿﾘ下ﾉ方で手ｦ",
+      "en": "Yeah, though it's"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "振ｯﾃｵｲﾀ｡",
+      "en": "a bit far, so we'll have to take"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｴｰﾄでﾓ､",
+      "en": "Luke-kun there."
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ遠ｲｶﾗﾙｰｸﾝ連ﾚﾃ行ｯﾃ",
+      "en": "Though it was actually walkable."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "ｱげﾅｲﾄ駄目ﾅﾝだｹど｣",
+      "en": "If Madoka-chan said she wanted to go"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "実際ﾆﾊ歩ｲﾃｲｹﾙ距離だｹど｡",
+      "en": "too, it'd be trouble, so it was far away."
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが一緒ﾆ行ｷﾀｲﾄｶ言ｲ出ｽﾄ",
+      "en": "...Is Luke-kun going to the hospital?"
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "大変ﾅﾉで遠ｲ事ﾆｼﾃｵｸ｡",
+      "en": "Hmm, won't know till he's checked,"
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝ､入院ｽﾙﾉ?｣",
+      "en": "but will you be lonely?"
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "｢ｳｰﾝ､診察ｼﾃﾓﾗﾜﾅｲﾄ",
+      "en": "..."
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲｹど､寂ｼｲ?｣",
+      "en": "..."
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "...A little."
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "Looking downcast, Madoka-chan nodded."
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢･･･････寂ｼｲ｣",
+      "en": "Oh no, is she gonna cry again, I thought,"
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "ｼｮげﾀ様子で､ﾏどｶﾁｬﾝﾊ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "as I exchanged glances with Lizzie-san."
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "ﾔばｲ､ﾏﾀ泣ｲﾁｬｳｶﾅ､ﾄ思ｯﾃ",
+      "en": "...But, I'll endure it."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "俺ﾊリジーｻﾝﾄ顔ｦ見合ﾜｾﾀ｡",
+      "en": "However, Madoka-chan hesitantly"
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "｢･･･でﾓ､{我/が}{慢/ﾏﾝ}ｽﾙ｣",
+      "en": "held out Luke to me."
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "ｼｶｼ､ﾏどｶﾁｬﾝﾊｵずｵずﾄ俺ﾆ",
+      "en": "Will you let me hold onto him?"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "ルークｦ差ｼ出ｼﾀ｡",
+      "en": "Yeah..."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢預ｶﾗｾﾃｸﾚﾙ?｣",
+      "en": "Big bro helped search with me, after all."
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･｡",
+      "en": "Seems she trusted me."
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ､一緒ﾆ{捜/ｻが}ｼﾃｸﾚﾀｶﾗ｣",
+      "en": "That's a pretty heavy responsibility."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "どｳﾔﾗ､信用ｼﾃｸﾚﾃｲﾙﾗｼｲ｡",
+      "en": "(I'm counting on you, Narumi...)"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "ｶﾅﾘ責任重大だﾅ､ｺﾚﾊ｡",
+      "en": "She might be a handful normally, but she's"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "（頼ﾐﾏｽﾖ､成美ｻﾝ･･･）",
+      "en": "nice to kids, so I trust her on that."
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "普段ﾊﾄﾓｶｸ､女ﾉ子ﾔ子供ﾆﾊｹｯｺｳ",
+      "en": "Thanks."
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "優ｼｲｶﾗｿﾉ点ﾊ俺ﾓ信用ｼﾃﾙﾝだｹど｡",
+      "en": "I'll make sure he gets fixed right."
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳ｡",
+      "en": "Yeah!"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "ﾁｬﾝﾄ治ｼﾃﾓﾗｳｶﾗﾈ｣",
+      "en": "Tell the bear doctor Madoka will"
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "｢ｳﾝ!",
+      "en": "wait without crying."
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "ﾏどｶ､泣ｶﾅｲで待ｯﾃﾙｶﾗｯﾃ",
+      "en": "Got it, I'll tell him."
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "熊ﾉｵ医者ｻﾝﾆ言ｯﾃﾈ｣",
+      "en": "Just wait a little longer, okay?"
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､言ｯﾄｸﾖ｡",
+      "en": "Okay, bye-bye big bro!"
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ待ｯﾃﾃﾈ｣",
+      "en": "Answering the reluctant Madoka-chan,"
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "｢ﾊｰｲ､ばｲばｲｵ兄ﾁｬﾝ｣",
+      "en": "I took custody of Luke."
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "{名/ﾅ}{残/ごﾘ}惜ｼｿｳﾅﾏどｶﾁｬﾝﾆ答ｴﾃ､",
+      "en": "Lizzie-san, who saw me to the door,"
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "ルークｦ預ｶﾙ｡",
+      "en": "wore a questioning look."
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "ドアﾉ所ﾏで送ｯﾃｸﾚﾀリジーｻﾝが､",
+      "en": "Can't blame her."
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "ﾓﾉ問ｲﾀげﾅ顔ｦｼﾃｲﾀ｡",
+      "en": "I know an antique shop manager,"
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "ｿﾘｬｿｳだﾛｳﾅ｡",
+      "en": "so I'll go ask if we can get"
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "｢知ﾘ合ｲﾆ､アンティークショップﾉ",
+      "en": "the same parts."
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "店長がｲﾙﾝで､同じパーツが手ﾆ入ﾙｶ",
+      "en": "Ah, so that's what you meant."
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "聞ｲﾃﾐﾏｽﾖ｣",
+      "en": "Lizzie-san nodded in relief at my whisper."
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳ言ｳ意味だｯﾀﾝでｽﾈ｣",
+      "en": "You've helped us with everything,"
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "小声で耳打ﾁｽﾙ俺ﾆ､リジーｻﾝﾊﾎｯﾄ",
+      "en": "truly..."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "ｼﾀﾖｳﾆ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "Ah, it's fine."
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "｢何ｶﾗ何ﾏでｼﾃｲﾀだｲﾃ､",
+      "en": "Don't worry about it."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "本当ﾆ･･･｣",
+      "en": "Well then, I'll be taking him."
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｲﾝでｽﾖ｡",
+      "en": "Yes, please take care of him."
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "気ﾆｼﾅｲで下ｻｲ｣",
+      "en": "I greeted Lizzie-san, hugged the bear,"
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ､ｵ預ｶﾘｼﾏｽ｣",
+      "en": "and left the room."
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾖﾛｼｸｵ願ｲｼﾏｽ｣",
+      "en": "Hello there."
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "リジーｻﾝﾆ{挨拶/ｱｲｻﾂ}ｼﾃ､熊ｦ抱ｲﾃ病室ｦ",
+      "en": "As I knocked and peeked into the room,"
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "出ﾀ｡",
+      "en": "Lizzie-san happened to be"
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "coming out and poked her head out."
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "ノックｼﾃ病室ｦﾉぞｲﾃﾐﾙﾄ､ﾁｮｳど",
+      "en": "Ah, Magami-san... Oh!"
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "中ｶﾗ出ﾃ来ﾙﾄｺﾛだｯﾀリジーｻﾝが",
+      "en": "I found this dropped in the backyard,"
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "顔ｦ出ｼﾀ｡",
+      "en": "but... Where is Madoka-chan?"
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "｢ｱ､真神ｻﾝ･･･ｱﾗ!｣",
+      "en": "That's strange..."
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "｢ｺﾚ､裏庭ﾆ落ﾁﾃﾀﾝでｽｹど",
+      "en": "She went out to look for Luke, too,"
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "･･･ﾏどｶﾁｬﾝﾊ?｣",
+      "en": "so she should be..."
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢変でｽﾈ･･･",
+      "en": "Is that so?"
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "ｱﾉ子ﾓルークｦ探ｼﾆ行ｯﾃﾀ",
+      "en": "Yes, she said she'd look for him"
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "ﾊずﾅﾝでｽｹど･･･｣",
+      "en": "since she left him with Mr. Jindo"
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "before her checkup..."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "｢ｴｴ､診察ﾉ前ﾆ",
+      "en": "With Mr. Jindo?"
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "陣堂先生ﾆ預ｹﾀｶﾗ探ｼﾃ来ﾙ",
+      "en": "She hasn't returned yet,"
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾝでｽｹど･･･｣",
+      "en": "so I was about to go look for her."
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "｢陣堂先生ﾆ?｣",
+      "en": "Sorry, but could you wait"
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "｢戻ｯﾃｺﾅｲﾝで､",
+      "en": "here for a bit?"
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "{捜/ｻが}ｼﾆ行ｺｳﾄ思ｯﾃﾀﾝでｽ｣",
+      "en": "Ah, sure."
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝｹど､ﾁｮｯﾄ",
+      "en": "With that, Lizzie-san trotted"
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "待ｯﾃﾃｱげﾃ下ｻｲﾏｽｶ?｣",
+      "en": "out of the room."
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｲでｽﾖ｣",
+      "en": "She really went looking, huh, Madoka."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､ﾄリジーｻﾝﾊ小走ﾘﾆ部屋ｦ",
+      "en": "If she sees his right eye is gone,"
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "出ﾃ行ｯﾀ｡",
+      "en": "she might burst into tears..."
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ{捜/ｻが}ｼﾃﾀﾝだﾅ､ﾏどｶﾁｬﾝ｡",
+      "en": "(Doesn't look like it's in the room...)"
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "右目が無ｸﾅｯﾃﾙﾉ見ﾀﾗ､泣ｷ出ｼ",
+      "en": "I casually checked around the shelves,"
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "ﾁｬｳﾝじｬﾅｲｶﾅｧ･･･｡",
+      "en": "but the missing right eye wasn't there."
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "（部屋ﾆﾊﾅｲﾐﾀｲだｼ･･･）",
+      "en": "After waiting a short while,"
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "ｿﾚﾄﾅｸ棚ﾉ上ﾅﾝｶｦ見回ｼﾃﾐﾀが､",
+      "en": "Lizzie-san quickly brought Madoka back."
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "取ﾚﾀ右目ﾊﾅｲﾖｳだｯﾀ｡",
+      "en": "Sorry to keep you waiting."
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "ｼばﾗｸ待ｯﾃｲﾙﾄ､リジーｻﾝﾊｽぐﾆ",
+      "en": "Look, Madoka. Big bro brought"
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ連ﾚﾃ戻ｯﾃｷﾀ｡",
+      "en": "him back for you."
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "｢ｵ待ﾀｾｼﾏｼﾀ｡",
+      "en": "Luke-kun!"
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "ﾎﾗ､ﾏどｶ｡ｵ兄ﾁｬﾝが",
+      "en": "Madoka came running, having"
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "届ｹﾃ下ｻｯﾀﾜﾖ｣",
+      "en": "apparently been crying already."
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ!｣",
+      "en": "Here you go, Madoka-chan."
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "どｳﾔﾗ{既/ｽで}ﾆ泣ｷじｬｸｯﾃｲﾀﾗｼｲ",
+      "en": "It's Luke-kun!"
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが飛ﾝでｸﾙ｡",
+      "en": "Thank you, big bro!"
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾏどｶﾁｬﾝ｣",
+      "en": "She hugged the bear and rubbed her cheek."
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝだｰ!",
+      "en": "...However, she soon noticed the change."
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝ､ｱﾘがﾄｰ!｣",
+      "en": "...Luke-kun, what happened!?"
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "受ｹ取ｯﾀ熊ｦ抱ｷｼﾒﾃ､{頬/ﾎｵ}ずﾘｽﾙ｡",
+      "en": "Big bro, Luke-kun is hurt!"
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "･･･が､ｽぐﾆ{異変/ｲﾍﾝ}ﾆ気付ｲﾃｼﾏｯﾀ｡",
+      "en": "Ah, well..."
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝ､どｳｼﾀﾉ!?",
+      "en": "He was already hurt when"
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "ｵﾆｲﾁｬﾝ､ﾙｰｸﾝ{怪/ｹ}{我/が}ｼﾃﾙﾖｫ!｣",
+      "en": "big bro found him..."
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "｢ｱ､ｳﾝ･･･",
+      "en": "Eh?"
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "ｵ兄ﾁｬﾝが見ﾂｹﾀ時､ﾓｳ",
+      "en": "Why, why is that?"
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "{怪/ｹ}{我/が}ｼﾃﾀﾝだﾖ･･･｣",
+      "en": "Ah, figures it'd come to this..."
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "｢ｴｴｰ?",
+      "en": "Madoka-chan whimpered and"
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "どｳｼﾃ､どｳｼﾃｰ?｣",
+      "en": "clutched Luke tight."
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "ﾔ､ﾔｯぱﾘｺｳﾅｯﾀｶ･･･｡",
+      "en": "Umm... Even Luke doesn't"
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ半べｿｦｶｲﾃ､ルークｦ",
+      "en": "remember how he got hurt."
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "抱ｷｼﾒﾙ｡",
+      "en": "Is that true, Luke-kun?"
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･･ルークﾓ",
+      "en": "What should I do... Will he heal?"
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "どｳｼﾃ{怪/ｹ}{我/が}ｼﾀｶ覚ｴﾃﾅｲﾝだｯﾃ｣",
+      "en": "Umm..."
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾉ､ﾙｰｸﾝ?",
+      "en": "As long as we have the right eye part,"
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "どｳｼﾖｳ･･治ﾙﾉ､{怪/ｹ}{我/が}治ﾙ?｣",
+      "en": "putting it back should be easy, but..."
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ･･･｣",
+      "en": "(...Should I ask her?)"
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "右目ﾉパーツｻｴｱﾚば､ﾂｹ直ｽﾉﾊ",
+      "en": "What should I do... Luke-kun..."
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "ｽぐ出来ﾙﾊずだｹど･･･｡",
+      "en": "Um, well, an acquaintance"
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "（･･･聞ｲﾃﾐﾙｶ）",
+      "en": "of mine is a bear doctor,"
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "｢どｳｼﾖｫ･･･ﾙｰｸﾝ･･･｣",
+      "en": "should I have him take a look?"
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｯﾄﾈ､ｵﾆｲﾁｬﾝﾉ",
+      "en": "She wouldn't get an antique shop,"
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "知ﾘ合ｲﾆ熊ﾉｵ医者ｻﾝがｲﾙｶﾗ､",
+      "en": "so I'll make up a mystery job for now."
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "診ﾃﾓﾗｯﾃｱげﾖｳｶ?｣",
+      "en": "Well, Narumi won't mind for a kid."
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "{骨董/ｺｯﾄｳ}{屋/ﾔ}ﾄｶ言ｯﾃﾓﾜｶﾗﾅｲだﾛｳｶﾗ､",
+      "en": "Really!? Will he fix him?"
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "ｺﾉ場だｹ謎ﾉ職業ﾆｼﾃｼﾏｳ｡",
+      "en": "Is that person better than Dr. Wakabayashi?"
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "ﾏｱ､子供相手ﾅﾗ成美ｻﾝﾓ怒ﾙﾏｲ｡",
+      "en": "M-Madoka, Dr. Wakabayashi"
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "｢本当!? 治ｼﾃｸﾚﾙ?",
+      "en": "is a human doctor."
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "ｿﾉﾋﾄ､若林先生ﾖﾘ上手?｣",
+      "en": "Does Luke-kun need to be seen"
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "｢ﾏ､ﾏどｶ､若林先生ﾊ",
+      "en": "by a bear doctor?"
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "人間ﾉｵ医者ｻﾝﾅﾉﾖ｣",
+      "en": "Yeah, so will you leave him"
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝﾊ､熊ﾉｵ医者ｻﾝﾆ",
+      "en": "with big bro?"
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "診ﾃﾓﾗﾜﾅｲﾄ､だﾒ?｣",
+      "en": "..."
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "｢ｳﾝ､だｶﾗｵ兄ﾁｬﾝﾆ",
+      "en": "..."
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "預ｹﾃｸﾚﾙ?｣",
+      "en": "...For how long?"
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "Hard to let go, naturally."
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "Madoka-chan hugged Luke tighter"
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "｢･････どﾚｸﾗｲ?｣",
+      "en": "than before and looked up at me."
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "ｻｽがﾆ手放ｽﾉﾊ{辛/ﾂﾗ}ｲﾉだﾛｳ｡",
+      "en": "Well, we won't know until"
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ､ｻｯｷﾖﾘ強ｸルークｦ",
+      "en": "he's examined, but..."
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "抱ｷｼﾒﾃ俺ｦ見上げﾙ｡",
+      "en": "Does he need to stay?"
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ､ｿﾚﾊ診察ｼﾃﾐﾅｲﾄ",
+      "en": "I'll ask him to make sure"
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲﾝだｹど･･･｣",
+      "en": "he doesn't have to if possible."
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "｢入院ｽﾙ?｣",
+      "en": "Um, that bear doctor..."
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "｢ﾅ､ﾅﾙべｸｼﾅｲでｽﾑﾖｳﾆ",
+      "en": "My acquaintance is the"
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "頼ﾝでﾐﾃｱげﾙﾖ｣",
+      "en": "manager of an antique shop."
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "｢ｱﾉ､熊ﾉｵ医者ｻﾝｯﾃ･･･｣",
+      "en": "Ah, is that so..."
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "｢知ﾘ合ｲﾆアンティークショップﾉ",
+      "en": "Lizzie-san, who had been perplexed,"
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "店長がｲﾙﾝでｽ｣",
+      "en": "finally nodded in understanding."
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "Must've wondered what was going on."
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "{困惑/ｺﾝﾜｸ}ｼﾃｲﾀリジーｻﾝが､ﾔｯﾄ納得ｼﾀ",
+      "en": "What's an antique?"
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "ﾖｳﾆ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "Ah, well, it's someone who specializes"
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "ｿﾘｬ､何事ｶﾄ思ｳﾖﾅ｡",
+      "en": "in looking after kids like Luke-kun."
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "｢ｱﾝﾃｰｸｯﾃ何?｣",
+      "en": "Will that person"
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｴｯﾄ､ﾙｰｸﾝﾐﾀｲﾅ子ｦ",
+      "en": "fix Luke-kun?"
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "専門ﾆ見ﾃｸﾚﾙ人だﾖ｣",
+      "en": "Y-Yup, he'll be fine."
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "｢ｿﾉ人だｯﾀﾗ､",
+      "en": "She said it might be antique spirits before."
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ治ｼﾃｸﾚﾙ?｣",
+      "en": "..."
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "｢ｳ､ｳﾝ､大丈夫だﾖ｣",
+      "en": "...Well..."
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "前ﾆスピリットでアンティークｶﾓ",
+      "en": "...Madoka will endure it..."
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲｯﾃ言ｯﾃﾀｼ｡",
+      "en": "It must have been a very tough choice"
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "for Madoka-chan, as she sadly"
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "｢･･････じｬｱ･･･｣",
+      "en": "held out the bear."
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "｢･･･ﾏどｶ､{我/が}{慢/ﾏﾝ}ｽﾙ･･･｣",
+      "en": "Thanks, I'll make sure"
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾆﾄｯﾃﾊｽごｸ{辛/ﾂﾗ}ｲ決断",
+      "en": "he gets fixed up."
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "ﾅﾉだﾛｳ､落ﾁ込ﾝだ様子で熊ｦ差ｼ出ｼ",
+      "en": "Yup, really, really,"
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "ﾃｸﾚﾀ｡",
+      "en": "make sure you fix him! Promise?"
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳ､ｷｯﾄ",
+      "en": "Yup, I promise."
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "治ｼﾃﾓﾗｯﾃｱげﾙｶﾗﾈ｣",
+      "en": "She still looked tearful, but she"
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "｢ｳﾝ､本当ﾆ本当ﾆ､",
+      "en": "handed over the bear for now."
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "絶対治ｼﾃﾈ? 約束だﾖ｣",
+      "en": "Thank you so much..."
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "｢ｳﾝ､約束ｽﾙﾖ｣",
+      "en": "Helping us out with everything..."
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "べｿｦｶｲﾀﾏﾏだｯﾀが､ﾄﾘｱｴず熊ﾊ",
+      "en": "No, don't worry about it."
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "預ｹﾃｸﾚﾀ｡",
+      "en": "Well then..."
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､本当ﾆ･･･｡",
+      "en": "Big bro, please okay?"
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "何ｶﾗ何ﾏでｵ世話ﾆﾅｯﾃ･･･｣",
+      "en": "Yeah, see you later, Madoka-chan."
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "｢ｲｴ､気ﾆｼﾅｲで下ｻｲ｡",
+      "en": "Saying goodbye to the anxious Madoka-chan,"
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ･･･｣",
+      "en": "I took the bear and left the room..."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "｢ｵﾆｲﾁｬﾝ､ｵ願ｲﾈ?｣",
+      "en": "...Ah, Madoka!"
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾏﾀﾈ､ﾏどｶﾁｬﾝ｣",
+      "en": "As we returned, Lizzie-san rushed over,"
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "不安ｿｳﾅﾏどｶﾁｬﾝﾆ別ﾚｦ告げﾃ､",
+      "en": "having clearly been worried."
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "熊ｦ預ｶｯﾃ病室ｦ出ﾙ･･･｡",
+      "en": "Mama... Where is Luke-kun...?"
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "｢ｱ､ﾏどｶ!｣",
+      "en": "Ah..."
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ｯﾃｸﾙﾄ､ﾔﾊﾘ心配ｼﾃｲﾀ",
+      "en": "Returning to the room, as expected"
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "ﾗｼｲリジーｻﾝが飛ﾝでｸﾙ｡",
+      "en": "a worried Lizzy comes rushing over."
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "｢ママｧ･･･ﾙｰｸﾝﾊｧ?｣",
+      "en": "Mama... Where is Lou?"
+    },
+    {
+      "id": 510,
+      "kind": "say",
+      "jp": "｢ｱ･･･｡",
+      "en": "Ah..."
+    },
+    {
+      "id": 511,
+      "kind": "say",
+      "jp": "ルークﾈ､ﾏだ帰ｯﾃｷﾃﾅｲﾉﾖ･･･｣",
+      "en": "Luke still hasn't come back yet...\""
+    },
+    {
+      "id": 512,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ{慰/ﾅぐｻ}ﾒﾅがﾗ､リジーｻﾝﾊ",
+      "en": "Lizzie comforted Madoka with a"
+    },
+    {
+      "id": 513,
+      "kind": "say",
+      "jp": "困ｯﾀ顔ｦｽﾙ｡",
+      "en": "troubled expression on her face."
+    },
+    {
+      "id": 514,
+      "kind": "say",
+      "jp": "｢･･･ﾙｰｸﾝ･･･",
+      "en": "\"--Luke..."
+    },
+    {
+      "id": 515,
+      "kind": "say",
+      "jp": "ｵﾆｲﾁｬﾝ､ﾙｰｸﾝｲﾅｲｯﾃｪ･･･｣",
+      "en": "Big bro says Luke isn't here...\""
+    },
+    {
+      "id": 516,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳｶｧ､ﾏだ帰ｯﾃﾅｲﾝだ｣",
+      "en": "\"I-Is that so, he's still not back?\""
+    },
+    {
+      "id": 517,
+      "kind": "say",
+      "jp": "｢ｱ､ｱﾉ､真神ｻﾝ",
+      "en": "\"U-Um, Magami-san,"
+    },
+    {
+      "id": 518,
+      "kind": "say",
+      "jp": "ｲﾂﾓｽﾐﾏｾﾝ･･･｣",
+      "en": "thank you as always...\""
+    },
+    {
+      "id": 519,
+      "kind": "say",
+      "jp": "｢ｲｴｿﾝﾅ､ｺﾁﾗｺｿ､",
+      "en": "\"No, not at all. I should be"
+    },
+    {
+      "id": 520,
+      "kind": "say",
+      "jp": "ｵ役ﾆ立ﾃﾅｸﾃ･･･｣",
+      "en": "saying sorry for not helping...\""
+    },
+    {
+      "id": 521,
+      "kind": "say",
+      "jp": "リジーｻﾝﾄ2人ｼﾃ､互ｲﾆ{恐縮/ｷｮｳｼｭｸ}ｼｱｳ｡",
+      "en": "Lizzie and I both felt awkward."
+    },
+    {
+      "id": 522,
+      "kind": "say",
+      "jp": "｢どｺｲｯﾁｬｯﾀﾉｫ･･･｡",
+      "en": "\"Where did he go...?"
+    },
+    {
+      "id": 523,
+      "kind": "say",
+      "jp": "ﾙｰｸｩﾝ､どｺｫ･･･｣",
+      "en": "Luke, where are you...?\""
+    },
+    {
+      "id": 524,
+      "kind": "say",
+      "jp": "半べｿｦｶｲﾃｲﾀﾏどｶﾁｬﾝﾊ､ﾏﾀ",
+      "en": "Madoka, who was on the verge of tears,"
+    },
+    {
+      "id": 525,
+      "kind": "say",
+      "jp": "泣ｷ出ｼﾃｼﾏｯﾀ｡",
+      "en": "started crying again."
+    },
+    {
+      "id": 526,
+      "kind": "say",
+      "jp": "｢泣ｶﾅｲで､ﾏどｶ｡",
+      "en": "\"Don't cry, Madoka."
+    },
+    {
+      "id": 527,
+      "kind": "say",
+      "jp": "看護婦ｻﾝﾆﾓ間違ｯﾃ届ｲﾃﾅｲｶ",
+      "en": "I'll go ask the nurses if it was"
+    },
+    {
+      "id": 528,
+      "kind": "say",
+      "jp": "聞ｲﾃﾐﾃｱげﾙｶﾗ･･･｣",
+      "en": "mistakenly turned in somewhere...\""
+    },
+    {
+      "id": 529,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｵ兄ﾁｬﾝﾓ､",
+      "en": "\"Yeah. Big bro will search"
+    },
+    {
+      "id": 530,
+      "kind": "say",
+      "jp": "帰ﾙ前ﾆﾓｳﾁｮｯﾄ{捜/ｻが}ｼﾃｷﾃ",
+      "en": "a bit more before he leaves,"
+    },
+    {
+      "id": 531,
+      "kind": "say",
+      "jp": "ｱげﾙｶﾗ､ﾈ?｣",
+      "en": "so okay?\""
+    },
+    {
+      "id": 532,
+      "kind": "say",
+      "jp": "｢ｳｯ･･ｳﾝ･･･",
+      "en": "\"Ulp... Yeah..."
+    },
+    {
+      "id": 533,
+      "kind": "say",
+      "jp": "{捜/ｻが}ｼﾃ･･･ﾙｰｸﾝ･･･｣",
+      "en": "Search... Luke...\""
+    },
+    {
+      "id": 534,
+      "kind": "say",
+      "jp": "{頷/ｳﾅず}ｲﾃﾊｸﾚﾙが､ﾏどｶﾁｬﾝﾊ",
+      "en": "She nodded, but Madoka wouldn't"
+    },
+    {
+      "id": 535,
+      "kind": "say",
+      "jp": "泣ｷﾔﾏﾅｲ｡",
+      "en": "stop crying."
+    },
+    {
+      "id": 536,
+      "kind": "say",
+      "jp": "困ｯﾀﾅ･･･｡",
+      "en": "What a tough spot..."
+    },
+    {
+      "id": 537,
+      "kind": "say",
+      "jp": "｢{捜/ｻが}ｼﾃ､ｵﾆｲﾁｬﾝ･･･",
+      "en": "\"Search for him, big bro..."
+    },
+    {
+      "id": 538,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ寂ｼがｯﾃﾙﾖｫ･･･｣",
+      "en": "Luke is feeling lonely...\""
+    },
+    {
+      "id": 539,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾜｶｯﾀ､{捜/ｻが}ｼﾃｸﾙﾖ｡",
+      "en": "\"Yeah, I got it. I'll go look."
+    },
+    {
+      "id": 540,
+      "kind": "say",
+      "jp": "ｿﾚじｬ､リジーｻﾝ･･･｣",
+      "en": "Well then, Lizzie...\""
+    },
+    {
+      "id": 541,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､ｵ願ｲｼﾏｽ｣",
+      "en": "\"Please, I'm counting on you.\""
+    },
+    {
+      "id": 542,
+      "kind": "say",
+      "jp": "泣ｷじｬｸﾙﾏどｶﾁｬﾝｦリジーｻﾝﾆ",
+      "en": "Leaving the sobbing Madoka to Lizzie,"
+    },
+    {
+      "id": 543,
+      "kind": "say",
+      "jp": "任ｾﾃ､俺ﾊ病室ｦ出ﾀ｡",
+      "en": "I left the hospital room."
+    },
+    {
+      "id": 544,
+      "kind": "say",
+      "jp": "（困ｯﾀﾅ･･･｡",
+      "en": "(This is tough..."
+    },
+    {
+      "id": 545,
+      "kind": "say",
+      "jp": "どｺｲｯﾁｬｯﾀﾝだﾛｳ･･･）",
+      "en": "Where on earth did he go...)"
+    },
+    {
+      "id": 546,
+      "kind": "say",
+      "jp": "ｿｳ思ｲﾅがﾗ廊下ｦ歩ｲﾃｲｸﾄ､",
+      "en": "As I walked down the hall thinking that,"
+    },
+    {
+      "id": 547,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ奥ﾉ方ﾉ階段ﾉ近ｸが騒がｼｲ｡",
+      "en": "the stairs ahead seemed quite noisy."
+    },
+    {
+      "id": 548,
+      "kind": "say",
+      "jp": "何ｶｱｯﾀﾉｶﾅ･･･｡",
+      "en": "Did something happen...?"
+    },
+    {
+      "id": 549,
+      "kind": "say",
+      "jp": "和田ｻﾝがｲﾀﾉで近寄ｯﾃ聞ｲﾃﾐﾀ｡",
+      "en": "Tadokoro was there, so I asked him."
+    },
+    {
+      "id": 550,
+      "kind": "say",
+      "jp": "｢･･･何ｶｱｯﾀﾝでｽｶ?｣",
+      "en": "\"Is something the matter?\""
+    },
+    {
+      "id": 551,
+      "kind": "say",
+      "jp": "｢ｱ､ﾁｮｯﾄ事故がｱｯﾃ･･･｡",
+      "en": "\"Ah, there was a bit of an accident..."
+    },
+    {
+      "id": 552,
+      "kind": "say",
+      "jp": "子供達が見ﾆ行ｶﾅｲﾖｳﾆ注意ﾆ来ﾀﾝでｽ｣",
+      "en": "I'm warning kids not to go look.\""
+    },
+    {
+      "id": 553,
+      "kind": "say",
+      "jp": "｢事故?｣",
+      "en": "\"An accident?\""
+    },
+    {
+      "id": 554,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴ･･･｡",
+      "en": "\"Y-Yes..."
+    },
+    {
+      "id": 555,
+      "kind": "say",
+      "jp": "ｺﾉ下で､ﾁｮｯﾄ･･･｣",
+      "en": "Down below here, a bit of...\""
+    },
+    {
+      "id": 556,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ歯切ﾚが悪ｲ｡",
+      "en": "He was being evasive."
+    },
+    {
+      "id": 557,
+      "kind": "say",
+      "jp": "ｺﾉ下ｯﾃﾁｮｳど哲平ﾉ部屋がｱﾙ辺ﾘ",
+      "en": "Right below here should be around"
+    },
+    {
+      "id": 558,
+      "kind": "say",
+      "jp": "ﾅﾝじｬｱ･･･｡",
+      "en": "Teppei's room, though..."
+    },
+    {
+      "id": 559,
+      "kind": "say",
+      "jp": "（･･･ﾅﾝｶ気ﾆﾅﾙﾅ｡",
+      "en": "(...I'm kind of curious."
+    },
+    {
+      "id": 560,
+      "kind": "say",
+      "jp": "降ﾘﾃ見ﾆ行ｯﾃﾐﾖｳ･･･）",
+      "en": "Let's go down and take a look...)"
+    },
+    {
+      "id": 561,
+      "kind": "say",
+      "jp": "（ﾄﾘｱｴず､哲平ﾉ部屋ﾆ",
+      "en": "(First, I'll drop by"
+    },
+    {
+      "id": 562,
+      "kind": "say",
+      "jp": "寄ｯﾃｲｺｳｶﾅ･･･）",
+      "en": "Teppei's room...)"
+    },
+    {
+      "id": 563,
+      "kind": "say",
+      "jp": "ｿｳ思ｲﾅがﾗ廊下ｦ歩ｲﾃｲｸﾄ､",
+      "en": "As I walked down the hall thinking that,"
+    },
+    {
+      "id": 564,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ奥ﾉ方ﾉ階段ﾉ近ｸが騒がｼｲ｡",
+      "en": "the stairs ahead seemed quite noisy."
+    },
+    {
+      "id": 565,
+      "kind": "say",
+      "jp": "何ｶｱｯﾀﾉｶﾅ･･･｡",
+      "en": "Did something happen...?"
+    },
+    {
+      "id": 566,
+      "kind": "say",
+      "jp": "和田ｻﾝがｲﾀﾉで近寄ｯﾃ聞ｲﾃﾐﾀ｡",
+      "en": "Tadokoro was there, so I asked him."
+    },
+    {
+      "id": 567,
+      "kind": "say",
+      "jp": "｢･･･何ｶｱｯﾀﾝでｽｶ?｣",
+      "en": "\"Is something the matter?\""
+    },
+    {
+      "id": 568,
+      "kind": "say",
+      "jp": "｢ｱ､ﾁｮｯﾄ事故がｱｯﾃ･･･｡",
+      "en": "\"Ah, there was a bit of an accident..."
+    },
+    {
+      "id": 569,
+      "kind": "say",
+      "jp": "子供達が見ﾆ行ｶﾅｲﾖｳﾆ注意ﾆ来ﾀﾝでｽ｣",
+      "en": "I'm warning kids not to go look.\""
+    },
+    {
+      "id": 570,
+      "kind": "say",
+      "jp": "｢事故?｣",
+      "en": "\"An accident?\""
+    },
+    {
+      "id": 571,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴ･･･｡",
+      "en": "\"Y-Yes..."
+    },
+    {
+      "id": 572,
+      "kind": "say",
+      "jp": "ｺﾉ下で､ﾁｮｯﾄ･･･｣",
+      "en": "Down below here, a bit of...\""
+    },
+    {
+      "id": 573,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ歯切ﾚが悪ｲ｡",
+      "en": "He was being evasive."
+    },
+    {
+      "id": 574,
+      "kind": "say",
+      "jp": "ｺﾉ下ｯﾃﾁｮｳど哲平ﾉ部屋がｱﾙ辺ﾘ",
+      "en": "Right below here should be around"
+    },
+    {
+      "id": 575,
+      "kind": "say",
+      "jp": "ﾅﾝじｬｱ･･･｡",
+      "en": "Teppei's room, though..."
+    },
+    {
+      "id": 576,
+      "kind": "say",
+      "jp": "（･･･ﾅﾝｶ気ﾆﾅﾙﾅ｡",
+      "en": "(...I'm kind of curious."
+    },
+    {
+      "id": 577,
+      "kind": "say",
+      "jp": "降ﾘﾃ見ﾆ行ｯﾃﾐﾖｳ･･･）",
+      "en": "Let's go down and take a look...)"
+    },
+    {
+      "id": 578,
+      "kind": "say",
+      "jp": "（･･･ｿﾛｿﾛ帰ﾛｳｶﾅ）",
+      "en": "(...Guess I should head back soon.)"
+    },
+    {
+      "id": 579,
+      "kind": "say",
+      "jp": "面会時間ﾓ終ﾜﾘｿｳだｼ｡",
+      "en": "Visiting hours were almost over, too."
+    },
+    {
+      "id": 580,
+      "kind": "say",
+      "jp": "哲平ﾆ帰ﾙｯﾃ{挨拶/ｱｲｻﾂ}ﾆ行ｺｳ｡",
+      "en": "I'll go tell Teppei I'm heading home."
+    },
+    {
+      "id": 581,
+      "kind": "say",
+      "jp": "部屋ﾆ寄ｯﾃﾐﾖｳﾄ､3階ﾉ廊下ﾍ来ﾃ",
+      "en": "Thinking to drop by his room, I came"
+    },
+    {
+      "id": 582,
+      "kind": "say",
+      "jp": "ﾐﾀ｡",
+      "en": "out to the third-floor hallway."
+    },
+    {
+      "id": 583,
+      "kind": "say",
+      "jp": "･･･ﾅぜｶ､哲平ﾉ部屋ﾉ前辺ﾘが",
+      "en": "...For some reason, the area around"
+    },
+    {
+      "id": 584,
+      "kind": "say",
+      "jp": "騒がｼｲ｡",
+      "en": "Teppei's room was noisy."
+    },
+    {
+      "id": 585,
+      "kind": "say",
+      "jp": "（何ｶｱｯﾀ､ﾉｶ･･･?）",
+      "en": "(Did something happen...!?)"
+    },
+    {
+      "id": 586,
+      "kind": "say",
+      "jp": "｢部屋ﾆ戻ｯﾃ!",
+      "en": "\"Get back in your rooms!"
+    },
+    {
+      "id": 587,
+      "kind": "say",
+      "jp": "ｽﾐﾏｾﾝ､部屋ｶﾗでﾅｲで下ｻｲ!｣",
+      "en": "Please, do not come out!\""
+    },
+    {
+      "id": 588,
+      "kind": "say",
+      "jp": "病室前ﾉ階段辺ﾘで､医師が患者達ﾆ",
+      "en": "Near the stairs by the wards, a doctor"
+    },
+    {
+      "id": 589,
+      "kind": "say",
+      "jp": "向ｶｯﾃ部屋ﾆ戻ﾚﾄ叫ﾝでｲﾙ｡",
+      "en": "was shouting at patients to go back inside."
+    },
+    {
+      "id": 590,
+      "kind": "say",
+      "jp": "（何ｶｱｯﾀﾝだ･･!!）",
+      "en": "(What on earth happened...!!)"
+    },
+    {
+      "id": 591,
+      "kind": "say",
+      "jp": "｢ﾎﾝで､",
+      "en": "\"So, did you find any clues?\""
+    },
+    {
+      "id": 592,
+      "kind": "say",
+      "jp": "何ｶ手がｶﾘｱｯﾀｶ?｣",
+      "en": "Did you find any clues?"
+    },
+    {
+      "id": 593,
+      "kind": "say",
+      "jp": "｢ｿﾚがｻｧ･･･｣",
+      "en": "\"Well...\""
+    },
+    {
+      "id": 594,
+      "kind": "say",
+      "jp": "･･･ﾅﾝだ､今ﾉ音｡",
+      "en": "...What was that sound?"
+    },
+    {
+      "id": 595,
+      "kind": "say",
+      "jp": "何ｶでｶｲ物が転がﾘ落ﾁﾃｷﾀﾖｳﾅ物音が",
+      "en": "It sounded like a heavy object rolling"
+    },
+    {
+      "id": 596,
+      "kind": "say",
+      "jp": "外で聞ｺｴﾀ｡",
+      "en": "and falling outside."
+    },
+    {
+      "id": 597,
+      "kind": "say",
+      "jp": "｢ﾅﾝﾔ､今ﾉ?｣",
+      "en": "\"What was that?\""
+    },
+    {
+      "id": 598,
+      "kind": "say",
+      "jp": "｢何ｶ落ﾁﾀﾉｶﾅ?｣",
+      "en": "\"Did something fall?\""
+    },
+    {
+      "id": 599,
+      "kind": "say",
+      "jp": "部屋ﾆｲﾀ全員が聞ｲﾀﾗｼｸ､ﾐﾝﾅ",
+      "en": "Everyone in the room seemed to hear it,"
+    },
+    {
+      "id": 600,
+      "kind": "say",
+      "jp": "妙ﾅ顔ｦｼﾃドアﾉ方ｦ見ﾃｲﾙ｡",
+      "en": "and they all looked toward the door."
+    },
+    {
+      "id": 601,
+      "kind": "say",
+      "jp": "｢ﾁｮｵ､見ﾃｷﾃﾔ恭ﾁｬﾝ｣",
+      "en": "\"Hey, go check it out, Kyosuke.\""
+    },
+    {
+      "id": 602,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾁｮｯﾄ待ｯﾃﾃ｣",
+      "en": "\"Yeah, wait a sec.\""
+    },
+    {
+      "id": 603,
+      "kind": "say",
+      "jp": "俺ﾊ立ﾁ上がｯﾃ､ドアｦ開ｹﾃﾐﾀ｡",
+      "en": "I stood up and opened the door."
+    },
+    {
+      "id": 604,
+      "kind": "say",
+      "jp": "｢ｴｯ!?｣",
+      "en": "\"What!?\""
+    },
+    {
+      "id": 605,
+      "kind": "say",
+      "jp": "目ﾉ前ﾉ階段ﾉ下ﾆ倒ﾚﾃｲﾙﾉﾊ､",
+      "en": "Lying fallen at the foot of the stairs"
+    },
+    {
+      "id": 606,
+      "kind": "say",
+      "jp": "人間だｯﾀ｡",
+      "en": "right before my eyes was a person."
+    },
+    {
+      "id": 607,
+      "kind": "say",
+      "jp": "人が落ﾁﾀﾉｶ･･･!?",
+      "en": "Did someone fall...!?"
+    },
+    {
+      "id": 608,
+      "kind": "say",
+      "jp": "｢ｵｲ､ﾔばｲﾖ人が落ﾁﾀﾝだ!",
+      "en": "\"Hey, this is bad, someone fell!"
+    },
+    {
+      "id": 609,
+      "kind": "say",
+      "jp": "哲平､ナースコール鳴ﾗｼﾃ!｣",
+      "en": "Teppei, ring the nurse call!\""
+    },
+    {
+      "id": 610,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ!｣",
+      "en": "\"Got it!\""
+    },
+    {
+      "id": 611,
+      "kind": "say",
+      "jp": "哲平ﾆ看護婦ｻﾝｦ呼ぶﾖｳ頼ﾝで､俺ﾊ",
+      "en": "Asking Teppei to call a nurse,"
+    },
+    {
+      "id": 612,
+      "kind": "say",
+      "jp": "部屋ｶﾗ飛び出ｼﾀ｡",
+      "en": "I bolted out of the room."
+    },
+    {
+      "id": 613,
+      "kind": "say",
+      "jp": "（･･･ｿﾛｿﾛ戻ﾙｶ）",
+      "en": "(...Guess I should head back soon.)"
+    },
+    {
+      "id": 614,
+      "kind": "say",
+      "jp": "面会時間ﾓ終ﾜﾘｿｳだｼ｡",
+      "en": "Visiting hours were almost over, too."
+    },
+    {
+      "id": 615,
+      "kind": "say",
+      "jp": "ﾁｮｳど3階ﾆｲﾙｼ､哲平ﾉ部屋ﾆ寄ｯﾃ",
+      "en": "Since I'm on the third floor anyway, I'll"
+    },
+    {
+      "id": 616,
+      "kind": "say",
+      "jp": "帰ﾙｯﾃ言ｯﾃ行ｺｳ｡",
+      "en": "drop by Teppei's room to say goodbye."
+    },
+    {
+      "id": 617,
+      "kind": "say",
+      "jp": "｢･･･ｷｬｱｱｱｱｯ!!｣",
+      "en": "\"--Eeeeeeek!!\""
+    },
+    {
+      "id": 618,
+      "kind": "say",
+      "jp": "歩ｷ出ｼﾀ{途/ﾄ}{端/ﾀﾝ}､廊下ﾉ奥ﾉ方で誰ｶが",
+      "en": "The moment I started walking, someone let"
+    },
+    {
+      "id": 619,
+      "kind": "say",
+      "jp": "盛大ﾅ悲鳴ｦ上げﾀ｡",
+      "en": "out a loud shriek from deep down the hall."
+    },
+    {
+      "id": 620,
+      "kind": "say",
+      "jp": "｢何だ･･･?｣",
+      "en": "\"What was... ?\""
+    },
+    {
+      "id": 621,
+      "kind": "say",
+      "jp": "哲平ﾉ部屋ﾉ前辺ﾘだ｡",
+      "en": "It was right around Teppei's room."
+    },
+    {
+      "id": 622,
+      "kind": "say",
+      "jp": "俺ﾊﾄｯｻﾆ走ﾘ出ｼﾀ｡",
+      "en": "I instinctively started running."
+    }
+  ]
+}

@@ -1,0 +1,2387 @@
+{
+  "source": "STS4.DAT/s4_kohno.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "病院ﾉ噂",
+      "en": "Hospital Rumors"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "院長ﾉｺﾄ",
+      "en": "About the Director"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "陣堂ﾉｺﾄ",
+      "en": "About Jindo"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "佐藤ﾉｺﾄ",
+      "en": "About Sato"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "立入禁止ﾉ扉",
+      "en": "The Restricted Door"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "依頼ﾉｺﾄ",
+      "en": "About the Case"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "依頼ﾉｺﾄ",
+      "en": "About the Case"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "ﾏどｶﾉｺﾄ",
+      "en": "About Madoka"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "院長ﾉｺﾄ",
+      "en": "About the Director"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "陣堂ﾉｺﾄ",
+      "en": "About Jindo"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "佐藤ﾉｺﾄ",
+      "en": "About Sato"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "沖山ﾉｺﾄ",
+      "en": "About Okiyama"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "和田ﾉｺﾄ",
+      "en": "About Wada"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "若林ﾉｺﾄ",
+      "en": "About Wakabayashi"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "依頼ﾉｺﾄ",
+      "en": "About the Case"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "ﾏどｶﾉｺﾄ",
+      "en": "About Madoka"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "院長ﾉｺﾄ",
+      "en": "About the Director"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "陣堂ﾉｺﾄ",
+      "en": "About Jindo"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "佐藤ﾉｺﾄ",
+      "en": "About Sato"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "沖山ﾉｺﾄ",
+      "en": "About Okiyama"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "和田ﾉｺﾄ",
+      "en": "About Wada"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "若林ﾉｺﾄ",
+      "en": "About Wakabayashi"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "依頼ﾉｺﾄ",
+      "en": "About the Case"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "･本当ﾆミスだｯﾀﾄ思ｲﾏｽｶ",
+      "en": "Do you really think it was a mistake?"
+    },
+    {
+      "id": 24,
+      "kind": "choice",
+      "jp": "･本当ﾆ事故だｯﾀﾄ思ｲﾏｽｶ",
+      "en": "Do you really think it was an accident?"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ聞ｷﾀｲｺﾄが",
+      "en": "There is something I wanted to ask..."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ｱﾙﾝでｽｹど･･･｣",
+      "en": "It's around here..."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢忙ｼｲでｽｶﾗ､",
+      "en": "I am busy, so please keep it brief."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "少ｼだｹﾆｼﾃ下ｻｲﾈ｣",
+      "en": "Please, keep it brief."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Oh, right."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢ｺﾉ病院ｯﾃ建物ﾄｶ",
+      "en": "This hospital building looks quite new."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "新ｼｲでｽﾖﾈ｣",
+      "en": "It's a new one, isn't it?"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢最近改装ｻﾚﾀばｶﾘでｽｶﾗﾈ｡",
+      "en": "It was just recently remodeled."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "廊下ﾅﾝｶでﾑﾔﾐﾆ飲食ﾅどｼﾃ",
+      "en": "Please avoid eating or drinking in"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "汚ｻﾅｲﾖｳﾆｼﾃ下ｻｲﾈ｣",
+      "en": "the hallways and making a mess."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢ﾊ､ﾊｲ｣",
+      "en": "Y-Yes."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢ｱﾉ､院長先生ｯﾃ",
+      "en": "Um, what kind of person is"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "どｳｲｳ方でｽｶ?｣",
+      "en": "the director?"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢温厚でｲｲ方でｽﾖ｡",
+      "en": "He is a kind and gentle man."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "少ｼ頼ﾘﾅｲｺﾄﾓｱﾘﾏｽが｣",
+      "en": "Though he can be a bit unreliable."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢頼ﾘﾅｲ･･･｣",
+      "en": "Unreliable..."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢性格的ﾅ事でｽﾖ､ｱｸﾏでﾓ｡",
+      "en": "Merely in terms of his personality."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "医療ﾆｵｲﾃﾊﾄﾃﾓ有能ﾅ方でｽ｣",
+      "en": "As a doctor, he is extremely capable."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･実ﾊ友人が外科ﾆ",
+      "en": "Well... actually, a friend of mine is"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "入院ｼﾃﾏｼﾃ､担当ﾉ先生が･･｣",
+      "en": "admitted to surgery, and their doctor..."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "｢･･･陣堂先生でｽｶ｣",
+      "en": "...Dr. Jindo?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "婦長ﾊ少ｼバツﾉ悪ｿｳﾅ顔ｦｼﾀ｡",
+      "en": "The head nurse wore a slightly grimace."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢少ｼ変ﾜｯﾀ方でｽが､",
+      "en": "He is a bit eccentric, but since"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "医師ﾄｼﾃﾊ有能ﾅ方でｽｶﾗ､",
+      "en": "he is a capable physician, you have"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "治療面でﾉ心配ﾊござｲﾏｾﾝ｣",
+      "en": "nothing to worry about in treatment."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢ﾊｧ･･･｡",
+      "en": "Huh..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､苦情多ｲﾝでｽｶ?｣",
+      "en": "Are there perhaps many complaints?"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢･･･少ﾅｸ見ｴﾏｽｶ｣",
+      "en": "...Does it look like few?"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢ｲｴ･･･ｿﾉ･･｣",
+      "en": "No... well..."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "｢ﾀだ､本当ﾆ{執刀/ｼｯﾄｳ}ﾊｵ上手ﾅﾉで",
+      "en": "It is just that his surgical skill"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "紹介ｻﾚﾀﾘ噂ｦ聞ｲﾀﾘｼﾃ",
+      "en": "is truly exceptional, so many people"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ｲﾗｯｼｬｲﾙ方ﾓ多ｲﾝでｽ｣",
+      "en": "come by referral or rumor."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳﾅﾝでｽｶ｣",
+      "en": "Ah, is that so."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "腕ﾊ信用ｻﾚﾃﾙﾝだﾅ･･･｡",
+      "en": "So his skills are trusted..."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢佐藤ｻﾝｯﾃ､話ｼﾃﾐﾙﾄ",
+      "en": "When you talk to Sato, she seems"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "ｹｯｺｳｼｯｶﾘｼﾀ方でｽﾈ｣",
+      "en": "quite reliable."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢･･･真面目でｲｲ子ﾅﾝでｽが､",
+      "en": "...She is earnest and a good girl,"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "少ｼｳｯｶﾘｼﾀ所がｱｯﾃ困ﾘﾏｽ｣",
+      "en": "but she tends to be a bit careless."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢若ｲ人達ﾉ中でﾊ優秀ﾅ方",
+      "en": "She is among the best of the"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｹどﾈ･･･｣",
+      "en": "younger staff, though..."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ｣",
+      "en": "Is that so."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢ｴｴ､健康管理ﾆ気ｦ配ﾙ",
+      "en": "Yes, her dedication to health"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "姿勢ﾊ非常ﾆ真面目でｽ｣",
+      "en": "management is very serious."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "ｿﾚﾊﾅﾝﾄﾅｸ実感ｼﾀ･･･｡",
+      "en": "I somehow got that impression..."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｱﾉ2階ﾉ立ﾁ入ﾘ禁止区域ｯﾃ",
+      "en": "That restricted area on the 2nd floor"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "電子キーﾐﾀｲでｽｹどｲﾀずﾗﾄｶ",
+      "en": "uses an electronic key. Do people"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "ｻﾚﾅｲﾝでｽｶ?｣",
+      "en": "ever pull pranks on it?"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｻﾚﾏｽﾖ､時々｡",
+      "en": "They do, occasionally."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "でｽｶﾗ定期的ﾆ暗証番号ｦ",
+      "en": "That is why we change the password"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "変更ｼﾃｵﾘﾏｽ｣",
+      "en": "on a regular basis."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾅﾙﾎど･･｣",
+      "en": "Ah, I see..."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢ｺﾉ前ﾏでﾊ院長ﾉｵ好ｷﾅ",
+      "en": "Until recently, it was the director's"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ｵ酒ﾉ年だｶ何だｶだｯﾀﾝでｽｹど",
+      "en": "favorite wine vintage or something,"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "先週変ﾜｯﾀﾄｺﾛでｽｶﾗﾈ｣",
+      "en": "but we just changed it last week."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢ワインでｽｶ･･･｡",
+      "en": "Wine..."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "知ﾗﾅｲ人ﾊ覚ｴﾆｸｿｳでｽﾈ｣",
+      "en": "That sounds hard for non-drinkers."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢ﾀｯﾀ<co 0f0>4ケタ<co>じｬｱﾘﾏｾﾝｶ｡",
+      "en": "It is only 4 digits, after all."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "特ﾆ意味ﾉﾅｲ数字だｯﾀﾄｼﾃﾓ",
+      "en": "Even if it holds no special meaning,"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "覚ｴﾗﾚﾅｲ方が問題でｽ｣",
+      "en": "failing to remember it is the real issue."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳでｽｶ･･･｣",
+      "en": "I-I suppose so..."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢･･･間違ｯﾃﾓｲﾀずﾗﾅﾝﾃ",
+      "en": "...Please do not pull any pranks"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ﾅｻﾗﾅｲで下ｻｲﾈ?｣",
+      "en": "yourself, understood?"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ｺﾉ辺ﾘﾊ特ﾆ､{巡回/じｭﾝｶｲ}ﾓ多ｲでｽｶﾗ",
+      "en": "Especially around here, patrols are"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ｲじｯﾃｲﾙ間ﾆ見ﾂｶﾙﾉがオチでｽ｣",
+      "en": "frequent, so you would be caught."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢ｼ､ｼﾏｾﾝｼﾏｾﾝ｣",
+      "en": "I-I won't, I won't."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ﾜざﾜざ手術室ﾅﾝｶﾆ忍び込ﾝだｯﾃ､",
+      "en": "Sneaking into the operating room"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ﾊﾀ迷惑ﾅだｹだｼ･･･｡",
+      "en": "would just be a nuisance anyway..."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢ｱﾉ､別ﾉ事件ﾅﾝでｽｹど､",
+      "en": "Um, regarding another case,"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "昭沢次郎ｯﾃｲｳ名前ﾆ聞ｷ覚ｴ",
+      "en": "does the name Jiro Akisawa"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ﾅｲでｽｶ?｣",
+      "en": "ring any bells?"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢昭沢･･･｣",
+      "en": "Akisawa..."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "婦長ﾊ､ﾌﾄ顔ｦｼｶﾒﾀ｡",
+      "en": "The head nurse grimaced slightly."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ､思ｲ出ｼﾀｸﾅｲｺﾄﾆ触ﾚﾗﾚﾀ",
+      "en": "It was the expression of someone"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ｶﾉﾖｳﾅ表情だ｡",
+      "en": "touched by an unwanted memory."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢ご存じﾅﾝでｽｶ?",
+      "en": "Do you know him?"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "今､50歳ｸﾗｲﾉ男性で･･｣",
+      "en": "A man around fifty years old..."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢ｿﾚだｹでﾊﾜｶﾘﾏｾﾝﾈ｡",
+      "en": "That alone is not enough to tell."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "聞ｷ覚ｴﾉｱﾙ名前でｽが､",
+      "en": "The name sounds familiar,"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "同じ方ｶどｳｶ確信がﾓﾃﾏｾﾝ｣",
+      "en": "but I cannot be certain."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "｢ｴｯ? ｱﾉ､ｿﾉ方ﾊ",
+      "en": "Eh? Um, what kind of person"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "どｳｲｳ･･･｣",
+      "en": "is he..."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢他人ｦ中傷ｽﾙ趣味ﾊﾅｲﾉで､",
+      "en": "I have no hobby of slandering others,"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ｵ答ｴｲﾀｼｶﾈﾏｽ｣",
+      "en": "so I must decline to answer."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢ｱ､ｱﾉ･･･｣",
+      "en": "A-Um..."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "婦長ﾊ口ｦ閉ざｼﾃｼﾏｯﾀ｡",
+      "en": "The head nurse shut her mouth."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "何ｶ知ｯﾃﾙﾐﾀｲだｹど･･･｡",
+      "en": "It seemed she knew something..."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "（･･･話ｼﾆｸｲｺﾄ",
+      "en": "(Is it a difficult topic"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "ﾅﾉｶﾅ･･･）",
+      "en": "to talk about...)"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ警戒ｻﾚﾃﾙﾖｳﾅ感じだ｡",
+      "en": "She seemed somewhat on guard."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "今ｽぐ問ｲﾂﾒﾃﾓ話ｼﾃｸﾚｿｳﾆ",
+      "en": "Even if I pressed her now,"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ﾅｲﾅ･･･｡",
+      "en": "she wouldn't talk..."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢ｱﾉ､ﾏどｶﾁｬﾝｯﾃ",
+      "en": "Um, does Madoka-chan"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ﾖｸ裸足で走ﾘ回ｯﾃﾙﾝでｽｶ?｣",
+      "en": "often run around barefoot?"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢暑がｯﾃ言ｳｺﾄｦ聞ｶﾅｲﾝでｽ｡",
+      "en": "She hates the heat and won't listen."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "見ｶｹﾀﾗ注意ｼﾃｱげﾃ下ｻｲﾈ｣",
+      "en": "Please warn her if you see her."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, right."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢夜中ﾆ病室ｦ抜ｹ出ｽ",
+      "en": "She also has a habit of sneaking"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "クセﾓｱﾙﾝでｽ･･･｣",
+      "en": "out of her room at night..."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢他ﾊｲｲ子ﾅﾉﾆ､",
+      "en": "She is a good girl otherwise,"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "困ｯﾀﾓﾉでｽ｣",
+      "en": "so it is quite troublesome."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢ﾍｴ･･･｣",
+      "en": "Heh..."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ｹｯｺｳ{度胸/どｷｮｳ}ｱﾙﾅ､ﾏどｶﾁｬﾝ･･｡",
+      "en": "Madoka-chan has quite the nerve..."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "｢院長先生ﾊ､専門ﾊ外科だﾄ",
+      "en": "I heard the director's specialty"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "ｳｶがｲﾏｼﾀｹど･･･｣",
+      "en": "was surgery, but..."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｿｳでｽ｡",
+      "en": "Yes, that is correct."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "若ｲ頃ﾊｿﾚﾊﾓｳ{凄腕/ｽごｳで}で",
+      "en": "In his youth, he was renowned"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "評判だｯﾀﾓﾉでｽ｣",
+      "en": "as an absolute prodigy."
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "｢最近ﾊｱﾏﾘご自分でﾊ",
+      "en": "Does he not perform surgeries"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "手術ﾄｶｻﾚﾅｲﾝでｽｶ｣",
+      "en": "himself much anymore?"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢陣堂先生ﾆｵ任ｾｽﾙ",
+      "en": "He seems to leave most matters"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "事ﾉ方が多ｲﾖｳでｽﾜﾈ｡",
+      "en": "up to Dr. Jindo."
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "信用ｼﾃｵﾗﾚﾙﾉでｼｮｳ｣",
+      "en": "He must trust him greatly."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "名医で評判だｯﾀ人ﾆﾓ信用ｻﾚﾃﾙﾝﾅﾗ",
+      "en": "If even a famed doctor trusts him,"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "陣堂先生ﾉ腕ﾊ本当ﾆ確ｶﾅﾝだﾛｳﾅ｡",
+      "en": "Dr. Jindo's skills must be real."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･･",
+      "en": "Um..."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "陣堂先生ﾄﾊ､ﾖｸ話ｻﾚﾏｽｶ?｣",
+      "en": "Do you talk with Dr. Jindo often?"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢ｲｲｴ､{滅多/ﾒｯﾀ}ﾆ｡",
+      "en": "No, rarely."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "必要ﾅｺﾄ以外ﾊﾎﾄﾝど話ｼﾏｾﾝ｣",
+      "en": "We hardly speak outside of necessity."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳでｽｶ｣",
+      "en": "I-I see."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ仲悪ｲﾉｶﾅ･･･｡",
+      "en": "So they really don't get along..."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢佐藤ｻﾝﾉ健康管理ﾉ",
+      "en": "Did you instruct Sato"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "気ﾉ配ﾘ方ﾄｶｯﾃ婦長が指導",
+      "en": "on how to be so attentive"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "ｻﾚﾀﾝでｽｶ?｣",
+      "en": "to health management?"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢ｲｴ､彼女ﾊ元ｶﾗ自主的ﾆ",
+      "en": "No, she naturally paid attention"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "気ｦ配ｯﾃｲﾙ人でｼﾀ｣",
+      "en": "to those things from the start."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳでｽｶ･･｣",
+      "en": "I-I see..."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "単ﾅﾙ地ﾉ性格だｯﾀﾉｶ｡",
+      "en": "It was just part of her nature."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢沖山ｻﾝｯﾃｵ子ｻﾝﾆﾊ",
+      "en": "Okiyama seems to be quite"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "人気ｱﾙﾐﾀｲでｽﾈ｡",
+      "en": "popular with the children."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾓﾅﾂｲﾃﾙｼ｣",
+      "en": "Even Madoka-chan is attached."
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈ､",
+      "en": "Indeed."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "ｱﾚでﾓｳ少ｼ落ﾁ着ｷがｱﾚば",
+      "en": "If only he would settle down"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ｲｲﾝでｽが･･･｣",
+      "en": "a little bit more..."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "婦長ﾊ少ｼ苦ｲ顔ｦｼﾀ｡",
+      "en": "The head nurse made a bitter face."
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ沖山ｻﾝﾉｱﾉテンションﾊ婦長ﾆﾊ",
+      "en": "Okiyama's high energy must seem"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "不真面目ﾆ見ｴﾙﾗｼｲ･･･｡",
+      "en": "unprofessional to her..."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "｢外科ﾉ和田ｻﾝｯﾃ､",
+      "en": "Wada from surgery seems"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "真面目ｿｳﾅ方でｽﾈ｣",
+      "en": "like a serious person."
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "｢ｴｴ､若手でﾊ1番でｼｮｳ｡",
+      "en": "Yes, perhaps the best of the youth."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "冷静でｽｼ･････｣",
+      "en": "He is calm and..."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ﾅぜｶ婦長ﾊ､ﾌﾄ口ｦﾂぐﾝだ｡",
+      "en": "For some reason, she stopped talking."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "ｿｼﾃ俺ﾉ顔ｦじｯﾄ凝視ｽﾙ｡",
+      "en": "And she stared intently at my face."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "｢･･･最近少ｼ様子が変だﾄ",
+      "en": "...I heard rumors that he has"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "ｲｳ噂ｦ聞ｲﾀﾝでｽが･･･｣",
+      "en": "been acting a bit strange lately..."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳでｽｶ?",
+      "en": "R-Really?"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "俺がｱｯﾀ時ﾊ普通でｼﾀﾖ?｣",
+      "en": "He seemed normal when I met him."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢･･･だｯﾀﾗｲｲﾝでｽが｣",
+      "en": "...I hope that is the case."
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "どｳﾔﾗ婦長ﾊ､素ﾆ戻ｯﾀ和田ｻﾝｦﾏだ",
+      "en": "It seems the head nurse has yet"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "{目/ﾏ}ﾉ当ﾀﾘﾆｼﾃｲﾅｲﾗｼｲ｡",
+      "en": "to witness the real Wada."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "･･･黙ｯﾃﾖｳ､哲平ﾓﾊﾘ倒ｻﾚｿｳだ｡",
+      "en": "...I'll stay quiet, Teppei might get hit."
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "｢若林先生ｯﾃずｲぶﾝ",
+      "en": "Dr. Wakabayashi seems"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "人気がｱﾙﾐﾀｲでｽﾈ｣",
+      "en": "quite popular as well."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢･･･ｴｴ､優秀ﾅ方でｽﾖ｡",
+      "en": "...Yes, he is a capable person."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "患者ｻﾝﾉ{親/ｵﾔ}{御/ご}ｻﾝｶﾗﾓ信頼ｻﾚﾃ",
+      "en": "He is trusted by the parents"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "ﾗｯｼｬﾙｼ･･･｣",
+      "en": "of his patients, too..."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "どｺｶ歯切ﾚﾉ悪ｲ口調でｱﾙ｡",
+      "en": "Her tone was somewhat hesitant."
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲでﾓﾅｲｹど･･･｡",
+      "en": "I can understand why, though..."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "｢優秀ﾅﾝでｽ｡",
+      "en": "He is capable."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "ｴｴ､医師ﾄｼﾃﾊﾄﾃﾓ｡",
+      "en": "Yes, very much as a doctor."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "ｿｳでｽﾄﾓ｣",
+      "en": "Indeed he is."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "ﾅ､ﾅﾝｶ自分ﾆ言ｲ聞ｶｾﾙﾖｳﾅ口調ﾆ",
+      "en": "Th-That tone sounds like she is"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "ﾅｯﾃ来ﾃﾙ･･･｡",
+      "en": "trying to convince herself..."
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "怖ｲ話題ｦ振ｯﾃｼﾏｯﾀｶﾓ知ﾚﾅｲ･･｡",
+      "en": "I might have brought up a scary topic."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ｱﾉ､昭沢ｻﾝｯﾃ方ﾉ件",
+      "en": "Um, regarding that matter"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｹど･･･｣",
+      "en": "concerning Mr. Akisawa..."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "｢･･･ｱﾅﾀﾊ昭沢ｻﾝｦ",
+      "en": "...Do you know"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "ご存じﾅﾝでｽｶ?｣",
+      "en": "Mr. Akisawa yourself?"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ｲｴ･･･｣",
+      "en": "No..."
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢でｼﾀﾗｵ答ｴ出来ﾏｾﾝ｡",
+      "en": "Then I cannot answer."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "何度聞ｶﾚﾃﾓ同じでｽ｣",
+      "en": "It will be the same no matter how often."
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "ｷｯぱﾘﾄ断ﾗﾚﾃｼﾏｯﾀ｡",
+      "en": "She flatly refused."
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "昭沢氏ﾉ事ｦﾏｯﾀｸ知ﾗﾅｲ状態でﾊ､何ﾓ",
+      "en": "Without knowing anything about Akisawa,"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "答ｴﾃｸﾚｿｳﾆﾅｲ･･･｡",
+      "en": "she won't tell me anything..."
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢昔･･20年ｸﾗｲ前ﾆｱｯﾀ",
+      "en": "Do you remember a medical incident"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "医療事故ｦ覚ｴﾃﾗｯｼｬｲﾏｽｶ?｣",
+      "en": "that happened around twenty years ago?"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢･････何ｦ調べﾃﾗｯｼｬﾙﾉ｣",
+      "en": "...What are you investigating?"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "非常ﾆｷﾂｲ声で､辺ﾘｦﾊばｶﾙﾖｳﾆ",
+      "en": "She asked back in a very sharp tone,"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "聞ｷ返ｻﾚﾀ｡",
+      "en": "as if guarding against her surroundings."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "｢ｲｴ､ｿﾉ時ﾉ当事者で行方ﾉ",
+      "en": "No, I was just asked to search for"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｸﾅｯﾀ昭沢ｻﾝｯﾃ方ﾉ",
+      "en": "Mr. Akisawa, who went missing"
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "{捜索/ｿｳｻｸ}ｦ依頼ｻﾚﾀだｹﾅﾝでｽが･･｣",
+      "en": "as a party involved back then..."
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢昭沢ｻﾝﾉ?｣",
+      "en": "Mr. Akisawa's?"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "ﾅぜｶ婦長ﾊ意外ｿｳだｯﾀ｡",
+      "en": "For some reason, the head nurse was surprised."
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ｿｳ･･･{捜/ｻが}ｼﾃ下ｻﾙ方が",
+      "en": "I see... someone is looking"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "ｲﾗｼﾀﾝでｽﾈ･･･｣",
+      "en": "for him..."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ご存じﾅﾝでｽｶ?｣",
+      "en": "You know about him?"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "｢･･････新人ﾉ頃",
+      "en": "...It was an incident that occurred"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "勤ﾒﾃｲﾀ病院で起ｷﾀ事故でｽ｣",
+      "en": "at the hospital where I worked as a rookie."
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "｢ｿｳだｯﾀﾝでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢ﾀだ､私ﾊﾎﾝﾉ新米だｯﾀﾉで､",
+      "en": "However, I was just a greenhorn,"
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "昭沢先生ﾄﾊ特ﾆ親ｼｲﾄｲｳﾎどでﾊ",
+      "en": "so I wasn't particularly close"
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "ｱﾘﾏｾﾝでｼﾀ｣",
+      "en": "with Dr. Akisawa."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "｢じｬｱ､行方ﾅﾝｶﾓ･･･｣",
+      "en": "Then his whereabouts..."
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢存じﾏｾﾝ｡",
+      "en": "I do not know."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "･･･ご{存命/ぞﾝﾒｲ}ﾅﾗｲｲﾉﾆﾄﾊ",
+      "en": "...I hope he is alive, though."
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "思ｲﾏｽﾖ､ｲｲ先生だｯﾀﾝでｽ｣",
+      "en": "He was a good doctor."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ･･･｡",
+      "en": "Is that so..."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "じｬｱ､事故ﾅﾝﾃ起ｺｽﾖｳﾅ",
+      "en": "Then he doesn't sound like the type"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "タイプでﾊ･･･｣",
+      "en": "to cause an accident..."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "｢ｱﾘﾏｾﾝでｼﾀ｡",
+      "en": "He was not."
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "絶対ﾆ･･何ｶﾉ間違ｲだﾄ思ｲﾏｼﾀｼ",
+      "en": "Never... I thought it was a mistake,"
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "先生ﾓｿｳ訴ｴﾃｵﾗﾚﾀﾉﾆ･･･｣",
+      "en": "and the doctor insisted so as well..."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢聞ｷ入ﾚﾗﾚﾅｶｯﾀﾝでｽｶ｣",
+      "en": "And they wouldn't listen?"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "｢{容態/ﾖｳだｲ}が急変ｼﾃ亡ｸﾅｯﾀ後ﾉ検査で",
+      "en": "Tests after his condition suddenly"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "投薬ミスﾉ証拠が出ﾃｷﾀｿｳで･･｣",
+      "en": "worsened showed evidence of a dosing error..."
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢ｿﾚﾓｱｯﾃ裁判で{敗訴/ﾊｲｿ}ﾆﾅｯﾃ",
+      "en": "Because of that, he lost"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾝでｽ｣",
+      "en": "the lawsuit."
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "証拠がｱｯﾀｯﾃ事ﾊ､昭沢氏が嘘ｦﾂｲﾃ",
+      "en": "The presence of evidence means Akisawa"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "ｲﾀｶ､誰ｶﾆﾊﾒﾗﾚﾀｶだﾖﾅ･･･｡",
+      "en": "lied, or someone framed him..."
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "｢ｿﾉ後､{失踪/ｼｯｿｳ}ｼﾀﾄｲｳ噂が流ﾚﾃ､",
+      "en": "After that, rumors of his disappearance"
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "大半ﾉ方ﾊ･･･どｺｶで自ﾗ命ｦ{絶/ﾀ}ｯﾃ",
+      "en": "spread, and most people said he"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾝじｬﾅｲｶﾄ言ｯﾃﾏｼﾀ｣",
+      "en": "might have taken his own life."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢自殺･･ｼｿｳﾅ雰囲気",
+      "en": "Suicide... was he in that"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "だｯﾀﾝでｽｶ?｣",
+      "en": "kind of state?"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢私ﾊｿｳﾊ思ｲﾏｾﾝでｼﾀ｡",
+      "en": "I did not think so."
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "人一倍､命ｦ救ｳｺﾄﾆｺだﾜｯﾃ",
+      "en": "He was someone who cared more than"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "ｵﾗﾚﾀ方でｼﾀｶﾗ｣",
+      "en": "anyone about saving lives."
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢･･･ﾑｼﾛ････｣",
+      "en": "...Instead..."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "ｿｳ言ｯﾃ婦長ﾊ言葉ｦ詰ﾏﾗｾﾀ｡",
+      "en": "The head nurse choked on her words."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "少ｼﾀﾒﾗｯﾃｶﾗ､低ｲ声で{呟/ﾂぶﾔ}ｸﾖｳﾆ",
+      "en": "After hesitating, she murmured"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "言ｳ｡",
+      "en": "in a low voice."
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "｢亡ｸﾅｯﾃｲﾙﾅﾗ人知ﾚず事故ﾆ",
+      "en": "If he perished, could he have met"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "ｱﾜﾚﾀｶ･･･何ｶ恐ﾛｼｲｺﾄが起ｷﾃ",
+      "en": "an unseen accident... or perhaps"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾉでﾊﾅｲｶﾄ････｣",
+      "en": "something terrible happened..."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "自殺でﾊﾅｸ､事故ﾔ事件ﾆ巻ｷ込ﾏﾚﾃ",
+      "en": "She seemed worried that he might"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "行方がﾜｶﾗﾅｸﾅｯﾃｲﾙﾉでﾊﾄ心配ｼﾃ",
+      "en": "have been caught up in an accident"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ｲﾀﾗｼｲ･･･｡",
+      "en": "rather than suicide."
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "（ﾓｼｶｼﾃ､婦長ﾊ･･･）",
+      "en": "(Could the head nurse...)"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "｢本当ﾆ､昭沢先生ﾉミスだｯﾀﾄ",
+      "en": "Do you really think it was"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "思ｯﾃｲﾏｽｶ?｣",
+      "en": "Dr. Akisawa's mistake?"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "｢ﾄﾝでﾓﾅｲ!",
+      "en": "No way!"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "ｿﾝﾅ極端ﾅ{誤/ご}{診/ｼﾝ}ｦｽﾙﾖｳﾅ",
+      "en": "He was not the type to make"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "人でﾊﾅｶｯﾀﾝでｽ｣",
+      "en": "such an extreme misdiagnosis."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "｢不幸ﾅ事故でｽ･･･｡",
+      "en": "It was an unfortunate accident..."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "ｿｳﾄｼｶ思ｴﾏｾﾝ･･･｣",
+      "en": "I can only think that."
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "婦長ﾊ悔ｼｿｳﾆ声ｦ落ﾄｼﾀ｡",
+      "en": "The head nurse lowered her voice bitterly."
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "本当ﾆ昭沢先生ﾄｲｳ人ｦ信頼ｼﾃｲﾀﾉ",
+      "en": "She must have truly trusted"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "だﾛｳ･･･｡",
+      "en": "Dr. Akisawa."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "｢本当ﾆ､医療事故だｯﾀﾄ",
+      "en": "Do you really think it was"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "思ｯﾃｲﾏｽｶ?｣",
+      "en": "a medical accident?"
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢事故でﾅｹﾚば､ﾅﾝだﾄ･･･｣",
+      "en": "If not an accident, then what..."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "一瞬､ｷﾂｲ口調ﾆﾅﾘｶｹﾀが､婦長ﾊ",
+      "en": "Her tone flashed sharp for a moment,"
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "ｽぐﾆﾀﾒ息ｦ吐ｷ言葉ｦ切ｯﾀ｡",
+      "en": "then she sighed and cut herself off."
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "｢･･･ｿｳ､消ｴﾅｲﾉでｽ｡",
+      "en": "...Right, it will not fade."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "本当ﾆ事故だｯﾀﾉｶ･･･｣",
+      "en": "Was it truly an accident..."
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "｢最初ﾉ診察ﾉ時､私ﾓ症状ﾔ",
+      "en": "During the initial examination,"
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "レントゲンｦ見ﾏｼﾀが､ｿﾝﾅ{疾患/ｼｯｶﾝ}が",
+      "en": "I checked the symptoms and X-rays,"
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "ｱﾙﾖｳﾆ思ｴﾅｶｯﾀﾝでｽ｣",
+      "en": "but I saw no such disease."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "｢{疾患/ｼｯｶﾝ}が･･･?",
+      "en": "A disease...?"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "婦長ﾓ､ﾅｶｯﾀﾄ思ｯﾀﾝでｽｶ?｣",
+      "en": "You thought it wasn't there either?"
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢･･･でﾓ､私ﾉ意見ﾊ採用ｻﾚ",
+      "en": "...However, my opinion was"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ﾏｾﾝでｼﾀ･･･｣",
+      "en": "not adopted..."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢実ﾊ､ｿﾉ時ﾓｳ私ﾊ病院ﾆ",
+      "en": "Actually, I was no longer at"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "ｲﾅｶｯﾀﾉで･･･｣",
+      "en": "the hospital at that time..."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "｢大ｷﾅ病院だｯﾀﾉで､",
+      "en": "It was a large hospital, so it was"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "昭沢先生1人が罪ｦｶぶｯﾃｸﾚﾀ方が",
+      "en": "probably convenient for Dr. Akisawa"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "都合が良ｶｯﾀﾉでｼｮｳ｣",
+      "en": "to take the fall alone."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "｢ﾏだ新人だｯﾀ私ﾊ都合ﾉ悪ｲ",
+      "en": "As a mere rookie, I was transferred"
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "事ｦ言ｳ前ﾆ地方ﾉ系列病院ﾍ",
+      "en": "to a regional affiliate hospital"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "転勤ﾆﾅｯﾃｲﾏｼﾀ｣",
+      "en": "before I could say anything inconvenient."
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ･･!!｣",
+      "en": "No way...!!"
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "｢･･･悔ｼｸﾊ思ｲﾏｼﾀｹど､",
+      "en": "...I felt frustrated, but at that"
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "ｿﾉ地方ﾉ病院でﾊ本当ﾆ看護婦ﾉ",
+      "en": "regional hospital, nurses were so"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "手が足ﾘﾃｲﾅｸﾃ辞ﾒﾗﾚﾅｸﾃ･･｣",
+      "en": "short-handed I couldn't quit..."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢気がﾂｲﾀﾗずｲぶﾝﾅ時間が",
+      "en": "Before I knew it, a lot of time"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "経ｯﾃｲﾃ昭沢先生ﾉ事件ﾓ忘ﾚﾗﾚﾃ",
+      "en": "had passed and Dr. Akisawa's case"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ後だｯﾀﾝでｽ･･･｣",
+      "en": "was already forgotten..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "........."
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "婦長ﾉ性格じｬ､目ﾉ前ﾆ看護ｦ必要ﾄｼﾃﾙ",
+      "en": "Given her personality, she couldn't"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "人達が大勢ｲﾀﾗ見捨ﾃﾃｵｹﾅｲだﾛｳ｡",
+      "en": "abandon people in need of nursing."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "ﾜｶｯﾃｲﾃ転勤ｻｾﾀﾄｼｶ思ｴﾅｲﾅ･･｡",
+      "en": "She must have been transferred on purpose."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "･･･嫌ﾅ感じがｽﾙ｡",
+      "en": "...I have a bad feeling about this."
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "本当ﾆ事故だｯﾀﾝだﾛｳｶ･･･｡",
+      "en": "Was it really an accident..."
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢･･･探偵ｻﾝ｡",
+      "en": "...Detective."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "ﾓｼｱﾅﾀが､昭沢ｻﾝﾆ会ｯﾃﾓ",
+      "en": "If you happen to meet Mr. Akisawa,"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "ｿｯﾄｼﾃｵｲﾃ下ｻﾙﾄｲｳﾅﾗ･･｣",
+      "en": "I ask that you leave him be..."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢俺ﾊ･･{捜/ｻが}ｽﾖｳ頼ﾏﾚﾀだｹで",
+      "en": "I was only asked to search for him,"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "過去ｦﾎじｸﾘ返ｿｳﾄｲｳ意思ﾊ",
+      "en": "I have no intention of digging up"
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "ｱﾘﾏｾﾝﾖ｣",
+      "en": "the past."
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "｢･･･でｼﾀﾗ､ﾋﾄﾂだｹ｡",
+      "en": "...Then, just one thing."
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "ｺﾚﾊ噂でｽｶﾗ本当ｶどｳｶ",
+      "en": "This is just a rumor so I do not"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "ﾜｶﾘﾏｾﾝが･･･｣",
+      "en": "know if it is true, but..."
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "｢遠羽浜ﾉ下町ﾉ方ﾆ､",
+      "en": "There is talk of a doctor in the"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "ﾄﾃﾓ安ｸ診ﾃ下ｻﾙｵ医者ｻﾝが",
+      "en": "downtown area of Towahama who"
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ｲﾙﾄｲｳ話がｱﾙﾉでｽ｣",
+      "en": "will treat patients very cheaply."
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "｢下町･･枕ヶ碕ﾉ事でｽｶ?｣",
+      "en": "Downtown... you mean Makuragasaki?"
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢詳ｼｸﾊ知ﾘﾏｾﾝ｡",
+      "en": "I do not know the details."
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "ﾀだ､ｿﾉ噂で聞ｲﾀ人柄ﾔ{風体/ﾌｳﾃｲ}が､",
+      "en": "Only that the personality and look"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "昭沢先生ﾆ似ﾃｲﾙ気がｼﾀﾉで･･｣",
+      "en": "reminded me of Dr. Akisawa..."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢人違ｲｶﾓ知ﾚﾏｾﾝｶﾗ､",
+      "en": "It might be a case of mistaken identity,"
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "ｸﾚぐﾚﾓ不用意ﾆ口ﾆｼﾅｲで",
+      "en": "so please be careful not to speak"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "下ｻｲﾈ｣",
+      "en": "of it carelessly."
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾜｶｯﾃﾏｽ｡",
+      "en": "Yes, I understand."
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "探偵ﾆﾓ守秘義務ｯﾃｲｳﾔﾂﾊ",
+      "en": "Detectives have a duty of"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "ｱﾘﾏｽｶﾗﾈ｣",
+      "en": "confidentiality, after all."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "｢･･･ｵ願ｲｼﾏｽ｣",
+      "en": "...I appreciate it."
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "｢･･･ｱﾅﾀ､探偵ｻﾝﾄ",
+      "en": "...You said you were a detective,"
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "ｵｯｼｬｯﾀｹど･･･｣",
+      "en": "however..."
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "｢ﾊｲ?｣",
+      "en": "Yes?"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "｢探偵ﾄｲｳﾉﾊ､許可ﾄｶ",
+      "en": "Does being a detective require"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "免許ﾉﾖｳﾅ物ﾊｲﾙﾝでｽｶ｣",
+      "en": "permits or licenses?"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "｢ｱ､ｲｴ･･･｡",
+      "en": "Ah, no..."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "採用試験ﾄｶｿｳｲｳﾉﾊﾅｲでｽ｣",
+      "en": "There are no entrance exams or anything."
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ､でﾊ完全ﾆ",
+      "en": "I see, so it is a job built"
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "信用第一ﾉ仕事ﾅﾉでｽﾈ｣",
+      "en": "entirely on trust."
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾘﾏｽﾈ｣",
+      "en": "That is right."
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "｢･･･ｵ若ｲﾉﾆ､",
+      "en": "...Despite your youth, you chose"
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "覚悟ﾉｲﾙｵ仕事ｦ選ばﾚﾀﾉでｽﾈ｣",
+      "en": "a line of work that requires resolve."
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "｢ﾊ･･ﾊｱ･･･｣",
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "･･･誉ﾒﾗﾚﾃﾙﾝだﾛｳｶ､",
+      "en": "...Is she praising me,"
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ･･･｡",
+      "en": "I wonder..."
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "ﾜｶﾘﾆｸｲ人だﾅｧ･･･｡",
+      "en": "She is a hard person to read..."
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "｢ｱﾗ･･･",
+      "en": "My..."
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "髪が乱ﾚﾃﾏｽﾖ｣",
+      "en": "Your hair is messy."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "Eh?"
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "｢男子でｱﾚばｺｿ､",
+      "en": "Young men, if nothing else,"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "身ﾅﾘﾆﾊ気ｦ{遣/ﾂｶ}ｳﾓﾉでｽ｣",
+      "en": "ought to mind their appearance."
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "｢ﾊ､ﾊｲ､気ｦﾂｹﾏｽ｣",
+      "en": "Y-Yes, I will be careful."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "･･･怖ｲ｡",
+      "en": "...Scary."
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "だﾗｼﾅｲ格好で来ﾀﾗ入ﾚﾃﾓﾗｴﾅｲ",
+      "en": "If I came looking sloppy she might"
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ｶﾓｼﾚﾅｲ･･･｡",
+      "en": "not let me in..."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "｢･･･探偵ｻﾝﾄｲｳﾉﾊ､",
+      "en": "...Is a detective's basic approach"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "警察ﾉﾖｳﾆ外で聞ｷ回ﾙﾉが",
+      "en": "to go around asking like the police?"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "基本ﾅﾉでｽｶ?｣",
+      "en": "I suppose so, starting with steady"
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈ､ﾏずﾊ地道ﾆ",
+      "en": "inquiries..."
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "聞ｷ込ﾝだﾘ･･･｣",
+      "en": "Like asking around..."
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "｢ﾅｶﾅｶ根気がｲﾙﾉでｽﾈ｡",
+      "en": "It takes quite a lot of patience."
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "若ｲ時ﾉ苦労ﾊ買ｯﾃでﾓｼﾛﾄ",
+      "en": "They say you should buy hardships"
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "ｲｲﾏｽｶﾗ､頑張ｯﾃ下ｻｲ｣",
+      "en": "while you're young, so do your best."
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴ･･･｣",
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "実際､借金ﾏで背負ｯﾃ苦労買ｲ込ﾝでﾙ",
+      "en": "I feel like I've actually brought"
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "ﾖｳﾅ気がｽﾙ･･･｡",
+      "en": "trouble on myself with all these debts..."
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "でﾓｺﾉ性格､一生治ﾝﾅｲﾝじｬﾅｲｶﾄ",
+      "en": "Though I wonder if this nature"
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "我ﾅがﾗ思ｳﾅｧ･･･｡",
+      "en": "will ever change..."
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "｢ｱﾅﾀﾎど若ｲﾄ､",
+      "en": "Being as young as you are,"
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "ﾏだ肩がｺﾙﾄｶｲｳﾖｳﾅ事ﾊ",
+      "en": "you probably don't have stiff"
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "ｱﾏﾘﾅｲでｼｮｳ｣",
+      "en": "shoulders yet."
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈ､ｱﾝﾏﾘ･･｣",
+      "en": "That's right, not really..."
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "｢今ﾉｳﾁﾆ運動ｦｼﾃ､",
+      "en": "You should exercise now and"
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "ｿﾅｴﾃｵｲﾀ方がｲｲでｽﾖ｡",
+      "en": "prepare for it."
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "肩ｺﾘﾊ辛ｲﾓﾉでｽ｣",
+      "en": "Stiff shoulders are painful."
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, right."
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "･･･苦労ｼﾃﾙﾉｶﾅ｡",
+      "en": "...She must have a hard time."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "ｼﾃﾙﾝだﾛｳﾅ､婦長ﾄﾅﾙﾄ責任ﾓ",
+      "en": "She surely does, being a head nurse"
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "重大だﾛｳｼ｡",
+      "en": "carries heavy responsibilities."
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝﾄﾖｸ",
+      "en": "I hear you play with Madoka-chan"
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "遊ﾝでｸﾚﾃﾙｿｳでｽｹﾚど､",
+      "en": "quite often, do you like children?"
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "子供がｵ好ｷﾅﾉ?｣",
+      "en": "Do you like children?"
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "｢ｴｴ､嫌ｲじｬﾅｲでｽ｣",
+      "en": "Yes, I don't dislike them."
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "｢小ｻｲご兄弟でﾓｲﾗｯｼｬﾙﾉ?｣",
+      "en": "Do you have younger siblings?"
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢ｲｴ､俺ﾊ1人ｯ子ﾅﾝでｽｹど､",
+      "en": "No, I am an only child,"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "どｳﾓ根が世話焼ｷﾗｼｸﾃ｣",
+      "en": "but I am naturally meddlesome."
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "｢ｱﾗ･･･ﾃｯｷﾘ",
+      "en": "Oh... I was sure"
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "ご兄弟がｲﾙﾓﾉだﾄ思ｯﾃﾏｼﾀ｣",
+      "en": "you had siblings."
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "｢･･･見抜ｹﾅｶｯﾀﾉﾊ",
+      "en": "...This is the first time"
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "初ﾒﾃでｽ｣",
+      "en": "someone missed it."
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ?｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "｢大抵見ﾚばﾅﾝﾄﾅｸ",
+      "en": "Usually you can tell"
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "ﾜｶﾙﾝでｽｹどﾈ･･･｣",
+      "en": "just by looking..."
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "･･･俺ﾊﾖｯぽど特殊ﾅ例ﾅﾉｶ｡",
+      "en": "...Am I some kind of special case?"
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢具合ﾉ悪ｲ患者ｻﾝﾆ",
+      "en": "You haven't been causing trouble"
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "迷惑ｦ掛ｹﾀﾘｼﾃﾏｾﾝﾈ?｣",
+      "en": "for the sick patients, have you?"
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢ｼ､ｼﾃﾏｾﾝ｣",
+      "en": "I-I haven't."
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "ｿﾝﾅ事ｼﾀﾗ､婦長ﾆﾂﾏﾐ出ｻﾚﾙﾉ",
+      "en": "I know the head nurse would toss"
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "ﾜｶｯﾃﾙｼ･･･｡",
+      "en": "me out if I did..."
+    }
+  ]
+}

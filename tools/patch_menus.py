@@ -1,0 +1,355 @@
+"""Render English menu graphics for TITLE2B.IMY, TITLE3B.IMY, and SYS01.IMY."""
+
+import os
+import struct
+import sys
+from typing import Dict, List, Tuple
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import imy
+
+FONT_PATH = "/usr/share/fonts/google-droid-sans-fonts/DroidSans-Bold.ttf"
+
+# Exact pixel y-bands (y_start, y_end_inclusive, english_label) measured from TRUE 256x512 TITLE2B.IMY.
+# Pitch is 24px per item (full 15-18px tall crisp labels).
+TITLE_ITEMS: List[Tuple[int, int, str]] = [
+    (5, 19, "Continue"),
+    (29, 44, "Ep. 1: Silent Music Box"),
+    (53, 68, "Ep. 2: Red Cameo"),
+    (77, 92, "Ep. 3: Entrusted Paper Knife"),
+    (100, 116, "Ep. 4: Scarred Teddy Bear"),
+    (125, 140, "Ep. 5: Lost Pocket Watch"),
+    (148, 164, "Ep. 6: Memory Pendant"),
+    (173, 190, "Extra: Nothing Parts"),
+    (197, 212, "Extra: Extra Parts"),
+    (221, 236, "Case Files"),
+    (244, 259, "Jukebox"),
+    (269, 283, "Install"),
+    (293, 308, "Extras"),
+    (317, 331, "Story"),
+]
+
+
+def _draw_outlined_text(
+    draw: ImageDraw.ImageDraw,
+    xy: Tuple[int, int],
+    text: str,
+    font: ImageFont.FreeTypeFont,
+    fill: Tuple[int, int, int, int],
+    outline: Tuple[int, int, int, int],
+) -> None:
+    x, y = xy
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            if dx != 0 or dy != 0:
+                draw.text((x + dx, y + dy), text, font=font, fill=outline)
+    draw.text((x, y), text, font=font, fill=fill)
+
+
+def patch_title_imy(orig_bytes: bytes, is_glow: bool = False) -> bytes:
+    """Render all 14 title menu items on the true 256x512 TITLE2B/TITLE3B texture."""
+    img = imy.decode_imy(orig_bytes)
+    w, h = img.size
+    canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+    font = ImageFont.truetype(FONT_PATH, 13)
+
+    fill = (255, 255, 255, 255)
+    outline = (20, 20, 20, 255)
+
+    for y0, y1, label in TITLE_ITEMS:
+        band_h = y1 - y0 + 1
+        # Auto-fit long episode titles inside 248px width
+        f = font
+        bbox = draw.textbbox((0, 0), label, font=f)
+        if bbox[2] - bbox[0] > 242:
+            f = ImageFont.truetype(FONT_PATH, 12)
+            bbox = draw.textbbox((0, 0), label, font=f)
+        th = bbox[3] - bbox[1]
+        ty = y0 + (band_h - th) // 2 - bbox[1]
+        if is_glow:
+            draw.text((6, ty), label, font=f, fill=(255, 255, 255, 190))
+        else:
+            _draw_outlined_text(draw, (6, ty), label, f, fill, outline)
+
+    if is_glow:
+        canvas = canvas.filter(ImageFilter.GaussianBlur(radius=2.0))
+
+    return imy.encode_imy_from_rgba(canvas, orig_bytes)
+
+
+def patch_btoexit_imy(orig_bytes: bytes) -> bytes:
+    """Replace the 9 animation frames of 既読 in BTOEXIT.IMY with English SKIP."""
+    img = imy.decode_imy(orig_bytes)
+    draw = ImageDraw.Draw(img)
+    font = ImageFont.truetype(FONT_PATH, 11)
+    fill = (240, 135, 145, 255)
+    outline = (15, 10, 15, 255)
+
+    for y0 in (91, 119, 147):
+        for x0 in (27, 93, 157):
+            draw.rectangle([x0, y0, x0 + 36, y0 + 18], fill=(0, 0, 0, 0))
+            _draw_outlined_text(draw, (x0 + 4, y0 + 2), "SKIP", font, fill, outline)
+
+    return imy.encode_imy_from_rgba(img, orig_bytes)
+
+
+def patch_mail3_imy(orig_bytes: bytes) -> bytes:
+    """Replace 受信メール一覧 / 送信メール一覧 in MAIL3.IMY with Inbox / Sent Mail."""
+    img = imy.decode_imy(orig_bytes)
+    draw = ImageDraw.Draw(img)
+    font = ImageFont.truetype(FONT_PATH, 10)
+    blue = (10, 52, 165, 255)
+
+    draw.rectangle([26, 2, 147, 14], fill=(0, 0, 0, 0))
+    draw.text((34, 2), "Inbox", font=font, fill=blue)
+    draw.text((90, 2), "Sent Mail", font=font, fill=blue)
+
+    return imy.encode_imy_from_rgba(img, orig_bytes)
+
+
+def patch_sys03_mpb(orig_bytes: bytes) -> bytes:
+    """Translate the System / Settings screen overlay (SYS03.MPB: MAP header + 256x512 IMY tile atlas)."""
+    imy_off = struct.unpack_from("<I", orig_bytes, 4)[0]
+    cols, rows, tw, th = struct.unpack_from("<4H", orig_bytes, 16)
+    tmap = [struct.unpack_from("<H", orig_bytes, 32 + 2 * i)[0] for i in range(cols * rows)]
+    orig_imy = orig_bytes[imy_off:]
+    atlas = imy.decode_imy(orig_imy)
+
+    # Assemble full 480x288 screen canvas from 1-based tile indices
+    screen = Image.new("RGBA", (cols * tw, rows * th), (0, 0, 0, 0))
+    for r in range(rows):
+        for c in range(cols):
+            tid = tmap[r * cols + c]
+            if tid == 0:
+                continue
+            slot = tid - 1
+            tx, ty = (slot % 8) * tw, (slot // 8) * th
+            screen.paste(atlas.crop((tx, ty, tx + tw, ty + th)), (c * tw, r * th))
+
+    draw = ImageDraw.Draw(screen)
+    # Use clean regular/sans font to match original crisp white anti-aliased UI style
+    reg_font_path = "/usr/share/fonts/google-droid-sans-fonts/DroidSans.ttf"
+    if not os.path.exists(reg_font_path):
+        reg_font_path = FONT_PATH
+    font_hdr = ImageFont.truetype(FONT_PATH, 15)
+    font_lbl = ImageFont.truetype(reg_font_path, 14)
+    font_btn = ImageFont.truetype(reg_font_path, 13)
+    font_sm = ImageFont.truetype(FONT_PATH, 9)
+
+    white = (240, 240, 245, 255)
+    hdr_col = (168, 178, 242, 255)
+
+    # Clear Japanese text regions while preserving borders, sliders, and 1..5 numbers
+    draw.rectangle([208, 0, 278, 16], fill=(0, 0, 0, 0))      # Header システム
+    draw.rectangle([86, 24, 236, 90], fill=(0, 0, 0, 0))      # Save/Load/Delete rows
+    draw.rectangle([86, 94, 210, 182], fill=(0, 0, 0, 0))     # Panel / Text Speed / SE / BGM labels
+    draw.rectangle([212, 114, 238, 138], fill=(0, 0, 0, 0))   # 遅 SLOW
+    draw.rectangle([383, 114, 408, 138], fill=(0, 0, 0, 0))   # 速 FAST
+    draw.rectangle([86, 186, 252, 252], fill=(0, 0, 0, 0))    # Bottom 3 rows
+
+    # Draw English header centered in top gap (x=208..278)
+    hb = draw.textbbox((0, 0), "SYSTEM", font=font_hdr)
+    draw.text((243 - (hb[2] - hb[0]) // 2, 1), "SYSTEM", font=font_hdr, fill=hdr_col)
+
+    # Case File Save / Load / Delete (buttons aligned inside original red highlight boxes)
+    draw.text((90, 26), "Case File", font=font_lbl, fill=white)
+    draw.text((193, 27), "Save", font=font_btn, fill=white)
+
+    draw.text((90, 49), "Case File", font=font_lbl, fill=white)
+    draw.text((193, 50), "Load", font=font_btn, fill=white)
+
+    draw.text((90, 72), "Case File", font=font_lbl, fill=white)
+    draw.text((189, 73), "Erase", font=font_btn, fill=white)
+
+    # Options rows
+    draw.text((90, 96), "Panel", font=font_lbl, fill=white)
+    draw.text((90, 119), "Text Speed", font=font_lbl, fill=white)
+    draw.text((213, 122), "SLOW", font=font_sm, fill=white)
+    draw.text((385, 122), "FAST", font=font_sm, fill=white)
+    draw.text((90, 142), "SE Volume", font=font_lbl, fill=white)
+    draw.text((90, 165), "BGM Volume", font=font_lbl, fill=white)
+
+    # Bottom action rows
+    draw.text((90, 188), "Reset Defaults", font=font_lbl, fill=white)
+    draw.text((90, 211), "Return to Title", font=font_lbl, fill=white)
+    draw.text((90, 234), "Return to Game", font=font_lbl, fill=white)
+
+    # Slice unique modified tiles back into the 256x512 atlas (keep shared border tiles 18, 69 intact)
+    new_atlas = atlas.copy()
+    counts: Dict[int, int] = {}
+    for tid in tmap:
+        if tid:
+            counts[tid] = counts.get(tid, 0) + 1
+    for r in range(rows):
+        for c in range(cols):
+            tid = tmap[r * cols + c]
+            if tid == 0 or counts.get(tid, 0) > 1:
+                continue
+            slot = tid - 1
+            tx, ty = (slot % 8) * tw, (slot // 8) * th
+            tile = screen.crop((c * tw, r * th, (c + 1) * tw, (r + 1) * th))
+            new_atlas.paste(tile, (tx, ty))
+
+    new_imy = imy.encode_imy_from_rgba(new_atlas, orig_imy)
+    return orig_bytes[:imy_off] + new_imy
+
+
+def _decompress_imy_raw(imy_bytes: bytes) -> bytes:
+    pal_end = struct.unpack("<H", imy_bytes[4:6])[0]
+    flags = imy_bytes[10]
+    src = imy_bytes[pal_end:]
+    if flags & 1:
+        return src
+    lit_off = struct.unpack("<H", src[:2])[0]
+    p = 2
+    if lit_off == 0:
+        lit_off = struct.unpack("<I", src[2:6])[0]
+        p = 6
+    lit_p = p + lit_off
+    unit = 4 if (flags & 2) else 2
+    stride = 256
+    sp = [-unit, -stride, -stride - unit, -stride + unit]
+    out = bytearray()
+    end_cmd = p + lit_off
+    while p < end_cmd:
+        c = src[p]
+        p += 1
+        if c < 16:
+            n = (c + 1) * unit
+            out.extend(src[lit_p : lit_p + n])
+            lit_p += n
+        elif c < 192:
+            off = -((c - 15) * unit)
+            out.extend(src[lit_p + off : lit_p + off + unit])
+        else:
+            idx = (c - 192) >> 4
+            cnt = ((c - 192) & 15) + 1
+            for _ in range(cnt):
+                pos = len(out) + sp[idx]
+                out.extend(out[pos : pos + unit])
+    return bytes(out)
+
+
+def _unswizzle_4bpp(buf: bytes, wbytes: int, h: int) -> bytes:
+    out = bytearray(wbytes * h)
+    rb = wbytes // 16
+    for y in range(h):
+        by, ry = divmod(y, 8)
+        for x in range(wbytes):
+            bx, rx = divmod(x, 16)
+            out[y * wbytes + x] = buf[(by * rb + bx) * 128 + ry * 16 + rx]
+    return bytes(out)
+
+
+def _swizzle_4bpp(buf: bytes, wbytes: int, h: int) -> bytes:
+    out = bytearray(wbytes * h)
+    rb = wbytes // 16
+    for y in range(h):
+        by, ry = divmod(y, 8)
+        for x in range(wbytes):
+            bx, rx = divmod(x, 16)
+            out[(by * rb + bx) * 128 + ry * 16 + rx] = buf[y * wbytes + x]
+    return bytes(out)
+
+
+def patch_moji00_imy(orig_bytes: bytes, eboot_bytes: bytes, moji_inb_bytes: bytes) -> bytes:
+    """Align vertical baselines of ASCII glyphs in 4bpp MOJI_00.IMY so Q/g/j/p/q/y don't float."""
+    pal_end = struct.unpack("<H", orig_bytes[4:6])[0]
+    raw = _decompress_imy_raw(orig_bytes)[:131072]
+    unswz = _unswizzle_4bpp(raw, 256, 512)
+
+    px = bytearray(512 * 512)
+    for i, v in enumerate(unswz):
+        px[2 * i] = v & 0xF
+        px[2 * i + 1] = v >> 4
+
+    ascii_tbl = [struct.unpack_from("<H", eboot_bytes, 0xC0CD0 + 0xC0 + 2 * i)[0] for i in range(128)]
+    n = struct.unpack("<I", moji_inb_bytes[:4])[0]
+    sj2i: Dict[int, int] = {}
+    for i in range(n):
+        code, idx = struct.unpack_from("<HH", moji_inb_bytes, 4 + 4 * i)
+        sj2i.setdefault(code, idx)
+
+    def shift_glyph(gidx: int, dy: int) -> None:
+        if dy == 0 or gidx < 0 or gidx >= 1024:
+            return
+        gx, gy = (gidx % 32) * 16, (gidx // 32) * 16
+        cell = [[px[(gy + y) * 512 + (gx + x)] for x in range(16)] for y in range(16)]
+        for y in range(16):
+            sy = y - dy
+            for x in range(16):
+                px[(gy + y) * 512 + (gx + x)] = cell[sy][x] if 0 <= sy < 16 else 0
+
+    # Align ALL ASCII baselines to y=13 and lowercase x-heights to y=6 with zero clipping:
+    # - Q, g, j, p: shift down +1 (g/p 5..14 -> 6..15, Q/j 2..14 -> 3..15)
+    # - q, y, ',': stay at 0 (q/y 6..14 already start at x-height 6; comma descends 1px below 13)
+    # - all other ASCII (A-Z, a-z, 0-9, punct): shift up -1 (4..14 -> 3..13, 7..14 -> 6..13)
+    for code in range(0x21, 0x7F):
+        ch = chr(code)
+        sj = ascii_tbl[code]
+        if sj not in sj2i:
+            continue
+        gidx = sj2i[sj] - 33
+        if ch in ("Q", "g", "j", "p"):
+            dy = 1
+        elif ch in ("q", "y", ","):
+            dy = 0
+        else:
+            dy = -1
+        shift_glyph(gidx, dy)
+
+    packed = bytearray(131072)
+    for i in range(131072):
+        packed[i] = (px[2 * i] & 0xF) | ((px[2 * i + 1] & 0xF) << 4)
+
+    swz = _swizzle_4bpp(bytes(packed), 256, 512)
+    hdr_and_pal = bytearray(orig_bytes[:pal_end])
+    hdr_and_pal[10] = hdr_and_pal[10] | 1  # uncompressed flag
+    return bytes(hdr_and_pal) + swz
+
+
+def patch_sys01_imy(orig_bytes: bytes) -> bytes:
+    img = imy.decode_imy(orig_bytes)
+    draw = ImageDraw.Draw(img)
+    font_cmd = ImageFont.truetype(FONT_PATH, 11)
+
+    # Clear top 4 rows (y=0..67): 2 rows of 6 verbs + 2 rows of System/Profiles
+    draw.rectangle([0, 0, 255, 67], fill=(0, 0, 0, 0))
+
+    # Exact UV column starts measured from original SYS01.IMY:
+    # (0..30), (36..66), (73..97), (104..131), (138..181), (188..214)
+    verbs = [
+        (1, "Move"),
+        (37, "Talk"),
+        (74, "Ask"),
+        (105, "Look"),
+        (139, "Check"),
+        (189, "Use"),
+    ]
+    # Original SYS01.IMY uses white text for unselected (row 1/3) and black text for selected on white pill (row 2/4)
+    for y_off, fill in [(1, (255, 255, 255, 255)), (18, (1, 1, 1, 255))]:
+        for x_off, word in verbs:
+            draw.text((x_off, y_off), word, font=font_cmd, fill=fill)
+
+    # Row 3 & 4: System (0..54) / Profiles (61..145)
+    for y_off, fill in [(35, (255, 255, 255, 255)), (52, (1, 1, 1, 255))]:
+        draw.text((2, y_off), "System", font=font_cmd, fill=fill)
+        draw.text((63, y_off), "Profiles", font=font_cmd, fill=fill)
+
+    return imy.encode_imy_from_rgba(img, orig_bytes)
+
+
+if __name__ == "__main__":
+    import pspfs
+
+    base = "/home/omar/.gemini/antigravity/scratch/missing-parts-tl"
+    dat = os.path.join(base, "extracted/PSP_GAME/USRDIR/DATA.DAT")
+
+    t2 = patch_title_imy(pspfs.read_file(dat, "TITLE2B.IMY"), is_glow=False)
+    imy.decode_imy(t2).save(os.path.join(base, "extracted/preview_TITLE2B.png"))
+
+    s1 = patch_sys01_imy(pspfs.read_file(dat, "SYS01.IMY"))
+    imy.decode_imy(s1).save(os.path.join(base, "extracted/preview_SYS01.png"))
+    print("Saved preview_TITLE2B.png and preview_SYS01.png")

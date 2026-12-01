@@ -1,0 +1,431 @@
+{
+  "source": "STS2.DAT/s2_deb.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "title",
+      "jp": "デバッグ・モード",
+      "en": "Debug Mode"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "＜scene＞呼出",
+      "en": "Call 《scene》"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "2話デバッグ",
+      "en": "Ep. 2 Debug"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "メール",
+      "en": "Mail"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "人物ファイル",
+      "en": "Profiles"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "スナップ",
+      "en": "Snaps"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "1〜4日目",
+      "en": "Days 1-4"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "5〜7日目",
+      "en": "Days 5-7"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "8〜10日目",
+      "en": "Days 8-10"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "11日目〜ED",
+      "en": "Day 11-ED"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "1日目p1",
+      "en": "Day 1 p1"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "1日目p2",
+      "en": "Day 1 p2"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "1日目p3",
+      "en": "Day 1 p3"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "1日目p4",
+      "en": "Day 1 p4"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "2日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "3日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "4日目p1",
+      "en": "Day 4 p1"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "4日目p2",
+      "en": "Day 4 p2"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "5日目p1",
+      "en": "Day 5 p1"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "5日目p2",
+      "en": "Day 5 p2"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "5日目p3",
+      "en": "Day 5 p3"
+    },
+    {
+      "id": 24,
+      "kind": "choice",
+      "jp": "6日目p1",
+      "en": "Day 6 p1"
+    },
+    {
+      "id": 25,
+      "kind": "choice",
+      "jp": "6日目p2",
+      "en": "Day 6 p2"
+    },
+    {
+      "id": 26,
+      "kind": "choice",
+      "jp": "7日目p1",
+      "en": "Day 7 p1"
+    },
+    {
+      "id": 27,
+      "kind": "choice",
+      "jp": "7日目p2",
+      "en": "Day 7 p2"
+    },
+    {
+      "id": 28,
+      "kind": "choice",
+      "jp": "7日目p3",
+      "en": "Day 7 p3"
+    },
+    {
+      "id": 29,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 30,
+      "kind": "choice",
+      "jp": "8日目p1",
+      "en": "Day 8 p1"
+    },
+    {
+      "id": 31,
+      "kind": "choice",
+      "jp": "8日目p2",
+      "en": "Day 8 p2"
+    },
+    {
+      "id": 32,
+      "kind": "choice",
+      "jp": "8日目p3",
+      "en": "Day 8 p3"
+    },
+    {
+      "id": 33,
+      "kind": "choice",
+      "jp": "9日目p1",
+      "en": "Day 9 p1"
+    },
+    {
+      "id": 34,
+      "kind": "choice",
+      "jp": "9日目p2",
+      "en": "Day 9 p2"
+    },
+    {
+      "id": 35,
+      "kind": "choice",
+      "jp": "10日目p1",
+      "en": "Day 10 p1"
+    },
+    {
+      "id": 36,
+      "kind": "choice",
+      "jp": "10日目p2",
+      "en": "Day 10 p2"
+    },
+    {
+      "id": 37,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 38,
+      "kind": "choice",
+      "jp": "11日目p1",
+      "en": "Day 11 p1"
+    },
+    {
+      "id": 39,
+      "kind": "choice",
+      "jp": "11日目p2",
+      "en": "Day 11 p2"
+    },
+    {
+      "id": 40,
+      "kind": "choice",
+      "jp": "11日目p3",
+      "en": "Day 11 p3"
+    },
+    {
+      "id": 41,
+      "kind": "choice",
+      "jp": "エンディング",
+      "en": "Ending"
+    },
+    {
+      "id": 42,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 43,
+      "kind": "choice",
+      "jp": "･1日目",
+      "en": "- Day 1"
+    },
+    {
+      "id": 44,
+      "kind": "choice",
+      "jp": "･2日目",
+      "en": "- Day 2"
+    },
+    {
+      "id": 45,
+      "kind": "choice",
+      "jp": "･3日目",
+      "en": "- Day 3"
+    },
+    {
+      "id": 46,
+      "kind": "choice",
+      "jp": "･4日目",
+      "en": "- Day 4"
+    },
+    {
+      "id": 47,
+      "kind": "choice",
+      "jp": "･5日目",
+      "en": "- Day 5"
+    },
+    {
+      "id": 48,
+      "kind": "choice",
+      "jp": "･6日目",
+      "en": "- Day 6"
+    },
+    {
+      "id": 49,
+      "kind": "choice",
+      "jp": "･ｽべﾃ",
+      "en": "- All"
+    },
+    {
+      "id": 50,
+      "kind": "choice",
+      "jp": "･次ﾍ",
+      "en": "- Next"
+    },
+    {
+      "id": 51,
+      "kind": "choice",
+      "jp": "･終了",
+      "en": "- Exit"
+    },
+    {
+      "id": 52,
+      "kind": "choice",
+      "jp": "･7日目",
+      "en": "- Day 7"
+    },
+    {
+      "id": 53,
+      "kind": "choice",
+      "jp": "･8日目",
+      "en": "- Day 8"
+    },
+    {
+      "id": 54,
+      "kind": "choice",
+      "jp": "･9日目",
+      "en": "- Day 9"
+    },
+    {
+      "id": 55,
+      "kind": "choice",
+      "jp": "･10日目",
+      "en": "- Day 10"
+    },
+    {
+      "id": 56,
+      "kind": "choice",
+      "jp": "･11日目",
+      "en": "- Day 11"
+    },
+    {
+      "id": 57,
+      "kind": "choice",
+      "jp": "･ED",
+      "en": "- ED"
+    },
+    {
+      "id": 58,
+      "kind": "choice",
+      "jp": "･ネイル",
+      "en": "- Nail"
+    },
+    {
+      "id": 59,
+      "kind": "choice",
+      "jp": "･戻ﾙ",
+      "en": "- Back"
+    },
+    {
+      "id": 60,
+      "kind": "choice",
+      "jp": "･Win",
+      "en": "- Win"
+    },
+    {
+      "id": 61,
+      "kind": "choice",
+      "jp": "･PS2",
+      "en": "- PS2"
+    },
+    {
+      "id": 62,
+      "kind": "choice",
+      "jp": "･終了",
+      "en": "- Exit"
+    },
+    {
+      "id": 63,
+      "kind": "choice",
+      "jp": "2話",
+      "en": "Episode 2"
+    },
+    {
+      "id": 64,
+      "kind": "choice",
+      "jp": "ML1",
+      "en": "ML1"
+    },
+    {
+      "id": 65,
+      "kind": "choice",
+      "jp": "ML2",
+      "en": "ML2"
+    },
+    {
+      "id": 66,
+      "kind": "choice",
+      "jp": "ML3",
+      "en": "ML3"
+    },
+    {
+      "id": 67,
+      "kind": "choice",
+      "jp": "ML4",
+      "en": "ML4"
+    },
+    {
+      "id": 68,
+      "kind": "choice",
+      "jp": "ML5",
+      "en": "ML5"
+    },
+    {
+      "id": 69,
+      "kind": "choice",
+      "jp": "ML6",
+      "en": "ML6"
+    },
+    {
+      "id": 70,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    }
+  ]
+}

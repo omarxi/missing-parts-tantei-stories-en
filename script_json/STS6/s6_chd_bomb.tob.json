@@ -1,0 +1,479 @@
+{
+  "source": "STS6.DAT/s6_chd_bomb.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･1",
+      "en": "1"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･2",
+      "en": "2"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･3",
+      "en": "3"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･4",
+      "en": "4"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･5",
+      "en": "5"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･6",
+      "en": "6"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･7",
+      "en": "7"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･8",
+      "en": "8"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･9",
+      "en": "9"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･0",
+      "en": "0"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "（ｲﾔ､ｺｺﾊ俺がｲﾙﾄｺﾛだ･･）",
+      "en": "(No, I should be here...)"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "（ｺｺﾊﾓｳ調べﾆ行ｯﾃ",
+      "en": "(Haven't I already gone and)"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "ﾓﾗｯﾀじｬﾅｲｶ･･･）",
+      "en": "checked this place out...)"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "（ｺｺﾊﾓｳ解除ｼﾃﾙﾝだ｡",
+      "en": "(This is already disabled. Let's"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "他ﾉ場所ｦ･･･）",
+      "en": "try another place...)"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢ホテルﾉ談話室ｶﾅ･･｣",
+      "en": "\"Maybe the hotel lounge...\""
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢ホテルﾉロビーｶﾅ･･｣",
+      "en": "\"Maybe the hotel lobby...\""
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "｢ホテルﾉフロントｶﾅ･･｣",
+      "en": "\"Maybe the hotel reception...\""
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "｢じｬｱ､ホテルﾉ階段ﾆ･･｣",
+      "en": "\"Then, the hotel stairs...\""
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢じｬｱ､1階ﾉトイレﾆ･･｣",
+      "en": "\"Then, the first floor restroom...\""
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢2階ﾉエレベーターホール!｣",
+      "en": "\"The second floor elevator lobby!\""
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢2階ﾉ宴会場!｣",
+      "en": "\"The second floor banquet hall!\""
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢中央入口ﾍ!｣",
+      "en": "\"To the central entrance!\""
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "｢ホテルﾉ宿泊エリアﾍ!｣",
+      "en": "\"To the hotel's guest area!\""
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢2階ﾉトイレ!｣",
+      "en": "\"The second floor restroom!\""
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､イベントホールﾉ",
+      "en": "\"Well then, the event hall"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "舞台ｦ･･･｣",
+      "en": "stage...\""
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢会場ﾉ客席! 1階ﾉ!｣",
+      "en": "\"The hall's first floor seating!\""
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢会場ﾉ2階客席ﾍ!｣",
+      "en": "\"To the hall's second floor seating!\""
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢会場2階ﾉVIP席!｣",
+      "en": "\"The hall's second floor VIP seats!\""
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "『ｴ? 恭ﾁｬﾝｿﾚ",
+      "en": "\"Eh? Kyosuke, that's the number"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ｻｯｷ間違ｳﾀ番号ﾔﾝ!』",
+      "en": "you got wrong earlier!\""
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢ｱ､ｿ､ｿｳだｯｹ｡",
+      "en": "\"Ah, right, right. Sorry,"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ごﾒﾝ､ﾁｮｯﾄ待ｯﾃ･･･｣",
+      "en": "hold on a second...\""
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "『ｵｲ､小僧ｿﾚｻｯｷﾄ",
+      "en": "\"Hey, kid, that's the same number"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "同じ番号だぞ』",
+      "en": "as before.\""
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢ｴｯ!?",
+      "en": "\"Eh!? Ah, uh, well then...\""
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ｱ､ｴｯﾄｿﾚじｬｱ･･｣",
+      "en": "\"..Huh? Wasn't that the same"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "『･･ｱﾚ?",
+      "en": "number as before too?\""
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ｻｯｷﾓ同じ番号じｬﾅｶｯﾀスｶ?』",
+      "en": "\"Ah, that's right! Sorry, then...\""
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳだｯﾀ!",
+      "en": "\"What's the number? Which one?\""
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "ごﾒﾝ､ｿﾚじｬ･･･｣",
+      "en": "\"Well, let's see...\""
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "『番号ﾊ? 何番ﾔ?』",
+      "en": "\"Please tell me the number!\""
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ｴｯﾄﾅ･･･｣",
+      "en": "\"That one is...\""
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "『ナンバー教ｴﾃ下ｻｲ!』",
+      "en": "\"What number should I input?\""
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢ｿｺﾉﾊ･･･｣",
+      "en": "\"Well...\""
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "『何番入ﾚﾘｬｲｲ?』",
+      "en": "\"Count on you!\""
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ･･･｣",
+      "en": "\"Got it, wait a sec!\""
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢頼ﾑぞ!｣",
+      "en": "\"Roger!\""
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "『ﾜｶｯﾀ､ﾁｮｵ待ｯﾃﾃ!』",
+      "en": "\"Count on you, then.\""
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "『了解ッス!』",
+      "en": "\"Yeah, I got it.\""
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢頼ﾑぞ､じｬｱ｣",
+      "en": "\"Please, I'm counting on you!\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "『ﾝ､ﾜｶｯﾀ』",
+      "en": "(The Moon Queen and Sea Goddess...)"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢ｵ願ｲｼﾏｽ!｣",
+      "en": "(Does 'age' mean their age...)"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "（月ﾉ女王ﾄ海ﾉ女神･･･）",
+      "en": "(The departed nemesis...)"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "（{齢/ﾖﾜｲ}ｯﾃｺﾄﾊ年齢だﾖﾅ･･）",
+      "en": "(...Could it mean the date they died?)"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "（亡ｷ天敵ﾉ消ｴ去ﾘｼ･･･）",
+      "en": "(The corpse inspected by those eyes...)"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "（･･死ﾝだ日ｯﾃ事ｶ･･･?）",
+      "en": "(Does that mean the number I checked?)"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "（ｿﾉ目で検分ｼﾀﾙ{骸/ﾑｸﾛ}･･?）",
+      "en": "(The lightless princess and her knight...)"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "（俺が調べﾀ数ｯﾃｺﾄｶ･･･）",
+      "en": "(Let's see, the age... how old...)"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "（光ﾅｷ姫ﾄｿﾉ騎士･･･）",
+      "en": "(Silver dragon... is that it...)"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "（ｴｯﾄ､{齢/ﾖﾜｲ}･･ｲｸﾂだｯｹ･･）",
+      "en": "(Received by me, that is. If so...)"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "（銀龍･･･ｱﾚﾉｺﾄｶ･･）",
+      "en": "(The number of those whose end I saw...)"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "（受ｹ取ﾘｼｯﾃ俺が､だﾖﾅ｡",
+      "en": "(Does that mean among the killers...)"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "だｯﾀﾗ･･･）",
+      "en": "\"My bad! Search that area"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "（最期ｦ見届ｹﾀ数･･･?）",
+      "en": "a bit more!\""
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "（ﾃ､ｺﾄﾊ犯人ﾉ中でﾓ･･･）",
+      "en": "\"Osha, leave it to me.\""
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢悪ｲ! ﾓｳﾁｮｯﾄ",
+      "en": "\"Can you search around there"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ｿｺ探ｼﾃﾐﾃ!｣",
+      "en": "a little more?\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "『ｵｯｼｬ､ﾏｶｾﾄｹ』",
+      "en": "\"Understood!\""
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢ﾓｳﾁｮｯﾄ､ｿﾉ辺",
+      "en": "\"Sorry, could you search that"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "探ｼﾃﾐﾃｸﾚﾙｶ?｣",
+      "en": "place a little more?\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "『ｳス!』",
+      "en": "\"...Yeah, I got it.\""
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢ｽｲﾏｾﾝ､ﾓｳ少ｼ",
+      "en": "\"Yes, I'm going!\""
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ｿﾉ場所探ｼﾃﾐﾃ下ｻｲ!｣",
+      "en": "\"...Yeah, I got it.\""
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "『･･･ﾝ､ﾜｶｯﾀ』",
+      "en": "\"Alright, I'm going!\""
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "『ｳス､行ｯﾃｷﾏｽ!』",
+      "en": "\"Got it, I'm heading out!\""
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "『･･･ﾝ､ﾜｶｯﾀ』",
+      "en": "\"Got it... Be careful.\""
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "『ｵｼ､行ｯﾃｸﾙﾜ!』",
+      "en": "\"Alright, I'm heading out!\""
+    }
+  ]
+}

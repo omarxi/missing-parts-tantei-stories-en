@@ -1,0 +1,809 @@
+{
+  "source": "STS6.DAT/s6_d01c_1.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･見ﾙ",
+      "en": "Look"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ﾖｽ",
+      "en": "Yosu"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･数見町",
+      "en": "Kazumi-cho"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･枕ヶ碕",
+      "en": "Makuragasaki"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･上遠羽",
+      "en": "Kato-ha"
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "ﾔｹﾆ乱暴ﾅ走行音ﾆ､思ﾜず哲平ﾄ",
+      "en": "The violent engine noise made Teppei"
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "顔ｦ見合ﾜｾﾙ｡",
+      "en": "and I look at each other."
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "｢･･ﾅﾝだ?｣",
+      "en": "...What was that?"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "｢ｴﾗｲ派手ﾅタクﾔﾅ｣",
+      "en": "Quite a flashy taxi, huh."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "タクシーﾉ前ﾆ､何ｶが飛び出ｼでﾓ",
+      "en": "Did something jump out in front of"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "ｼﾀﾝだﾛｳｶ･･･｡",
+      "en": "the taxi or something...?"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢<fs 95>ｴｯ･･･<fs>｣",
+      "en": "<fs 95>Eh...<fs>"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "一瞬､思考が停止ｽﾙ｡",
+      "en": "For a moment, my mind went blank."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "銃声ﾄｼｶ思ｴﾅｲ{轟音/ごｳｵﾝ}が､何度ﾄﾅｸ見ﾀ",
+      "en": "A roar that could only be a gunshot"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "悪夢ｦ{蘇/ﾖﾐがｴ}ﾗｾﾃ･･･｡",
+      "en": "brought back a recurring nightmare..."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "<fs 160>｢ｷｬｱｱｱｱｯ!!｣<fs>",
+      "en": "<fs 160>Kyaaaa!!<fs>"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ｼｶｼ､身体ﾊ反射的ﾆ門ﾉ外ﾍﾄ飛び出ｼﾃ",
+      "en": "But my body reflexively bolted out"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "past the gate."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "凍ﾘﾂｲﾀﾖｳﾆ立ﾁﾂｸｽ､",
+      "en": "Kyoka-san stands frozen."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "京香ｻﾝﾉ背中｡",
+      "en": "Her back is to me."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ｿﾉ向ｺｳﾆ倒ﾚﾃｲﾙ人影ﾊ――",
+      "en": "The figure collapsed beyond her is-"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "<fs 150>｢ご隠居ｯ!?｣<fs>",
+      "en": "<fs 150>Goin-kyo!?<fs>"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "地面ﾆ倒ﾚﾀ､小柄ﾅ着物姿｡",
+      "en": "A small figure in a kimono, fallen."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "･･･ご隠居だｯﾀ｡",
+      "en": "...It was Goin-kyo."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "胸ﾆﾊ､赤ｲ染ﾐが{滲/ﾆじ}ﾝでｲﾙ｡",
+      "en": "A red stain spreads on his chest."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "じｬｱ､ｻｯｷﾉ銃声ﾊ･･･!!",
+      "en": "Then the gunshot earlier was...!!"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "｢ﾃ･･哲平ｯ､出ﾙﾅ!!｣",
+      "en": "Teppei, don't go out there!!"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "飛び出ｼﾃｲｺｳﾄｽﾙ哲平ｦ､{咄嗟/ﾄｯｻ}ﾆ",
+      "en": "I quickly grab Teppei to stop him"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "押ｻｴﾃ引ｷ戻ｽ｡",
+      "en": "from rushing out."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "視界ﾉ端ﾆ映ｯﾀ､黒塗ﾘﾉ車｡",
+      "en": "A black car caught in my peripheral."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "ｿﾉ窓ｶﾗ銃口ｦ向ｹﾃｲﾀ男ﾆﾊ､",
+      "en": "I recognized the man who had pointed"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "見覚ｴがｱｯﾀ｡",
+      "en": "a gun from its window."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢ｱ･･ｱｲﾂ!!｣",
+      "en": "That guy!!"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ｺﾚ以上長居ｽﾙ気ﾊﾅｲﾄばｶﾘﾆ､",
+      "en": "As if to say they weren't staying long,"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "車ﾊ耳障ﾘﾅ走行音ｦ響ｶｾ走ﾘ去ｯﾃ",
+      "en": "the car roared away with a grating"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "ｲｸ｡",
+      "en": "sound."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢倉戸だｯﾀ･･･｣",
+      "en": "It was Kurato..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢ﾏ､真神ｸﾝ･･倉戸ｯﾃ･･･｣",
+      "en": "Ma, Magami-kun... Kurato...?"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢威ﾉ部下でｽ!!",
+      "en": "He's I's subordinate!!"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "京香ｻﾝﾊ下がｯﾃﾃ!!｣",
+      "en": "Kyoka-san, stay back!!"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "去ｯﾀﾄﾊｲｴ､油断ｽﾙﾜｹﾆｲｶﾅｲ｡",
+      "en": "Even if they're gone, we can't relax."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "相手が悪ｽぎﾙ｡",
+      "en": "The enemy is too dangerous."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "京香ｻﾝﾊ唖然ﾄｼﾀﾏﾏ{頷/ｳﾅず}ｲﾃ､門ﾉ前ﾆ",
+      "en": "Kyoka-san nods in a daze and stops"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾄどﾏｯﾀ｡",
+      "en": "in front of the gate."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢ご隠居!!",
+      "en": "Goin-kyo!!"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "ご隠居､返事ｼﾃ下ｻｲｯ!!｣",
+      "en": "Goin-kyo, answer me!!"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "哲平ﾊ俺ﾉ腕ｦ振ﾘ払ｯﾃ､倒ﾚﾀご隠居ﾆ",
+      "en": "Teppei shakes off my arm and rushes"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "駆ｹ寄ﾙ｡",
+      "en": "to the fallen Goin-kyo."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢ｵｲ､動ｶｽﾅﾖ!!｣",
+      "en": "Hey, don't move him!!"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "焦ｯﾃ抱ｷ起ｺｿｳﾄｽﾙﾉで､",
+      "en": "He's frantically trying to lift him up,"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "慌ﾃﾃ止ﾒﾀ｡",
+      "en": "so I stop him in a panic."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢ｴ､ｱ､ど､どｳｼﾀﾗｴｴﾈﾝ!?｣",
+      "en": "Wh-what should I do, then!?"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢落ﾁ着ｹｯﾃ!",
+      "en": "Calm down! He's still breathing!"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "息ﾊ･･･息ﾊｱﾙﾖ･･･｣",
+      "en": "He still has a pulse!"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ご隠居ﾊぴｸﾘﾄﾓ動ｶﾅｲが､触ﾚﾃﾐﾙﾄ",
+      "en": "Goin-kyo isn't moving at all, but when"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "微ｶﾆ呼吸ﾊｼﾃｲﾙﾖｳだ｡",
+      "en": "I check, he seems to be breathing."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ｼｶｼ､地面ﾆﾊじﾜﾘﾄ血ﾉ池が広がﾘ",
+      "en": "However, a pool of blood is slowly"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "始ﾒﾃｲﾙ･･･｡",
+      "en": "spreading on the ground..."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ｱ･･タクシーが･･･｣",
+      "en": "The... the taxi..."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "｢ｴ? ｱ､呼ﾝでｸﾚﾃﾀﾔﾂだ!",
+      "en": "Eh? Right, the one you called!"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "哲平､ﾄﾆｶｸ医者ﾆ･･･｣",
+      "en": "Teppei, we need a doctor, now..."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｫｶ･･どｺﾔｯﾀ!?",
+      "en": "R-right, where did he say!?"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "黒沢センセ､どｺｵﾙ言ｳﾃﾀ!?｣",
+      "en": "Where did Dr. Kurosawa say to go!?"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢黒沢? {昭沢/ｱｷざﾜ}先生ﾉｺﾄ?｣",
+      "en": "Kurosawa? You mean Dr. Akisawa?"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢ｱ･･ｿ､ｿｲﾂ!",
+      "en": "Yeah, that's the one!"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "黒沢ﾊ偽名ﾔｯﾀｶ｣",
+      "en": "Was Kurosawa an alias?"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "昭沢先生ﾄｲｳﾉﾊ､先日俺が依頼ｦ受ｹﾃ",
+      "en": "Dr. Akisawa is the name of the illegal"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "調査ｼﾀ闇医者ﾉ名前だ｡",
+      "en": "doctor I investigated recently."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "昔､医療ミスで免許ｦ{剥奪/ﾊｸだﾂ}ｻﾚﾃ姿ｦ",
+      "en": "He lost his license due to malpractice"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "消ｼﾀﾄｲｳ･･･｡",
+      "en": "years ago and vanished..."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "ﾂﾏﾘ､今ﾊ無免許医ﾅﾉだが･･･｡",
+      "en": "Meaning, he's practicing unlicensed."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｱﾝﾅヤバｲ連中ﾆ狙ﾜﾚﾃﾝﾉ",
+      "en": "We know he's targeted by those guys,"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ﾜｶｯﾃﾝﾉﾆ､普通ﾉ病院ﾅﾝｶ",
+      "en": "we can't just take him to a normal"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "行ｹﾝﾔﾝｶ!｣",
+      "en": "hospital!"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｿ･･ｿｳだﾅ･･･｣",
+      "en": "Y-you're right..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "相手ﾊ威ﾅﾝだ･･･｡",
+      "en": "The enemy is I..."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ｱﾉ男ﾊ､無関係ﾅ人間ｦ巻ｷ添ｴﾆｽﾙ",
+      "en": "That man doesn't care about the"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "ｺﾄﾅﾝﾃ何ﾄﾓ思ｯﾃﾅｲ｡",
+      "en": "collateral damage he causes."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "下手ﾆ普通ﾉ病院ﾆ担ぎ込ﾝだﾘｼﾀﾗ､",
+      "en": "If we take him to a regular hospital,"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "他ﾉ患者ﾏで犠牲ﾆﾅﾙﾖｳﾅ羽目ﾆﾅﾘ",
+      "en": "other patients might end up being"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ｶﾈﾅｲだﾛｳ･･･｡",
+      "en": "sacrificed..."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢どｺﾔｯﾀ､昭沢センセ!?｣",
+      "en": "Where was it, Dr. Akisawa!?"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "必死ﾉ形相で哲平が訴ｴﾃｸﾙ｡",
+      "en": "Teppei pleads with a desperate look."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "混乱ｼﾀ頭で､自分が書ｲﾀ報告書ﾉ内容ｦ",
+      "en": "My confused mind tries to recall the"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "思ｲ出ｽ････",
+      "en": "content of the report I wrote..."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･どｺだｯｹ､",
+      "en": "Umm... where was it? Was it"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "数見町だｯﾀｶﾅ･･･｣",
+      "en": "Kazumi-cho...?"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ町中ﾔｯﾀｶ?｣",
+      "en": "Are you sure it was in town?"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢ｲﾔ､違ｳ気がｽﾙ･･･｡",
+      "en": "No, I don't think so..."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ごﾒﾝ､俺ﾓ覚ｴﾃﾅｲﾖ｣",
+      "en": "Sorry, I don't remember."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢どｺだｯﾀｯｹ･･上遠羽?｣",
+      "en": "Where was it... Kato-ha?"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢ﾝﾅ､山ﾝ中ﾔｯﾀ?｣",
+      "en": "That's deep in the mountains?"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢ｱ･･ｲﾔ､違ｳﾅ･･･｡",
+      "en": "Ah, no, that's wrong..."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ごﾒﾝ､俺ﾓﾊｯｷﾘﾜｶﾗﾅｲﾖ｣",
+      "en": "Sorry, I really don't know."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢枕ヶ碕ﾆｲﾙﾊずだﾖ｡",
+      "en": "He should be in Makuragasaki."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "細ｶｲ場所ﾏでﾊﾜｶﾗﾅｲｹど｣",
+      "en": "I don't know the exact location."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢浜ｶ･･ﾔｯﾀﾗﾅﾝﾄｶﾅﾙ!｣",
+      "en": "The beach? We can make that work!"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢後で電話ｽﾙｶﾗ､",
+      "en": "I'll call you later,"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ﾈｰｻﾝ頼ﾑ!!｣",
+      "en": "I'm counting on you, Nee-san!"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､気ｦ付ｹﾃﾅ!｣",
+      "en": "Got it, be careful!"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "哲平ﾊ､仰天ｼﾃｲﾙタクシーﾉ",
+      "en": "Teppei ignores the shocked taxi"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "運転手ｦ無視ｼﾃ､ご隠居ｦ担ぎ車ﾆ",
+      "en": "driver and carries Goin-kyo into the"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "乗ｾﾙ｡",
+      "en": "car."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "（ｱ､遠羽タクシーだｯﾀﾝだ･･）",
+      "en": "(Ah, it was a Towah Taxi...)"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ｺﾉ前､ｻﾝざﾝｵ世話ﾆﾅｯﾀ",
+      "en": "The taxi company we used so much"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "タクシー会社だｯﾀ｡",
+      "en": "recently."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "｢ｴｴｶﾗ､早ﾖ出ｾ!",
+      "en": "Just go, quickly!"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "枕ヶ碕ﾔ!!｣",
+      "en": "To Makuragasaki!"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "逆ﾗﾜﾅｲ方がｲｲﾄ思ｯﾀﾉｶ､",
+      "en": "Maybe thinking it was better not to"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "タクシーﾊ素直ﾆ発進ｼﾃｲｯﾀ･･｡",
+      "en": "resist, the taxi pulled away..."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "ﾏﾀ､ﾄﾝでﾓﾅｲ事ﾆ巻ｷ込ﾝじｬｯﾃ",
+      "en": "I'm sorry for dragging them into yet"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "申ｼ訳ﾅｲﾅ･･･｡",
+      "en": "another outrageous situation..."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢ど､どｳｽﾙﾉ､真神ｸﾝ･･･｣",
+      "en": "Wh-what do we do, Magami-kun...?"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢ﾄﾆｶｸ､成美ｻﾝﾉ所ﾍ",
+      "en": "Let's head to Narumi-san's place."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "行ｷﾏｼｮｳ｡",
+      "en": "We have to let her know..."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "知ﾗｾﾅｲﾄ･･･｣",
+      "en": "Right..."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳﾈ･･･｣",
+      "en": "Yes..."
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "俺ﾄ京香ｻﾝﾊ､柏木邸ﾉ門ｦ閉ﾒﾃ",
+      "en": "Kyoka-san and I shut the Kashiwagi"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "ｵｲﾃ､セクンドゥムﾍ向ｶｯﾀ｡",
+      "en": "residence gate and headed to Secundum."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢ｼｬｱﾅｲ･･{恵/シ}{美/ゲ}ﾆ聞ｸｼｶﾅｲｶ｣",
+      "en": "No choice... have to ask Emi."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢ｱ､恵美ｻﾝﾊ知ｯﾃﾙﾊずだﾖ｣",
+      "en": "Ah, Emi-san should know."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "｢ﾜｶｯﾀ､後で電話ｽﾙｶﾗ",
+      "en": "Got it, I'll call you later,"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "ﾈｰｻﾝ頼ﾑ!｣",
+      "en": "I'm counting on you, Nee-san!"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢ｳﾝ､気ｦ付ｹﾃﾅ!｣",
+      "en": "Yeah, take care!"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "哲平ﾊ､仰天ｼﾃｲﾙタクシーﾉ運転手ｦ",
+      "en": "Teppei ignores the shocked taxi"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "無視ｼﾃご隠居ｦ担ぎ車ﾆ乗ﾘ込ﾝでｲｯﾀ｡",
+      "en": "driver and carries Goin-kyo inside."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "逆ﾗﾜﾅｲ方がｲｲﾄ思ｯﾀﾉｶ､タクシーﾊ",
+      "en": "Maybe thinking it best to comply,"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "素直ﾆ発進ｽﾙ･･･｡",
+      "en": "the taxi drives off..."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢･･･どｳｽﾙﾉ､真神ｸﾝ･･?｣",
+      "en": "...What should we do, Magami-kun?"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "｢セクンドゥムﾍ行ｷﾏｼｮｳ｡",
+      "en": "Let's go to Secundum."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "ﾄﾆｶｸ成美ｻﾝﾆ知ﾗｾﾅｷｬ｣",
+      "en": "We have to tell Narumi-san."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳﾈ･･･｣",
+      "en": "Yeah, you're right..."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "俺ﾄ京香ｻﾝﾊ､柏木邸ﾉ門ｦ閉ﾒﾃｵｲﾃ",
+      "en": "Kyoka and I closed the Kashiwagi gate"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "セクンドゥムﾍ向ｶｯﾀ･･･｡",
+      "en": "and headed toward Secundum."
+    }
+  ]
+}

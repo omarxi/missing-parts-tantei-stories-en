@@ -1,0 +1,3065 @@
+{
+  "source": "STS4.DAT/s4_d05b_4.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･熊ﾉ落下地点ﾊ知ｯﾃﾙ",
+      "en": "- Knows where the bear fell"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･熊ﾉ落下地点ﾊ知ﾗﾅｲ",
+      "en": "- Doesn't know where the bear fell"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ストロー",
+      "en": "- Straw"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･煙草",
+      "en": "- Cigarettes"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･グラス",
+      "en": "- Glass"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･白ﾄ緑ﾉ箱",
+      "en": "- White and green box"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･黒ｲ箱",
+      "en": "- Black box"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･確ｶﾆ黒だｯﾀ",
+      "en": "- It was definitely black"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･緑ﾉ箱ﾓｱｯﾀ",
+      "en": "- There was a green box too"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･煙草ｦ喫煙室ﾆ置ｷ忘ﾚﾀ",
+      "en": "- Left the cigarettes in the smoking room"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･陣堂ﾆ怒鳴ﾗﾚﾃｲﾀ",
+      "en": "- Was yelled at by Jindo"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･毒入ﾘ煙草ｦ渡ｼﾀ犯人ﾊ陣堂",
+      "en": "- Jindo gave the poisoned cigarette"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･犯人が殺ｿｳﾄｼﾀﾉﾊ陣堂",
+      "en": "- The culprit tried to kill Jindo"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "警察署ﾆ着ｲﾃ､受付で氷室刑事ﾆ",
+      "en": "Arriving at the police station, I have"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "取ﾘ次ｲでﾓﾗｳ｡",
+      "en": "reception put me in touch with Himuro."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "･･･ｿﾉﾏﾏ取調室ﾆ通ｻﾚﾀ｡",
+      "en": "...And I am led straight to the interro"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢ｲﾂﾓﾉ事でｽｹど､",
+      "en": "\"It's the usual routine, but don't the"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "他ﾉ刑事ｻﾝﾄｶ変ﾅ顔ｼﾏｾﾝ?｣",
+      "en": "other cops give you strange looks?\""
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "ﾅぜ面会ﾆ来ﾀ一般市民がｼｮｯﾁｭｳｺﾝﾅ",
+      "en": "Why is it that an ordinary citizen on a"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ﾄｺﾛﾍ通ｻﾚﾙﾝだｶ･･･｡",
+      "en": "visit always gets brought in here...?"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢ｲﾔｧ､捜査課ﾝ中だﾄ",
+      "en": "\"Well, I just tell them that if I'm"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "課長がｳﾙｻｲｶﾗｯﾃ言ｯﾃｱﾙｼ｣",
+      "en": "in the squad room, the boss gets mad.\""
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ平然ﾄ答ｴﾙ｡",
+      "en": "Detective Himuro replies with unconcern."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "会ｯﾀ事ﾅｲｹど､話だｹ聞ｲﾃﾙﾄｺｺﾉ",
+      "en": "I haven't met him, but just hearing"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "捜査課長ｯﾃｶﾅﾘ苦労ｼﾃｿｳだ･･･｡",
+      "en": "about the squad captain sounds rough..."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "部下がｺﾉ人ﾄｶ森川ｯﾃだｹでﾓｳ､",
+      "en": "With subordinates like this guy and Mor"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "俺だｯﾀﾗ半日で辞表出ｼｿｳだｼ｡",
+      "en": "ikawa, I'd have resigned by noon."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢･･･････で?｣",
+      "en": "\".........So?\""
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｻｯｷ病院で森川ﾆ",
+      "en": "\"Right, I met up with Morikawa at the"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "会ｯﾀﾝでｽｹど､池辺先生ﾉ方ﾊ",
+      "en": "hospital earlier, and he said you're"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "氷室ｻﾝが担当だｯﾃ言ｳﾝで｣",
+      "en": "handling Dr. Ikebe's case.\""
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｱﾉ先生ﾅｧ･･･｣",
+      "en": "\"Ah, that doctor...\""
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ珍ｼｸ渋ｲ顔ﾆﾅｯﾀ｡",
+      "en": "Himuro makes a rare, grim face."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ｺﾉ人がｺｳｲｳ顔ｦｽﾙｯﾃ事ﾊ､ｶﾅﾘ",
+      "en": "For him to make a face like that means"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ﾔｯｶｲﾅ事態ﾆﾅｯﾃﾙﾅ･･･｡",
+      "en": "this has turned into a real mess..."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢何ｶﾜｶｯﾀﾝでｽｶ?｣",
+      "en": "\"Did you find out anything?\""
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>検死結果ﾅ｡",
+      "en": "...<w>...<w>...<w>The autopsy results."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ毒殺だｯﾀﾜ｣",
+      "en": "It was poison, after all."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢毒殺･･･｣",
+      "en": "\"Poison...?\""
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "｢神経性ﾉ毒物が検出ｻﾚﾀｯﾃ｡",
+      "en": "They found a neurotoxin in his system."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ｿｯﾁﾊ何ｶﾜｶｯﾀｶ?｣",
+      "en": "Did you find out anything on your end?"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢ｲｴ､ｿﾚが全然･･･｡",
+      "en": "\"No, nothing at all..."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ﾅﾝｶ病院で聞ｷﾓﾗｼﾃﾙ事がｱﾙ",
+      "en": "I feel like there might be something"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾖｳﾅ気ﾊｼﾃﾙﾝでｽｹどﾈ･･･｣",
+      "en": "I missed hearing back at the hospital...\""
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "ﾓｳ一回､病院で話ｦ聞ｲﾃﾐﾀ方がｲｲ",
+      "en": "I should probably go back and ask"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "だﾛｳﾅ･･･｡",
+      "en": "around the hospital one more time..."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "先生ﾄ最初ﾆ会ｯﾀﾉﾓ病院だｼ｡",
+      "en": "The hospital is where I met the doc first."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢俺ﾁｮｯﾄ､ﾓｳ一度",
+      "en": "\"I think I'll head back to the"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "病院ﾆ行ｯﾃﾐﾏｽ｣",
+      "en": "hospital once more.\""
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ｿｳｶ?",
+      "en": "\"Oh really?"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ﾏｱ､ｺｯﾁﾊ無差別ﾉ{愉快/ﾕｶｲ}{犯/ﾊﾝ}だｯﾀ",
+      "en": "Well, we're already swamped dealing with"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "時ﾉ対応で手一杯ﾆﾅｯﾃｷﾃﾙｶﾗﾅｧ｣",
+      "en": "that time of random indiscriminate crime.\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢ｿｳでｼｮｳﾈ･･･｡",
+      "en": "\"I suppose so..."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "大変でｽｶﾗﾈ､ｿｳﾅｯﾀﾗ｣",
+      "en": "It must be tough when that happens.\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､ｵ邪魔ｼﾏｼﾀ｣",
+      "en": "\"Well then, sorry to intrude.\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "｢ﾝ､ﾅﾝｶﾜｶｯﾀﾗ教ｴﾃ｣",
+      "en": "\"Right. Let me know if you find out anything.\""
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｴｴ､報告ｼﾏｽ｣",
+      "en": "\"Yes, I'll report back.\""
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "氷室刑事ﾆ礼ｦ言ｯﾃ､取調室ｦ出ﾙ｡",
+      "en": "Thanking Detective Himuro, I leave the room."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "俺ﾊ急ｲで病院ﾍ戻ｯﾀ｡",
+      "en": "I hurry back to the hospital."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "警察署ﾆ着ｲﾃ､受付で氷室刑事ﾆ",
+      "en": "Arriving at the police station, I have"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "取ﾘ次ｲでﾓﾗｳ｡",
+      "en": "reception put me in touch with Himuro."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "･･･ｿﾉﾏﾏ取調室ﾆ通ｻﾚﾀ｡",
+      "en": "...And I am led straight to the interro"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢ｲﾂﾓﾉ事でｽｹど､",
+      "en": "\"It's the usual routine, but don't the"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "他ﾉ刑事ｻﾝﾄｶ変ﾅ顔ｼﾏｾﾝ?｣",
+      "en": "other cops give you strange looks?\""
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ﾅぜ面会ﾆ来ﾀ一般市民がｼｮｯﾁｭｳｺﾝﾅ",
+      "en": "Why is it that an ordinary citizen on a"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾄｺﾛﾍ通ｻﾚﾙﾝだｶ･･･｡",
+      "en": "visit always gets brought in here...?"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ｲﾔｧ､捜査課ﾝ中だﾄ",
+      "en": "\"Well, I just tell them that if I'm"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "課長がｳﾙｻｲｶﾗｯﾃ言ｯﾃｱﾙｼ｣",
+      "en": "in the squad room, the boss gets mad.\""
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ平然ﾄ答ｴﾙ｡",
+      "en": "Detective Himuro replies with unconcern."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "会ｯﾀ事ﾅｲｹど､話だｹ聞ｲﾃﾙﾄｺｺﾉ",
+      "en": "I haven't met him, but just hearing"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "捜査課長ｯﾃｶﾅﾘ苦労ｼﾃｿｳだ･･･｡",
+      "en": "about the squad captain sounds rough..."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "部下がｺﾉ人ﾄｶ森川ｯﾃだｹでﾓｳ､",
+      "en": "With subordinates like this guy and Mor"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "俺だｯﾀﾗ半日で辞表出ｼｿｳだｼ｡",
+      "en": "ikawa, I'd have resigned by noon."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢･･･････で?｣",
+      "en": "\".........So?\""
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｻｯｷ病院で森川ﾆ",
+      "en": "\"Well, I ran into Morikawa at the"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "会ｯﾀﾝでｽｹど･･･｣",
+      "en": "hospital earlier, but...\""
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢ｱｰ､ﾅﾝｶ病院ｶﾗ",
+      "en": "\"Ah, we got a report from the hospital"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "死体が歩ｷ回ｯﾃﾙｯﾃ通報が｣",
+      "en": "that a corpse was walking around.\""
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢本当ﾆｿﾝﾅ通報だｯﾀﾝでｽｶ!?｣",
+      "en": "\"Did they really make a report like that!?\""
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "｢冗談だ｡",
+      "en": "\"Just kidding."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "死体が消ｴﾃｿﾝﾅ噂が広ﾏｯﾃ",
+      "en": "They said they're having trouble with"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "困ｯﾃﾙｯﾃ言ﾜﾚﾀﾝだﾖ｣",
+      "en": "rumors spreading that the body vanished.\""
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "･<w>･<w>･<w>時々真顔でﾜｹﾜｶﾝﾅｲ事言ｳﾖﾅ",
+      "en": "...<w>...<w>...<w>This old guy says crazy stuff"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "ｺﾉオヤジﾊ｡",
+      "en": "with a straight face sometimes."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ大騒ぎｶ?｣",
+      "en": "\"Is it really that big a fuss?\""
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｿﾘｬﾓｳ･･･｣",
+      "en": "\"Yeah, you have no idea...\""
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "俺ﾊﾏどｶﾁｬﾝﾉ目撃談ﾄ､佐藤ｻﾝが見ﾀ",
+      "en": "I summarized Madoka's sighting and"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "踊ﾙ陣堂ﾉ事ｦｶｲﾂﾏﾝで話ｼﾀ｡",
+      "en": "Sato seeing Jindo dancing."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢･･･踊ｯﾃﾀｯﾃだｹﾅﾗ､",
+      "en": "\"Well, if he was just dancing, I'd"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "どｯｶﾉ馬鹿が悪ﾌざｹｼﾃﾝﾉｶﾄ",
+      "en": "think some fool was just messing around,"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "思ｳｹど､ｵ嬢ﾁｬﾝﾉﾊ変だﾅ｣",
+      "en": "but the little girl's story is weird.\""
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢単ﾆ座ｯﾃﾀｯﾃｲｳだｹでｽｶﾗﾈ｣",
+      "en": "\"She just said he was sitting, after all.\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢驚ｲﾃｸﾚﾅｶｯﾀﾓﾝだｶﾗ､",
+      "en": "\"Since he didn't react and scare her,"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "極端ﾅ行動ﾆ走ｯﾁｬｯﾀﾉｶ?｣",
+      "en": "did he resort to extreme actions?\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢極端ｽぎﾏｾﾝｶ･･･｡",
+      "en": "\"Isn't that a bit too extreme...?"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ｿﾚﾆﾈ､ﾏどｶﾁｬﾝﾄ陣堂先生ﾆ",
+      "en": "Besides, there's something bothering"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "関ｼﾃﾊﾁｮｯﾄ気ﾆﾅﾙ事が｣",
+      "en": "me about Madoka and Professor Jindo.\""
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢ﾅﾝだ?｣",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢実ﾊ､陣堂先生が死ﾝだ日､",
+      "en": "\"Actually, on the day Professor Jindo died,"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｶﾗ熊ﾉﾇｲぐﾙﾐｦ",
+      "en": "Madoka left a teddy bear in my"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "預ｶｯﾃﾙﾝでｽｹど･･･｣",
+      "en": "care, but...\""
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢ﾅぜｶｿﾚが､転落ｼﾀ階段じｬﾅｸﾃ",
+      "en": "\"For some reason, it was dropped outside"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "階段ﾉ窓ﾉ外ﾆ落ﾁﾃﾀﾝでｽﾖﾈ｣",
+      "en": "the window, not the stairs he fell from.\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢窓ﾉ外?｣",
+      "en": "\"Outside the window?\""
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "｢裏庭ﾅﾝでｽｹど､",
+      "en": "\"It's the courtyard, but it's directly"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "ﾁｮｳど転落現場ﾉ階段ﾉ窓ﾉ",
+      "en": "below the window of the stairway where"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "真下ﾆｱﾀﾙﾝでｽ｣",
+      "en": "the fall happened.\""
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "｢･･･窓ｯﾃ閉ﾏｯﾃﾀﾖﾅ｣",
+      "en": "\"...The window was closed, right?\""
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢閉ﾏｯﾃﾀﾊずでｽﾖ｡",
+      "en": "\"It should have been closed."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ﾅﾝだｯﾃｿﾝﾅ所ﾆ落ﾁﾃﾀﾉｶ",
+      "en": "I have no idea why it would fall in"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲﾝでｽｹど｣",
+      "en": "a place like that.\""
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢ﾝｰ､ﾏｱ陣堂ﾊ死ﾝじﾏｯﾃﾙ",
+      "en": "\"Hmm, well, Jindo is already dead,"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｶﾗﾅｧ･･･｣",
+      "en": "so...\""
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢ｿﾚ報告ﾆ来ﾀﾉｶ?｣",
+      "en": "\"Did you come here to report that?\""
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ｿﾚﾊﾂｲででｽ｡",
+      "en": "\"No, that's just by the way."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "池辺先生ﾉ方ﾊ氷室ｻﾝが担当",
+      "en": "I heard that you were handling"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "だｯﾃ聞ｲﾀﾝで｣",
+      "en": "Dr. Ikebe's case.\""
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｱﾉ先生ﾅｧ･･･｣",
+      "en": "\"Ah, that doctor...\""
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ珍ｼｸ渋ｲ顔ﾆﾅｯﾀ｡",
+      "en": "Himuro makes a rare, grim face."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ｺﾉ人がｺｳｲｳ顔ｦｽﾙｯﾃ事ﾊ､ｶﾅﾘ",
+      "en": "For him to make a face like that means"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "ﾔｯｶｲﾅ事態ﾆﾅｯﾃﾙﾅ･･･｡",
+      "en": "this has turned into a real mess..."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "｢何ｶﾜｶｯﾀﾝでｽｶ?｣",
+      "en": "\"Did you find out anything?\""
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>検死結果ﾅ｡",
+      "en": "...<w>...<w>...<w>The autopsy results."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ毒殺だｯﾀﾝだがﾅ･･･｣",
+      "en": "It was poison, after all..."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢どｳﾓ飲ﾏｻﾚﾀﾝじｬﾅｲ",
+      "en": "\"It seems like he wasn't actually"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ﾐﾀｲﾅﾝだﾜ､ｺﾚが｣",
+      "en": "made to drink it, this time.\""
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢確ｶﾆ毒物ﾊ胃ｶﾗ検出ｻﾚﾃﾝだｹど､",
+      "en": "Poison was detected in his stomach, but"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "一番反応が出ﾀﾉﾊ唇ﾉ裏ｯｶﾜだｯﾃ｡",
+      "en": "the strongest reaction was on the inner lip."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "左端ﾉ方ﾉ上下ﾄﾓﾆ｣",
+      "en": "On both the upper and lower left corners."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢唇ﾉ裏･･･?｣",
+      "en": "\"The inner lip...?\""
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "ｿﾝﾅ所ｶﾗ多量ﾆ検出ｻﾚﾙｯﾃ事ﾊ､",
+      "en": "To detect such a large amount from a place like"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "毒物が仕込ﾏﾚﾃｲﾀﾉﾊ･･･｡",
+      "en": "that means the poison was applied to..."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "｢･･･ストローｶ何ｶﾆ",
+      "en": "\"...Smudged on a straw or"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "ﾇｯﾃｱｯﾀﾄｶ?｣",
+      "en": "something?\""
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢ｿｳｲｳ意見ﾓ出ﾀﾝだｹどﾅ｡",
+      "en": "\"That opinion came up, too."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ｿﾚだﾄ左端ｯﾃﾅﾝｶ変じｬﾅｲｶ?｣",
+      "en": "If so, isn't the left corner weird?\""
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "自分がストローで何ｶ飲ﾝでｲﾙ様子ｦ",
+      "en": "I picture myself drinking something"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "思ｲ浮ｶべﾃﾐﾙ｡",
+      "en": "with a straw."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "確ｶﾆ､端ｯｺでﾊﾅｸ真ﾝ中でｸﾜｴﾃ",
+      "en": "Surely, you hold it in the middle rather"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ｲﾙﾖｳﾅ気がｽﾙ｡",
+      "en": "than at the edge."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢中ﾆﾊ､ｿｳｲｳクセがｱﾙ",
+      "en": "\"Some people might have that habit,"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "人ﾓｲﾙｶﾓｼﾚﾝがﾅ･･･｣",
+      "en": "though...\""
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "｢じｬｱ､氷室ｻﾝﾊ何だﾄ?｣",
+      "en": "\"Then what is Himuro-san saying?\""
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢グラスﾄｶコップﾆ",
+      "en": "\"Applied to a glass or cup"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "ﾇｯﾃｱｯﾀｯﾃ事でｽｶ?｣",
+      "en": "or something?\""
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "｢ｿﾚだｯﾀﾗ下だｹで",
+      "en": "\"If that were it, it'd only touch the"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "上下両方ﾆ毒ﾊﾂｶﾝだﾛ｣",
+      "en": "bottom, not both top and bottom.\""
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢･･･ｱ､ｿｳｶ｣",
+      "en": "\"...Ah, right.\""
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "ｿﾝﾅ異様ﾅ飲ﾐ方ｼﾅｲﾖﾅ｡",
+      "en": "You wouldn't drink in such a strange way."
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "唇ﾉ裏側が触ﾚﾙﾉﾊ､下側だｹﾉ",
+      "en": "The only part touching the inner lip"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "ﾊずだ･･･｡",
+      "en": "should be the bottom..."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "｢じｬｱ､瓶入ﾘﾉジュースﾅﾝｶｦ",
+      "en": "\"Then maybe drinking bottled juice"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "ラッパ飲ﾐｼﾃﾀﾄｶ?｣",
+      "en": "straight from the bottle?\""
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "｢ｿﾚﾓ左端ｯﾃﾉﾊ変だﾛｳ｡",
+      "en": "\"Even then, the left corner is strange."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "普通真ﾝ中ﾆﾂｶﾝｶ?｣",
+      "en": "Wouldn't it normally hit the center?\""
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢･･･ｿﾘｬｿｳでｽﾈ｡",
+      "en": "\"...That's true, I suppose."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "何だｯﾀﾝでｽｶ?｣",
+      "en": "What was it, then?\""
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢･････ｺﾚ｣",
+      "en": "\".....This.\""
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "ﾄ､氷室刑事ﾊ自分が手ﾆｼﾃｲﾀ{煙草/ﾀばｺ}ｦ",
+      "en": "Saying that, Detective Himuro holds up"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ﾋｮｲﾄ持ﾁ上げﾃﾐｾﾙ｡",
+      "en": "the cigarette he was holding."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "｢{煙草/ﾀばｺ}･･･?｣",
+      "en": "\"A cigarette...?\""
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢ｵ前ｻﾝ､吸ﾜﾅｲｶﾗぴﾝﾄ",
+      "en": "\"You don't smoke, so it might not"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "来ﾅｲｶﾓｼﾚﾝｹどﾅ､ｺﾉフィルターﾉ",
+      "en": "click, but poison smeared on this"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "部分ﾆ毒が塗ｯﾃｱﾙﾄ･･･｣",
+      "en": "filter part...\""
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳｶ｡",
+      "en": "\"Ah, I see."
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "ｸﾜｴﾙﾄ唇ﾉ裏側ﾆ一番毒が",
+      "en": "When you hold it in your mouth, the"
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "付着ｼﾏｽﾈ｣",
+      "en": "poison sticks to your inner lip.\""
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "｢ｿｳ､俺ﾓ端ｯｺﾆｸﾜｴﾙ",
+      "en": "\"Right. I have a habit of holding it"
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "クセがｱﾙﾝで{煙草/ﾀばｺ}じｬﾅｲｶﾄ",
+      "en": "at the edge, so I think it might be"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "思ｳﾝだﾖﾅ｣",
+      "en": "cigarettes.\""
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾙﾎど｣",
+      "en": "\"...I see.\""
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳ言ｴば俺､池辺先生",
+      "en": "\"Ah, come to think of it, I saw Dr."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "煙草吸ｯﾃﾙﾉ見ﾏｼﾀ･･･｣",
+      "en": "Ikebe smoking...\""
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "グラスﾄｶﾅﾗ上下ﾆﾊﾂｶﾅｲだﾛｳｼ､",
+      "en": "It wouldn't touch top and bottom on a glass,"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "ストローﾅﾝｶだﾄ口ﾉ端ﾆばｯｶﾘ付ｸﾉﾊ",
+      "en": "and with a straw it'd only hit the corner."
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "変ﾅ感じだｼﾅ｡",
+      "en": "That feels like a strange sensation."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "だｯﾀﾗ煙草ｶ･･･｡",
+      "en": "Then maybe it's cigarettes...?"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "｢上下ｯﾃ事ﾊグラスﾔコップ",
+      "en": "\"So top and bottom means not a glass"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "じｬﾅｲでｽﾈ･･･{煙草/ﾀばｺ}でｽｶ?｣",
+      "en": "or cup... Could it be cigarettes?\""
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢ﾎｵ､気がﾂｲﾀｶ｡",
+      "en": "\"Ho, you noticed."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ｵ前ｻﾝ､{煙草/ﾀばｺ}吸ｯﾀｯｹ?｣",
+      "en": "Do you smoke, kid?\""
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢ｲｴ､俺ﾊ吸ｲﾏｾﾝｹど",
+      "en": "\"No, I don't smoke, but Teppei"
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "哲平ﾊﾒﾁｬｸﾁｬ吸ｲﾏｽｶﾗ｣",
+      "en": "smokes like a chimney.\""
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "｢ｿﾚﾆ先生ﾓ吸ｯﾃﾙﾉ",
+      "en": "\"And I saw the doctor smoking"
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "見ﾏｼﾀｼ｣",
+      "en": "as well.\""
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "｢ﾅﾙﾎどﾈ｡",
+      "en": "\"I see."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "本部で唯一吸ﾜﾅｲヤツﾊストローじｬ",
+      "en": "They were saying at HQ the only one who"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "ﾅｲﾝでｽｶﾄｶ言ｯﾃﾀｹどﾅｧ｣",
+      "en": "doesn't smoke uses a straw, or something.\""
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢ｿｳｲｳクセﾉ人ﾓｲﾙｶﾓ",
+      "en": "\"There might be people with that habit,"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "ｼﾚﾏｾﾝｹど､左端ﾆｸﾜｴﾃ",
+      "en": "but I think few people drink holding"
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "飲ﾑ人ｯﾃ少ﾅｲﾄ思ｲﾏｽﾖ｣",
+      "en": "it in the left corner.\""
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢ｳﾝ､俺ﾓｿｳ思ｳ｡",
+      "en": "\"Yeah, I think so too."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "俺自身､{煙草/ﾀばｺ}ﾊｹｯｺｳ端ｯｺﾆ",
+      "en": "I have a habit of holding cigarettes"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "ｸﾜｴﾙクセがｱﾙﾝだｹどﾅ｣",
+      "en": "pretty far to the edge myself, though.\""
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ｹど､ｿﾚじｬｲﾂどｳﾔｯﾃ",
+      "en": "\"But then, how on earth did poison"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "{煙草/ﾀばｺ}ﾆ毒が･･･?｣",
+      "en": "get onto the cigarettes...?\""
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "｢ｿﾚがﾏｯﾀｸﾜｶﾗﾝ｡",
+      "en": "\"That's what we don't know at all."
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "{遺留品/ｲﾘｭｳﾋﾝ}ﾆﾊ､ライターﾊｱｯﾀが{煙草/ﾀばｺ}ﾊ",
+      "en": "Among his belongings was a lighter, but"
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "箱ごﾄﾅｶｯﾀｼﾅ･･･｣",
+      "en": "there was no pack of cigarettes...\""
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "｢吸ｲ終ﾜｯﾁｬｯﾃﾀﾝ",
+      "en": "\"Had he finished smoking them,"
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "でｽｶﾈ?｣",
+      "en": "you think?\""
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢多分ｿｳだﾛｳ｡",
+      "en": "\"Probably."
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "空ﾆﾅｯﾀ箱ﾊ駅ﾉゴミ箱ﾆでﾓ",
+      "en": "The empty pack was likely thrown"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "捨ﾃﾀﾝだﾛｳﾅ｣",
+      "en": "away in a station trash can.\""
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢凶器ﾊﾓｳ発見出来ｿｳﾆﾅｲﾅ｡",
+      "en": "\"We likely won't find the murder weapon."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "吸ｯﾃﾙ最中ﾆ倒ﾚﾀﾄｼﾃﾓ駅員が",
+      "en": "Even if he collapsed while smoking,"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "始末ｼﾀ後だﾛｳｶﾗ｣",
+      "en": "station staff would've cleared it away.\""
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "\"Is that so...\""
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "ﾄｲｳ事ﾊ､先生ﾉ命ｦ奪ｯﾀﾉﾊ箱ﾉ中ﾆ",
+      "en": "That means what took the doctor's life"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "入ｯﾃｲﾀ最後ﾉ一本だｯﾀﾉｶ･･･｡",
+      "en": "was the very last one in the pack...?"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ｵ前ｻﾝ､先生が吸ｯﾃﾙﾉ見ﾀｯﾃ",
+      "en": "\"Kid, you said you saw him smoking."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "ｿﾚ病院で会ｯﾀ時ｶ?｣",
+      "en": "Was that when you met at the hospital?\""
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "｢ｴｴ､最初ﾆ会ｯﾀ時",
+      "en": "\"Yeah, he was in the smoking room"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "喫煙室ﾆｲﾃ･･･ｿﾉ後､帰ﾘ道でﾓ",
+      "en": "when we first met... And then on the"
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "一本吸ｯﾃﾏｼﾀｹど｣",
+      "en": "way back he smoked one more, but...\""
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "｢風邪引ｲﾃ病院行ｯﾀｸｾﾆ",
+      "en": "\"He goes to the hospital for a cold,"
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "ｼｮｳﾉﾅｲ教師だﾅ｣",
+      "en": "what a hopeless teacher.\""
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "｢奈々子ﾆﾓ怒ﾗﾚﾃﾏｼﾀｹどﾈ｣",
+      "en": "\"Nanako was yelling at him too, though.\""
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢ﾏｱ､ｿﾝﾅﾆ重ｲ",
+      "en": "\"Well, it wasn't that heavy of a"
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "{煙草/ﾀばｺ}じｬﾅｶｯﾀﾝだｯｹﾅ｡",
+      "en": "cigarette, was it?"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "何吸ｯﾃﾀｶﾅ､ｱﾉ人｣",
+      "en": "What brand was that guy smoking?\""
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "｢{銘柄/ﾒｲがﾗ}ﾏでﾊ",
+      "en": "\"I don't know much about the brand,"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "ﾖｸ知ﾘﾏｾﾝｹど､確ｶ･･･｣",
+      "en": "but if I recall...\""
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢白色ﾄ緑色ﾉ箱でｼﾀﾖ｣",
+      "en": "\"It was a white and green pack.\""
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "｢ｱｱ､メンソールだ｡",
+      "en": "\"Ah, menthols."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "ｿｳだｯﾀ､奥ｻﾝﾓ言ｯﾃﾀﾅ｡",
+      "en": "That's right, his wife said so too."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "ｱﾚ苦手ﾅﾝだﾖﾅｧ｣",
+      "en": "I'm not fond of those myself.\""
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "｢メンソール?｣",
+      "en": "\"Menthol?\""
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "｢ハッカﾉ入ｯﾀﾔﾂ｡",
+      "en": "\"The ones with mint."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "緑色ﾉ箱ﾅﾗどｳｲｳ銘柄でﾓ",
+      "en": "A green pack usually means menthol"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "大抵メンソールだ｣",
+      "en": "regardless of the brand.\""
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢ﾍｴ､ｿｳﾅﾝでｽｶ｣",
+      "en": "\"Heh, is that right?\""
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ真ｯ黒ｲ箱でｼﾀﾖ｣",
+      "en": "\"It was a pitch-black box, though.\""
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "｢ﾏﾀｲｶﾂｲﾉ吸ｯﾃﾝだﾅ･･･",
+      "en": "\"Smoking something tough again..."
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "ｱﾚ､ﾁｮｯﾄ待ﾃﾖ?｣",
+      "en": "Wait, hold on a second?\""
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "｢･･･本当ﾆ黒だｯﾀｶ?",
+      "en": "\"...Was it really black?"
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "{緑/･}{じ/･}{ｬ/･}{ﾅ/･}{ｸ/･}{ﾃ/･}?｣",
+      "en": "Not green?\""
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "｢緑･･･?｣",
+      "en": "\"Green...?\""
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢ｲｴ､俺が見ﾀﾉﾊ確ｶﾆ",
+      "en": "\"No, the one I saw was definitely"
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "黒だｯﾀﾝでｽｹど･･･｣",
+      "en": "black, though...\""
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "｢ﾌｳﾝ･･･?",
+      "en": "\"Hmm...?"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "ｵｶｼｲﾅ､奥ｻﾝﾊメンソールだｯﾃ",
+      "en": "That's strange, his wife said they"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "言ｯﾃﾀﾝだｹどﾅ･･･｣",
+      "en": "were menthols, though...\""
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢メンソール?｣",
+      "en": "\"Menthol?\""
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢ハッカﾉ入ｯﾀﾔﾂ｡",
+      "en": "\"The ones with mint."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "緑色ﾉ箱ﾅﾗどｳｲｳ銘柄でﾓ",
+      "en": "A green pack usually means menthol"
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "大抵メンソールだ｣",
+      "en": "regardless of the brand.\""
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢ﾍｴ､ｿｳﾅﾝでｽｶ｣",
+      "en": "\"Heh, is that right?\""
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "｢ﾝじｬ､ｱﾉ日ﾆ限ｯﾃ違ｳﾓﾉ",
+      "en": "\"Then does that mean he was smoking"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "吸ｯﾃﾀｯﾃｺﾄｶ･･･｣",
+      "en": "something different just that day...?\""
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｲｳ事ﾆﾅﾘﾏｽﾈ｣",
+      "en": "\"...That would be the case, yes.\""
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢･･･ｱ､緑ﾉ箱ﾓｱｯﾀﾖｳﾅ･･･｣",
+      "en": "\"...Ah, there seemed to be a green pack...\""
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "｢2ﾂﾓ持ｯﾃﾀﾉｶ?｣",
+      "en": "\"He had two packs on him?\""
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢ｴｴ､帰ﾘ道で吸ｯﾃﾀ箱ﾊ",
+      "en": "\"Yeah, the pack he was smoking on"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "間違ｲﾅｸ黒だｯﾀﾝでｽﾖ｣",
+      "en": "the way back was definitely black.\""
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢でﾓ､最初ﾆ喫煙室で会ｯﾀ時ﾊ､",
+      "en": "\"But when we first met in the smoking"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "緑色ﾉ箱持ｯﾃﾏｼﾀ･･･｣",
+      "en": "room, he had a green pack...\""
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢･･･普段ﾊｿｯﾁﾉﾊずﾅﾝだﾖ｡",
+      "en": "\"...Usually that's the one he uses."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "奥ｻﾝﾊメンソールﾉ{煙草/ﾀばｺ}だｯﾃ",
+      "en": "His wife said he smokes menthol"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "言ｯﾃﾀｶﾗﾅ｣",
+      "en": "cigarettes, after all.\""
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "｢メンソール?｣",
+      "en": "\"Menthol?\""
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "｢ハッカﾉ入ｯﾀﾔﾂ｡",
+      "en": "\"The ones with mint."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "緑色ﾉ箱ﾅﾗどｳｲｳ銘柄でﾓ",
+      "en": "A green pack usually means menthol"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "大抵メンソールだ｣",
+      "en": "regardless of the brand.\""
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢ﾍｴ､ｿｳﾅﾝでｽｶ｣",
+      "en": "\"Heh, is that right?\""
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "｢どﾚｸﾗｲ残ｯﾃﾀｶﾏで",
+      "en": "\"Do you remember how much was left"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲﾖﾅｧ?｣",
+      "en": "in it?\""
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "｢ｻｽがﾆ､ｿｺﾏでﾊ･･･｣",
+      "en": "\"Naturally, I don't remember that...\""
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢ﾔｯぱﾓｳ一回､喫煙室周辺で",
+      "en": "\"I guess I'll have to ask people around"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "見ｶｹﾀ人ﾆ話聞ｲﾃﾐﾙｶ･･･｣",
+      "en": "the smoking room once more...\""
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈ｡",
+      "en": "\"True."
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "俺ﾓ何ｶ気ﾆﾅﾙﾝでｽﾖ｣",
+      "en": "I've got a bad feeling about this too.\""
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝだﾖﾅｧ｡",
+      "en": "\"Yeah, exactly."
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "ﾅﾝｶ病院でばｯｶﾘ騒動が起ｺﾙｼ｣",
+      "en": "All these commotions keep happening at the hospital.\""
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢でｽﾈ･･･｣",
+      "en": "\"Right...\""
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "ｱﾉ日以来､友凛病院ﾊ災難続ｷだﾅ｡",
+      "en": "Ever since that day, Yurin Hospital's had bad luck."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "ﾅﾝで陣堂ﾉ死体ﾏで消ｴﾁｬｳﾝだﾛｳ｡",
+      "en": "Why would even Jindo's body vanish?"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢どﾚｸﾗｲ残ｯﾃﾀｶﾏで",
+      "en": "\"Do you remember how much was left"
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲﾖﾅｧ･･･｣",
+      "en": "in it...?\""
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "｢開ｹﾀばｯｶﾘｯﾃ感じでﾊ",
+      "en": "\"It didn't feel like it had just been"
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀでｽｹど､本数ﾏでﾊﾁｮｯﾄ｣",
+      "en": "opened, but the exact number, I'm unsure.\""
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢だﾛｳﾅ｡",
+      "en": "\"Figures."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "奥ｻﾝﾉ話だﾄ1日ﾆ1箱半ｸﾗｲﾉ",
+      "en": "According to his wife, his pace was"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "ペースだｯﾀﾗｼｲﾝだがﾅ｣",
+      "en": "about a pack and a half a day, though.\""
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "｢ｿﾚｯﾃ多ｲ方ﾅﾝでｽｶ?｣",
+      "en": "\"Is that considered a lot?\""
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "｢ｿｳでﾓﾅｲだﾛ｡",
+      "en": "\"Not really."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "俺ﾉ半分ｸﾗｲだぞ｣",
+      "en": "That's about half my amount.\""
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "ｿﾚﾊ氷室刑事が多ｽぎﾙﾝじｬﾅｲｶﾄ",
+      "en": "I can't help feeling that Detective"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "ｲｳ気がｼﾅｸﾓﾅｲが･･･｡",
+      "en": "Himuro's smoking way too much..."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "ﾔﾀﾗ多ｲｯﾃﾎどでﾓﾅｲﾉｶﾅ｡",
+      "en": "Well, maybe it's not excessively many."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "哲平ﾓ2箱ｸﾗｲﾊ空ｹﾃﾙﾖｳﾅ気が",
+      "en": "I feel like Teppei goes through about"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "ｽﾙｼ｡",
+      "en": "two packs himself."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢ｹど､ｿﾚだﾄ俺が見ﾀ時ﾉが",
+      "en": "\"Still, depending on whether the pack"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "ｿﾉ日買ｯﾀ{煙草/ﾀばｺ}だｯﾀﾉｶ､",
+      "en": "I saw was bought that day, or left"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "前日ﾉ残ﾘだｯﾀﾉｶで･･･｣",
+      "en": "over from the previous day...\""
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢どﾉタイミングで毒入ﾘﾉ煙草が",
+      "en": "\"At what timing the poisoned cigarette"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "入ﾚﾗﾚﾀﾉｶﾓ変ﾜｯﾃｷﾏｽﾖﾈ｣",
+      "en": "was inserted would also change, right?\""
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "前日買ｯﾀ物だｯﾀﾗ､ｿﾚだｹ時間ｦ",
+      "en": "If it was bought the day before, we'd"
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "ｻｶﾉぼｯﾃ調べﾅｲﾄｲｹﾅｲｼﾅ｡",
+      "en": "have to investigate further back."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "｢ｻｽがﾆ奥ｻﾝﾓｿｺﾏで",
+      "en": "\"Naturally, even his wife doesn't"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "覚ｴﾃﾅｲｯﾃｻ｣",
+      "en": "remember that far back.\""
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢でｼｮｳﾈ･･･｣",
+      "en": "\"I suppose so...\""
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "俺ﾊ最初ﾆ先生ﾆｱｯﾀ時ﾉ事ｦﾖｸ",
+      "en": "I rack my brains trying to recall"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "思ｲ出ｿｳﾄ首ｦﾋﾈﾙ･･･｡",
+      "en": "when I first met the professor..."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢ｱ･･･｣",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢どｳｼﾀ?｣",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ｿｳ言ｴばｱﾉ時､",
+      "en": "\"No, come to think of it, back then,"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "池辺先生･･･｣",
+      "en": "Dr. Ikebe...\""
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "｢喫煙室ﾆ､{煙草/ﾀばｺ}置ｷ忘ﾚﾃ",
+      "en": "\"Left his cigarettes in the smoking"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "取ﾘﾆ戻ｯﾀﾝでｽﾖﾈ｣",
+      "en": "room and went back to get them.\""
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "｢･･･置ｷ忘ﾚﾃﾀｯﾃ､",
+      "en": "\"...He left them behind, for how"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "どﾚｸﾗｲﾉ間だ?｣",
+      "en": "long?\""
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "｢ｲﾔ､出ﾃｽぐ戻ﾘﾏｼﾀｹど｣",
+      "en": "\"Well, he went right back out.\""
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "｢誰ｶが毒入ﾘﾉ{煙草/ﾀばｺ}放ﾘ込ﾑ",
+      "en": "\"Was there enough time for someone"
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "ﾎどﾉ時間ｱｯﾀｶ?｣",
+      "en": "to slip in a poisoned cigarette?\""
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "｢･･･ｿﾚﾊ難ｼｲﾝじｬ",
+      "en": "\"...That would probably be difficult,"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "ﾅｲでｽｶﾈ｣",
+      "en": "wouldn't it?\""
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗ関係ﾅｲｶ･･･｣",
+      "en": "\"Then it's unrelated...?\""
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈｪ｣",
+      "en": "\"I suppose so.\""
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "何ｶ引ｯｶｶｯﾀﾝだｹどﾅ｡",
+      "en": "Something was bugging me, though."
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "気ﾉｾｲだｯﾀﾉｶﾅ･･･｡",
+      "en": "Was it just my imagination...?"
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "｢喫煙室ﾆ､{煙草/ﾀばｺ}置ｷ忘ﾚﾃ取ﾘﾆ",
+      "en": "\"He left his cigarettes in the smoking"
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "戻ｯﾀﾝでｽｹど､ｿﾉ時ﾆ･･･｣",
+      "en": "room and went back, and at that time...\""
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ陣堂先生ﾆ怒鳴ﾗﾚﾃ",
+      "en": "\"He got yelled at by Professor Jindo,"
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "ﾀﾝでｽﾖﾈ｣",
+      "en": "didn't he?\""
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "｢ﾅﾝで?｣",
+      "en": "\"Why?\""
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "｢慌ﾃﾃ戻ｯﾃぶﾂｶｯﾀﾗｼｲでｽ｡",
+      "en": "\"He must have bumped into him rushing back."
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "{煙草/ﾀばｺ}床ﾆ落ﾄｼﾃ･･･｣",
+      "en": "Dropping his cigarettes on the floor...\""
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "｢慌ﾃﾃ戻ｯﾀﾝﾅﾗ､",
+      "en": "\"If he rushed back, there wouldn't"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "誰ｶがｺｯｿﾘ毒入ﾘﾉ{煙草/ﾀばｺ}突ｯ込ﾑ",
+      "en": "have been time for anyone to sneak in"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ﾖｳﾅ暇ﾊﾅｲｶ｣",
+      "en": "a poisoned cigarette, would there?\""
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "｢･･･ｿﾚﾊ難ｼｲﾝじｬﾅｲｶﾄ｣",
+      "en": "\"...That's what makes it difficult.\""
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "｢ｿｳｶｧ･･･｡",
+      "en": "\"I see... And what did Jindo do?\""
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "ﾝで､陣堂ﾊどｳｼﾀﾝだ?｣",
+      "en": "\"Well...\""
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "｢ｴｴﾄ･･･｡",
+      "en": "\"Ah, that's right, Professor Jindo"
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "ｱ､ｿｳだ､陣堂先生ﾉ{煙草/ﾀばｺ}拾ｯﾃ",
+      "en": "tried to pick up and return his pack...\""
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "返ｿｳﾄｼﾀﾝでｽｹど･･･｣",
+      "en": "\"He was told to forget that nonsense"
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾓﾉｲｲｶﾗﾄｯﾄﾄ行ｹ",
+      "en": "and just get lost, so he hurried back.\""
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "ﾄｶ言ﾜﾚﾃ飛ﾝで戻ｯﾃｷﾀﾝでｽﾖ｣",
+      "en": "\"Nonsense?\""
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾓﾉ?｣",
+      "en": "\"...Both of them dropped cigarettes"
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢･･･2人ﾄﾓ､{煙草/ﾀばｺ}床ﾆ落ﾄｼﾃ｡",
+      "en": "on the floor. The professor probably"
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "多分先生がｿﾚｦ拾ｯﾃ返ｿｳﾄｼﾀﾝじｬ",
+      "en": "tried to pick up and return the wrong pack.\""
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "ﾅｲｶﾄ思ｳﾝでｽ｣",
+      "en": "...<w>...<w>...<w>Hey, wait a minute."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ｵｲ､ﾁｮｯﾄ待ﾃ｡",
+      "en": "What would that mean, then?"
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "じｬｱどｳｲｳ事ﾆﾅﾙﾝだ?｣",
+      "en": "The culprit who handed the poisoned"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "｢池辺先生ﾆ毒入ﾘﾉ{煙草/ﾀばｺ}ｦ",
+      "en": "cigarettes to Dr. Ikebe was... Jindo?"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "渡ｼﾀ犯人ﾊ､陣堂だｯﾀｺﾄﾆ･･･｣",
+      "en": "\"...Well, if mixing poisoned ones into"
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢･･･ｿﾘｬｱ､自分ﾉ{煙草/ﾀばｺ}ﾆ",
+      "en": "his own pack and forcing them on him"
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "毒入ﾘﾉｦ混ぜﾃ無理矢理押ｼﾂｹﾘｬ",
+      "en": "was the goal, that'd be easiest, but...\""
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ｲｲﾅﾗ一番楽だｹどﾅ｣",
+      "en": "\"Still, why Jindo would want to kill"
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "｢でﾓ､ﾅﾝで陣堂が池辺先生ｦ",
+      "en": "Dr. Ikebe is a complete mystery.\""
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "殺ｿｳﾅﾝﾃ思ｯﾀﾉｶが､ﾏｯﾀｸ",
+      "en": "\"True... And Jindo himself is dead.\""
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "ﾜｶﾘﾏｾﾝﾈ｣",
+      "en": "\"And even his corpse has vanished,"
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "｢だﾖﾅｧ･･･｡",
+      "en": "hasn't it?\""
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "陣堂本人が死ﾝじﾏｯﾃﾙｼ｣",
+      "en": "\"...What was the point of it all?"
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "｢ｼｶﾓ､ｿﾉ死体ﾏで",
+      "en": "If Jindo was the killer and the fall"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "消ｴﾃﾙじｬﾅｲでｽｶ｣",
+      "en": "was an accident, why steal the body?\""
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝﾉﾀﾒﾆだ?",
+      "en": "\"Who knows... I have no idea...\""
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "殺ｼﾀﾉが陣堂で転落が事故ﾅﾗ",
+      "en": "Doesn't this mean the culprit who"
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "ﾅﾝで死体が盗ﾏﾚﾙ?｣",
+      "en": "planted the poison actually intended"
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "｢ｻｱ･･･｡",
+      "en": "to kill Jindo all along...?"
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "ﾜｹがﾜｶﾘﾏｾﾝﾈ･･･｣",
+      "en": "\"...I thought so too.\""
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "｢毒ｦ仕込ﾝだ犯人が､本当ﾆ",
+      "en": "\"I heard at the hospital that the"
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "殺ｿｳﾄｼﾀﾉﾊ陣堂だｯﾀｯﾃ",
+      "en": "cigarettes Jindo usually smoked were"
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "事ﾆﾅﾘﾏｾﾝｶ････｣",
+      "en": "that pitch-black pack.\""
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "｢･･･俺ﾓｿｳ思ｯﾀ｣",
+      "en": "\"You have eyewitness testimony?\""
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "｢陣堂先生が普段吸ｯﾃﾀ{煙草/ﾀばｺ}が",
+      "en": "\"Yes, I do.\""
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "ｱﾉ真ｯ黒ｲ箱ﾉ方だｯﾀｯﾃ話ﾊ､",
+      "en": "In other words..."
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "俺､病院で聞ｲﾃﾙﾝでｽﾖ｣",
+      "en": "The culprit plotted to poison Jindo"
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢目撃証言がｱﾙﾝだﾅ?｣",
+      "en": "and mixed poisoned cigarettes into his pack."
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｱﾘﾏｽ｣",
+      "en": "But Dr. Ikebe, who accidentally bumped"
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "ﾂﾏﾘ････",
+      "en": "into him, dropped his own and ended up"
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "犯人ﾊ陣堂ﾉ毒殺ｦ企ﾝで､{隙/ｽｷ}ｦ見ﾃ毒ｦ",
+      "en": "with Jindo's pack."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "ﾇｯﾀ{煙草/ﾀばｺ}ｦ箱ﾉ中ﾆ混ぜﾀ｡",
+      "en": "And the doctor unknowingly smoked"
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "だが偶然､喫煙室でぶﾂｶｯﾀ池辺先生が",
+      "en": "the poisoned cigarette and died..."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "ｿﾚｦ床ﾆ落ﾄｼﾃ怒ｯﾀ陣堂ﾆ押ｼﾂｹ",
+      "en": "\"Dr. Ikebe was killed by mistake...\""
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "ﾗﾚﾃｼﾏｳ｡",
+      "en": "It was just as everyone said from the start."
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "ｿｼﾃ先生ﾊ何ﾓ知ﾗずﾆ､毒入ﾘﾉ{煙草/ﾀばｺ}ｦ",
+      "en": "Dr. Ikebe wasn't the kind of person"
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "吸ｯﾃ死ﾝでｼﾏｯﾀ･･･｡",
+      "en": "to be targeted and murdered..."
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢池辺先生ﾊ間違ｯﾃ",
+      "en": "\"Himuro-san... Then Jindo's fatal"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "殺ｻﾚﾀﾝだ････｣",
+      "en": "fall was also...\""
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "最初ｶﾗﾐﾝﾅ言ｯﾃﾀ通ﾘだｯﾀﾝだ｡",
+      "en": "\"Given this, we can't call it an accident."
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ池辺先生ﾊ､恨ﾏﾚﾃ殺ｻﾚﾙﾖｳﾅ",
+      "en": "The killer, having failed to poison"
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "人じｬﾅｶｯﾀﾝだ･･･｡",
+      "en": "him, must have resorted to force.\""
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ･･･",
+      "en": "\"Jindo's body being stolen is also"
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ陣堂ﾉ転落死ﾓ･･･｣",
+      "en": "not unrelated. This is... all"
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "｢ｺｳﾅﾙﾄ､事故ﾄﾊ思ｴﾝﾅ｡",
+      "en": "part of one connected case.\""
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "毒殺ﾆ失敗ｼﾀ犯人が{強硬/ｷｮｳｺｳ}{手段/ｼｭだﾝ}ﾆ",
+      "en": "\"This is no time to be strategizing"
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "出ﾔがｯﾀﾝだ｣",
+      "en": "against random street crimes.\""
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢陣堂ﾉ死体が盗ﾏﾚﾀﾉﾓ､",
+      "en": "\"I'll go yell at the captain and get"
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "無関係じｬｱﾘﾏｾﾝﾖ｡",
+      "en": "the investigation headquarters unified.\""
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "ｺﾚﾊ･･･全部ﾂﾅがｯﾀ事件ﾅﾝだ｣",
+      "en": "Detective Himuro stubbed out his"
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "｢無差別殺人対策ﾅﾝｶ",
+      "en": "cigarette and stood up."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "ﾈｯﾃﾙ場合じｬﾅｲﾅ｣",
+      "en": "\"Himuro-san, since Jindo's body was"
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "｢課長ﾆ怒鳴ﾘ込ﾝで､",
+      "en": "seen inside the hospital, anyone who"
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "捜査本部ﾏﾄﾒｻｾﾖｳ｣",
+      "en": "saw too much might be in danger.\""
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ{煙草/ﾀばｺ}ｦ灰皿ﾆ押ｼﾂｹﾃ､",
+      "en": "\"Yeah, exactly right."
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "立ﾁ上がｯﾀ｡",
+      "en": "I'll arrange hospital security right away.\""
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ､陣堂ﾉ死体が院内で",
+      "en": "\"Especially... Sato and Madoka?\""
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "目撃ｻﾚﾃﾙ以上､ﾖｹｲﾅ物ｦ見ﾀ",
+      "en": "\"Right... Ah, but Sato collapsed"
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "人間ﾓ危ﾅｲｶﾓｼﾚﾏｾﾝﾖ｣",
+      "en": "and is resting at home, I heard.\""
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾏｯﾀｸだ｡",
+      "en": "\"I see, then we'll need to send"
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "ｽぐﾆ病院ﾉ警備ﾊ手配ｻｾﾙ｣",
+      "en": "someone else over there.\""
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "｢特ﾆ･･佐藤ｻﾝﾄ､ﾏどｶﾁｬﾝｶ?｣",
+      "en": "\"We'll need to accurately find out"
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "｢ｴｴ･･･",
+      "en": "what she saw... Boy, we're busy.\""
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "ｱ､でﾓ佐藤ｻﾝﾊ倒ﾚﾁｬｯﾃ",
+      "en": "\"Please do."
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "自宅ﾆｲﾙﾗｼｲでｽ｣",
+      "en": "I'm heading out...\""
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､じｬｱｿｯﾁﾊ",
+      "en": "\"Ou, leave it to me."
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "別ﾆ誰ｶﾖｺｻﾅｷｬﾅﾗﾝﾅ｣",
+      "en": "...Good job, kid.\""
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "｢何ｦ見ﾀﾉｶ正確ﾆ聞ｷ出ｽ",
+      "en": "Pat, my shoulder is given a light tap."
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "必要ﾓｱﾘｿｳだｼ･･･忙ｼｲﾅｺﾘｬ｣",
+      "en": "It's been a while since Detective Himuro"
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "｢ｵ願ｲｼﾏｽ｡",
+      "en": "praised me, I feel like..."
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "俺ﾊｺﾚで･･･｣",
+      "en": "Following the flustered detective out,"
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "｢ｵｳ､任ｾﾄｹ｡",
+      "en": "I leave the interrogation room, feeling"
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "･･･ﾖｸﾔｯﾀ､小僧｣",
+      "en": "slightly embarrassed."
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "ぽﾝ､ﾄ肩ｦ叩ｶﾚﾀ｡",
+      "en": "Things are going to get busy here,"
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "氷室刑事ﾆ誉ﾒﾗﾚﾀﾉ､ﾅﾝｶ久ｼぶﾘ",
+      "en": "so I'll head outside for now..."
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "だｯﾀﾖｳﾅ気がｽﾙ････｡",
+      "en": "\"Hmm, I'm still not fully satisfied,"
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "慌ﾀだｼｸ取調室ｦ出ﾃ行ｯﾀ刑事ﾆ続ｷ､",
+      "en": "but let's keep an eye on the hospital.\""
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ照ﾚｸｻｲ気分で俺ﾓ部屋ｦ出ﾙ｡",
+      "en": "\"Please do."
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "ｺｺﾊ忙ｼｸﾅﾙだﾛｳｶﾗ､ﾄﾘｱｴず",
+      "en": "I'm worried that Madoka saw Professor"
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "外ﾍ行ｺｳ･･･｡",
+      "en": "Jindo...\""
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "｢ﾝｰ､ﾅﾝｶｽｯｷﾘｼﾅｲが",
+      "en": "\"If the killer didn't show her on"
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "ﾄﾆｶｸ病院ﾆﾊ気ｦﾂｹﾄｺｳ｣",
+      "en": "purpose, Madoka might be in danger.\""
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "｢ｵ願ｲｼﾏｽ｡",
+      "en": "\"...That's true, alright.\""
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが陣堂先生ｦ見ﾃﾙﾉが",
+      "en": "\"Right, I'll go nag headquarters to"
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "気ﾆﾅﾙﾝでｽﾖ･･･｣",
+      "en": "assign security to the hospital.\""
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "｢犯人がﾜざﾄ見ｾﾀﾝじｬﾅｲﾄｼﾀﾗ",
+      "en": "\"Thank you very much, I appreciate it."
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが危ﾅｲｶﾓ知ﾚﾅｲ｣",
+      "en": "Well then, I'm off.\""
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "｢･･･確ｶﾆｿｳだﾅ｣",
+      "en": "\"Yeah, good work."
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "｢ﾝ､ﾁｮｯﾄ病院ﾆ警備ﾂｹﾛｯﾃ",
+      "en": "Let me know if anything else happens.\""
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "本部ﾆﾈじ込ﾝどｲﾃﾔﾛｳ｣",
+      "en": "\"Yes, understood."
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳござｲﾏｽ､",
+      "en": "See you later.\""
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "ｵ願ｲｼﾏｽ｡",
+      "en": "\"Hmm.\""
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､俺ﾊｺﾚで｣",
+      "en": "Waving goodbye to Detective Himuro,"
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "｢ｱｱ､ご苦労ｻﾝ｡",
+      "en": "I leave the interrogation room."
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "ﾏﾀ何ｶｱｯﾀﾗ知ﾗｾﾃ｣",
+      "en": "...Better head back for now."
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾜｶﾘﾏｼﾀ｡",
+      "en": "Doesn't this mean the culprit who"
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "じｬｱﾏﾀ｣",
+      "en": "planted the poison actually intended"
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "｢ﾝｰ｣",
+      "en": "to kill Jindo all along...?"
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "氷室刑事ﾆﾋﾗﾋﾗﾄ手ｦ振ﾗﾚ､取調室ｦ",
+      "en": "\"...I thought so too.\""
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "出ﾙ｡",
+      "en": "\"However, we don't have proof that"
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "･･･ﾋﾄﾏず戻ﾙｶ｡",
+      "en": "the different cigarette the teacher"
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "｢毒ｦ仕込ﾝだ犯人が､本当ﾆ",
+      "en": "had was really Jindo's.\""
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "殺ｿｳﾄｼﾀﾉﾊ陣堂だｯﾀｯﾃ",
+      "en": "\"That's... true."
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "事ﾆﾅﾘﾏｾﾝｶ････｣",
+      "en": "We don't know what Professor Jindo"
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "｢･･･俺ﾓｿｳ思ｯﾀ｣",
+      "en": "usually smoked, after all...\""
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "｢ﾀだｼ､先生が持ｯﾃﾀ普段ﾄ",
+      "en": "\"The possibility it was Jindo's is high.\""
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "違ｳ{煙草/ﾀばｺ}が､本当ﾆ陣堂ﾉﾓﾉだｯﾀｶ",
+      "en": "In other words..."
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "どｳｶｯﾃ証拠ﾊﾅｲﾝだﾖﾅ｣",
+      "en": "The culprit plotted to poison Jindo"
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "｢ｿﾚﾊ･･･ｿｳでｽﾈ｡",
+      "en": "and mixed poisoned cigarettes into his pack."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "確ｶﾆ陣堂先生が普段何ｦ吸ｯﾃ",
+      "en": "But Dr. Ikebe, who accidentally bumped"
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "ﾀﾉｶﾏでﾊ･･･｣",
+      "en": "into him, dropped his own and ended up"
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "｢陣堂ﾉだｯﾀ可能性ﾊ高ｲがﾅ｣",
+      "en": "with Jindo's pack."
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "ﾂﾏﾘ･･･",
+      "en": "And the doctor unknowingly smoked"
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "犯人ﾊ陣堂ﾉ毒殺ｦ企ﾝで､{隙/ｽｷ}ｦ見ﾃ毒ｦ",
+      "en": "the poisoned cigarette and died..."
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "ﾇｯﾀ{煙草/ﾀばｺ}ｦ箱ﾉ中ﾆ混ぜﾀ｡",
+      "en": "\"Dr. Ikebe was killed by mistake...\""
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "だが偶然､喫煙室でぶﾂｶｯﾀ池辺先生が",
+      "en": "It was just as everyone said from the start."
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "ｿﾚｦ床ﾆ落ﾄｼﾃ怒ｯﾀ陣堂ﾆ押ｼﾂｹ",
+      "en": "Dr. Ikebe wasn't the kind of person"
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "ﾗﾚﾃｼﾏｳ｡",
+      "en": "to be targeted and murdered..."
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "ｿｼﾃ先生ﾊ何ﾓ知ﾗずﾆ､毒入ﾘﾉ{煙草/ﾀばｺ}ｦ",
+      "en": "\"Himuro-san... Then Jindo's fatal"
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "吸ｯﾃ死ﾝでｼﾏｯﾀ･･･｡",
+      "en": "fall was also...\""
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "｢池辺先生ﾊ間違ｯﾃ",
+      "en": "\"It might not be an accident."
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "殺ｻﾚﾀﾝだ････｣",
+      "en": "The killer who failed to poison him"
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "最初ｶﾗﾐﾝﾅ言ｯﾃﾀ通ﾘだｯﾀﾝだ｡",
+      "en": "may have resorted to drastic measures.\""
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ池辺先生ﾊ､恨ﾏﾚﾃ殺ｻﾚﾙﾖｳﾅ",
+      "en": "\"And Jindo's body being stolen"
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "人じｬﾅｶｯﾀﾝだ･･･｡",
+      "en": "isn't unrelated either, is it?\""
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ･･･",
+      "en": "\"Hmm, I'm still not fully satisfied,"
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ陣堂ﾉ転落死ﾓ･･･｣",
+      "en": "but let's keep an eye on the hospital.\""
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "｢事故じｬﾅｲｶﾓｼﾚﾝﾅ｡",
+      "en": "\"Still, without testimony, I don't"
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "毒殺ﾆ失敗ｼﾀ犯人が{強硬/ｷｮｳｺｳ}手段ﾆ",
+      "en": "know if the higher-ups will act on it.\""
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "出ﾀ可能性がｱﾙ｣",
+      "en": "\"Please do."
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "｢陣堂ﾉ死体が盗ﾏﾚﾀﾉﾓ､",
+      "en": "I'm worried that Madoka saw Professor"
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "無関係じｬﾅｲﾝじｬﾅｲでｽｶ?｣",
+      "en": "Jindo...\""
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "｢ﾝｰ､ﾅﾝｶｽｯｷﾘｼﾅｲが",
+      "en": "\"If the killer didn't show her on"
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "ﾄﾆｶｸ病院ﾆﾊ気ｦﾂｹﾄｺｳ｣",
+      "en": "purpose, Madoka might be in danger.\""
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "｢ﾀだ､{証/･}{言/･}ｽﾗﾅｲｶﾗ",
+      "en": "\"...That's true, alright.\""
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "上が動ｲﾃｸﾚﾙｶどｳｶ､ﾜｶﾗﾝがﾅ｣",
+      "en": "\"Right, I'll go nag headquarters to"
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "｢ｵ願ｲｼﾏｽ｡",
+      "en": "assign security to the hospital.\""
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが陣堂先生ｦ見ﾃﾙﾉが",
+      "en": "\"Thank you very much, I appreciate it."
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "気ﾆﾅﾙﾝでｽﾖ･･･｣",
+      "en": "Well then, I'm off.\""
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "｢犯人がﾜざﾄ見ｾﾀﾝじｬﾅｲﾄｼﾀﾗ",
+      "en": "\"Yeah, good work."
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝが危ﾅｲｶﾓ知ﾚﾅｲ｣",
+      "en": "Let me know if anything else happens.\""
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "｢･･･確ｶﾆｿｳだﾅ｣",
+      "en": "\"Yes, understood."
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "｢ﾝ､ﾁｮｯﾄ病院ﾆ警備ﾂｹﾛｯﾃ",
+      "en": "See you later.\""
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "本部ﾆﾈじ込ﾝどｲﾃﾔﾛｳ｣",
+      "en": "\"Hmm.\""
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳござｲﾏｽ､",
+      "en": "...Better head back for now."
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "ｵ願ｲｼﾏｽ｡",
+      "en": "\"...In the end, something feels off.\""
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､俺ﾊｺﾚで｣",
+      "en": "\"Indeed...\""
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "｢ｱｱ､ご苦労ｻﾝ｡",
+      "en": "I was left with a half-baked feeling,"
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "ﾏﾀ何ｶｱｯﾀﾗ知ﾗｾﾃ｣",
+      "en": "as if some information was still missing."
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾜｶﾘﾏｼﾀ｡",
+      "en": "However, I saw with my own eyes that"
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "じｬｱﾏﾀ｣",
+      "en": "nothing happened to Dr. Ikebe on the way."
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "｢ﾝｰ｣",
+      "en": "(Could it be the hospital... after all?)"
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "･･･ﾋﾄﾏず戻ﾙｶ｡",
+      "en": "What on earth am I overlooking...?"
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "｢･･･結局､ﾅﾝだｶｽｯｷﾘｾﾝﾅｧ｣",
+      "en": "\"Well, let me know if anything"
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "｢ｿｳでｽﾈ･･･｣",
+      "en": "else comes up.\""
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "ﾏだ何ｶ足ﾘﾃﾅｲ情報がｱﾘｿｳﾅ､",
+      "en": "\"Yes, understood.\""
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "中途半端ﾅ気分だｯﾀ｡",
+      "en": "Giving a bow, I left the interrogation room."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "ｼｶｼ､病院ｶﾗ駅ﾏでﾉ間ﾆﾊ池辺先生ﾆ",
+      "en": "However, I saw with my own eyes that"
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "何事ﾓﾅｶｯﾀｺﾄﾊ俺がｺﾉ目で見ﾃｲﾙ｡",
+      "en": "nothing happened to Dr. Ikebe."
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "（ﾔｯぱﾘ､病院ｶ･･･）",
+      "en": "(It must be the hospital...)"
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "俺ﾊ､何ｦ見落ﾄｼﾃﾙﾝだﾛｳ･･･｡",
+      "en": "What could I be missing?"
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "｢ﾏｱ､ﾏﾀ何ｶｱｯﾀﾗ",
+      "en": "\"Well, if anything else comes up,"
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "知ﾗｾﾃｸﾚﾔ｣",
+      "en": "let me know.\""
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾜｶﾘﾏｼﾀ｣",
+      "en": "\"Yes, I understand.\""
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "{挨拶/ｱｲｻﾂ}ｼﾃ取調室ｦ出ﾀ｡",
+      "en": "I said goodbye and left the room."
+    }
+  ]
+}

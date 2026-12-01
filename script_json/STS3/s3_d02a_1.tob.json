@@ -1,0 +1,923 @@
+{
+  "source": "STS3.DAT/s3_d02a_1.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･起床ｼﾃ食事ﾏで",
+      "en": "- Waking up to mealtime"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･食事ｶﾗｵ出ｶｹ",
+      "en": "- Mealtime to heading out"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･自分で作ﾙﾄ言ｳ",
+      "en": "- Offer to make it myself"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･哲平ﾆ作ﾗｾﾙ",
+      "en": "- Have Teppei make it"
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "｢ﾝﾆｬ〜ｱ｣",
+      "en": "Nnyaa."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "････････猫ﾆ叩ｷ起ｺｻﾚﾀ｡",
+      "en": "...I was woken up by a cat."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "ﾄびｯｷﾘ{愛想/ｱｲｿｳ}ﾉ良ｲ声で鳴ｷﾅがﾗ､",
+      "en": "Meow"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "足元ﾆｽﾘ寄ｯﾃｸﾙヘルシング｡",
+      "en": "with a terribly affectionate voice,"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "人ﾉ腹ﾉ上ﾆ思ｲｯｷﾘダイビングｼﾀ",
+      "en": "Helsing rubbed against my feet."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "ｱげｸﾆ､{肉球/ﾆｸｷｭｳ}で嫌ﾄ言ｳﾎど顔面ｦ叩ｷ",
+      "en": "He did a full-on dive onto"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "ﾏｸｯﾃｵｲﾃ､ｲｲ度胸だ｡",
+      "en": "my stomach,"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "･･･可愛ｲｶﾗ叱ﾚﾅｲｹど｡",
+      "en": "and after slapping my face"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "｢ﾆｬｱｧ｣",
+      "en": "repeatedly with his paws"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ﾊｲﾊｲ､ﾁｮｯﾄ待ﾃﾖ｣",
+      "en": "to say no,"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "{縁側/ｴﾝがﾜ}ﾆ置ｲﾃｱﾙヘルシング用ﾉ{餌皿/エサざﾗ}ﾆ､",
+      "en": "he just left me there."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "ﾈｺﾏﾝﾏｦ盛ｯﾃﾔﾙ｡",
+      "en": "He's got some nerve."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ｼｶｼ､一応{家人/ｶじﾝ}でｱﾙ哲平ｦ無視ｼﾃ",
+      "en": "...Though he's too cute"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ俺だｹ叩ｷ起ｺｽﾄﾊ･･･｡",
+      "en": "to scold."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "誰ｦ起ｺｾばｽﾐﾔｶﾆ{餌/エサ}ﾆｱﾘﾂｹﾙｶ",
+      "en": "Meow."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "理解ｼﾃｲﾙﾄｼｶ思ｴﾅｲ｡",
+      "en": "Alright, alright, hold on."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "｢ｵ前実ﾊ､ｶﾅﾘ頭ｲｲだﾛ｣",
+      "en": "I fill up Helsing's food bowl"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "｢･･･････｣",
+      "en": "sitting on the veranda"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "速攻でﾈｺﾏﾝﾏﾆ食ｲﾂｲﾀヘルシングﾊ",
+      "en": "with cat chow."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "{既/ｽで}ﾆ聞ｲﾁｬｲﾅｶｯﾀ｡",
+      "en": "Still, ignoring Teppei,"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "･･･返事ｻﾚﾃﾓ怖ｲｹどｻ｡",
+      "en": "who's technically the resident here,"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ｵｰｽ､恭ﾁｬﾝ｡",
+      "en": "and waking only me up..."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "早ｲﾅｰ｣",
+      "en": "He really knows who to go to"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｵﾊﾖｳ｣",
+      "en": "if he wants food right away."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "ﾖｳﾔｸ起ｷﾀﾗｼｲ哲平が､縁側ﾆ顔ｦ",
+      "en": "You're actually pretty smart,"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "出ｽ｡",
+      "en": "aren't you?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢朝飯どｳｽﾙ?｣",
+      "en": "..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "｢ｳﾝ､冷蔵庫ﾆｱﾙﾓﾝ",
+      "en": "Helsing, who had immediately"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "適当ﾆ{使/ﾂｺ}ﾃｸﾚﾃｴｴｶﾗ｣",
+      "en": "started devouring his food,"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ﾅﾝで自動的ﾆ",
+      "en": "didn't answer."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "俺が作ﾙｺﾄﾆﾅｯﾃﾝだ｣",
+      "en": "...Though getting a reply"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢絶対残ｻﾍﾝﾈﾔｯﾀﾗ",
+      "en": "would be pretty scary."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "オレが作ｯﾃﾓｴｴｹど?｣",
+      "en": "Morning, Kyosuke."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "You're up early."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べﾉ哲平ﾉ部屋ｦ思ｲ出ｽ限ﾘ､ｺｲﾂ",
+      "en": "Yeah, morning."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ﾆﾊ家事ﾄ名ﾉ付ｸｺﾄﾊ一切ﾔﾗｾﾅｲ",
+      "en": "Teppei, who seems to have"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "方がｲｲ気がｽﾙ･･･｡",
+      "en": "finally woken up,"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢俺が作ﾙﾖ･･･｣",
+      "en": "peeks his face out"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢ｻﾝｷｭｰ!｣",
+      "en": "onto the veranda."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾏﾄﾓじｬﾅｲ飯ﾊどｯｶﾉネットカフェ",
+      "en": "What are we doing for breakfast?"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "だｹで充分だ｡",
+      "en": "Right, feel free to use"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "俺ﾊﾀﾒ息ｦ{吐/ﾂ}ｷﾅがﾗ､台所ﾍ向ｶｯﾀ｡",
+      "en": "whatever's in the fridge."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず卵焼ｷだﾉﾐｿ汁だﾉｦ作ｯﾃ､",
+      "en": "Why is it automatically"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "{座敷/ざｼｷ}ﾍ運ぶ｡",
+      "en": "assumed that I'm cooking?"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢ホンマ､器用ﾔﾅ恭ﾁｬﾝ｡",
+      "en": "Well, if you promise to eat"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ﾅﾝでﾓ作ﾚﾙﾝﾔﾅｧ｣",
+      "en": "every last bite,"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢俺ずｯﾄじｲｻﾝﾄ",
+      "en": "I could make it?"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "2人暮ﾗｼだｯﾀｶﾗﾅ｡",
+      "en": "..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "ｹｯｺｳ昔ｶﾗ料理ﾊﾔｯﾃﾀﾝだﾖ｣",
+      "en": "Judging by what Teppei's room"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "両親ﾊ俺が3歳ﾉ頃ﾆｿﾛｯﾃ事故で死ﾝだ｡",
+      "en": "looked like last night,"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "以来ずｯﾄじｲｻﾝﾆ育ﾃﾗﾚﾀﾉで､小学校",
+      "en": "I feel like letting this guy"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ﾆ上がﾙ頃ｸﾗｲｶﾗ料理ﾓ覚ｴﾀ｡",
+      "en": "near housework is a bad idea..."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ｿﾉじｲｻﾝﾓ半年ﾎど前ﾆ他界ｼﾀﾉで､",
+      "en": "I'll make it..."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ｺﾉ街ﾍ1人で引ｯ越ｼﾃｷﾀﾉだ｡",
+      "en": "Thanks!"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "今ﾊﾓｳ､身内ﾊ誰ﾓ残ｯﾃｲﾅｲ｡",
+      "en": "Anything that isn't proper food"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "一体何作ﾙ気ﾅﾝだ､ｺｲﾂﾊ･･･｡",
+      "en": "is fine at some net cafe."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "料理ﾅﾝｶ出来ｿｳﾆﾅｲｹど､ﾏｱﾀﾏﾆﾊ",
+      "en": "Sighing, I headed"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "ｲｲｶ｡",
+      "en": "to the kitchen."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢ｲｲﾖ､作ｯﾃﾐﾛﾖ｣",
+      "en": "I quickly whipped up some"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢ホンマﾆ?",
+      "en": "omelet and miso soup,"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ﾎﾅ{座敷/ざｼｷ}で待ｯﾃﾃ｣",
+      "en": "and brought them to the parlor."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢ｳﾝ｣",
+      "en": "Man, you're so handy, Kyosuke."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ不安だｯﾀが､言ﾜﾚﾀﾄｵﾘ",
+      "en": "You can make anything."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "{座敷/ざｼｷ}ﾍ行ｯﾃ待ｯﾃｲﾙｺﾄﾆｽﾙ･･･｡",
+      "en": "Well, I lived with my"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｵ待ﾀｾｰ｣",
+      "en": "grandfather for a long time."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "待ﾂﾏでﾓﾅｸ､哲平が怪ｼｲ色ｦｼﾀ何ｶが",
+      "en": "I've been cooking"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "盛ﾗﾚﾀ皿ｦ持ｯﾃｸﾙ｡",
+      "en": "since way back."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "･･･恐ﾛｼｲｺﾄﾆ､一見何ﾄｲｳ料理",
+      "en": "My parents died in an accident"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ﾅﾉｶ{見当/ｹﾝﾄｳ}がﾂｶﾅｶｯﾀ｡",
+      "en": "together when I was three."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢････････ﾅｱ｣",
+      "en": "I was raised by my grandpa"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢約束ﾔぞ､残ｽﾅﾖ｣",
+      "en": "ever since, so I learned"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "｢ｺﾉ飯ﾆ混ざｯﾃﾙﾉ､",
+      "en": "to cook around elementary school."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "元ﾊ何だｯﾀﾝだ?｣",
+      "en": "That grandpa passed away"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ハムﾔｯﾀ｣",
+      "en": "about half a year ago,"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "･･･ﾅﾝｶ香ばｼｽぎﾙ匂ｲがｼﾃﾙﾄﾊ",
+      "en": "so I moved to this town alone."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "思ｯﾀﾝだ･･･｡",
+      "en": "Now I don't have"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢･･･ﾃ､ｺﾄﾊｺﾚﾊ元ﾊ",
+      "en": "any family left."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ハムライスﾆﾅﾙ予定だｯﾀﾝだﾅ｣",
+      "en": "What on earth does he plan to make..."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "｢嫌ｲｶ?",
+      "en": "He doesn't look like he can cook,"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "オレ､ﾀｺ焼ｷﾋｯｸﾘ返ｽ以外ﾊ",
+      "en": "but whatever, sure."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "ｺﾚｸﾗｲｼｶ料理{出/で}{来/ｹ}ﾍﾝﾈﾝｹど｣",
+      "en": "Fine, go ahead and make it."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢嫌ｲじｬﾅｲｹどﾅ･･･",
+      "en": "Really?"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ハムが{炭化/ﾀﾝｶ}ｼﾃﾅｸﾃ､",
+      "en": "Then wait in the parlor."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "飯がセピア色ｼﾃﾅｶｯﾀﾗ｣",
+      "en": "Yeah."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢だｶﾗ恭ﾁｬﾝ作ﾚ{言/ﾕ}ｳﾀﾔﾝ｣",
+      "en": "I felt a bit uneasy,"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ｺｺﾏで{壊滅的/ｶｲﾒﾂﾃｷ}ﾆ",
+      "en": "but decided to go wait"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "下手ﾅﾗ下手だｯﾃ言ｴﾖ､先ﾆ!｣",
+      "en": "in the parlor as told..."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢大丈夫ﾔ､恭ﾁｬﾝ",
+      "en": "Sorry to keep you!"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "サイバリアﾉ{覇/ﾊ}{王/ｵｳ}ﾔﾅｲｶ｣",
+      "en": "Before I could even wait,"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ称号ｲﾗﾝｯ!!｣",
+      "en": "Teppei brought out a plate"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "ｺｲﾂ､俺ﾅﾗ何食ｯﾃﾓ死ﾅﾅｲﾄ思ｯﾃ",
+      "en": "with something suspicious in it."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ﾔがﾙﾅ･･･｡",
+      "en": "...Terrifyingly, I couldn't"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢ｵ前､ｺｺﾆ来ﾙ前ﾊ",
+      "en": "even tell what dish it was."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "独ﾘ暮ﾗｼだｯﾀﾝじｬﾅｲﾉ?",
+      "en": "...Hey."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "料理ﾄｶｼﾃﾅｶｯﾀﾉｶ?｣",
+      "en": "Remember, no leaving leftovers."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢1人ﾔｯﾀｹど､",
+      "en": "What was the original"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "コンビニｶ弁当屋でｽﾏｾﾃﾀﾅｧ｡",
+      "en": "ingredient in this food?"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "パシリﾊｲｯぱｲｵｯﾀｶﾗ｣",
+      "en": "Ham."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢ｲ･･･ｲｯぱｲ?",
+      "en": "...So that's why it had"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "亮太だｹじｬﾅｸﾃ?｣",
+      "en": "such a burnt smell..."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｱﾉ頃六畳一間ｸﾗｲﾉ",
+      "en": "...Wait, so this was"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "アパートﾆ多ｲﾄｷ10人ｸﾗｲ",
+      "en": "supposed to be ham rice?"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "住ﾐ着ｲﾀﾘｼﾄｯﾀｶﾗ｣",
+      "en": "You don't like it?"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "｢どﾝﾅ生活だﾖ､ｿﾚ･･･｣",
+      "en": "This is the only thing I can"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "｢家､{言/ﾕ}ｳﾖﾘﾈぐﾗﾔﾅ｡",
+      "en": "make besides flipping takoyaki."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "鍵ﾄｶｶｶｯﾃﾅｲｶﾗ､ﾐﾝﾅ",
+      "en": "It's not that I dislike it..."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "適当ﾆ来ﾃ{雑/ざ}{魚/ｺ}{寝/ﾈ}ｼﾃﾝﾈﾝ｣",
+      "en": "if the ham wasn't carbonized"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢ｼｮｯﾁｭｳ知ﾗﾝ奴出入ﾘｼﾃﾀｼ｡",
+      "en": "and the rice wasn't sepia."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｿﾓｿﾓ本来ﾉ{家/ﾔ}{主/ﾇｼ}が誰ﾔｯﾀﾝｶﾓ",
+      "en": "That's why I told you to make it."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "オレ知ﾗﾝｶｯﾀﾜ､ｿｰｲｴば｣",
+      "en": "If you're this disastrously bad,"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｲｳﾓﾝﾅﾉｶ?｣",
+      "en": "tell me beforehand!"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢ﾏｱ､当時ﾊﾅ｡",
+      "en": "Relax, Kyosuke."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "今ﾊﾓｳｿﾉアパートﾓ",
+      "en": "Aren't you Cyberia's overlord?"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "取ﾘ壊ｻﾚﾃﾅｲｹど｣",
+      "en": "I don't need that title!!"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢じｬｱ普通ﾆ部屋借ﾘﾃ",
+      "en": "He really thinks I won't die"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "住ﾝでﾙﾉｶﾅ､",
+      "en": "no matter what I eat..."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "エイジﾄｶｱｲﾂﾗﾊ｣",
+      "en": "Weren't you living alone"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "｢ｱｱ､アイツﾗﾉ実家近ｸﾆｱﾙで｡",
+      "en": "before coming here?"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "{居/ｲ}{心地/ごｺﾁ}{悪/ﾜﾙ}ｩﾃ逃げﾃﾙだｹﾔ｣",
+      "en": "Didn't you cook or anything?"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾉ?｣",
+      "en": "I lived alone,"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢風当ﾀﾘｷﾂｲﾝﾔﾛ｡",
+      "en": "but I got by on convenience stores."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ﾏｱ最近ﾊ24時間営業ﾉ",
+      "en": "I had plenty of errand boys."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "漫画喫茶ﾄｶｱﾙｼﾅｧ｣",
+      "en": "Pl... plenty?"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢ﾅﾙﾎどﾈ･･･｣",
+      "en": "Not just Ryota?"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ﾅﾝｶ若手ﾉ漫才師が､ｿﾝﾅ生活ｼﾃﾙ",
+      "en": "Yeah, back then in a room"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "ﾅﾝﾃネタﾆｼﾃﾝﾉﾊ聞ｲﾀｺﾄｱﾙｹど",
+      "en": "about the size of a small apartment,"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "実際ｱﾙﾝだﾅ､ｿｳｲｳﾉ･･･｡",
+      "en": "we'd have up to 10 people staying."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｿﾉ頃ﾉ連中で､",
+      "en": "What kind of life is that..."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "ﾏだｺﾉ辺ﾆｵﾙ奴何人ｶ{居/ｲ}ﾃﾙｶﾗ",
+      "en": "It was more of a flop-house."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "捜ｼﾃﾐﾙﾜ｣",
+      "en": "The door had no lock, so everyone"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "｢ｿｯｶ､じｬｱ俺ﾊ",
+      "en": "just came and slept together."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "ｺﾉ辺で聞ｷ込ﾐ続ｹﾃﾐﾙﾖ｣",
+      "en": "Random strangers were always"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢ｳﾝ､頼ﾑﾜ｡",
+      "en": "wandering in and out."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "事務所ﾓｲｶﾅアカンﾔﾛ?｣",
+      "en": "Come to think of it, I didn't"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "｢ｱｱ､一応ﾅ｡",
+      "en": "even know who owned the place."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "様子見ﾀﾗ一回連絡ｽﾙｶﾗ",
+      "en": "...Is that normal?"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ﾏﾀ後で落ﾁ合ｯﾃ相談ｼﾖｳ｣",
+      "en": "Well, for back then."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢オッケ｡",
+      "en": "That apartment's been"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ﾎﾅｿｳｼﾖ｣",
+      "en": "torn down now, though."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ話がﾏﾄﾏｯﾀﾉで､朝食ﾉ",
+      "en": "So are Eiji and the others"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "後片付ｹｦｼﾃ柏木邸ｦ出ﾀ･･･｡",
+      "en": "living normally in rented rooms?"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢じｬ､ﾏﾀ後でﾅ｣",
+      "en": "Yeah, they're near their family homes."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "｢ｳﾝ｡無茶ｽﾙﾅﾖ｣",
+      "en": "They just ran away from the pressure."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢ﾜｰｯﾃﾙｯﾃ｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ぱﾝ､ﾄ手ｦ合ﾜｾﾙﾄ､哲平ﾊ煙草ﾆ火ｦ",
+      "en": "It's tough facing society."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "{点/ﾂ}ｹﾅがﾗ歩ｷ去ｯﾃ行ｸ｡",
+      "en": "Though there are 24-hour net"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･）",
+      "en": "cafes nowadays."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず事務所ﾉ様子ﾄ､情報収集だﾅ｡",
+      "en": "I see..."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "成美ｻﾝﾉ様子ﾓ気ﾆﾅﾙｹど･･･｡",
+      "en": "I've heard rookie comedians"
+    }
+  ]
+}

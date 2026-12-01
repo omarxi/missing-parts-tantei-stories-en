@@ -1,0 +1,6575 @@
+{
+  "source": "STS5.DAT/s5_d04a_2.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ロッカーﾉ中",
+      "en": "Inside the locker"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･机ﾉ引ｷ出ｼ",
+      "en": "Inside the desk drawer"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ソファﾉ下",
+      "en": "Under the sofa"
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ･･･昼飯食ｲｿびﾚﾀ｡",
+      "en": "Damn... missed lunch."
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "･･･ｿﾛｿﾛ昼時だﾅ｡",
+      "en": "Well... time for lunch."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned to my room."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "少ｼネットで調べﾓﾉでﾓｼﾖｳ･･･",
+      "en": "Time to look things up online..."
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ行ｸｶ･･･｡",
+      "en": "Time to head out..."
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "パソコンｦ消ｼﾃ部屋ｦ出ﾀ｡",
+      "en": "I turned off the PC and went out."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "自宅ﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned home."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "テレビでﾓ見ﾖｳｶﾅ･･･",
+      "en": "Maybe I'll watch TV..."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "電源ｦ入ﾚﾙﾄ､",
+      "en": "Turning it on,"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "テレビﾆワイドショーﾉ画面が",
+      "en": "a morning talk show appears"
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "映ｼ出ｻﾚﾙ｡",
+      "en": "on the screen."
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "ﾝ･･･ｺﾚｯﾃ､",
+      "en": "Huh... Isn't this"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "コンティニューﾉ話題だﾅ｡",
+      "en": "about Continue?"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "『･･主催ﾉイベント｢Aim｣ﾆ",
+      "en": "...organizing the event 'Aim',"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "アイドルﾉ春日野唯ｻﾝがリポーターﾄ",
+      "en": "with idol Yui Kasugano attending"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "ｼﾃ参加ｽﾙｺﾄﾆ･･･』",
+      "en": "as a reporter..."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "（ｱ､唯ﾁｬﾝだ）",
+      "en": "(Ah, it's Yui)"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "『春日野ｻﾝﾊ､イベントで",
+      "en": "Kasugano is also scheduled"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "新曲ﾓ披露ｽﾙ予定ﾆﾅｯﾃｵﾘ",
+      "en": "to perform a new song at the event,"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "ファンﾉ間でﾊ早ｸﾓ話題ﾆ･･』",
+      "en": "already buzzing among fans..."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "出ﾙﾄｲｳｺﾄﾊ聞ｲﾃｲﾀｹど､",
+      "en": "I heard she'd be there, but"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "正式ﾆ発表ｻﾚﾀﾝだﾅｱ｡",
+      "en": "guess it's officially announced."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "コンティニューﾉ話題ﾊ､",
+      "en": "The Continue segment"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ﾓｳ後半ﾆ差ｼ掛ｶｯﾃｲﾀﾖｳで､",
+      "en": "seems to be wrapping up, and"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ｽぐﾆ別ﾉニュースﾆﾅｯﾃｼﾏｳ｡",
+      "en": "it quickly moves to another news story."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "ｻﾃ･･･出掛ｹﾙｶ｡",
+      "en": "Well... time to head out."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "部屋ﾆ入ﾛｳｶﾄ思ｯﾀｹど･･･",
+      "en": "I thought about entering my room, but..."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "特ﾆﾓｳｽﾙｺﾄﾊ無ｲﾅ｡",
+      "en": "there's really nothing left to do."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "･･･戻ﾛｳ｡",
+      "en": "...Let's head back."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "部屋ﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned to my room."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ﾓｳ昼だｼ､何ｶ腹ﾆ入ﾚﾃ行ｸｶ･･｡",
+      "en": "It's already noon, I should eat..."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "（ﾅﾝｶｱｯﾀｶﾅｧ･･･",
+      "en": "(Is there anything around..."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "ｱ､ｺﾚ何だｯｹ?）",
+      "en": "Ah, what was this?)"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "冷凍庫ﾉ中ﾆ､ずｲぶﾝ昔作ｯﾃ",
+      "en": "I found some croquettes in the freezer"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "保存ｼﾃｵｲﾀコロッケがｱｯﾀ･･･｡",
+      "en": "I made and stored ages ago..."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "･･･ﾅﾝｶ寂ｼｲｹど､ｺﾚでｲｲｶ｡",
+      "en": "...Pretty depressing, but this'll do."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "コロッケｦ解凍ｼﾃ､残ｯﾃｲﾀパンﾆ",
+      "en": "I thawed the croquettes and decided"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "挟ﾝで食べﾙ事ﾆｼﾀ｡",
+      "en": "to put them in some leftover bread."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "（･･･夜ﾊﾅﾝｶｺｳ",
+      "en": "(...Nights like this make me"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ﾆぎﾔｶﾆ飯食ｲﾀｲﾅｧ･･･）",
+      "en": "want to have a lively meal...)"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾓｿﾓｿﾄ食事ｦ終ｴﾃ､一息ﾂｸﾄ",
+      "en": "I sluggishly finished my meal, took a breath,"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "部屋ｦ出ﾀ･･･｡",
+      "en": "and left the room..."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ､部屋ﾆ戻ｯﾃｸﾙ｡",
+      "en": "I somehow ended up back in my room."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ足がだﾙｲ･･･｡",
+      "en": "My legs feel a bit heavy..."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "（ｵ茶でﾓ飲ﾓｳｶﾅ･･･）",
+      "en": "(Maybe I'll have some tea...)"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "コーヒーばｯｶﾘじｬ胃ﾆ悪ｲﾉで",
+      "en": "Too much coffee is bad for the stomach,"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "日本茶ｦｲﾚﾃ一服ｽﾙ｡",
+      "en": "so I brewed some green tea to relax."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "･･･本当ﾆ23ｶ､俺･･･｡",
+      "en": "...Am I really twenty-three...?"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "（･･･考ｴﾅｲ事ﾆｼﾖ）",
+      "en": "(...Let's not think about it)"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "ｵ茶ｦ飲ﾐ､少ｼ休憩ｼﾃ",
+      "en": "I drank my tea, took a short break,"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "調査ﾆ戻ﾙ事ﾆｼﾀ｡",
+      "en": "and decided to return to the investigation."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "公園ﾆ来ﾀ｡",
+      "en": "I came to the park."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ｱﾏﾘ人ﾊｲﾅｲﾐﾀｲだﾅ･･･",
+      "en": "Doesn't seem to be many people around..."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "（･･･ｱﾚ?",
+      "en": "(...Huh?"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ｱﾉ見覚ｴﾉｱﾙ背中ﾊ･･･）",
+      "en": "That familiar back...)"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "哲平だ｡",
+      "en": "It's Teppei."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "向ｺｳﾉ方ｦ少ｼ早足で歩ｲﾃｲﾙ｡",
+      "en": "He's walking ahead in a bit of a rush."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "哲平ﾉ姿ﾊｽぐﾆ見ｴﾅｸﾅｯﾀ｡",
+      "en": "Teppei's figure quickly vanished."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "･･･ﾏｱｲｲｶ｡",
+      "en": "...Oh well."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "他ﾉ場所ﾆ行ｸｺﾄﾆｼﾖｳ｡",
+      "en": "Let's go somewhere else."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "鍵ｦ開ｹﾃ､事務所ﾆ入ｯﾀ｡",
+      "en": "I unlocked the door and entered the office."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "念ﾉﾀﾒﾆｿｯﾄ窓ｶﾗ外ｦﾉぞｲﾃﾐﾙ｡",
+      "en": "Just in case, I secretly peeked outside."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "（･･･ﾏｻｶｲﾅｲﾖﾅ）",
+      "en": "(...No way she's there, right?)"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "近ｸﾆ京香ｻﾝﾉ姿ﾊﾅｲ｡",
+      "en": "Kyoka is nowhere in sight."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "柏木邸ﾆｲﾙﾊずだｶﾗ当ﾀﾘ前だｹど､",
+      "en": "She should be at the Kashiwagi residence, so naturally,"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "急ﾆ戻ｯﾃｺﾗﾚﾃ慌ﾃﾙ､ﾄｲｳ事態ﾆﾊ",
+      "en": "but at least I won't panic if"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾅﾗﾅｲだﾛｳ･･･｡",
+      "en": "she suddenly comes back..."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>｣",
+      "en": "<w>*<w>*<w>*<w>*<w>*<w>*<w>*<w>*<w>*<w>"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "･･･人ﾉ物ｦ勝手ﾆｱｻﾙ､ﾄｲｳ行為ﾆ",
+      "en": "...Though I feel a lot of resistance"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "ｶﾅﾘ抵抗ﾊ感じﾙﾓﾉﾉ･･･｡",
+      "en": "about rummaging through someone else's things..."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "（･･･仕方ﾅｲﾖﾅ･･･）",
+      "en": "(...Can't be helped...)"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "他ﾆ手がｶﾘﾅｲﾝだｼ･･･｡",
+      "en": "There are no other clues..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "京香ｻﾝ､ｱﾚどｺﾆ置ｲﾀｯｹ･･･｡",
+      "en": "Where did Kyoka put that thing again...?"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "（ｺｺｶﾅｧ･･･?）",
+      "en": "(Is it here...?)"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "ロッカーｦ開ｹﾃ､中ｦ探ｼﾃﾐﾙ｡",
+      "en": "I opened the locker and searched inside."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "ｺﾚﾄｲｯﾃ､見覚ｴﾉﾅｲ物ﾊﾅｻｿｳ",
+      "en": "Doesn't look like there's anything"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "だｯﾀ｡",
+      "en": "unfamiliar here."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ｺｺでﾊﾅｲﾖｳだ｡",
+      "en": "Doesn't seem to be here."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば､ｱﾉ時京香ｻﾝがｺﾝﾅ所ﾆ",
+      "en": "Come to think of it, I don't remember"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "近寄ｯﾃﾙﾉ見ﾀ覚ｴﾓﾅｲﾅ･･･｡",
+      "en": "Kyoka ever coming near this place..."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "（ｺﾉ辺ﾆ挟ﾏｯﾃﾙﾄｶ･･･）",
+      "en": "(Maybe jammed around here...)"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "ソファﾉ背ﾓﾀﾚﾄクッションﾉ間ﾆ",
+      "en": "I slipped my hand between the sofa back"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "手ｦ入ﾚﾃ探ｯﾃﾐﾙ｡",
+      "en": "and the cushion to check."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢ｱ､何ｶｱｯﾀ!｣",
+      "en": "\"Ah, found something!\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "引ｯ張ﾘ出ｼﾃﾐﾙ｡",
+      "en": "I pulled it out."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "何ｶ書ｲﾃｱﾙ紙ﾉﾖｳだ｡",
+      "en": "Looks like a piece of paper with writing."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "･･･スピリットﾉ領収書だｯﾀ｡",
+      "en": "...It was a Spirit receipt."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "（所長････）",
+      "en": "(Director...)"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "ｼｶﾓ､ﾖｸ考ｴﾀﾗｱﾉ時ｺｺﾆﾊ",
+      "en": "Besides, come to think of it, Satsuki"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "皐月ｸﾝが座ｯﾃﾀﾝだ｡",
+      "en": "was sitting right here back then."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "隠ｾﾅｲﾖﾅ､堂々ﾄｿﾝﾅﾄｺﾆ･･･｡",
+      "en": "Can't hide it when it's in a spot like that..."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾅ･･｡",
+      "en": "Damn..."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "隠ｽﾄｺﾛ見ﾀﾊずﾅﾉﾆ思ｲ出ｾﾅｲ｡",
+      "en": "I saw where it was hidden, but I can't remember."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "（仕方ﾅｲﾅ･･･）",
+      "en": "(Can't be helped...)"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "諦ﾒﾃ､他ﾍ行ｸ事ﾆｼﾀ｡",
+      "en": "I gave up and decided to go elsewhere."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "（･･･ｺｺだﾄ思ｳｹど･･･）",
+      "en": "(...I think this is it...)"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "机ﾉ前で､ｼばﾗｸ{逡巡/ｼｭﾝじｭﾝ}ｽﾙ｡",
+      "en": "I hesitated in front of the desk for a while."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "何度ﾓ引ｷ出ｼﾆ手ｦ伸ばｽが､ﾅｶﾅｶ",
+      "en": "I reached for the drawer several times, but"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "決心がﾂｶﾅｲ｡",
+      "en": "I just couldn't bring myself to do it."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾀﾗ､全然関係ﾅｲ物ｶﾓ･･･｡",
+      "en": "Maybe it has nothing to do with it at all..."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢･･･ﾅ､ﾜｹﾅｲだﾛ･･｣",
+      "en": "\"...No, way that's true...\""
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ｼｯｶﾘｼﾛ､俺･･･ﾄ､自分で自分ﾉ",
+      "en": "Get a grip, me... I slapped"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "頭ｦﾋｯぱﾀｸ｡",
+      "en": "myself on the head."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ｱﾚだｹ､ｱｶﾗｻﾏﾆ様子がｵｶｼｶｯﾀﾝ",
+      "en": "She was acting way too suspiciously"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "だｶﾗ無関係ﾅﾜｹﾊﾅｲだﾛｳ｡",
+      "en": "for it to be unrelated."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ｲｹﾅｲ事だﾄﾊ思ｳｹど･･･｡",
+      "en": "I know it's a bad thing to do, but..."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "｢･･･ごﾒﾝﾅｻｲ!｣",
+      "en": "\"...I'm sorry!\""
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "ｺｺﾆﾊｲﾅｲ京香ｻﾝﾆ謝ﾘﾅがﾗ､",
+      "en": "Apologizing to the absent Kyoka,"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "思ｲ切ｯﾃ引ｷ出ｼｦ開ｹﾀ｡",
+      "en": "I mustered the resolve to open the drawer."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢･･･ｱ･････｣",
+      "en": "\"...Ah...\""
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ｽぐﾆ､見慣ﾚﾅｲ光が目ﾆ飛び込ﾝでｸﾙ｡",
+      "en": "An unfamiliar light immediately met my eyes."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "深ｲ金色ﾉ､小ｻﾅ光｡",
+      "en": "A deep golden, small light."
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢･･･ｺﾚ･･･?｣",
+      "en": "\"...This...?\""
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "指紋ｦﾂｹﾅｲﾖｳﾆ､ｿｯﾄハンカチで",
+      "en": "Careful not to leave fingerprints, I gently"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ﾂﾏﾐ出ｼﾃﾐﾙ｡",
+      "en": "pinched it out with a handkerchief."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "{蓋/ﾌﾀ}ﾆ大ｷﾅ傷がﾂｲﾃｲﾀ｡",
+      "en": "There was a big scratch on the lid."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "最近ﾂｲﾀ傷じｬﾅｻｿｳﾅﾉで､一昨日ﾉ",
+      "en": "It didn't look recent, so it probably wasn't"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "現場で傷ﾂｲﾀﾝじｬﾅｲﾉだﾛｳ｡",
+      "en": "scratched at the scene the day before yesterday."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "突起ｦ押ｼﾃﾐﾙﾄｶﾁﾝ､ﾄ音がｼﾃ",
+      "en": "When I pressed the projection, it clicked"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "蓋が開ｲﾀ｡",
+      "en": "and the lid popped open."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "･･･ｿﾚﾊ､時計だｯﾀ｡",
+      "en": "...It was a watch."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "（懐中時計ｯﾃﾔﾂｶ･･･）",
+      "en": "(A pocket watch...)"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ずｲぶﾝ年代物ｯぽｲﾅ｡",
+      "en": "Looks pretty antique."
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "だｹど･･･鎖が付ｲﾃﾅｲ｡",
+      "en": "But... there's no chain."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "突起ﾉ所ﾆ､明ﾗｶﾆ鎖が{繋/ﾂﾅ}がｯﾃｲﾀ",
+      "en": "There was clearly a ring where a chain"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "ﾗｼｲ輪がﾂｲﾃｲﾙﾉﾆ､ｿﾉ先ﾆﾊ",
+      "en": "seemed to have been attached at the projection,"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "何ﾓﾅｶｯﾀ｡",
+      "en": "but there was nothing beyond it."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "（･･･ｱ､輪が少ｼ開ｲﾃﾙ･･｡",
+      "en": "(...Ah, the ring is a bit open..."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "じｬｱ鎖が抜ｹﾃ､落ﾁﾀﾉｶ･･･）",
+      "en": "Did the chain slip off and fall...)"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "･･･ｱﾉ､現場ｶﾗ逃げ去ｯﾀ男｡",
+      "en": "...That man who fled the scene."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "ｱｲﾂがｺﾚｦ落ﾄｼﾃｲｯﾀﾉｶ･･?",
+      "en": "Did he drop this...?"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "（ｺﾚが誰ﾉ物ｶﾜｶﾚば､",
+      "en": "(If I know whose this is,"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "京香ｻﾝが何ｦ隠ｼﾃﾙｶ見当が",
+      "en": "I might get an idea of what"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ﾂｸｶﾅ･･･）",
+      "en": "Kyoka is hiding...)"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "ｹど､どｳｼﾖｳｶﾅ･･･｡",
+      "en": "Still, what should I do...?"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "ｺﾚｦ見ｾﾃ聞ｷ込ﾑﾉが一番早ｲｹど､",
+      "en": "Asking around with this is fastest, but"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "持ﾁ出ｼﾀﾗ確実ﾆ京香ｻﾝﾆバレﾙｼ｡",
+      "en": "taking it out will definitely bust me to Kyoka."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "（何ｶ良ｲ方法･･･ｱ､ｿｳだ!）",
+      "en": "(Is there a good way... Ah, right!)"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "時計ｦ置ｲﾃ､ファイル棚ﾉ下ｶﾗ",
+      "en": "I put the watch down and took out"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "デジタルカメラｦ取ﾘ出ｽ｡",
+      "en": "a digital camera from under the file shelf."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "年中暇だﾄﾊｲｴ､ｻｽがﾆ探偵事務所ﾅﾉで",
+      "en": "Idle as we are, we're a detective agency, so"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "ｺｳｲｯﾀ機材だｹﾊﾁｬﾝﾄ揃ｯﾃｲﾙ｡",
+      "en": "we actually have equipment like this properly stocked."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "（ｺﾚで写真ﾆﾄｯﾃｲｹば",
+      "en": "(If I just take pictures of it here,"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "バレﾅｲだﾛｳ･･･）",
+      "en": "she won't find out...)"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "念ﾉﾀﾒﾆ何枚ｶデジカメﾆｵｻﾒﾃ､",
+      "en": "Just in case, I snapped a few photos with the camera,"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "時計ｦ引ｷ出ｼﾆｼﾏｳ｡",
+      "en": "and put the watch back in the drawer."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "大急ぎでパソコンｦ立ﾁ上げﾃ､写真ｦ",
+      "en": "I hurriedly booted up the PC and"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "プリントアウトｼﾀ｡",
+      "en": "printed out the photos."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "･･･ﾖｶｯﾀ､ﾁｬﾝﾄ撮ﾚﾃﾙ｡",
+      "en": "...Great, they came out clear."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "（ｺﾚで､聞ｷ込ﾝでﾐﾙｶ･･）",
+      "en": "(Now to ask around with these...)"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "落ﾄｼ主ﾉ正体がﾏｯﾀｸﾜｶﾗﾅｲだｹﾆ",
+      "en": "Since I have no clue who dropped it,"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "誰ﾆ聞ｲﾀﾓﾉｶ困ﾙｹど･･･｡",
+      "en": "I'm not sure who to ask, but..."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "思ｲﾂｸ限ﾘ､ﾔｯﾃﾐﾙｶ｡",
+      "en": "Let's try everyone I can think of."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "俺ﾊ写真ｦ上着ﾉポケットﾆ入ﾚﾃ､",
+      "en": "I put the photo in my jacket pocket"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "事務所ｦ後ﾆｼﾀ･･･｡",
+      "en": "and left the office behind..."
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "事務所ﾉ中ﾆﾊ､当然誰ﾓｲﾅｲ｡",
+      "en": "Naturally, no one is in the office."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "何ｦｼﾖｳﾄ思ｯﾃ帰ｯﾃｷﾀﾜｹでﾓ",
+      "en": "Not that I came back with any particular"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ﾅｲﾝだｹど･･･｡",
+      "en": "reason in mind..."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "（･･･････）",
+      "en": "(.........)"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ｿｰｯﾄ机ﾉ引ｷ出ｼｦ開ｹﾃﾐﾙ｡",
+      "en": "I slowly opened the desk drawer."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ､ｱﾉ懐中時計ﾊ入ｯﾀﾏﾏだ｡",
+      "en": "Sure enough, that pocket watch is still inside."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "（早ｸ､事件ﾉ真相ｦ",
+      "en": "(I've got to uncover the truth"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "突ｷ止ﾒﾅｲﾄ･･･）",
+      "en": "of the case quickly...)"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "ｱﾉﾏﾏじｬ､京香ｻﾝﾊ本当ﾆ倒ﾚﾃ",
+      "en": "Left as she is, Kyoka might really"
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "ｼﾏｳだﾛｳ｡",
+      "en": "collapse."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "･･･俺が悩ﾝでﾙ場合じｬﾅｲﾖﾅ｡",
+      "en": "...This is no time for me to be agonizing."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "内心ﾉ動揺ｦ振ﾘ切ﾙﾖｳﾆ､引ｷ出ｼｦ",
+      "en": "Shaking off the turmoil inside, I closed"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "閉ﾒﾃ事務所ｦ出ﾀ･･･｡",
+      "en": "the drawer and left the office..."
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "事務所ﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned to the office."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "ﾏｱ､何ﾓﾅｲﾄ思ｳｹど･･･",
+      "en": "Well, probably nothing's going on, but..."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "（ｱ､留守録だ）",
+      "en": "(Ah, the answering machine)"
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "留守電ﾉランプが点灯ｼﾃｲﾀﾉで",
+      "en": "The answering machine light was blinking,"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "何気ﾅｸ押ｼﾃﾐﾀ｡",
+      "en": "so I casually pressed it."
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "『新ｼｲ伝言ﾊ一般録音､一件でｽ』",
+      "en": "'One new message in general recording':"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "『ﾓｼﾓｰｼ､アタシー』",
+      "en": "'Moshi-moshi, it's me-"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "（ﾊ･･? 誰だ?）",
+      "en": "(Ha...? Who is this?)"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "『ｱﾉｻｧ､彼氏ｶﾗ呼び出ｻﾚﾁｬｯﾃｰ",
+      "en": "'So, my boyfriend called me up-"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "今日行ｹﾅｸﾅｯﾀｶﾗｧ｡",
+      "en": "So I can't make it today."
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ごﾒﾝﾈｰ､じｬｱﾈｰ』",
+      "en": "Sorry, bye-bye'"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "（ｲﾔ､誰だｯﾃアンタ・・・）",
+      "en": "(No, who are you...)"
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "･･･ｺﾚｯﾃ思ｲｯｷﾘ",
+      "en": "...This is a total,"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "間違ｲ電話だﾖﾅ｡",
+      "en": "wrong number."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "留守でﾓ思ｲｯｷﾘ､鳴海探偵事務所でｽｯﾃ",
+      "en": "The greeting clearly says Narumi Detective Agency,"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "入ｯﾃﾙﾊずﾅﾉﾆ聞ｲﾃﾅｲﾉｶ･･?",
+      "en": "did she not listen...?"
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "ﾅﾝｶ疲ﾚﾀ気分で留守録ｦ消去ｼﾃ",
+      "en": "Feeling somewhat tired, I erased the message"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "事務所ｦ出ﾀ･･･｡",
+      "en": "and left the office..."
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "･･･ﾓｳ事務所ﾆ用事ﾊﾅｲﾖﾅ｡",
+      "en": "...No more business here at the office."
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "他ﾍ行ｺｳ｡",
+      "en": "Let's go somewhere else."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "ﾄｵば東通ﾘﾆ来ﾀ｡",
+      "en": "I came to Toba East Street."
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢ﾔｯﾎｳ､恭ﾁｬｰﾝ!｣",
+      "en": "\"Yaho, Kyo-chan!\""
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "｢ﾖｫ･･･哲平｣",
+      "en": "\"Yo... Teppei.\""
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "例ﾆﾖｯﾃ飛びｶｶｯﾃｸﾙﾉで､",
+      "en": "As usual, he leaped at me, so"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "身構ｴﾃﾖｹﾀ｡",
+      "en": "I braced myself and dodged."
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢･･･ｸｿ､ｶﾜｻﾚﾀｶ｣",
+      "en": "\"Damn, he dodged it?\""
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "｢ｺｺﾏで何度ﾓﾔﾗﾚﾃﾘｬ",
+      "en": "\"After getting hit with that so many times,"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "ｲｲ加減慣ﾚﾙｯﾃﾉ｣",
+      "en": "you get used to it.\""
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢ｿｫｶ･･･ｼｬｱﾅｲ｡",
+      "en": "\"I see... Oh well."
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ新技開発ｾﾅｲｶﾝｶ｣",
+      "en": "Guess I need to invent a new move.\""
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢ｾﾝでｲｲｯ!!｣",
+      "en": "\"Don't bother!!\""
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢ﾊﾊｯ､楽ｼﾐﾆ待ｯﾄｹｰ｣",
+      "en": "\"Haha, look forward to it.\""
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "｢･･･ｲﾗﾝﾄｲｳﾉﾆ｣",
+      "en": "\"...Like I want it.\""
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "哲平ﾊｿﾉﾏﾏ走ﾘ去ｯﾃｲｯﾀ｡",
+      "en": "Teppei just ran off."
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "･･･関西人ｯﾃﾐﾝﾅｱｱﾅﾉｶﾅｧ｡",
+      "en": "...Are Kansai people all like this?"
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "ﾄｵば東通ﾘﾆ来ﾀ｡",
+      "en": "I came to Toba East Street."
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "（ｱ･･･!）",
+      "en": "(Ah...!)"
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｪ､ｲｲじｬﾅｰｲ｣",
+      "en": "\"Come on, it'll be fun-!\""
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢ﾔ､マジで!",
+      "en": "\"No, seriously!"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "オレ用事ｱﾝﾈﾝﾃ!｣",
+      "en": "I've got business to do!\""
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "遠目ﾆ､奈々子ﾆ捕ﾏｯﾃｲﾙ",
+      "en": "From a distance, I spotted Teppei"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "哲平ｦ発見ｽﾙ｡",
+      "en": "being caught by Nanako."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "哲平ﾊ奈々子ﾆ袖ｦ引ｯ張ﾗﾚﾅがﾗ､",
+      "en": "Teppei was putting up a desperate resistance"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "必死ﾉ抵抗ｦｺｺﾛﾐﾃｲﾀ｡",
+      "en": "while Nanako tugged at his sleeve."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "･･･多分､無駄ﾅ努力だﾄ思ｳが｡",
+      "en": "...Probably a futile effort, though."
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "（悪ｲｹど､見ﾅｶｯﾀ事ﾆｼﾖ）",
+      "en": "(Sorry, but I saw nothing)"
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "俺ﾏで捕ﾏｯﾃﾙ場合じｬﾅｲｼ｡",
+      "en": "This is no time to get caught myself."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "見ﾂｶﾗﾅｲﾖｳﾆﾄｯﾄﾄ退散ｼﾖｳ｡",
+      "en": "Let's make a quick exit before I'm seen."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "ﾄｵば東通ﾘだ｡",
+      "en": "This is Toba East Street."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "昼ｦ過ぎﾀﾉで､人通ﾘが多ｲ･･｡",
+      "en": "Past noon, so there are a lot of pedestrians..."
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "セクンドゥムﾉ前ﾆ来ﾀ｡",
+      "en": "I arrived in front of Secundum."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "店ﾉ方ﾆ歩ｲﾃ行ｸﾄ､ﾁｮｳど哲平が",
+      "en": "Walking toward the shop, Teppei just happened"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "扉ｶﾗ中ﾆ入ｯﾃｲｸﾄｺﾛだｯﾀ｡",
+      "en": "to be heading inside through the door."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "成美ｻﾝﾆヘルシングﾉ餌頼ﾏﾚﾃﾀ",
+      "en": "Must've been asked by Narumi to feed"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ｶﾗだﾅ･･･｡",
+      "en": "Helsing..."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "（哲平､ﾓｳ出掛ｹﾀｶﾅ･･）",
+      "en": "(Did Teppei already leave...)"
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "ﾄ思ｯﾀ瞬間､",
+      "en": "The moment I thought that,"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "扉が開ｲﾃ中ｶﾗ哲平が現ﾚﾀ｡",
+      "en": "the door opened and Teppei emerged."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "｢ｵ､恭ﾁｬﾝ｣",
+      "en": "\"Oh, Kyo-chan.\""
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢ﾖｫ､餌ﾔｯﾀﾉ?｣",
+      "en": "\"Yo, feed him?\""
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "｢ｳﾝ､今ｶﾗ行ｯﾃｸﾙ｣",
+      "en": "\"Yeah, going now.\""
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢ﾝ､じｬｱﾅ｣",
+      "en": "\"Hm, see ya.\""
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "哲平ﾊｿﾉﾏﾏ歩ｷ去ｯﾃｲｯﾀ｡",
+      "en": "Teppei walked away just like that."
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "セクンドゥムﾉ前ﾏで来ﾙﾄ､",
+      "en": "When I reached in front of Secundum,"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "ﾁｮｳど中ｶﾗ哲平が出ﾃｷﾀ｡",
+      "en": "Teppei happened to come out from inside."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ｵ､恭ﾁｬﾝ｣",
+      "en": "\"Oh, Kyo-chan.\""
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "｢ﾖｫ､ｲﾀﾉｶ｣",
+      "en": "\"Yo, you were in there?\""
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ヘルﾆ餌ﾔｯﾃ来ﾀ｡",
+      "en": "\"Yeah, fed Hel."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "今ｶﾗ行ｯﾃｸﾙﾜ｣",
+      "en": "Heading out now.\""
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢ｱｱ､じｬｱﾅ｣",
+      "en": "\"Yeah, see ya.\""
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢ｵｳ｣",
+      "en": "\"Later.\""
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "ﾋﾗﾋﾗﾄ手ｦ振ｯﾃ哲平ﾊ",
+      "en": "Giving a wave of his hand, Teppei"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "歩ｷ去ｯﾃｲｯﾀ｡",
+      "en": "walked away."
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "ﾉぞｸﾄ奥ｶﾗ哲平が走ﾘ出ｼﾃ",
+      "en": "Peeking inside, Teppei came running"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "来ﾀ｡",
+      "en": "from the back."
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢ｲﾗｯｼｬ･･･",
+      "en": "\"Irassha..."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "ﾅﾝﾔ､恭ﾁｬﾝｶ｣",
+      "en": "Oh, it's Kyo-chan.\""
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢ﾖｫ｣",
+      "en": "\"Yo.\""
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢ﾝﾆｬｱｧ｣",
+      "en": "\"Nnyaaa!\""
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "奥ｶﾗヘルシングが不満ｿｳﾅ声で",
+      "en": "Helsing followed from the back,"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "鳴ｷﾅがﾗﾂｲﾃ来ﾙ｡",
+      "en": "meow-ing with dissatisfaction."
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "｢ｱｰ､ﾜｶｯﾀﾜｶｯﾀ｡",
+      "en": "\"Ah, alright, alright."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "餌ﾔﾛ､今ﾔﾙがﾅ｣",
+      "en": "Food, I'm giving it now.\""
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "｢相当腹減ｯﾃﾙﾐﾀｲだﾅ｡",
+      "en": "\"Seems pretty hungry."
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "餌ﾔｯﾀﾗｽぐ出掛ｹﾙ?｣",
+      "en": "Going out after you feed him?\""
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ﾂｲでﾆﾅﾝｶ",
+      "en": "\"Nah, mail piled up"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "郵便がﾀﾏｯﾄｯﾀｶﾗｿﾚ",
+      "en": "so I gotta sort that"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "片付ｹﾃ･･･｣",
+      "en": "out first...\""
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢ﾆｬｱｱｱ｣",
+      "en": "\"Nyaaaa!\""
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "｢ﾜ､ﾜｶｯﾀﾜｶｯﾀ!",
+      "en": "\"Wa, alright alright!"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "足ﾆ登ｯﾃｸﾝﾅｰ!｣",
+      "en": "Don't climb up my leg!\""
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "｢･･･じｬ､ｵ先ﾆ｣",
+      "en": "\"...Well, see you later.\""
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "｢ｱｱｯ､恭ﾁｬﾝ薄情ﾔｰ!｣",
+      "en": "\"Hey, Kyo-chan, so heartless!\""
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "一緒ﾆｲﾙﾄ､俺ﾏで引ｯｶｶﾚｿｳ",
+      "en": "If I stay, I might get scratched"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "だｼ｡",
+      "en": "too."
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "ｿｿｸｻﾄ先ﾆ店ｦ出ﾀ･･･｡",
+      "en": "I quickly left the shop first..."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "中ﾆ入ﾙﾄ､郵便物ﾅどｦ",
+      "en": "Stepping inside, I spotted Teppei"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "整理ｼﾃｲﾙ哲平ﾉ姿が目ﾆ入ﾙ｡",
+      "en": "organizing the mail."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "｢ﾖ､哲平｣",
+      "en": "\"Yo, Teppei.\""
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢ｱｱ､恭ﾁｬﾝｶ｣",
+      "en": "\"Oh, Kyo-chan.\""
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "｢郵便?｣",
+      "en": "\"Mail?\""
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ぎｮｰｻﾝｱﾙｹど",
+      "en": "\"Yeah, tons of it, but"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "ﾎﾄﾝどダイレクトメール",
+      "en": "looks mostly like"
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "ﾐﾀｲﾔﾜ｣",
+      "en": "junk mail.\""
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "｢ｿｯｶ｣",
+      "en": "\"I see.\""
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ､ｼばﾗｸ雑談ｼﾃ､",
+      "en": "Chatting idly for a bit,"
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "俺ﾊ先ﾆ店ｦ出ﾙｺﾄﾆｼﾀ･･｡",
+      "en": "I decided to leave the shop first..."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "中ﾆ入ﾛｳﾄｽﾙﾄ･･･",
+      "en": "As I tried to go inside..."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢ｱ､恭ﾁｬﾝ｣",
+      "en": "\"Ah, Kyo-chan.\""
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢ﾖｫ､ﾓｳ出ﾙﾄｺ?｣",
+      "en": "\"Yo, leaving already?\""
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ﾁｮｳど店ﾉ中ｶﾗ哲平が現ﾚﾀ｡",
+      "en": "Teppei appeared right out of the shop."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢ｱｱ､餌ﾓﾔｯﾀｼ",
+      "en": "\"Yeah, fed him and"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "白虎ﾉ方行ｯﾃｸﾙﾜ｣",
+      "en": "headed to Byakko's place.\""
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､頼ﾑﾖ｣",
+      "en": "\"Got it, thanks.\""
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "｢ﾎﾅ､ﾏﾀ後で｣",
+      "en": "\"Alright, see you later.\""
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "哲平ﾊｿﾉﾏﾏ出ﾃ行ｯﾀ｡",
+      "en": "Teppei went on his way."
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "店内ﾆﾊヘルシングｼｶ残ｯﾃﾅｲﾖｳだ｡",
+      "en": "Only Helsing seemed left in the shop."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "ｲﾃﾓｼｮｳがﾅｲﾅ･･･",
+      "en": "No point staying here..."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "俺ﾓ他ﾉ場所ﾆ行ｺｳ｡",
+      "en": "I'll go somewhere else too."
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "｢････ﾝﾆｬ｣",
+      "en": "\"...Nnya.\""
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢暇ｿｳだﾅ､ヘル｣",
+      "en": "\"Looking bored, Hel.\""
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "｢ﾆｬｳ･･･｣",
+      "en": "\"Nyau...\""
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "店内ﾆﾊヘルシングｼｶ残ｯﾃﾅｲ｡",
+      "en": "Only Helsing was left in the shop."
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "会話ｼﾃﾃﾓ寂ｼｸﾅｯﾃｸﾙだｹだｼ･･｡",
+      "en": "Chatting with him just makes me lonely..."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "他ﾉ場所ﾆ行ｸｶ･･･",
+      "en": "Should I go somewhere else...?"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "入ｯﾃﾓどｳｾヘルシングｼｶ",
+      "en": "Entering won't do any good since"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "ｲﾅｲｼﾅｧ･･･｡",
+      "en": "only Helsing is here anyway."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "ﾔﾒﾄｺｳ｡",
+      "en": "Let's pass."
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "（京香ｻﾝ､元気ｶﾅ･･･）",
+      "en": "(Is Kyoka doing okay...)"
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "俺ﾊ京香ｻﾝﾉ様子が気ﾆﾅｯﾀﾉで､",
+      "en": "Concerned about how Kyoka was doing,"
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "縁側ｶﾗ中ｦﾉぞｲﾃﾐﾀ｡",
+      "en": "I peeked inside from the veranda."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "｢だｯﾃ､ｿｯﾁﾉ方が",
+      "en": "\"Because that side's"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "大ｷｲｰ｣",
+      "en": "bigger-\""
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢変ﾜﾝﾅｲでｼｮｰ?｣",
+      "en": "\"No difference, you know?\""
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "｢違ｳﾓﾝ､ｿｯﾁﾉ端ｯｺﾉ",
+      "en": "\"No way, the very edge"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "ﾄｺﾛが美味ｼｲﾝだﾓﾝｰ｣",
+      "en": "on that side is tastier-\""
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢ﾓｳ･･換ｴﾃｱげﾙﾜﾖ｡",
+      "en": "\"Geez... I'll trade with you."
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "子供ﾅﾝだｶﾗ･･･｣",
+      "en": "You're just a kid...\""
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "（･･････）",
+      "en": "(......)"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "見ﾙﾄ座敷で京香ｻﾝﾊ成美ｻﾝﾄ",
+      "en": "Looking in, Kyoka and Narumi"
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "ぎｬｱぎｬｱ騒ｲでｲﾙ｡",
+      "en": "were making a fuss in the tatami room."
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "（ｼｶｼ､ﾅﾝﾁｭｳ会話だ･･）",
+      "en": "(What kind of conversation is that...)"
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "どｳﾔﾗ何ｶ果物ﾉ取ﾘ合ｲｦｼﾃﾀ",
+      "en": "Seemed like they were fighting over"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "ﾐﾀｲだｹど･･･｡",
+      "en": "some fruit..."
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "･･･別ﾉ意味で不安ﾅ気ﾓｽﾙｹど､",
+      "en": "I feel a different kind of unease, but"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "元気ﾅﾗｲｲｶ｡",
+      "en": "good to see them lively."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "俺ﾊ柏木邸ｦ後ﾆｼﾀ｡",
+      "en": "I left the Kashiwagi residence."
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "（ﾏだ喧嘩ｼﾃﾙｶﾅ･･･）",
+      "en": "(Are they still fighting...)"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "俺ﾊｿｰｯﾄ縁側ｶﾗ",
+      "en": "I quietly peeked inside"
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "中ｦﾉぞｲﾃﾐﾀ｡",
+      "en": "from the veranda."
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢ﾔだｰ､ワイドショー見ﾙﾉｰ｣",
+      "en": "\"No way, I wanna watch the morning show-\""
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "｢駄目ｯﾀﾗ駄目!!",
+      "en": "\"No means no!!"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "絶対上様見ﾙﾝだｶﾗｯ!!｣",
+      "en": "I'm definitely watching the master!!\""
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "（･･････）",
+      "en": "(......)"
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "激ｼｲチャンネル権争ｲﾉ真ｯ最中",
+      "en": "It was right in the middle of a fierce"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "だｯﾀ･･･｡",
+      "en": "remote control battle..."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "･･･ﾄﾆｶｸ元気ﾅﾖｳﾅﾉで､",
+      "en": "...Anyway, they looked lively, so"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "俺ﾊ柏木邸ｦ出ﾙｺﾄﾆｼﾀ｡",
+      "en": "I decided to leave the Kashiwagi residence."
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "（････?）",
+      "en": "(....?)"
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "何ﾔﾗ激ｼｸ言ｲ争ｳ声が",
+      "en": "Angry shouting voices"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "聞ｺｴﾃｸﾙ｡",
+      "en": "could be heard."
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "明ﾗｶﾆ京香ｻﾝﾄ成美ｻﾝﾉ声だ｡",
+      "en": "Clearly Kyoka and Narumi's voices."
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ﾏﾀ喧嘩ｼﾃﾙﾉｶ･･･",
+      "en": "Are they fighting again..."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "俺ﾊｿｰｯﾄ縁側ｶﾗ",
+      "en": "I quietly peeked inside"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "中ｦﾉぞｲﾃﾐﾀ｡",
+      "en": "from the veranda."
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "｢和食ｯﾃ言ｯﾀﾗ､和食ﾅﾉ!｣",
+      "en": "\"If it's Japanese food, it's Japanese food!\""
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "｢だｯﾃピザが食べﾀｲﾝだﾓﾝｰ!｣",
+      "en": "\"But I wanna eat pizza-!\""
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "｢じｬｱ1人で出前でﾓ",
+      "en": "\"Then order delivery"
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "取ﾘﾅｻｲﾖ!!｣",
+      "en": "by yourself!!\""
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "（ｱｱ､ﾓｳ･･･）",
+      "en": "(Oh boy...)"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "昼飯ﾆ何食ｳｶでﾓﾒﾃﾙﾉｶ･･･｡",
+      "en": "Arguing over what to eat for lunch..."
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "怖ｲﾉで近づｸﾉﾊﾔﾒﾃｵｺｳ｡",
+      "en": "Scary, so better not approach."
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Konnichiwa-\""
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "｢ｱｱ､真神ｸﾝｶ｣",
+      "en": "\"Oh, Magami-kun.\""
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "玄関先ﾆ笑顔ﾉご隠居が現ﾚﾙ｡",
+      "en": "The smiling old master appeared at the entryway."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "中ｶﾗ良ｲ匂ｲがｽﾙﾅ･･･",
+      "en": "Smells good in here..."
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "昼時ｶﾅ?",
+      "en": "Lunchtime?"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "｢ｱ､ﾓｼｶｼﾃ食事中でｼﾀ?｣",
+      "en": "\"Ah, were you eating?\""
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾁｮｳど今ｶﾗ",
+      "en": "\"Yeah, just about to"
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "食べﾙﾄｺﾛだ｡",
+      "en": "eat."
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "良ｶｯﾀﾗ食べﾃ行ｸｶﾈ?｣",
+      "en": "Care to join us?\""
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･･どｳｼﾖｳｶﾅ｣",
+      "en": "\"Umm... what should I do?\""
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "ｺｺﾊご好意ﾆ甘ｴﾃｵｺｳｶﾅ｡",
+      "en": "Maybe I should take him up on his kindness."
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "金ﾓ無ｲｺﾄだｼ･･･",
+      "en": "I'm broke anyway..."
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､ｵ呼ばﾚｼﾃﾓ",
+      "en": "\"In that case, mind if I"
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "ｲｲでｽｶ｣",
+      "en": "join you?\""
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "｢ｱｱ､構ﾜﾝ構ﾜﾝ｣",
+      "en": "\"Sure, go ahead.\""
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "ｿｳｲｳ訳で､俺ﾊご隠居ﾉﾄｺﾛで",
+      "en": "And so, I decided to have lunch"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "昼食ｦｲﾀだｸｺﾄﾆｼﾀ｡",
+      "en": "with the old master."
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "｢ｱ､真神ｸﾝ｣",
+      "en": "\"Ah, Magami-kun.\""
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "｢恭介じｬﾅｲﾉ｣",
+      "en": "\"It's Kyosuke.\""
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "｢どﾓ｣",
+      "en": "\"Hey.\""
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "居間ﾆﾊ京香ｻﾝﾄ成美ｻﾝﾉ",
+      "en": "Kyoka and Narumi were"
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "姿がｱｯﾀ｡",
+      "en": "in the living room."
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "2人ﾄﾓ見ﾀ目ﾊ元気ｿｳだﾅ｡",
+      "en": "Both look energetic enough."
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "ｻﾃ･･･昼飯ﾊ｡",
+      "en": "Now then... lunch."
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "ｵ､焼ｷ魚ﾄ野菜ﾉ煮付ｹｶ｡",
+      "en": "Oh, grilled fish and simmered veggies."
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "｢ｲﾔｱ､ｵｲｼｿｳでｽﾈ｣",
+      "en": "\"Man, looks delicious.\""
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "｢<w>･<w>･<w>･<w>フン｣",
+      "en": "\"<w>*<w>*<w>*<w>Hmph.\""
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "｢ｴ･･･何でｽｶ?｣",
+      "en": "\"Eh... what's with that?\""
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "｢別ﾆ｣",
+      "en": "\"Nothing.\""
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢ﾊ?｣",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "何故ｶ成美ｻﾝﾊ{憮然/ぶぜﾝ}ﾄｼﾀ",
+      "en": "For some reason Narumi has a sullen"
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "表情ｦｼﾃｲﾙ｡",
+      "en": "expression."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "｢ｼﾂｺｲﾜﾈ｡",
+      "en": "\"Persistent, aren't you."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "ｿﾝﾅﾆ和食が嫌ﾅﾉ｣",
+      "en": "Hate Japanese food that much?\""
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "｢ｱ〜ｱ｡",
+      "en": "\"A~h."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "じじｸｻｲﾉが",
+      "en": "Having two old-geezer types"
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "2人ﾓｲﾙｶﾗ･･･｣",
+      "en": "here...\""
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "｢何でｽｯﾃ!｣",
+      "en": "\"What was that!\""
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "｢ｿｳじｬﾅｲﾉ!｣",
+      "en": "\"That's not it!\""
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "（ｱｱ･･･）",
+      "en": "(Oh boy...)"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "成美ｻﾝﾊどｳﾔﾗ､多数決で昼飯が",
+      "en": "Narumi seems displeased that lunch"
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "和食ﾆﾅｯﾀﾉが気ﾆ入ﾗﾅｲﾗｼｲ･･｡",
+      "en": "became Japanese food by majority vote."
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "朝ﾆ比べﾃｶﾅﾘ2人ﾄﾓ元気ﾆﾊﾅｯﾃﾙ",
+      "en": "They both look way more energetic than this morning,"
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "ﾐﾀｲﾅﾝだｹど､素直ﾆ喜ﾝでｲｲﾝだ",
+      "en": "though I wonder if I should be happy about it..."
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "ﾛｳｶ･･･｡",
+      "en": "The hallway..."
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "（･･･ｲｲｺﾄﾆｼﾃｵｺｳ）",
+      "en": "(...Let's just leave it at that)"
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "今､俺がｿｺﾏで心配ｼﾃﾀﾗ調査が",
+      "en": "If I worried about them that much now, my investigation"
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "ﾏｯﾀｸ進ﾏﾅｸﾅｯﾃｼﾏｳ｡",
+      "en": "wouldn't progress at all."
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "ｵｲｼｲ昼食ｦごﾁｿｳﾆﾅｯﾃ､",
+      "en": "Enjoying a delicious lunch,"
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "俺ﾊｽぐ調査ﾆ戻ﾙｺﾄﾆｼﾀ･･･｡",
+      "en": "I quickly returned to the investigation..."
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ｣",
+      "en": "\"Konnichiwa.\""
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢ｵ､真神ｸﾝｶ｡",
+      "en": "\"Oh, Magami-kun."
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ遅ｶｯﾀﾅ｣",
+      "en": "A bit late, aren't you.\""
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "｢ｲﾔ､ﾁｮｳど今､",
+      "en": "\"Well, we just finished"
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "昼飯が済ﾝだﾄｺﾛでﾅ｣",
+      "en": "lunch, you see.\""
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "｢ｱ､ｿﾝﾅｺﾄﾅﾗ全然･･･｣",
+      "en": "\"Ah, if it's about that...\""
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "ｿｳだ｡",
+      "en": "Right."
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "成美ｻﾝﾄ京香ｻﾝﾊ･･･",
+      "en": "Narumi and Kyoka were..."
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "ｽﾙﾄ俺ﾉ心配ﾆ気づｲﾀﾖｳﾆ､",
+      "en": "Noticing my worry, the old"
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "ご隠居が口ｦ開ｸ｡",
+      "en": "master opened his mouth."
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "｢2人ﾅﾗ､ﾁｬﾝﾄ飯ﾓ食ｯﾀｼ",
+      "en": "\"As for those two, they ate properly,"
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "心配ｾﾝでﾓｲｲぞ｣",
+      "en": "so you don't need to worry.\""
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳでｽｶ･･･｣",
+      "en": "\"Ah, is that so...\""
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "｢ｳﾑ｡",
+      "en": "\"Mm."
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "安心ｼﾃ調査ｦ続ｹﾅｻｲ｣",
+      "en": "Rest assured and continue your investigation.\""
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "ｿｯｶ｡",
+      "en": "I see."
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "食欲がｱﾙﾅﾗ大丈夫だﾅ｡",
+      "en": "If they have an appetite, they're fine."
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "ｻﾃ･･･俺ﾊ調査ﾆ戻ﾙﾄｽﾙｶ｡",
+      "en": "Now then... I'll get back to investigating."
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "ご隠居ﾆ挨拶ｼﾃ､柏木邸ｦ出ﾀ｡",
+      "en": "Greeting the old master, I left the Kashiwagi residence."
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Konnichiwa-\""
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "｢<fs 90>･･･ﾊｧｰｲ?<fs>｣",
+      "en": "\"<fs 90>...Haaaa-i?<fs>\""
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "奥ﾉ座敷ｶﾗ､気ﾉ抜ｹﾀ返事が聞ｺｴﾀ｡",
+      "en": "From the back room came a lifeless reply."
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "ｵ邪魔ｼﾏｽ･･･ﾄ､言ｲﾅがﾗ上がｯﾃ",
+      "en": "Pardon the intrusion... I said as"
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "ﾐﾙ｡",
+      "en": "I stepped up."
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝだ､恭介ｶ｣",
+      "en": "\"...What, Kyosuke.\""
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "｢ｱ､成美ｻﾝ｡",
+      "en": "\"Ah, Narumi."
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "ｱﾉ･･･京香ｻﾝﾊ?｣",
+      "en": "Um... where's Kyoka?\""
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "｢京香ﾅﾗ寝ﾃﾙﾜﾖ｡",
+      "en": "\"Kyoka's sleeping."
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "ﾌﾜｧ･･｣",
+      "en": "Huuuua...\""
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "成美ｻﾝﾊ生ｱｸびｦｼﾅがﾗ､",
+      "en": "Narumi gave a huge yawn"
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "どｳでﾓﾖｻｿｳﾆ返事ｦｽﾙ｡",
+      "en": "and answered indifferently."
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "ｿｯｶ､京香ｻﾝﾔｯﾄ寝ﾀﾝだﾅ｡",
+      "en": "I see, Kyoka finally went to sleep."
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "ﾖｶｯﾀ･･･｡",
+      "en": "Good..."
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "｢ｻｯｷﾏでｻﾝざﾝ騒ｲでﾀﾉﾆ､",
+      "en": "\"Making a ruckus until a while ago, but"
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "ｱｱ･･･ﾓｳ､退屈｣",
+      "en": "Ah... man, I'm bored.\""
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "｢ﾊｱ｣",
+      "en": "\"Hah?\""
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "｢ﾊｱｯﾃ何ﾖ｡",
+      "en": "\"What's with that 'hah'."
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "ｱﾀｼﾊ退屈だｯﾃ言ｯﾃﾙﾉ｣",
+      "en": "I said I'm bored.\""
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "｢･･･ｴ?｣",
+      "en": "\"...Eh?\""
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "･･･嫌ﾅ予感がｽﾙ｡",
+      "en": "...Bad feeling."
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "遊び相手がｲﾅｸﾅｯﾀｯﾃｺﾄﾊ",
+      "en": "With no playmate left,"
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "俺ﾊﾓｼｶｼﾃﾔばｲﾄｺﾆ来ﾀ･･?",
+      "en": "did I wander into a dangerous spot...?"
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "｢ｱ､俺･･･",
+      "en": "\"Ah, me..."
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "今ｶﾗ用事がｱﾙﾝで!｣",
+      "en": "I've got business to do right now!\""
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "｢ｺﾗ､恭介!｣",
+      "en": "\"Hey, Kyosuke!\""
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "成美ｻﾝﾆ遊ばﾚｿｳﾆﾅｯﾀﾉで､",
+      "en": "Seeing Narumi about to play with me,"
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "俺ﾊ慌ﾃﾃ柏木邸ｶﾗ逃げ出ｼﾀ｡",
+      "en": "I panicked and fled the Kashiwagi residence."
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "門ｶﾗﾉぞｲﾃﾐﾙﾄ､",
+      "en": "Peeking from the gate,"
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "ご隠居が庭ﾆ水ｦﾏｲﾃｲﾀ｡",
+      "en": "the old master was watering the garden."
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ､ご隠居｣",
+      "en": "\"Hello, old master.\""
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "｢ｵｵ､真神ｸﾝｶ｡",
+      "en": "\"Oh, Magami-kun."
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "どｳｼﾀﾈ?｣",
+      "en": "What's wrong?\""
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "｢ｴｯﾄ･･･ｱﾉ2人",
+      "en": "\"Umm... what are those two"
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "何ｼﾃﾏｽ?｣",
+      "en": "doing?\""
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "｢ｱｱ､結局2人ﾄﾓ",
+      "en": "\"Ah, both of them ended up"
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "寝ﾃｼﾏｯﾀﾖ｣",
+      "en": "sleeping, you see.\""
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿｳﾅﾝでｽｶ｣",
+      "en": "\"Oh, is that so.\""
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "2人ﾄﾓ寝ﾁｬｯﾀﾉｶ｡",
+      "en": "Both fell asleep."
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "ｿﾚﾊ一番平和でｲｲﾅ･･･｡",
+      "en": "That's the most peaceful option..."
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "安心ｼﾃ調査ﾆ行ｹﾙﾅ｡",
+      "en": "I can go investigate with peace of mind."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "俺ﾊご隠居ﾆ礼ｦ言ｯﾃｿﾉ場ｦ",
+      "en": "Thanking the old master, I left"
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "立ﾁ去ｯﾀ｡",
+      "en": "the area."
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "サイバリアﾉ前ﾆ着ｲﾀ｡",
+      "en": "I arrived in front of Cyberia."
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "（げｯ･･･ｱﾚﾊ･･･）",
+      "en": "(Geh... That's...)"
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "前方ｶﾗスキップぎﾐﾆ",
+      "en": "Ahead, skipping slightly and"
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "妙ﾆご機嫌ﾉ奈々子が現ﾚﾙ｡",
+      "en": "unusually cheerful, Nanako appeared."
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "俺ﾊ{咄嗟/ﾄｯｻ}ﾆ路地ﾍﾄ身ｦ隠ｼﾃｼﾏｯﾀ｡",
+      "en": "I instinctively hid myself in an alley."
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "｢だｰｶｰﾗｰ",
+      "en": "\"Because-"
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "永遠ﾉｷｨｯｶｹｪﾊ〜･･｣",
+      "en": "The trigger of eternity is-\""
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "奈々子ﾊ俺ﾆﾊ気づｶず､でｶｲ声で",
+      "en": "Nanako didn't notice me and entered the shop"
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "何ｶ熱唱ｼﾅがﾗ店ﾆ入ｯﾃｲｯﾀ｡",
+      "en": "singing at the top of her lungs."
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "（<w>･<w>･<w>･<w>助ｶｯﾀ<w>･<w>･<w>･<w>）",
+      "en": "(<w>*<w>*<w>*<w>Saved<w>*<w>*<w>*<w>)"
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "･･･何回ｶ聞ｲﾀｺﾄｱﾙｹど､",
+      "en": "...Heard it a few times, but"
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "奈々子ｯﾃ割ﾄ歌ﾊ上手ｲﾅｧ｡",
+      "en": "Nanako is actually a pretty good singer."
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "間違ｯﾃﾓ芸能界ﾆ送ﾘ込ﾝだﾘﾊ",
+      "en": "Not that I think she should be sent"
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "ｼﾅｲ方がｲｲﾄ思ｳｹど｡",
+      "en": "to showbiz by mistake."
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "（奈々子ﾊ･･･）",
+      "en": "(Nanako is...)"
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "俺ﾊ恐ﾙ恐ﾙ店内ｦ見渡ｼﾀ｡",
+      "en": "I fearfully surveyed the shop."
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "（･･ｵ､ｲﾅｲﾐﾀｲだﾅ）",
+      "en": "(...Oh, doesn't look like she's here)"
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "ﾖｶｯﾀ･･･｡",
+      "en": "Good..."
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "ｱｲﾂﾊ予想ﾓｼﾅｲ時ﾆｲｷﾅﾘ",
+      "en": "That girl sometimes shows up"
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "来ﾃﾙ事がｱﾙｶﾗﾅｧ･･･｡",
+      "en": "at completely unexpected times..."
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "ｺﾚで静ｶﾆネットが出来ﾙ｡",
+      "en": "Now I can use the net in peace."
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ冷房で身体が冷ｴﾃｷﾀ･･｡",
+      "en": "The AC is chilling me a bit..."
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ店ｦ出ﾖｳ｡",
+      "en": "Time to head out soon."
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "店ﾆ入ﾙﾄ､奈々子ﾊ見ｱﾀﾗﾅｶｯﾀ｡",
+      "en": "Entering the shop, Nanako was nowhere to be seen."
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "･･･平和ﾆ昼飯食ｲﾅがﾗ､ネットで",
+      "en": "...Let's peacefully eat lunch and"
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "調べ物でﾓｼﾖｳ｡",
+      "en": "look things up online."
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "（ｱﾚ･･･｡",
+      "en": "(Huh..."
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "今日ﾊ奈々子ﾊｲﾅｲﾉｶ）",
+      "en": "Is Nanako not here today?)"
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "･･･平和ﾆネットで調べ物でﾓｼﾖｳ｡",
+      "en": "...Let's peacefully look things up online."
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "ｻﾃﾄ･･･ｿﾛｿﾛ出ﾙｶ｡",
+      "en": "Well then... time to head out."
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "本当ﾆ奇跡的ﾅﾎど平和だｯﾀﾅ｡",
+      "en": "It's miraculously peaceful."
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "少ｼ拍子抜ｹｼﾃﾙ気がｽﾙ自分が",
+      "en": "I feel a bit anticlimactic and"
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ嫌ｲﾆﾅﾘｿｳだ･･･｡",
+      "en": "I'm starting to hate myself a little..."
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "（ｱ､奈々子ｲﾅｲﾝだ･･）",
+      "en": "(Ah, Nanako isn't here...)"
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "奇跡的ﾆ平和ﾆ飯が食ｴﾙﾖｳだ｡",
+      "en": "Miraculously peaceful lunch time."
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "調べ物ﾓｽﾝじｬｯﾀｼ､ﾉﾝびﾘ",
+      "en": "Done with my research, I'll relax"
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "ｽﾙｶ･･･｡",
+      "en": "for a bit..."
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "適当ﾅページｦﾉぞｷﾅがﾗ､ﾓﾉ凄ｸ",
+      "en": "Browsing random pages, I savored"
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "久ｼぶﾘﾆﾏﾄﾓﾅランチｦ堪能ｼﾀ｡",
+      "en": "a proper lunch for the first time in forever."
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "（･･････････）",
+      "en": "(.........)"
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "ﾅﾝｶ､物足ﾘﾅｶｯﾀﾉﾊｷｯﾄ",
+      "en": "Feeling somewhat unsatisfied was definitely"
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "俺ﾉ気ﾉｾｲだ｡",
+      "en": "just my imagination."
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "気ﾉｾｲﾆ違ｲﾅｲ･･･｡",
+      "en": "It must be my imagination..."
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "（ｱ､奈々子ｲﾅｲﾝだ･･）",
+      "en": "(Ah, Nanako isn't here...)"
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "奇跡的ﾆ平和ﾆ調べ物ﾓｽﾝじｬｯﾀｼ､",
+      "en": "Miraculously peaceful research done, so"
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "ﾉﾝびﾘｽﾙｶ･･･｡",
+      "en": "I'll relax..."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "適当ﾅページｦﾉぞｷﾅがﾗ､ﾓﾉ凄ｸ",
+      "en": "Browsing random pages, tremendously"
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "久ｼぶﾘﾆﾏﾄﾓﾅランチｦ堪能ｼﾀ｡",
+      "en": "I enjoyed a proper lunch for once."
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "（･･････････）",
+      "en": "(.........)"
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "ﾅﾝｶ､物足ﾘﾅｶｯﾀﾉﾊｷｯﾄ",
+      "en": "If something felt a little lacking,"
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "俺ﾉ気ﾉｾｲだ｡",
+      "en": "it must just be my imagination."
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "気ﾉｾｲﾆ違ｲﾅｲ･･･｡",
+      "en": "It has to be my imagination..."
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "店内ｦ見回ｼﾃﾐﾙ｡",
+      "en": "I look around the shop."
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "･･･どｳﾔﾗ奈々子ﾊﾏだ",
+      "en": "...It seems Nanako is still"
+    },
+    {
+      "id": 510,
+      "kind": "say",
+      "jp": "出勤ｼﾃｲﾅｲﾖｳだ｡",
+      "en": "not here for her shift."
+    },
+    {
+      "id": 511,
+      "kind": "say",
+      "jp": "（コーヒーでﾓ飲ﾑｶ･･･）",
+      "en": "(Maybe I'll just have a coffee...)"
+    },
+    {
+      "id": 512,
+      "kind": "say",
+      "jp": "軽ｸ一服ｼﾃ､ｽぐﾆ店ｦ出ﾙ",
+      "en": "I decided to take a quick break"
+    },
+    {
+      "id": 513,
+      "kind": "say",
+      "jp": "ｺﾄﾆｼﾀ･･･｡",
+      "en": "and leave right away..."
+    },
+    {
+      "id": 514,
+      "kind": "say",
+      "jp": "店内ｦ見回ｼﾃﾐﾙ｡",
+      "en": "I look around the shop."
+    },
+    {
+      "id": 515,
+      "kind": "say",
+      "jp": "･･･どｳﾔﾗ奈々子ﾊﾏだ",
+      "en": "...It seems Nanako is still"
+    },
+    {
+      "id": 516,
+      "kind": "say",
+      "jp": "出勤ｼﾃｲﾅｲﾖｳだ｡",
+      "en": "not here for her shift."
+    },
+    {
+      "id": 517,
+      "kind": "say",
+      "jp": "奇跡的ﾆ平和ﾆ飯が食ｴﾙﾗｼｲ｡",
+      "en": "Miraculously, I can eat in peace."
+    },
+    {
+      "id": 518,
+      "kind": "say",
+      "jp": "ﾉﾝびﾘ食事ﾆｽﾙｶ･･･｡",
+      "en": "Time for a nice, relaxing meal..."
+    },
+    {
+      "id": 519,
+      "kind": "say",
+      "jp": "適当ﾅページｦﾉぞｷﾅがﾗ､ﾓﾉ凄ｸ",
+      "en": "Glancing at a random page, I enjoyed"
+    },
+    {
+      "id": 520,
+      "kind": "say",
+      "jp": "久ｼぶﾘﾆﾏﾄﾓﾅランチｦ堪能ｼﾀ｡",
+      "en": "a proper lunch for the first time in ages."
+    },
+    {
+      "id": 521,
+      "kind": "say",
+      "jp": "（･･････････）",
+      "en": "(.........)"
+    },
+    {
+      "id": 522,
+      "kind": "say",
+      "jp": "ﾅﾝｶ､物足ﾘﾅｶｯﾀﾉﾊｷｯﾄ",
+      "en": "If something felt a little lacking,"
+    },
+    {
+      "id": 523,
+      "kind": "say",
+      "jp": "俺ﾉ気ﾉｾｲだ｡",
+      "en": "it must just be my imagination."
+    },
+    {
+      "id": 524,
+      "kind": "say",
+      "jp": "気ﾉｾｲﾆ違ｲﾅｲ･･･｡",
+      "en": "It has to be my imagination..."
+    },
+    {
+      "id": 525,
+      "kind": "say",
+      "jp": "ｿｰｯﾄ店内ｦﾉぞｲﾃﾐﾙ｡",
+      "en": "I peek cautiously into the shop."
+    },
+    {
+      "id": 526,
+      "kind": "say",
+      "jp": "（･･･奈々子ﾉ奴､",
+      "en": "(...Nanako,"
+    },
+    {
+      "id": 527,
+      "kind": "say",
+      "jp": "見ｱﾀﾗﾅｲﾅ･･･）",
+      "en": "I don't see her anywhere...)"
+    },
+    {
+      "id": 528,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ､今ﾉｳﾁﾆ奥ﾉ方ﾉ",
+      "en": "In that case, I'll head for a table"
+    },
+    {
+      "id": 529,
+      "kind": "say",
+      "jp": "席ﾆでﾓ行ｺｳ｡",
+      "en": "in the back while I can."
+    },
+    {
+      "id": 530,
+      "kind": "say",
+      "jp": "カウンターﾉ前ｦ素早ｸ横切ｯﾃ",
+      "en": "I quickly slip past the counter"
+    },
+    {
+      "id": 531,
+      "kind": "say",
+      "jp": "奥ﾉテーブル席ﾆ･･･",
+      "en": "toward a back table..."
+    },
+    {
+      "id": 532,
+      "kind": "say",
+      "jp": "｢ｱ､見習ｲだｰ!｣",
+      "en": "\"Ah, it's the rookie!\""
+    },
+    {
+      "id": 533,
+      "kind": "say",
+      "jp": "｢ｲﾃｪｯ!!｣",
+      "en": "\"Gwah!!\""
+    },
+    {
+      "id": 534,
+      "kind": "say",
+      "jp": "突然､背後ｶﾗ脇腹ﾆ蹴ﾘｦ食ﾗｯﾀ･･･｡",
+      "en": "Suddenly, I took a kick to the ribs..."
+    },
+    {
+      "id": 535,
+      "kind": "say",
+      "jp": "｢･･･見習ｲ弱ｲﾈｪ｡",
+      "en": "\"...You're weak, rookie."
+    },
+    {
+      "id": 536,
+      "kind": "say",
+      "jp": "注意力散漫ﾅﾝじｬﾅｲ?｣",
+      "en": "Aren't you lacking in awareness?\""
+    },
+    {
+      "id": 537,
+      "kind": "say",
+      "jp": "｢ネットカフェで後ﾛｶﾗ回ｼ蹴ﾘ",
+      "en": "\"Who expects to get hit with a spinning"
+    },
+    {
+      "id": 538,
+      "kind": "say",
+      "jp": "食ﾗｳﾄﾊ思ﾜﾅｲｶﾗだﾖｯ!!｣",
+      "en": "heel kick from behind at a net cafe?!\""
+    },
+    {
+      "id": 539,
+      "kind": "say",
+      "jp": "｢大体どｳﾔｯﾃ後ﾛﾆ回ﾘ込ﾝだﾝだ､",
+      "en": "\"Besides, how did you even get behind me?"
+    },
+    {
+      "id": 540,
+      "kind": "say",
+      "jp": "誰ﾓｲﾅｶｯﾀぞ扉ﾉ方ﾆﾊ･･･｣",
+      "en": "There was nobody by the door...\""
+    },
+    {
+      "id": 541,
+      "kind": "say",
+      "jp": "｢ｱｰ､ｵ腹ｽｲﾀ｡",
+      "en": "\"Man, I'm starving."
+    },
+    {
+      "id": 542,
+      "kind": "say",
+      "jp": "ﾈｪｵ昼食べﾆ来ﾀﾉ?｣",
+      "en": "Hey, did you come to eat lunch?\""
+    },
+    {
+      "id": 543,
+      "kind": "say",
+      "jp": "｢･･･全然聞ｲﾃﾅｲだﾛ､人ﾉ話｣",
+      "en": "\"...You're totally not listening to me.\""
+    },
+    {
+      "id": 544,
+      "kind": "say",
+      "jp": "｢ﾅﾆが?｣",
+      "en": "\"About what?\""
+    },
+    {
+      "id": 545,
+      "kind": "say",
+      "jp": "｢･･･今ｶﾗバイトﾅﾉｶ?｣",
+      "en": "\"...Are you working part-time now?\""
+    },
+    {
+      "id": 546,
+      "kind": "say",
+      "jp": "｢今日ﾊ遅番ﾅﾝだｹどﾅﾝﾄﾅｸ",
+      "en": "\"I have a late shift today, but I just"
+    },
+    {
+      "id": 547,
+      "kind": "say",
+      "jp": "来ﾁｬｯﾀｶﾗﾓｳ働ｺｳｶﾅｰﾄ",
+      "en": "felt like showing up so I figured"
+    },
+    {
+      "id": 548,
+      "kind": "say",
+      "jp": "思ｯﾃ･･･｣",
+      "en": "I'd start working early...\""
+    },
+    {
+      "id": 549,
+      "kind": "say",
+      "jp": "｢･･･休ﾝでｸﾚﾀ方が",
+      "en": "\"...I feel like the shop would be"
+    },
+    {
+      "id": 550,
+      "kind": "say",
+      "jp": "店ﾊ平和だﾄ思ｳがﾅ･･･｣",
+      "en": "more peaceful if you took a day off...\""
+    },
+    {
+      "id": 551,
+      "kind": "say",
+      "jp": "｢で､見習ｲﾊ",
+      "en": "\"So, rookie,"
+    },
+    {
+      "id": 552,
+      "kind": "say",
+      "jp": "ｵ昼食べﾆ来ﾀﾝでｼｮ?｣",
+      "en": "you came to eat lunch, right?\""
+    },
+    {
+      "id": 553,
+      "kind": "say",
+      "jp": "｢ｲﾔﾓｳランチタイム過ぎﾃﾙｼ｡",
+      "en": "\"No, lunch time is already over. Welp, see ya.\""
+    },
+    {
+      "id": 554,
+      "kind": "say",
+      "jp": "じｬ､俺ﾊｺﾚで｣",
+      "en": "I raised my hand to make a quick escape."
+    },
+    {
+      "id": 555,
+      "kind": "say",
+      "jp": "手ｦｱげﾙﾄ早々ﾆ店ｶﾗ退散ｼﾖｳ",
+      "en": "I tried to slip out of the shop"
+    },
+    {
+      "id": 556,
+      "kind": "say",
+      "jp": "ﾄｽﾙ｡",
+      "en": "at the earliest opportunity."
+    },
+    {
+      "id": 557,
+      "kind": "say",
+      "jp": "｢じｬ､デザートだﾈ｡",
+      "en": "\"Then it's dessert time."
+    },
+    {
+      "id": 558,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ待ｯﾃﾃ｣",
+      "en": "Just wait a second.\""
+    },
+    {
+      "id": 559,
+      "kind": "say",
+      "jp": "｢ｵｲ!｣",
+      "en": "\"Hey!\""
+    },
+    {
+      "id": 560,
+      "kind": "say",
+      "jp": "｢ﾎﾗ､突ｯ立ｯﾃﾅｲで､",
+      "en": "\"Hey, don't just stand there,"
+    },
+    {
+      "id": 561,
+      "kind": "say",
+      "jp": "どｺｶ座ｯﾃﾖ｣",
+      "en": "go sit somewhere.\""
+    },
+    {
+      "id": 562,
+      "kind": "say",
+      "jp": "｢だｶﾗ俺ﾊ･･･｣",
+      "en": "\"I told you I...\""
+    },
+    {
+      "id": 563,
+      "kind": "say",
+      "jp": "｢ｱｿｺ空ｲﾃﾙﾖ｡",
+      "en": "\"That seat's open."
+    },
+    {
+      "id": 564,
+      "kind": "say",
+      "jp": "ｽぐﾆ持ｯﾃｸﾙｶﾗ｣",
+      "en": "I'll bring it right over.\""
+    },
+    {
+      "id": 565,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "(.........)"
+    },
+    {
+      "id": 566,
+      "kind": "say",
+      "jp": "･･･無理矢理座ﾗｻﾚﾃｼﾏｯﾀ｡",
+      "en": "...I was forced into a seat."
+    },
+    {
+      "id": 567,
+      "kind": "say",
+      "jp": "食ｳﾏで出ﾚｿｳﾆﾅｲﾅ･･･｡",
+      "en": "Looks like I won't get out until I eat..."
+    },
+    {
+      "id": 568,
+      "kind": "say",
+      "jp": "ﾅﾝﾃ最悪ﾅタイミングで来ﾙﾝだﾛｳﾅ",
+      "en": "Why do I always end up visiting"
+    },
+    {
+      "id": 569,
+      "kind": "say",
+      "jp": "俺ﾓ･･･｡",
+      "en": "at the worst possible time..."
+    },
+    {
+      "id": 570,
+      "kind": "say",
+      "jp": "｢ｵ待ﾀｾｰ｣",
+      "en": "\"Sorry to keep you!\""
+    },
+    {
+      "id": 571,
+      "kind": "say",
+      "jp": "テーブルﾉ上ﾆ､どﾝﾄ大ｷﾅ丼が",
+      "en": "A huge bowl was placed"
+    },
+    {
+      "id": 572,
+      "kind": "say",
+      "jp": "置ｶﾚﾀ｡",
+      "en": "down on the table with a thud."
+    },
+    {
+      "id": 573,
+      "kind": "say",
+      "jp": "｢･･･ｺﾚﾊ?｣",
+      "en": "\"...What is this?\""
+    },
+    {
+      "id": 574,
+      "kind": "say",
+      "jp": "｢中華ぜﾝざｲだﾖ｣",
+      "en": "\"Chinese zenzai!\""
+    },
+    {
+      "id": 575,
+      "kind": "say",
+      "jp": "｢･･･中華ｯﾃ･･･｣",
+      "en": "\"...Chinese?\""
+    },
+    {
+      "id": 576,
+      "kind": "say",
+      "jp": "｢中華でｼｮ?｣",
+      "en": "\"It's Chinese, right?\""
+    },
+    {
+      "id": 577,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "(.........)"
+    },
+    {
+      "id": 578,
+      "kind": "say",
+      "jp": "ぜﾝざｲﾉ中ﾆ{杏仁豆腐/ｱﾝﾆﾝどｳﾌ}ｦぶﾁ込ﾑｺﾄｦ",
+      "en": "You're the only one who calls throwing"
+    },
+    {
+      "id": 579,
+      "kind": "say",
+      "jp": "ｿｳｲｳ名称で呼ぶﾉﾊｵ前だｹだﾄ思ｳ｡",
+      "en": "annin tofu into zenzai by that name."
+    },
+    {
+      "id": 580,
+      "kind": "say",
+      "jp": "｢･･･ﾏ､ﾏｱ中華ﾊｲｲ｡",
+      "en": "\"...F-Fine, Chinese is fine."
+    },
+    {
+      "id": 581,
+      "kind": "say",
+      "jp": "ｲｲｹどｿﾚ以前ﾉ問題だﾄ思ﾜﾝｶ?｣",
+      "en": "Doesn't that raise prior questions?\""
+    },
+    {
+      "id": 582,
+      "kind": "say",
+      "jp": "｢ﾅﾆが?｣",
+      "en": "\"About what?\""
+    },
+    {
+      "id": 583,
+      "kind": "say",
+      "jp": "｢ﾅﾝで煮立ｯﾃﾝだ､ｺﾚﾊｯﾃ",
+      "en": "\"Why is this thing boiling,"
+    },
+    {
+      "id": 584,
+      "kind": "say",
+      "jp": "意味だﾖ!!｣",
+      "en": "that's what I mean!!\""
+    },
+    {
+      "id": 585,
+      "kind": "say",
+      "jp": "｢だｯﾃ熱ｲ方がｵｲｼｲﾝだﾖ｣",
+      "en": "\"Because it's tastier hot.\""
+    },
+    {
+      "id": 586,
+      "kind": "say",
+      "jp": "｢{沸騰/ﾌｯﾄｳ}ｽﾙﾎど煮ﾅｸﾃｲｲだﾛ!?｣",
+      "en": "\"You don't need to boil it to a rolling bubble!?\""
+    },
+    {
+      "id": 587,
+      "kind": "say",
+      "jp": "｢早ｸ食べﾅｲﾄ冷ﾒﾁｬｳﾖ｣",
+      "en": "\"Eat up before it gets cold.\""
+    },
+    {
+      "id": 588,
+      "kind": "say",
+      "jp": "俺ﾄｼﾃﾊ､ぜﾋﾄﾓ冷ﾒﾙﾏで",
+      "en": "I personally would have loved"
+    },
+    {
+      "id": 589,
+      "kind": "say",
+      "jp": "待ﾁﾀｲﾝだｹど｡",
+      "en": "to wait until it cooled down."
+    },
+    {
+      "id": 590,
+      "kind": "say",
+      "jp": "･･･ﾏｱ､仕方ﾅｲｶﾗﾁｮｯﾄだｹ",
+      "en": "...Well, I have no choice, let's try"
+    },
+    {
+      "id": 591,
+      "kind": "say",
+      "jp": "食ｯﾃﾐﾙｶ･･･｡",
+      "en": "eating just a little bit..."
+    },
+    {
+      "id": 592,
+      "kind": "say",
+      "jp": "｢ｱ･･･熱ｯ!!｣",
+      "en": "\"Ow... Hot!!\""
+    },
+    {
+      "id": 593,
+      "kind": "say",
+      "jp": "｢ﾈｴﾈｴ､ｵｲｼｲ?｣",
+      "en": "\"Hey, hey, is it good?\""
+    },
+    {
+      "id": 594,
+      "kind": "say",
+      "jp": "<fs 120>｢味ﾅﾝｶﾜｶﾙｶｰｯ!!｣<fs>",
+      "en": "<fs 120>\"HOW AM I SUPPOSED TO TELL?!\"<fs>"
+    },
+    {
+      "id": 595,
+      "kind": "say",
+      "jp": "思ｲｯｷﾘ舌ｦ火傷ｼﾃｼﾏｯﾀ｡",
+      "en": "I completely burned my tongue."
+    },
+    {
+      "id": 596,
+      "kind": "say",
+      "jp": "予想以上ﾆ熱ｲぞ､ｺﾚ･･･｡",
+      "en": "This is hotter than expected..."
+    },
+    {
+      "id": 597,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵｲｼｲﾉ?｣",
+      "en": "\"Hey, is it good?\""
+    },
+    {
+      "id": 598,
+      "kind": "say",
+      "jp": "｢だｶﾗ熱ｸﾃ",
+      "en": "\"I told you it's too hot,"
+    },
+    {
+      "id": 599,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾝﾄ････ｳ｣",
+      "en": "I can't tell......\""
+    },
+    {
+      "id": 600,
+      "kind": "say",
+      "jp": "強烈ﾅ熱ｻﾉ後ﾆ､今度ﾊ想像ｦ絶ｽﾙ",
+      "en": "Following the intense heat, an unimaginable,"
+    },
+    {
+      "id": 601,
+      "kind": "say",
+      "jp": "異様ﾅ味が口内ﾆ広がｯﾀ｡",
+      "en": "bizarre flavor spread through my mouth."
+    },
+    {
+      "id": 602,
+      "kind": "say",
+      "jp": "｢････奈々子｣",
+      "en": "\"......Nanako.\""
+    },
+    {
+      "id": 603,
+      "kind": "say",
+      "jp": "｢ﾝｰ?｣",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": 604,
+      "kind": "say",
+      "jp": "｢ｵ前､杏仁豆腐以外ﾆ何ｶ",
+      "en": "\"Did you put anything else in here"
+    },
+    {
+      "id": 605,
+      "kind": "say",
+      "jp": "入ﾚﾅｶｯﾀｶ､ｺﾚ･･･｣",
+      "en": "besides annin tofu, or...\""
+    },
+    {
+      "id": 606,
+      "kind": "say",
+      "jp": "｢ｱ､ﾜｶｯﾀ?",
+      "en": "\"Oh, you figured it out?"
+    },
+    {
+      "id": 607,
+      "kind": "say",
+      "jp": "ｱﾉﾈｰ､ｵ母ｻﾝがぜﾝざｲﾆﾊ",
+      "en": "Well, you see, my mom puts a secret"
+    },
+    {
+      "id": 608,
+      "kind": "say",
+      "jp": "隠ｼ味ﾆｵ塩入ﾚﾙﾝだﾖｯﾃ･･｣",
+      "en": "pinch of salt in zenzai, so...\""
+    },
+    {
+      "id": 609,
+      "kind": "say",
+      "jp": "｢隠ﾚﾃﾅｲｯﾂｰﾉ!!",
+      "en": "\"That's not a secret!!\""
+    },
+    {
+      "id": 610,
+      "kind": "say",
+      "jp": "どﾚだｹ入ﾚﾀﾝだｵ前ﾊｯ!?｣",
+      "en": "\"Just how much did you put in?!\""
+    },
+    {
+      "id": 611,
+      "kind": "say",
+      "jp": "｢･･･ｵ砂糖ﾄ同じｸﾗｲ?｣",
+      "en": "\"...About the same as the sugar?\""
+    },
+    {
+      "id": 612,
+      "kind": "say",
+      "jp": "｢多ｽぎﾙﾜｯ!!",
+      "en": "\"That's way too much!!"
+    },
+    {
+      "id": 613,
+      "kind": "say",
+      "jp": "ｼｶﾓﾅﾝで半疑問系だﾖ!?｣",
+      "en": "And why are you phrasing it like a question?!\""
+    },
+    {
+      "id": 614,
+      "kind": "say",
+      "jp": "ｼｶｼ･･･塩ﾉ量が大幅ﾆ増ｴﾙだｹで",
+      "en": "Still... is it really possible for a huge jump"
+    },
+    {
+      "id": 615,
+      "kind": "say",
+      "jp": "ｺｺﾏでｽごｲ味ﾆﾅﾙﾓﾝﾅﾉｶ｡",
+      "en": "in salt to make it taste this insane?"
+    },
+    {
+      "id": 616,
+      "kind": "say",
+      "jp": "ｱﾙ意味奇跡だﾄ言ｯﾃｲｲｸﾗｲ",
+      "en": "It's an unimaginable, unknown flavor,"
+    },
+    {
+      "id": 617,
+      "kind": "say",
+      "jp": "想像ｦ絶ｽﾙ未知ﾉ味ﾅﾝだが･･･｡",
+      "en": "almost miraculous in a way..."
+    },
+    {
+      "id": 618,
+      "kind": "say",
+      "jp": "｢ｵｶﾜﾘｱﾙﾖ?｣",
+      "en": "\"Want some more?\""
+    },
+    {
+      "id": 619,
+      "kind": "say",
+      "jp": "｢･･･勘弁ｼﾃｸﾚ｣",
+      "en": "\"...Spare me.\""
+    },
+    {
+      "id": 620,
+      "kind": "say",
+      "jp": "ｺﾚ以上食ｯﾀﾗ致死量だ｡",
+      "en": "Eating any more of this would be lethal."
+    },
+    {
+      "id": 621,
+      "kind": "say",
+      "jp": "俺ﾊ死ﾇ思ｲで目ﾉ前ﾉ丼ｦ空ﾆｼﾃ､",
+      "en": "Risking my life, I emptied the bowl"
+    },
+    {
+      "id": 622,
+      "kind": "say",
+      "jp": "店ｶﾗ逃亡ｼﾀ･･･｡",
+      "en": "and fled from the shop..."
+    },
+    {
+      "id": 623,
+      "kind": "say",
+      "jp": "（奈々子ﾊ･･･）",
+      "en": "(Is Nanako here...)"
+    },
+    {
+      "id": 624,
+      "kind": "say",
+      "jp": "･･･ｲﾙﾅ｡",
+      "en": "...She is."
+    },
+    {
+      "id": 625,
+      "kind": "say",
+      "jp": "でﾓ忙ｼｿｳだ｡",
+      "en": "But she looks busy."
+    },
+    {
+      "id": 626,
+      "kind": "say",
+      "jp": "幸運ﾅｺﾄﾆ俺ﾉ入店ﾆﾊ",
+      "en": "Fortunately, it seems she hasn't"
+    },
+    {
+      "id": 627,
+      "kind": "say",
+      "jp": "気づｲﾃｲﾅｲﾖｳだ｡",
+      "en": "noticed me enter."
+    },
+    {
+      "id": 628,
+      "kind": "say",
+      "jp": "（･･･!?）",
+      "en": "(...!?)"
+    },
+    {
+      "id": 629,
+      "kind": "say",
+      "jp": "ﾌﾄ異様ﾅ一団が目ﾆ入ｯﾀ｡",
+      "en": "Suddenly, a strange group caught my eye."
+    },
+    {
+      "id": 630,
+      "kind": "say",
+      "jp": "4､5人ﾉ男ﾀﾁが､",
+      "en": "Four or five guys were ravenously"
+    },
+    {
+      "id": 631,
+      "kind": "say",
+      "jp": "奈々子ﾉ異様ﾅぜﾝざｲｦ",
+      "en": "devouring Nanako's bizarre"
+    },
+    {
+      "id": 632,
+      "kind": "say",
+      "jp": "がﾂがﾂﾄﾀｲﾗげﾃｲﾙ｡",
+      "en": "bowl of zenzai."
+    },
+    {
+      "id": 633,
+      "kind": "say",
+      "jp": "｢ｵｶﾜﾘｲｯぱｲ",
+      "en": "\"I've got plenty of seconds"
+    },
+    {
+      "id": 634,
+      "kind": "say",
+      "jp": "ｱﾙｶﾗﾈｰ｣",
+      "en": "available, you know~\""
+    },
+    {
+      "id": 635,
+      "kind": "say",
+      "jp": "｢ｳｯ･･･｣",
+      "en": "\"Ugh...\""
+    },
+    {
+      "id": 636,
+      "kind": "say",
+      "jp": "何ﾉマニアだ､一体･･･｡",
+      "en": "What kind of maniacs are they, seriously..."
+    },
+    {
+      "id": 637,
+      "kind": "say",
+      "jp": "見ﾃﾙだｹで､ｱﾉ恐ﾛｼｲ味ｦ思ｲ出ｼﾃ",
+      "en": "Just watching them brought back"
+    },
+    {
+      "id": 638,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ･･･｡",
+      "en": "memories of that terrifying taste..."
+    },
+    {
+      "id": 639,
+      "kind": "say",
+      "jp": "･･･ﾄｯﾄﾄ逃げ出ｿｳ｡",
+      "en": "...I'd better make a run for it."
+    },
+    {
+      "id": 640,
+      "kind": "say",
+      "jp": "･･･ﾓｳ入ﾗﾅｲぞ｡",
+      "en": "...I'm never coming back here."
+    },
+    {
+      "id": 641,
+      "kind": "say",
+      "jp": "絶対入ﾗﾅｲｶﾗﾅ･･･｡",
+      "en": "Definitely not coming back..."
+    },
+    {
+      "id": 642,
+      "kind": "say",
+      "jp": "諏訪ｻﾝ､忙ｼｲｶﾅ･･･｡",
+      "en": "I wonder if Suwa-san is busy..."
+    },
+    {
+      "id": 643,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Hello there.\""
+    },
+    {
+      "id": 644,
+      "kind": "say",
+      "jp": "｢ｵｵ､真神ｸﾝ!｣",
+      "en": "\"Oh, Magami-kun!\""
+    },
+    {
+      "id": 645,
+      "kind": "say",
+      "jp": "｢ｱ･･･どｳﾓ｣",
+      "en": "\"Ah... Hello.\""
+    },
+    {
+      "id": 646,
+      "kind": "say",
+      "jp": "ﾅぜｶ諏訪ｻﾝﾊ､俺ﾉ来訪ｦ",
+      "en": "For some reason, Suwa-san raised his voice"
+    },
+    {
+      "id": 647,
+      "kind": "say",
+      "jp": "待ﾁﾜびﾃｲﾀｶﾉﾖｳﾆ声ｦｱげﾀ｡",
+      "en": "as if he'd been waiting for me to arrive."
+    },
+    {
+      "id": 648,
+      "kind": "say",
+      "jp": "ｿｼﾃ､ﾁﾗｯﾄ梨沙ｻﾝﾉ",
+      "en": "Then, he glanced over"
+    },
+    {
+      "id": 649,
+      "kind": "say",
+      "jp": "表情ｦｳｶがｳ｡",
+      "en": "at Risa-san's expression."
+    },
+    {
+      "id": 650,
+      "kind": "say",
+      "jp": "｢梨沙ｸﾝ｡",
+      "en": "\"Risa-kun."
+    },
+    {
+      "id": 651,
+      "kind": "say",
+      "jp": "真神ｸﾝﾓ来ﾀｺﾄだｼ･･･｣",
+      "en": "Magami-kun is here, so...\""
+    },
+    {
+      "id": 652,
+      "kind": "say",
+      "jp": "｢ﾊｧ･･･ｼｮｳがﾅｲでｽﾈ｡",
+      "en": "\"Sigh... Can't be helped, I suppose."
+    },
+    {
+      "id": 653,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ休憩ﾆｼﾏｼｮｳｶ?｣",
+      "en": "Shall we take a break soon?\""
+    },
+    {
+      "id": 654,
+      "kind": "say",
+      "jp": "（ｱ･･･ｿｳｲｳｺﾄﾈ）",
+      "en": "(Ah... So that's how it is.)"
+    },
+    {
+      "id": 655,
+      "kind": "say",
+      "jp": "梨沙ｻﾝﾊ少ｼ不満ｿｳﾆｼﾅがﾗ､",
+      "en": "Looking slightly disgruntled,"
+    },
+    {
+      "id": 656,
+      "kind": "say",
+      "jp": "俺ﾆｵ茶ｦ運ﾝでｷﾃｸﾚﾀ｡",
+      "en": "Risa-san brought me some tea."
+    },
+    {
+      "id": 657,
+      "kind": "say",
+      "jp": "｢･･･ｱﾘがﾄｳござｲﾏｼﾀ｡",
+      "en": "\"...Thank you very much."
+    },
+    {
+      "id": 658,
+      "kind": "say",
+      "jp": "ｿﾚじｬ､ｿﾛｿﾛ･･･｣",
+      "en": "Well then, I should get going...\""
+    },
+    {
+      "id": 659,
+      "kind": "say",
+      "jp": "｢ｿｳｶｲ?",
+      "en": "\"Is that so?"
+    },
+    {
+      "id": 660,
+      "kind": "say",
+      "jp": "･･･残念だﾅｧ･･･｣",
+      "en": "...That's too bad...\""
+    },
+    {
+      "id": 661,
+      "kind": "say",
+      "jp": "ｱﾏﾘ引ｯ張ﾙﾄ梨沙ｻﾝが怖ｲﾉで､",
+      "en": "Since pushing my luck might anger Risa-san,"
+    },
+    {
+      "id": 662,
+      "kind": "say",
+      "jp": "俺ﾊ適当ﾆ話ｦ切ﾘ上げﾃ事務所ｦ後ﾆｼﾀ｡",
+      "en": "I wrapped up our chat and left the office."
+    },
+    {
+      "id": 663,
+      "kind": "say",
+      "jp": "（忙ｼｲｶﾅ･･･?）",
+      "en": "(I wonder if she's busy...)"
+    },
+    {
+      "id": 664,
+      "kind": "say",
+      "jp": "チラｯﾄ中ｦﾉぞｲﾃﾐﾙ｡",
+      "en": "I peek inside for a moment."
+    },
+    {
+      "id": 665,
+      "kind": "say",
+      "jp": "（･･･ｳ･･･）",
+      "en": "(...Yikes...)"
+    },
+    {
+      "id": 666,
+      "kind": "say",
+      "jp": "異様ﾆ機嫌ﾉ悪ｿｳﾅ梨沙ｻﾝが､",
+      "en": "Looking unpleasantly grumpy,"
+    },
+    {
+      "id": 667,
+      "kind": "say",
+      "jp": "引ｯ切ﾘ無ｼﾆ電話ﾉ応対ｦｼﾃｲﾙ｡",
+      "en": "Risa-san is tied up with endless calls."
+    },
+    {
+      "id": 668,
+      "kind": "say",
+      "jp": "どｳﾔﾗ忙ｼｸﾃ､ﾏだ昼飯ﾓ手ｦﾂｹﾃ",
+      "en": "It seems she's so busy she hasn't even"
+    },
+    {
+      "id": 669,
+      "kind": "say",
+      "jp": "ｲﾅｲﾖｳだ･･･｡",
+      "en": "touched her lunch yet..."
+    },
+    {
+      "id": 670,
+      "kind": "say",
+      "jp": "（ｺﾘｬ･･･中ﾆ入ﾗﾅｲ方がｲｲﾅ）",
+      "en": "(Good thing I didn't go inside...)"
+    },
+    {
+      "id": 671,
+      "kind": "say",
+      "jp": "地雷ｦ踏ﾏﾅｲｳﾁﾆ退散ｼﾖｳ｡",
+      "en": "I'll retreat before I step on a landmine."
+    },
+    {
+      "id": 672,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄごﾒﾝﾖ｣",
+      "en": "\"Pardon me a moment.\""
+    },
+    {
+      "id": 673,
+      "kind": "say",
+      "jp": "｢ｱ､どﾓ｣",
+      "en": "\"Ah, hello.\""
+    },
+    {
+      "id": 674,
+      "kind": "say",
+      "jp": "入ﾘ口で出前ﾗｼｲ人ﾄｽﾚ違ｳ｡",
+      "en": "I pass by what looks like a delivery person."
+    },
+    {
+      "id": 675,
+      "kind": "say",
+      "jp": "ﾔｯﾄ昼ご飯ﾅﾉｶ､大変だﾅ･･･｡",
+      "en": "Must be finally having lunch, rough life..."
+    },
+    {
+      "id": 676,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ｣",
+      "en": "\"Hello.\""
+    },
+    {
+      "id": 677,
+      "kind": "say",
+      "jp": "｢ｱﾗ､真神ｻﾝ｡",
+      "en": "\"Oh, Magami-san."
+    },
+    {
+      "id": 678,
+      "kind": "say",
+      "jp": "ｲﾗｯｼｬｲ｣",
+      "en": "Welcome.\""
+    },
+    {
+      "id": 679,
+      "kind": "say",
+      "jp": "｢ｱ､どｳﾓ･･･｣",
+      "en": "\"Ah, hello...\""
+    },
+    {
+      "id": 680,
+      "kind": "say",
+      "jp": "ｴﾗｸご機嫌ﾉ梨沙ｻﾝ｡",
+      "en": "Risa-san is in a remarkably good mood."
+    },
+    {
+      "id": 681,
+      "kind": "say",
+      "jp": "ｿﾉ手ﾆﾊ馬鹿でｶｲ寿司{桶/ｵｹ}3段が",
+      "en": "In her arms, she's cradling a massive"
+    },
+    {
+      "id": 682,
+      "kind": "say",
+      "jp": "抱ｴﾗﾚﾃｲﾀ｡",
+      "en": "three-tiered sushi tub."
+    },
+    {
+      "id": 683,
+      "kind": "say",
+      "jp": "当然､俺ﾉ視線ﾊｿｺﾆ",
+      "en": "Naturally, my gaze gets"
+    },
+    {
+      "id": 684,
+      "kind": "say",
+      "jp": "釘づｹﾆﾅﾙﾉだが･･･",
+      "en": "glued right to it..."
+    },
+    {
+      "id": 685,
+      "kind": "say",
+      "jp": "｢どｳｶﾅｻｲﾏｼﾀ?｣",
+      "en": "\"Is something the matter?\""
+    },
+    {
+      "id": 686,
+      "kind": "say",
+      "jp": "｢ｲ､ｲｴｲｴ｣",
+      "en": "\"N-No, not at all.\""
+    },
+    {
+      "id": 687,
+      "kind": "say",
+      "jp": "｢ｿﾚでﾊ､ﾁｮｯﾄ失礼ｼﾏｽﾈ｣",
+      "en": "\"Well then, please excuse me.\""
+    },
+    {
+      "id": 688,
+      "kind": "say",
+      "jp": "梨沙ｻﾝﾊご機嫌で､",
+      "en": "Risa-san happily headed"
+    },
+    {
+      "id": 689,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ奥ﾍﾄ去ｯﾃ行ｯﾀ｡",
+      "en": "further inside."
+    },
+    {
+      "id": 690,
+      "kind": "say",
+      "jp": "｢ﾊｧ･･･｣",
+      "en": "\"Haa...\""
+    },
+    {
+      "id": 691,
+      "kind": "say",
+      "jp": "情ｹﾅｲ顔で領収書ｦ見ﾂﾒﾙ",
+      "en": "Suwa-san is left behind,"
+    },
+    {
+      "id": 692,
+      "kind": "say",
+      "jp": "諏訪ｻﾝが取ﾘ残ｻﾚﾙ｡",
+      "en": "staring miserably at the receipt."
+    },
+    {
+      "id": 693,
+      "kind": "say",
+      "jp": "ｲｸﾗﾅﾉｶ怖ｸﾃ聞ｹﾅｲ･･･｡",
+      "en": "It's too scary to ask how much it cost..."
+    },
+    {
+      "id": 694,
+      "kind": "say",
+      "jp": "俺ﾊ後ずｻﾘﾅがﾗ挨拶ｼﾃ事務所ｦ",
+      "en": "Backing away, I bowed and left"
+    },
+    {
+      "id": 695,
+      "kind": "say",
+      "jp": "出ﾀ･･･｡",
+      "en": "the office..."
+    },
+    {
+      "id": 696,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ､諏訪ｻﾝ｣",
+      "en": "\"Hello, Suwa-san.\""
+    },
+    {
+      "id": 697,
+      "kind": "say",
+      "jp": "｢ｵｵ､真神ｸﾝ!｣",
+      "en": "\"Oh, Magami-kun!\""
+    },
+    {
+      "id": 698,
+      "kind": "say",
+      "jp": "｢ｱ･･･どｳﾓ｣",
+      "en": "\"Ah... Hello.\""
+    },
+    {
+      "id": 699,
+      "kind": "say",
+      "jp": "ﾅぜｶ諏訪ｻﾝﾊ､俺ﾉ来訪ｦ",
+      "en": "For some reason, Suwa-san raised his voice"
+    },
+    {
+      "id": 700,
+      "kind": "say",
+      "jp": "待ﾁﾜびﾃｲﾀｶﾉﾖｳﾆ声ｦｱげﾀ｡",
+      "en": "as if he'd been waiting for me to arrive."
+    },
+    {
+      "id": 701,
+      "kind": "say",
+      "jp": "ｿｼﾃ､ﾁﾗｯﾄ梨沙ｻﾝﾉ",
+      "en": "Then, he glanced over"
+    },
+    {
+      "id": 702,
+      "kind": "say",
+      "jp": "表情ｦｳｶがｳｳ｡",
+      "en": "at Risa-san's expression."
+    },
+    {
+      "id": 703,
+      "kind": "say",
+      "jp": "｢梨沙ｸﾝ｡",
+      "en": "\"Risa-kun."
+    },
+    {
+      "id": 704,
+      "kind": "say",
+      "jp": "真神ｸﾝﾓ来ﾀｺﾄだｼ･･･｣",
+      "en": "Magami-kun is here, so...\""
+    },
+    {
+      "id": 705,
+      "kind": "say",
+      "jp": "｢ﾊｧ･･･ｼｮｳがﾅｲでｽﾈ｡",
+      "en": "\"Sigh... Can't be helped, I suppose."
+    },
+    {
+      "id": 706,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ休憩ﾆｼﾏｼｮｳｶ?｣",
+      "en": "Shall we take a break soon?\""
+    },
+    {
+      "id": 707,
+      "kind": "say",
+      "jp": "（ｱ･･･ｿｳｲｳｺﾄﾈ）",
+      "en": "(Ah... So that's how it is.)"
+    },
+    {
+      "id": 708,
+      "kind": "say",
+      "jp": "梨沙ｻﾝﾊ少ｼ不満ｿｳﾆｼﾅがﾗ､",
+      "en": "Looking slightly disgruntled,"
+    },
+    {
+      "id": 709,
+      "kind": "say",
+      "jp": "俺ﾆｵ茶ｦ運ﾝでｷﾃｸﾚﾀ｡",
+      "en": "Risa-san brought me some tea."
+    },
+    {
+      "id": 710,
+      "kind": "say",
+      "jp": "ｻﾃ･･･話ｦ聞ｺｳｶﾅ｡",
+      "en": "Now then... time to ask my questions."
+    },
+    {
+      "id": 711,
+      "kind": "say",
+      "jp": "｢･･･ｱﾘがﾄｳござｲﾏｼﾀ｡",
+      "en": "\"...Thank you very much."
+    },
+    {
+      "id": 712,
+      "kind": "say",
+      "jp": "ｿﾚじｬ､ｿﾛｿﾛ･･･｣",
+      "en": "Well then, I should get going...\""
+    },
+    {
+      "id": 713,
+      "kind": "say",
+      "jp": "｢ｿｳｶｲ?",
+      "en": "\"Is that so?"
+    },
+    {
+      "id": 714,
+      "kind": "say",
+      "jp": "･･･残念だﾅｧ･･･｣",
+      "en": "...That's too bad...\""
+    },
+    {
+      "id": 715,
+      "kind": "say",
+      "jp": "ｱﾏﾘ引ｯ張ﾙﾄ梨沙ｻﾝが怖ｲﾉで､",
+      "en": "Since pushing my luck might anger Risa-san,"
+    },
+    {
+      "id": 716,
+      "kind": "say",
+      "jp": "俺ﾊ適当ﾆ話ｦ切ﾘ上げﾃ事務所ｦ後ﾆｼﾀ｡",
+      "en": "I wrapped up our chat and left the office."
+    },
+    {
+      "id": 717,
+      "kind": "say",
+      "jp": "事務所ﾆ来ﾀが､何度ﾓ入ﾙﾄ梨沙ｻﾝが",
+      "en": "I came to the office, but coming in too"
+    },
+    {
+      "id": 718,
+      "kind": "say",
+      "jp": "良ｲ顔ｦｼﾅｲだﾛｳﾅ･･･",
+      "en": "often probably won't sit well with Risa-san..."
+    },
+    {
+      "id": 719,
+      "kind": "say",
+      "jp": "ﾔﾒﾃｵｺｳ｡",
+      "en": "I'll skip it."
+    },
+    {
+      "id": 720,
+      "kind": "say",
+      "jp": "天狗橋ﾆ着ｲﾀ｡",
+      "en": "I arrived at Tengu Bridge."
+    },
+    {
+      "id": 721,
+      "kind": "say",
+      "jp": "（ｱﾚ･･･奈々子ｶ?）",
+      "en": "(Huh... Is that Nanako?)"
+    },
+    {
+      "id": 722,
+      "kind": "say",
+      "jp": "向ｺｳｶﾗ女子校ﾉ制服ｦ着ﾀ子が",
+      "en": "A girl in a girls' school uniform"
+    },
+    {
+      "id": 723,
+      "kind": "say",
+      "jp": "歩ｲﾃｸﾙ｡",
+      "en": "is walking toward me."
+    },
+    {
+      "id": 724,
+      "kind": "say",
+      "jp": "･･･明ﾗｶﾆ奈々子だ｡",
+      "en": "...It's definitely Nanako."
+    },
+    {
+      "id": 725,
+      "kind": "say",
+      "jp": "（･･･逃げﾖ）",
+      "en": "(...Time to run)"
+    },
+    {
+      "id": 726,
+      "kind": "say",
+      "jp": "俺ﾊ奈々子ﾆ見ﾂｶﾗﾅｲﾖｳﾆ､",
+      "en": "So Nanako wouldn't spot me,"
+    },
+    {
+      "id": 727,
+      "kind": "say",
+      "jp": "ｻｻｻｯﾄｿﾉ場ｦ離ﾚﾃｼﾏｯﾀ｡",
+      "en": "I quickly made tracks away from there."
+    },
+    {
+      "id": 728,
+      "kind": "say",
+      "jp": "喋ﾙﾄｿﾉﾏﾏサイバリアﾆ",
+      "en": "If she talks to me, she might drag me"
+    },
+    {
+      "id": 729,
+      "kind": "say",
+      "jp": "連ﾚﾃ行ｶﾚｿｳだｶﾗﾅ･･･",
+      "en": "right back to Cyberia..."
+    },
+    {
+      "id": 730,
+      "kind": "say",
+      "jp": "スピリットﾉ前ﾆ来ﾀ｡",
+      "en": "I arrived in front of Spirit."
+    },
+    {
+      "id": 731,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ｣",
+      "en": "\"Hello.\""
+    },
+    {
+      "id": 732,
+      "kind": "say",
+      "jp": "｢ｱｱ､真神ｸﾝ｡",
+      "en": "\"Ah, Magami-kun."
+    },
+    {
+      "id": 733,
+      "kind": "say",
+      "jp": "ｺﾝﾆﾁﾊ｣",
+      "en": "Hello.\""
+    },
+    {
+      "id": 734,
+      "kind": "say",
+      "jp": "ﾁｮｳどマスターが､OPENﾉ札ｦ出ｼﾃ",
+      "en": "The master was just putting"
+    },
+    {
+      "id": 735,
+      "kind": "say",
+      "jp": "ｲﾙﾄｺﾛだｯﾀ｡",
+      "en": "out the OPEN sign."
+    },
+    {
+      "id": 736,
+      "kind": "say",
+      "jp": "｢ﾏﾀｲﾗｼﾃ下ｻｲﾈ｡",
+      "en": "\"Do come back again."
+    },
+    {
+      "id": 737,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ｣",
+      "en": "See you then.\""
+    },
+    {
+      "id": 738,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｵ疲ﾚｻﾏでｽ｣",
+      "en": "\"Yes, good work today.\""
+    },
+    {
+      "id": 739,
+      "kind": "say",
+      "jp": "マスターﾊｿﾉﾏﾏ店ﾆ入ｯﾃｲｯﾀ｡",
+      "en": "The master headed back into the shop."
+    },
+    {
+      "id": 740,
+      "kind": "say",
+      "jp": "スピリットﾆ来ﾀ｡",
+      "en": "I arrived at Spirit."
+    },
+    {
+      "id": 741,
+      "kind": "say",
+      "jp": "店ﾉ前でﾊマスターが､",
+      "en": "In front of the shop, the master"
+    },
+    {
+      "id": 742,
+      "kind": "say",
+      "jp": "OPENﾉ札ｦ片付ｹﾃｲﾀ｡",
+      "en": "was putting away the OPEN sign."
+    },
+    {
+      "id": 743,
+      "kind": "say",
+      "jp": "ランチが終了ｼﾀﾗｼｲ｡",
+      "en": "Lunch service must have ended."
+    },
+    {
+      "id": 744,
+      "kind": "say",
+      "jp": "マスターﾊ俺ﾆ気付ｶず店ﾆ戻ｯﾃ",
+      "en": "The master went back inside"
+    },
+    {
+      "id": 745,
+      "kind": "say",
+      "jp": "行ｯﾀ･･･｡",
+      "en": "without noticing me..."
+    },
+    {
+      "id": 746,
+      "kind": "say",
+      "jp": "店ﾉ中ﾆ入ﾙﾄ､ｵｲｼｿｳﾅ匂ｲが",
+      "en": "Stepping inside, a delicious aroma"
+    },
+    {
+      "id": 747,
+      "kind": "say",
+      "jp": "ﾌﾜｯﾄ広がｯﾃｲﾀ｡",
+      "en": "waited in the air."
+    },
+    {
+      "id": 748,
+      "kind": "say",
+      "jp": "｢ﾔｱ､ｲﾗｯｼｬｲ",
+      "en": "\"Hey, welcome,"
+    },
+    {
+      "id": 749,
+      "kind": "say",
+      "jp": "真神ｸﾝ｣",
+      "en": "Magami-kun.\""
+    },
+    {
+      "id": 750,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ､マスター｡",
+      "en": "\"Hello, Master."
+    },
+    {
+      "id": 751,
+      "kind": "say",
+      "jp": "今日ﾉランチﾊ?｣",
+      "en": "What's today's lunch?\""
+    },
+    {
+      "id": 752,
+      "kind": "say",
+      "jp": "｢カキフライでｽﾖ｣",
+      "en": "\"It's fried oysters.\""
+    },
+    {
+      "id": 753,
+      "kind": "say",
+      "jp": "｢じｬ､一ﾂｵ願ｲｼﾏｽ｡",
+      "en": "\"Then I'll have one, please."
+    },
+    {
+      "id": 754,
+      "kind": "say",
+      "jp": "ドリンクﾊホットで｣",
+      "en": "Hot drink for my beverage.\""
+    },
+    {
+      "id": 755,
+      "kind": "say",
+      "jp": "｢ｶｼｺﾏﾘﾏｼﾀ｣",
+      "en": "\"Understood.\""
+    },
+    {
+      "id": 756,
+      "kind": "say",
+      "jp": "ｿﾚﾆｼﾃﾓ､相変ﾜﾗず",
+      "en": "Even so, it's bustling with neighborhood"
+    },
+    {
+      "id": 757,
+      "kind": "say",
+      "jp": "近所ﾉOLでﾆぎﾜｯﾃﾙﾅ｡",
+      "en": "office ladies as usual."
+    },
+    {
+      "id": 758,
+      "kind": "say",
+      "jp": "本当ﾆどｺｶﾉ社員食堂ﾐﾀｲだ｡",
+      "en": "It really feels like some company cafeteria."
+    },
+    {
+      "id": 759,
+      "kind": "say",
+      "jp": "｢ｵ待ﾀｾｲﾀｼﾏｼﾀ｣",
+      "en": "\"Sorry to keep you waiting.\""
+    },
+    {
+      "id": 760,
+      "kind": "say",
+      "jp": "｢ｱ､どｳﾓ｣",
+      "en": "\"Ah, thanks.\""
+    },
+    {
+      "id": 761,
+      "kind": "say",
+      "jp": "テーブルﾉ上ﾆランチが置ｶﾚﾙ｡",
+      "en": "The lunch is placed on the table."
+    },
+    {
+      "id": 762,
+      "kind": "say",
+      "jp": "サラダﾄﾃﾝｺ盛ﾘﾉカキフライ｡",
+      "en": "A salad and a heap of fried oysters."
+    },
+    {
+      "id": 763,
+      "kind": "say",
+      "jp": "（･･･天国だﾅｧ）",
+      "en": "(...This is paradise)"
+    },
+    {
+      "id": 764,
+      "kind": "say",
+      "jp": "どｺぞﾉネットカフェﾄﾊｴﾗｲ違ｲだ｡",
+      "en": "This is a far cry from some net cafe."
+    },
+    {
+      "id": 765,
+      "kind": "say",
+      "jp": "･･･比べﾙ方がどｳｶｼﾃﾙが｡",
+      "en": "...Though comparing them is a mistake."
+    },
+    {
+      "id": 766,
+      "kind": "say",
+      "jp": "（ｱ､ｿｳだ･･･）",
+      "en": "(Ah, that's right...)"
+    },
+    {
+      "id": 767,
+      "kind": "say",
+      "jp": "マスターﾆ少ｼ話ｼ聞ｹﾅｲｶﾅ･･･｡",
+      "en": "I wonder if I can ask the master something..."
+    },
+    {
+      "id": 768,
+      "kind": "say",
+      "jp": "随分ﾄ混ﾝでｷﾀﾅ･･･｡",
+      "en": "It's gotten pretty crowded..."
+    },
+    {
+      "id": 769,
+      "kind": "say",
+      "jp": "ｺﾚ以上長居ﾊ出来ﾅｲﾅ｡",
+      "en": "I can't linger here any longer."
+    },
+    {
+      "id": 770,
+      "kind": "say",
+      "jp": "勘定ｦ済ﾏｾﾃ､マスターﾆ挨拶ｼ､",
+      "en": "I paid my bill, greeted the master,"
+    },
+    {
+      "id": 771,
+      "kind": "say",
+      "jp": "店ｦ出ﾀ｡",
+      "en": "and left the shop."
+    },
+    {
+      "id": 772,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ｣",
+      "en": "\"Hello.\""
+    },
+    {
+      "id": 773,
+      "kind": "say",
+      "jp": "｢ｲﾗｯｼｬｲﾏｾ､真神ｸﾝ｣",
+      "en": "\"Welcome, Magami-kun.\""
+    },
+    {
+      "id": 774,
+      "kind": "say",
+      "jp": "ｲﾂﾓ通ﾘﾉ笑顔で",
+      "en": "With his usual smile,"
+    },
+    {
+      "id": 775,
+      "kind": "say",
+      "jp": "マスターが応対ｼﾃｸﾚﾙ｡",
+      "en": "the master greets me."
+    },
+    {
+      "id": 776,
+      "kind": "say",
+      "jp": "･･･ｼｶｼ､店内ﾊ食後ﾉ一服ｦ",
+      "en": "...However, the shop was quite crowded"
+    },
+    {
+      "id": 777,
+      "kind": "say",
+      "jp": "楽ｼﾑOLｻﾝ達でｶﾅﾘ混ﾐ",
+      "en": "with office ladies enjoying a post-meal"
+    },
+    {
+      "id": 778,
+      "kind": "say",
+      "jp": "ｱｯﾃｲﾀ｡",
+      "en": "smoke and chat."
+    },
+    {
+      "id": 779,
+      "kind": "say",
+      "jp": "ｱﾏﾘ長居ｽﾙﾄ悪ｲﾅ･･･｡",
+      "en": "It'd be bad to stay too long..."
+    },
+    {
+      "id": 780,
+      "kind": "say",
+      "jp": "｢ホットﾓﾗｴﾏｽ?｣",
+      "en": "\"Can I get a hot coffee?\""
+    },
+    {
+      "id": 781,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｶｼｺﾏﾘﾏｼﾀ｣",
+      "en": "\"Sure, understood.\""
+    },
+    {
+      "id": 782,
+      "kind": "say",
+      "jp": "ｻﾃ､俺ﾓコーヒーｦ飲ﾝで",
+      "en": "Now then, once I drink my coffee"
+    },
+    {
+      "id": 783,
+      "kind": "say",
+      "jp": "一服ｼﾀﾗ調査ﾆ戻ﾛｳ･･･｡",
+      "en": "and take a break, I'll get back to work..."
+    },
+    {
+      "id": 784,
+      "kind": "say",
+      "jp": "｢ｵｯﾄ!｣",
+      "en": "\"Whoa!\""
+    },
+    {
+      "id": 785,
+      "kind": "say",
+      "jp": "店ﾆ入ﾛｳﾄｼﾀﾗ､中ｶﾗマスターが",
+      "en": "As I tried to enter the shop, the master"
+    },
+    {
+      "id": 786,
+      "kind": "say",
+      "jp": "出ﾃｷﾀ｡",
+      "en": "came walking out."
+    },
+    {
+      "id": 787,
+      "kind": "say",
+      "jp": "｢ｱ､ﾓｳｵｼﾏｲでｽｶ?｣",
+      "en": "\"Ah, are you closed already?\""
+    },
+    {
+      "id": 788,
+      "kind": "say",
+      "jp": "｢ﾔｱ､真神ｸﾝ･･･",
+      "en": "\"Ah, Magami-kun..."
+    },
+    {
+      "id": 789,
+      "kind": "say",
+      "jp": "申ｼ訳ﾅｲ､ﾓｳ片付ｹﾁｬｯﾀﾝ",
+      "en": "Sorry, I've already cleaned up"
+    },
+    {
+      "id": 790,
+      "kind": "say",
+      "jp": "でｽﾖ･･･｣",
+      "en": "for the day...\""
+    },
+    {
+      "id": 791,
+      "kind": "say",
+      "jp": "一足遅ｶｯﾀｶ･･･｡",
+      "en": "A step too late, huh..."
+    },
+    {
+      "id": 792,
+      "kind": "say",
+      "jp": "ﾏｱ､仕方ﾅｲﾅ｡",
+      "en": "Well, can't be helped."
+    },
+    {
+      "id": 793,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ､じｬｱﾏﾀ来ﾏｽ｣",
+      "en": "\"I see, I'll come again later then.\""
+    },
+    {
+      "id": 794,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝﾈ､本当ﾆ｣",
+      "en": "\"I'm truly sorry about that.\""
+    },
+    {
+      "id": 795,
+      "kind": "say",
+      "jp": "恐縮ｼﾅがﾗ､マスターﾊOPENﾉ札ｦ",
+      "en": "Looking apologetic, the master took down"
+    },
+    {
+      "id": 796,
+      "kind": "say",
+      "jp": "下げﾃｲｯﾀ･･･｡",
+      "en": "the OPEN sign..."
+    },
+    {
+      "id": 797,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Hello there.\""
+    },
+    {
+      "id": 798,
+      "kind": "say",
+      "jp": "｢ﾅﾝじｬ､ｵ前ｶ｣",
+      "en": "\"What, it's you?\""
+    },
+    {
+      "id": 799,
+      "kind": "say",
+      "jp": "｢ｱ､ｽｲﾏｾﾝ!",
+      "en": "\"Ah, sorry!"
+    },
+    {
+      "id": 800,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄｿﾛｿﾛ約束が･･･｣",
+      "en": "I've got somewhere I need to be...\""
+    },
+    {
+      "id": 801,
+      "kind": "say",
+      "jp": "適当ﾅｺﾄｦ口走ﾘﾅがﾗ､",
+      "en": "Spouting some random excuse,"
+    },
+    {
+      "id": 802,
+      "kind": "say",
+      "jp": "後ずｻｯﾃ店ｦ出ﾀ･･･｡",
+      "en": "I backed away and left the shop..."
+    },
+    {
+      "id": 803,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Hello there.\""
+    },
+    {
+      "id": 804,
+      "kind": "say",
+      "jp": "｢ﾝ? ｵ前ｶ｣",
+      "en": "\"Hm? It's you?\""
+    },
+    {
+      "id": 805,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶ､凄ｸｲｲ匂ｲが",
+      "en": "\"There's this amazing smell"
+    },
+    {
+      "id": 806,
+      "kind": "say",
+      "jp": "ｼﾏｽﾈ･･･｣",
+      "en": "in here...\""
+    },
+    {
+      "id": 807,
+      "kind": "say",
+      "jp": "｢ﾌﾌﾝ､松茸じｬ｣",
+      "en": "\"Fufun, matsutake mushrooms.\""
+    },
+    {
+      "id": 808,
+      "kind": "say",
+      "jp": "静ｻﾝﾊ少ｼ得意げﾆｿｳ言ｯﾀ｡",
+      "en": "Shizuka-san said that, looking a bit smug."
+    },
+    {
+      "id": 809,
+      "kind": "say",
+      "jp": "｢ﾏ､松茸!?｣",
+      "en": "\"M-Matsutake?!\""
+    },
+    {
+      "id": 810,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ良ｲﾓﾉが入ｯﾀﾉでﾅ｡",
+      "en": "\"I got my hands on some good stuff."
+    },
+    {
+      "id": 811,
+      "kind": "say",
+      "jp": "ﾅﾝじｬ食べﾀｲﾉｶ?｣",
+      "en": "What, you want some?\""
+    },
+    {
+      "id": 812,
+      "kind": "say",
+      "jp": "｢ｴ? ｴ?",
+      "en": "\"Eh? Eh?"
+    },
+    {
+      "id": 813,
+      "kind": "say",
+      "jp": "･･･ｲｲﾝでｽｶ?｣",
+      "en": "...Is it really okay?\""
+    },
+    {
+      "id": 814,
+      "kind": "say",
+      "jp": "｢ﾏｱ､ｺﾝﾅごﾁｿｳﾊ",
+      "en": "\"Well, a treat like this isn't"
+    },
+    {
+      "id": 815,
+      "kind": "say",
+      "jp": "1人で食ｳﾃﾓ美味ｸﾅｲでﾅ｣",
+      "en": "any fun to eat all alone.\""
+    },
+    {
+      "id": 816,
+      "kind": "say",
+      "jp": "｢ｱﾘがﾄｳござｲﾏｽｯ!!｣",
+      "en": "\"Thank you very much!!\""
+    },
+    {
+      "id": 817,
+      "kind": "say",
+      "jp": "･･･来ﾃ良ｶｯﾀ｡",
+      "en": "...I'm glad I came."
+    },
+    {
+      "id": 818,
+      "kind": "say",
+      "jp": "松茸ﾅﾝﾃ何年ぶﾘだﾛｳｶ･･･",
+      "en": "How many years has it been since matsutake..."
+    },
+    {
+      "id": 819,
+      "kind": "say",
+      "jp": "（･･･ｯﾃ､どﾚだｹ",
+      "en": "(...Wait, just how deeply"
+    },
+    {
+      "id": 820,
+      "kind": "say",
+      "jp": "貧乏がｼﾐﾂｲﾃﾝだ､俺）",
+      "en": "engrained is my poverty, me?)"
+    },
+    {
+      "id": 821,
+      "kind": "say",
+      "jp": "ｱｱ､でﾓ嬉ｼｲ･･･｡",
+      "en": "Ah, but I'm happy..."
+    },
+    {
+      "id": 822,
+      "kind": "say",
+      "jp": "ｼｶﾓ静ｻﾝ､ｹｯｺｳ料理上手ｲｼ｡",
+      "en": "Plus, Shizuka-san is pretty good at cooking."
+    },
+    {
+      "id": 823,
+      "kind": "say",
+      "jp": "素晴ﾗｼｲ昼飯ｦごﾁｿｳﾆﾅﾘ､",
+      "en": "I enjoyed a wonderful lunch treat,"
+    },
+    {
+      "id": 824,
+      "kind": "say",
+      "jp": "ｵ礼ﾆ肩ﾅどﾓﾝでﾐﾀﾘｼﾃ質屋ｦ",
+      "en": "offered to massage her shoulders in thanks,"
+    },
+    {
+      "id": 825,
+      "kind": "say",
+      "jp": "後ﾆｼﾀ･･･｡",
+      "en": "and left the pawnshop..."
+    },
+    {
+      "id": 826,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ｣",
+      "en": "\"Hello.\""
+    },
+    {
+      "id": 827,
+      "kind": "say",
+      "jp": "｢ｵｵ､ｵ前ｶ｡",
+      "en": "\"Oh, it's you."
+    },
+    {
+      "id": 828,
+      "kind": "say",
+      "jp": "ﾏｱ､入ﾚ｣",
+      "en": "Well, get in.\""
+    },
+    {
+      "id": 829,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ妙ﾆ機嫌が良ｲﾅ･･･",
+      "en": "She seems unusually in a good mood..."
+    },
+    {
+      "id": 830,
+      "kind": "say",
+      "jp": "｢ｿﾚﾆｼﾃﾓ･･･｣",
+      "en": "\"Even so...\""
+    },
+    {
+      "id": 831,
+      "kind": "say",
+      "jp": "俺ﾊクンクンﾄ鼻ｦ鳴ﾗｼﾀ｡",
+      "en": "I sniffed the air."
+    },
+    {
+      "id": 832,
+      "kind": "say",
+      "jp": "ﾏだ松茸ﾉ残ﾘ香がずｲぶﾝﾄ",
+      "en": "The lingering scent of matsutake"
+    },
+    {
+      "id": 833,
+      "kind": "say",
+      "jp": "漂ｯﾃｲﾙ｡",
+      "en": "was still drifting about."
+    },
+    {
+      "id": 834,
+      "kind": "say",
+      "jp": "｢ｵｲ｣",
+      "en": "\"Hey.\""
+    },
+    {
+      "id": 835,
+      "kind": "say",
+      "jp": "｢ﾊｲ?｣",
+      "en": "\"Yes?\""
+    },
+    {
+      "id": 836,
+      "kind": "say",
+      "jp": "不意ﾆ静ｻﾝが鋭ｲ声ｦｱげﾙ｡",
+      "en": "Suddenly, Shizuka-san raised a sharp voice."
+    },
+    {
+      "id": 837,
+      "kind": "say",
+      "jp": "｢ﾅ･･･何でｽｶ?｣",
+      "en": "\"W-What is it?\""
+    },
+    {
+      "id": 838,
+      "kind": "say",
+      "jp": "｢他人ﾆﾊ言ｳﾅﾖ｣",
+      "en": "\"Don't tell anyone about this.\""
+    },
+    {
+      "id": 839,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｴ｡",
+      "en": "\"Y-Yeah."
+    },
+    {
+      "id": 840,
+      "kind": "say",
+      "jp": "･･･ﾊｲ｣",
+      "en": "...Right.\""
+    },
+    {
+      "id": 841,
+      "kind": "say",
+      "jp": "静ｻﾝﾊ念ｦ押ｽﾖｳﾅ口調で",
+      "en": "Shizuka-san told me that"
+    },
+    {
+      "id": 842,
+      "kind": "say",
+      "jp": "俺ﾆｿｳ言ｯﾀ｡",
+      "en": "in a tone that meant business."
+    },
+    {
+      "id": 843,
+      "kind": "say",
+      "jp": "･･･言ｴﾅｲｯﾃ｡",
+      "en": "...As if I could tell anyone."
+    },
+    {
+      "id": 844,
+      "kind": "say",
+      "jp": "特ﾆ成美ｻﾝﾄｶ哲平ﾄｶﾆﾊバレﾀﾗ",
+      "en": "If Narumi-san or Teppei found out,"
+    },
+    {
+      "id": 845,
+      "kind": "say",
+      "jp": "間違ｲﾅｸ恨ﾏﾚﾙ･･･｡",
+      "en": "they'd definitely resent me..."
+    },
+    {
+      "id": 846,
+      "kind": "say",
+      "jp": "絶対口ﾊ割ﾘﾏｾﾝﾄ約束ｼﾃ､質屋ｦ",
+      "en": "Promising never to crack, I left"
+    },
+    {
+      "id": 847,
+      "kind": "say",
+      "jp": "出ﾀ･･･｡",
+      "en": "the pawnshop..."
+    },
+    {
+      "id": 848,
+      "kind": "say",
+      "jp": "｢･･･ﾝ?｣",
+      "en": "\"...Hm?\""
+    },
+    {
+      "id": 849,
+      "kind": "say",
+      "jp": "｢どｳｶｼﾀﾉｶ?｣",
+      "en": "\"What's the matter?\""
+    },
+    {
+      "id": 850,
+      "kind": "say",
+      "jp": "｢ｲｴ･･･｣",
+      "en": "\"Nothing...\""
+    },
+    {
+      "id": 851,
+      "kind": "say",
+      "jp": "ﾅﾝだﾛ?",
+      "en": "What could it be?"
+    },
+    {
+      "id": 852,
+      "kind": "say",
+      "jp": "妙ﾆ良ｲ匂ｲがｽﾙﾅ･･･",
+      "en": "There's a strangely nice smell..."
+    },
+    {
+      "id": 853,
+      "kind": "say",
+      "jp": "｢ﾅﾝじｬ?｣",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": 854,
+      "kind": "say",
+      "jp": "｢ｲﾔ､何ｶ良ｲ匂ｲが･･･｣",
+      "en": "\"No, something smells really good...\""
+    },
+    {
+      "id": 855,
+      "kind": "say",
+      "jp": "｢ｻｱﾅ｣",
+      "en": "\"Who knows.\""
+    },
+    {
+      "id": 856,
+      "kind": "say",
+      "jp": "｢でﾓ･･･｣",
+      "en": "\"But...\""
+    },
+    {
+      "id": 857,
+      "kind": "say",
+      "jp": "｢知ﾗﾝﾄ言ｯﾀﾗ知ﾗﾝ｣",
+      "en": "\"If I said I don't know, I don't know.\""
+    },
+    {
+      "id": 858,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "\"Ah, right.\""
+    },
+    {
+      "id": 859,
+      "kind": "say",
+      "jp": "思ﾜず{頷/ｳﾅず}ｲﾃｼﾏｳ｡",
+      "en": "I nod involuntarily."
+    },
+    {
+      "id": 860,
+      "kind": "say",
+      "jp": "ﾅﾝｶ､ｲｲﾓﾉ食ｯﾃﾀﾉｶﾅ",
+      "en": "Did Shizuka-san eat something"
+    },
+    {
+      "id": 861,
+      "kind": "say",
+      "jp": "静ｻﾝ･･･｡",
+      "en": "good, I wonder..."
+    },
+    {
+      "id": 862,
+      "kind": "say",
+      "jp": "気ﾆﾅｯﾀが追求ｼﾃﾓ仕方ﾅｲﾉで",
+      "en": "I'm curious, but pursuing it is pointless,"
+    },
+    {
+      "id": 863,
+      "kind": "say",
+      "jp": "{諦/ｱｷﾗ}ﾒﾃ雑談ｼﾃ店ｦ出ﾀ･･･｡",
+      "en": "so I gave up, chatted, and left..."
+    },
+    {
+      "id": 864,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊｰ｣",
+      "en": "\"Hello there.\""
+    },
+    {
+      "id": 865,
+      "kind": "say",
+      "jp": "｢ﾅﾝじｬ､ｵ前ｶ｣",
+      "en": "\"What, it's you?\""
+    },
+    {
+      "id": 866,
+      "kind": "say",
+      "jp": "｢ｱ､ｽｲﾏｾﾝ!",
+      "en": "\"Ah, sorry!"
+    },
+    {
+      "id": 867,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄｿﾛｿﾛ約束が･･･｣",
+      "en": "I've got somewhere I need to be...\""
+    },
+    {
+      "id": 868,
+      "kind": "say",
+      "jp": "適当ﾅｺﾄｦ口走ﾘﾅがﾗ､",
+      "en": "Spouting some random excuse,"
+    },
+    {
+      "id": 869,
+      "kind": "say",
+      "jp": "後ずｻｯﾃ店ｦ出ﾀ･･･｡",
+      "en": "I backed away and left the shop..."
+    },
+    {
+      "id": 870,
+      "kind": "say",
+      "jp": "ﾓｳ入ﾗﾅｲでｵｺｳ･･･",
+      "en": "I guess I won't go in anymore..."
+    },
+    {
+      "id": 871,
+      "kind": "say",
+      "jp": "警察署ﾆ来ﾀ｡",
+      "en": "I arrived at the police station."
+    },
+    {
+      "id": 872,
+      "kind": "say",
+      "jp": "（･･･ｱﾚ?）",
+      "en": "(...Huh?)"
+    },
+    {
+      "id": 873,
+      "kind": "say",
+      "jp": "今､ｿｺﾆ皐月ｸﾝが",
+      "en": "I could have sworn Satsuki-kun"
+    },
+    {
+      "id": 874,
+      "kind": "say",
+      "jp": "ｲﾀﾖｳﾅ気がｽﾙﾝだｹど･･･",
+      "en": "was just over there..."
+    },
+    {
+      "id": 875,
+      "kind": "say",
+      "jp": "入ｯﾃｲｯﾀﾉｶﾅ･･･｡",
+      "en": "Did she go inside..."
+    },
+    {
+      "id": 876,
+      "kind": "say",
+      "jp": "氷室刑事ﾊｲﾙｶﾅ｡",
+      "en": "I wonder if Detective Himuro is in."
+    },
+    {
+      "id": 877,
+      "kind": "say",
+      "jp": "受付ﾆ行ｯﾃ聞ｲﾃ<w>･<w>･<w>･",
+      "en": "I went to reception to ask<w>.<w>.<w>."
+    },
+    {
+      "id": 878,
+      "kind": "say",
+      "jp": "｢ｵｰｲｵｲｵｲ､",
+      "en": "\"Hey, hey, hey,"
+    },
+    {
+      "id": 879,
+      "kind": "say",
+      "jp": "ｿｺﾉ民間人何ｦｼﾃﾙﾝだ?｣",
+      "en": "what are you civilians doing here?\""
+    },
+    {
+      "id": 880,
+      "kind": "say",
+      "jp": "（げｯ､掛井ｻﾝだ･･･）",
+      "en": "(Crap, it's Kakei-san...)"
+    },
+    {
+      "id": 881,
+      "kind": "say",
+      "jp": "｢ｲｴ､",
+      "en": "\"No,"
+    },
+    {
+      "id": 882,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ氷室ｻﾝﾆ用がｱｯﾃ･･･｣",
+      "en": "I just have a matter for Himuro-san...\""
+    },
+    {
+      "id": 883,
+      "kind": "say",
+      "jp": "｢ﾅｰﾝだ､キミﾊﾓｼｶｼﾃ",
+      "en": "\"Oh, man. Are you still going around"
+    },
+    {
+      "id": 884,
+      "kind": "say",
+      "jp": "ﾏだ事件ﾆ首ｦ突ｯ込ﾝだﾘｼﾃﾙﾉ",
+      "en": "poking your nose into cases,"
+    },
+    {
+      "id": 885,
+      "kind": "say",
+      "jp": "ｶｧ?｣",
+      "en": "kid?\""
+    },
+    {
+      "id": 886,
+      "kind": "say",
+      "jp": "｢ｴ､ｱﾉ･･･｣",
+      "en": "\"Er, um...\""
+    },
+    {
+      "id": 887,
+      "kind": "say",
+      "jp": "｢困ﾙﾝだﾖﾈｪ､民間人が",
+      "en": "\"It's a real pain when civilians"
+    },
+    {
+      "id": 888,
+      "kind": "say",
+      "jp": "勝手ﾅ真似ｦｼﾃｸﾚﾁｬｱ｡",
+      "en": "go pulling stunts on their own."
+    },
+    {
+      "id": 889,
+      "kind": "say",
+      "jp": "ﾜｶﾙ? ﾝ?｣",
+      "en": "Get it? Hmm?\""
+    },
+    {
+      "id": 890,
+      "kind": "say",
+      "jp": "｢････ﾊ､ﾊｱ｣",
+      "en": "\"......Y-Yes, sir.\""
+    },
+    {
+      "id": 891,
+      "kind": "say",
+      "jp": "ﾅﾝｶｲﾁｲﾁ鼻ﾆﾂｸ言ｲ方だﾅ｡",
+      "en": "His tone is grating every single time."
+    },
+    {
+      "id": 892,
+      "kind": "say",
+      "jp": "森川ﾉ方がストレートﾅ分ﾏｼｶﾓ･･･｡",
+      "en": "Morikawa's straightforwardness is almost better..."
+    },
+    {
+      "id": 893,
+      "kind": "say",
+      "jp": "｢ﾄﾆｶｸ､氷室ｸﾝﾊ忙ｼｲﾉで",
+      "en": "\"Anyway, Himuro-kun is busy,"
+    },
+    {
+      "id": 894,
+      "kind": "say",
+      "jp": "取ﾘﾂげﾅｲﾖ｡",
+      "en": "so I can't let you see him."
+    },
+    {
+      "id": 895,
+      "kind": "say",
+      "jp": "帰ｯﾀ帰ｯﾀ､ｻｱｻｱｻｱ｣",
+      "en": "Run along home now, shoo, shoo, shoo.\""
+    },
+    {
+      "id": 896,
+      "kind": "say",
+      "jp": "｢ｿ､ｿｳでｽｶ･･･｣",
+      "en": "\"I-Is that so...\""
+    },
+    {
+      "id": 897,
+      "kind": "say",
+      "jp": "大人ｼｸ出ﾀ方がﾖｻｿｳだﾅ｡",
+      "en": "Probably best to quietly take my leave."
+    },
+    {
+      "id": 898,
+      "kind": "say",
+      "jp": "俺ﾊ掛井警視ﾉ視線ｦ背ﾆ､",
+      "en": "With Inspector Kakei's gaze on my back,"
+    },
+    {
+      "id": 899,
+      "kind": "say",
+      "jp": "早々ﾆ退散ｽﾙｺﾄﾆｼﾀ｡",
+      "en": "I decided to make a prompt retreat."
+    },
+    {
+      "id": 900,
+      "kind": "say",
+      "jp": "（･･･掛井ｻﾝ､ﾏだｲﾙｼ）",
+      "en": "(...Kakei-san is still here.)"
+    },
+    {
+      "id": 901,
+      "kind": "say",
+      "jp": "入ﾘ口でｳﾛｳﾛｼﾃ､",
+      "en": "He's just lingering by the entrance,"
+    },
+    {
+      "id": 902,
+      "kind": "say",
+      "jp": "何ﾔｯﾃﾙﾝだﾛｳ･･･?",
+      "en": "what is he even doing...?"
+    },
+    {
+      "id": 903,
+      "kind": "say",
+      "jp": "どｯﾁﾆｼﾛ､入ﾘﾆｸｲﾅ｡",
+      "en": "Either way, it's hard to go in."
+    },
+    {
+      "id": 904,
+      "kind": "say",
+      "jp": "後でﾏﾀ来ﾖｳ･･･",
+      "en": "I'll come back later..."
+    },
+    {
+      "id": 905,
+      "kind": "say",
+      "jp": "･･･掛井警視ﾊﾏだｲﾙﾖｳだ｡",
+      "en": "...Inspector Kakei still seems to be here."
+    },
+    {
+      "id": 906,
+      "kind": "say",
+      "jp": "ｲﾅｸﾅｯﾃｶﾗ来ﾖｳ･･･｡",
+      "en": "I'll come back once he's gone..."
+    },
+    {
+      "id": 907,
+      "kind": "say",
+      "jp": "ビジネスパークﾆ来ﾀ｡",
+      "en": "I arrived at the Business Park."
+    },
+    {
+      "id": 908,
+      "kind": "say",
+      "jp": "（ｳｯ･･･",
+      "en": "(Ugh..."
+    },
+    {
+      "id": 909,
+      "kind": "say",
+      "jp": "ｱﾉ見覚ｴﾉｱﾙ後姿ﾊ･･･）",
+      "en": "That familiar back view is...)"
+    },
+    {
+      "id": 910,
+      "kind": "say",
+      "jp": "前ﾉ方ﾉ人混ﾐﾉ中ﾆ､",
+      "en": "Amidst the crowd ahead,"
+    },
+    {
+      "id": 911,
+      "kind": "say",
+      "jp": "奈々子がﾁﾗｯﾄ見ｴﾀ気が･･｡",
+      "en": "I thought I caught a glimpse of Nanako."
+    },
+    {
+      "id": 912,
+      "kind": "say",
+      "jp": "どｳﾔﾗ学校帰ﾘﾗｼｲ｡",
+      "en": "Looks like she's on her way back from school."
+    },
+    {
+      "id": 913,
+      "kind": "say",
+      "jp": "声ｦｶｹﾙﾄサイバリアﾆ",
+      "en": "If I call out to her, I have a feeling"
+    },
+    {
+      "id": 914,
+      "kind": "say",
+      "jp": "連ﾚ込ﾏﾚｿｳﾅ気がｽﾙﾅ･･･｡",
+      "en": "I'll get dragged back to Cyberia..."
+    },
+    {
+      "id": 915,
+      "kind": "say",
+      "jp": "･･･見ﾅｶｯﾀｺﾄﾆｼﾖｳ｡",
+      "en": "...I'll pretend I didn't see anything."
+    },
+    {
+      "id": 916,
+      "kind": "say",
+      "jp": "ビジネスパークﾆ来ﾀ｡",
+      "en": "I arrived at the Business Park."
+    },
+    {
+      "id": 917,
+      "kind": "say",
+      "jp": "｢･･･ｯﾃ､ｺﾉ辺ﾉバーﾆ",
+      "en": "\"...Wait, that gorgeous girl coming"
+    },
+    {
+      "id": 918,
+      "kind": "say",
+      "jp": "来ﾙｯﾃ美女ﾉｺﾄ?｣",
+      "en": "to the bar around here?\""
+    },
+    {
+      "id": 919,
+      "kind": "say",
+      "jp": "･･･ｺｹﾙｶﾄ思ｯﾀ｡",
+      "en": "...I almost tripped."
+    },
+    {
+      "id": 920,
+      "kind": "say",
+      "jp": "ﾅﾝﾉ噂ｦｼﾃﾙﾝだ､何ﾉ･･｡",
+      "en": "What kind of rumors are they spreading..."
+    },
+    {
+      "id": 921,
+      "kind": "say",
+      "jp": "｢ﾗｼｲﾖ｡",
+      "en": "\"Apparently so."
+    },
+    {
+      "id": 922,
+      "kind": "say",
+      "jp": "ｽげｴ美人だｹど気性が荒ｲｯﾃ｣",
+      "en": "Super gorgeous, but her temper is fierce.\""
+    },
+    {
+      "id": 923,
+      "kind": "say",
+      "jp": "｢ｴｰ､ｲｲじｬﾝ!",
+      "en": "\"Whoa, even better!"
+    },
+    {
+      "id": 924,
+      "kind": "say",
+      "jp": "女王様風ﾉ美女ﾅﾝだﾛ?｣",
+      "en": "A queen-type beauty, huh?\""
+    },
+    {
+      "id": 925,
+      "kind": "say",
+      "jp": "｢だﾖﾅｧ､ﾔｯぱ気が強ｲ方が",
+      "en": "\"Right? I guess strong-willed types"
+    },
+    {
+      "id": 926,
+      "kind": "say",
+      "jp": "{惹/ﾋ}ｶﾚﾙｯﾃｲｳｶ･･･｣",
+      "en": "have a certain appeal...\""
+    },
+    {
+      "id": 927,
+      "kind": "say",
+      "jp": "（･･･気が強ｲﾄｶｲｳ",
+      "en": "(...This isn't just about"
+    },
+    {
+      "id": 928,
+      "kind": "say",
+      "jp": "レベルじｬﾅｲｶﾗ･･･）",
+      "en": "being 'strong-willed'...)"
+    },
+    {
+      "id": 929,
+      "kind": "say",
+      "jp": "真実ｦ教ｴﾃﾔﾘﾀｲが､ｲｷﾅﾘ",
+      "en": "I want to tell them the truth, but speaking"
+    },
+    {
+      "id": 930,
+      "kind": "say",
+      "jp": "話ｼｶｹﾀﾗ変ﾅ人だ･･･｡",
+      "en": "to them out of nowhere makes me weird..."
+    },
+    {
+      "id": 931,
+      "kind": "say",
+      "jp": "･･･永遠ﾆ会ｴﾅｲｺﾄｦ密ｶﾆ",
+      "en": "...I secretly pray they never"
+    },
+    {
+      "id": 932,
+      "kind": "say",
+      "jp": "祈ｯﾃﾏｽ｡",
+      "en": "meet her ever again."
+    },
+    {
+      "id": 933,
+      "kind": "say",
+      "jp": "下町ﾆ来ﾀ｡",
+      "en": "I arrived in the downtown district."
+    },
+    {
+      "id": 934,
+      "kind": "say",
+      "jp": "相変ﾜﾗず陰気臭ｲﾄｺﾛだ｡",
+      "en": "It's as gloomy a place as ever."
+    },
+    {
+      "id": 935,
+      "kind": "say",
+      "jp": "｢HEY! キョースケ!｣",
+      "en": "\"HEY! KYOSUKE!\""
+    },
+    {
+      "id": 936,
+      "kind": "say",
+      "jp": "｢ﾜｱ!｣",
+      "en": "\"Whoa!\""
+    },
+    {
+      "id": 937,
+      "kind": "say",
+      "jp": "び､びｯｸﾘｼﾀ･･･｡",
+      "en": "I-I was startled..."
+    },
+    {
+      "id": 938,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ背後ｶﾗバンバンﾄ",
+      "en": "Suddenly, someone was slapping"
+    },
+    {
+      "id": 939,
+      "kind": "say",
+      "jp": "背中ｦ叩ｶﾚﾙ｡",
+      "en": "me hard on the back."
+    },
+    {
+      "id": 940,
+      "kind": "say",
+      "jp": "静ｶﾆ登場でｷﾅｲﾉｶ､",
+      "en": "Can't this guy ever appear"
+    },
+    {
+      "id": 941,
+      "kind": "say",
+      "jp": "ｺﾉ人ﾊ･･･",
+      "en": "peacefully..."
+    },
+    {
+      "id": 942,
+      "kind": "say",
+      "jp": "｢･･･今ｶﾗ出勤でｽｶ?｣",
+      "en": "\"...Heading to work now?\""
+    },
+    {
+      "id": 943,
+      "kind": "say",
+      "jp": "｢ヤア! ｿｳｻ!",
+      "en": "\"Yeah! That's right!"
+    },
+    {
+      "id": 944,
+      "kind": "say",
+      "jp": "HAHAHAHAHAHA!｣",
+      "en": "HAHAHAHAHAHA!\""
+    },
+    {
+      "id": 945,
+      "kind": "say",
+      "jp": "｢頑張ｯﾃｸだｻｲ･･･｣",
+      "en": "\"Do your best...\""
+    },
+    {
+      "id": 946,
+      "kind": "say",
+      "jp": "サミーｻﾝﾊ大笑ｲｼﾅがﾗ",
+      "en": "Sammy-san walked off with"
+    },
+    {
+      "id": 947,
+      "kind": "say",
+      "jp": "去ｯﾃｼﾏｯﾀ｡",
+      "en": "a hearty laugh."
+    },
+    {
+      "id": 948,
+      "kind": "say",
+      "jp": "元気ﾅ人だ･･･",
+      "en": "What an energetic guy..."
+    },
+    {
+      "id": 949,
+      "kind": "say",
+      "jp": "コンビニﾆ着ｲﾀ｡",
+      "en": "I arrived at the convenience store."
+    },
+    {
+      "id": 950,
+      "kind": "say",
+      "jp": "（ｱ､ｺﾝﾅ時間ｶﾗ･･･）",
+      "en": "(Ah, at this hour...)"
+    },
+    {
+      "id": 951,
+      "kind": "say",
+      "jp": "コンビニﾉ前ﾆﾊ睦美ﾁｬﾝﾄ",
+      "en": "Mutsumi-chan and her crew were"
+    },
+    {
+      "id": 952,
+      "kind": "say",
+      "jp": "ｿﾉ仲間がﾀﾑﾛｼﾃｲﾀ｡",
+      "en": "loitering in front of the store."
+    },
+    {
+      "id": 953,
+      "kind": "say",
+      "jp": "･･･どｳ見ﾃﾓ高校生ｸﾗｲ",
+      "en": "...They all look like high schoolers"
+    },
+    {
+      "id": 954,
+      "kind": "say",
+      "jp": "ﾅﾝだｹどﾅ､全員｡",
+      "en": "if you ask me."
+    },
+    {
+      "id": 955,
+      "kind": "say",
+      "jp": "｢ﾔｱ､睦美ﾁｬﾝ｣",
+      "en": "\"Hey, Mutsumi-chan.\""
+    },
+    {
+      "id": 956,
+      "kind": "say",
+      "jp": "｢ｱｱ? ﾏﾀｵ前ｶ?｣",
+      "en": "\"Huh? You again?\""
+    },
+    {
+      "id": 957,
+      "kind": "say",
+      "jp": "｢･･･ｱﾉｻ､学校ﾊ?",
+      "en": "\"...Look, shouldn't you be at school?"
+    },
+    {
+      "id": 958,
+      "kind": "say",
+      "jp": "ﾏｻｶｺﾝﾅ時間ﾆ終ﾜﾗﾅｲだﾛ｣",
+      "en": "School doesn't let out at this hour.\""
+    },
+    {
+      "id": 959,
+      "kind": "say",
+      "jp": "｢ｳﾙｾｰﾖ､馬鹿!",
+      "en": "\"Shut up, jerk!"
+    },
+    {
+      "id": 960,
+      "kind": "say",
+      "jp": "行ｸﾜｹﾈｰだﾛ､ﾝﾅﾓﾝ!!｣",
+      "en": "Like I'd ever go to that place!!\""
+    },
+    {
+      "id": 961,
+      "kind": "say",
+      "jp": "（駄目だﾅｺﾘｬ･･･）",
+      "en": "(She's hopeless...)"
+    },
+    {
+      "id": 962,
+      "kind": "say",
+      "jp": "他ﾉ連中ﾊ{怪訝/ｹげﾝ}ﾅ表情で",
+      "en": "The rest of them glare at me"
+    },
+    {
+      "id": 963,
+      "kind": "say",
+      "jp": "俺ﾉ方ｦﾆﾗﾐﾂｹﾃｲﾙ｡",
+      "en": "with dubious looks."
+    },
+    {
+      "id": 964,
+      "kind": "say",
+      "jp": "面倒ﾅｺﾄﾆﾅﾗﾅｲｳﾁﾆ､",
+      "en": "It'd be wise to clear out before"
+    },
+    {
+      "id": 965,
+      "kind": "say",
+      "jp": "ｲﾅｸﾅｯﾀ方が賢明だﾅ･･･｡",
+      "en": "this turns into trouble..."
+    },
+    {
+      "id": 966,
+      "kind": "say",
+      "jp": "コンビニﾉ前ﾆ来ﾀ｡",
+      "en": "I arrived in front of the convenience store."
+    },
+    {
+      "id": 967,
+      "kind": "say",
+      "jp": "不良達ﾊ相変ﾜﾗず､だﾗだﾗｼﾀ",
+      "en": "The delinquents were lounging around,"
+    },
+    {
+      "id": 968,
+      "kind": "say",
+      "jp": "感じで飲ﾐ食ｲｼﾅがﾗだべｯﾃｲﾙ｡",
+      "en": "drinking, eating, and chatting away."
+    },
+    {
+      "id": 969,
+      "kind": "say",
+      "jp": "（･･･睦美ﾁｬﾝ?）",
+      "en": "(...Mutsumi-chan?)"
+    },
+    {
+      "id": 970,
+      "kind": "say",
+      "jp": "ﾅﾝだﾛｳ･･･｡",
+      "en": "What's going on..."
+    },
+    {
+      "id": 971,
+      "kind": "say",
+      "jp": "盛ﾘｱがｯﾃﾙ連中ﾉ中ﾆｲﾙﾉﾆ",
+      "en": "Even though she's right among the hyped-up group,"
+    },
+    {
+      "id": 972,
+      "kind": "say",
+      "jp": "睦美ﾁｬﾝだｹがﾁｮｯﾄｵｶｼｲ｡",
+      "en": "Mutsumi-chan is the only one acting a bit off."
+    },
+    {
+      "id": 973,
+      "kind": "say",
+      "jp": "宙ｦ見ﾅがﾗ､どｺﾄﾅｸぼｰｯﾄ",
+      "en": "Staring into space, she looks sort of"
+    },
+    {
+      "id": 974,
+      "kind": "say",
+      "jp": "ｼﾃｲﾙﾖｳﾅ･･･",
+      "en": "zoned out..."
+    },
+    {
+      "id": 975,
+      "kind": "say",
+      "jp": "（･･･ﾔｯぱﾘｵ父ｻﾝﾉｺﾄ",
+      "en": "(...Is she still worried about"
+    },
+    {
+      "id": 976,
+      "kind": "say",
+      "jp": "気ﾆｼﾃﾙﾉｶﾅ･･･）",
+      "en": "her old man...)"
+    },
+    {
+      "id": 977,
+      "kind": "say",
+      "jp": "｢･･･!!｣",
+      "en": "\"...!\""
+    },
+    {
+      "id": 978,
+      "kind": "say",
+      "jp": "睦美ﾁｬﾝﾊ､ﾊｯﾄ俺ﾉ視線ﾆ気付ｷ､",
+      "en": "Mutsumi-chan abruptly noticed my gaze"
+    },
+    {
+      "id": 979,
+      "kind": "say",
+      "jp": "ぷｲﾄｿｯぽｦ向ｲﾀ｡",
+      "en": "and turned away in a huff."
+    },
+    {
+      "id": 980,
+      "kind": "say",
+      "jp": "･･･話ｼｶｹﾃﾓ無駄ｶﾅｧ｡",
+      "en": "...Probably no use trying to talk to her."
+    },
+    {
+      "id": 981,
+      "kind": "say",
+      "jp": "ｶﾅﾘ嫌ﾜﾚﾃﾙｼﾅ･･･｡",
+      "en": "She really can't stand me..."
+    },
+    {
+      "id": 982,
+      "kind": "say",
+      "jp": "無理ﾆ話ｼｶｹﾅｲ方がﾖｻｿｳだ｡",
+      "en": "Best not to force a conversation."
+    },
+    {
+      "id": 983,
+      "kind": "say",
+      "jp": "コンビニﾆ着ｲﾀ｡",
+      "en": "I arrived at the convenience store."
+    },
+    {
+      "id": 984,
+      "kind": "say",
+      "jp": "昼飯でﾓ買ｯﾃ行ｸｶ･･･",
+      "en": "I'll go buy some lunch..."
+    },
+    {
+      "id": 985,
+      "kind": "say",
+      "jp": "外食ｽﾙﾖﾘ安ｸﾂｸｼﾅ｡",
+      "en": "It's a lot cheaper than eating out."
+    },
+    {
+      "id": 986,
+      "kind": "say",
+      "jp": "俺ﾊ適当ﾆ菓子パンｦ買ｯﾃｶじﾙ",
+      "en": "I decided to grab some sweet bread"
+    },
+    {
+      "id": 987,
+      "kind": "say",
+      "jp": "ｺﾄﾆｼﾀ･･･｡",
+      "en": "and munch on that..."
+    },
+    {
+      "id": 988,
+      "kind": "say",
+      "jp": "コンビニﾆ来ﾀ｡",
+      "en": "I came to the convenience store."
+    },
+    {
+      "id": 989,
+      "kind": "say",
+      "jp": "ｾｯｶｸだｼ､昼飯でﾓ",
+      "en": "Since I'm here, maybe I'll buy"
+    },
+    {
+      "id": 990,
+      "kind": "say",
+      "jp": "買ｯﾃ行ｺｳｶﾅ｡",
+      "en": "some lunch."
+    },
+    {
+      "id": 991,
+      "kind": "say",
+      "jp": "外食ｽﾙﾖﾘ随分ﾄ安ｸﾂｸｼ｡",
+      "en": "It's way cheaper than eating out."
+    },
+    {
+      "id": 992,
+      "kind": "say",
+      "jp": "俺ﾊ適当ﾆｵﾆぎﾘﾔﾗ",
+      "en": "I decided to buy some rice balls"
+    },
+    {
+      "id": 993,
+      "kind": "say",
+      "jp": "何ﾔﾗｦ買ｲ食ｲｽﾙｺﾄﾆｼﾀ｡",
+      "en": "and other snacks to eat."
+    },
+    {
+      "id": 994,
+      "kind": "say",
+      "jp": "コンビニﾆ来ﾀ｡",
+      "en": "I came to the convenience store."
+    },
+    {
+      "id": 995,
+      "kind": "say",
+      "jp": "ｾｯｶｸだｼ飲ﾐ物でﾓ",
+      "en": "Since I'm here, maybe I'll buy"
+    },
+    {
+      "id": 996,
+      "kind": "say",
+      "jp": "買ｯﾃｲｺｳｶﾅ･･･",
+      "en": "something to drink..."
+    },
+    {
+      "id": 997,
+      "kind": "say",
+      "jp": "俺ﾊ缶コーヒーﾄ",
+      "en": "I decided to buy canned coffee"
+    },
+    {
+      "id": 998,
+      "kind": "say",
+      "jp": "適当ﾆ雑誌でﾓ買ｯﾃｲｸ",
+      "en": "and a magazine or something"
+    },
+    {
+      "id": 999,
+      "kind": "say",
+      "jp": "ｺﾄﾆｼﾀ｡",
+      "en": "to take with me."
+    },
+    {
+      "id": 1000,
+      "kind": "say",
+      "jp": "コンビニﾉ前ﾆ来ﾀ｡",
+      "en": "I arrived in front of the convenience store."
+    },
+    {
+      "id": 1001,
+      "kind": "say",
+      "jp": "コンビニﾉ店内だ｡",
+      "en": "Inside the convenience store."
+    },
+    {
+      "id": 1002,
+      "kind": "say",
+      "jp": "表ﾆﾊﾏだ不良達がﾀﾑﾛｼﾃｲﾃ",
+      "en": "Outside, delinquents were still loitering around"
+    },
+    {
+      "id": 1003,
+      "kind": "say",
+      "jp": "店員ﾊ迷惑ｿｳだ･･･｡",
+      "en": "The clerk looks annoyed..."
+    },
+    {
+      "id": 1004,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･）",
+      "en": "(Well now...)"
+    },
+    {
+      "id": 1005,
+      "kind": "say",
+      "jp": "･･･ｱ､ｿｳだ｡",
+      "en": "...Ah, right."
+    },
+    {
+      "id": 1006,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄネットﾐﾃﾐﾖｳｶﾅ｡",
+      "en": "Maybe I should check the net."
+    },
+    {
+      "id": 1007,
+      "kind": "say",
+      "jp": "一旦､自宅ﾆ帰ﾙｶ･･･｡",
+      "en": "I guess I will head home..."
+    },
+    {
+      "id": 1008,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･）",
+      "en": "(Well now...)"
+    },
+    {
+      "id": 1009,
+      "kind": "say",
+      "jp": "･･･ｱ､ｿｳだ｡",
+      "en": "...Ah, right."
+    },
+    {
+      "id": 1010,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄネットﾐﾃﾐﾖｳｶﾅ｡",
+      "en": "Maybe I should check the net."
+    },
+    {
+      "id": 1011,
+      "kind": "say",
+      "jp": "一旦､自宅ﾆ帰ﾙｶ･･･｡",
+      "en": "I guess I will head home..."
+    },
+    {
+      "id": 1012,
+      "kind": "say",
+      "jp": "･･･ｿｳだ｡",
+      "en": "...Right."
+    },
+    {
+      "id": 1013,
+      "kind": "say",
+      "jp": "毎朝新聞ﾔ柴田ｻﾝﾆﾂｲﾃ､",
+      "en": "There is something I wanted to ask"
+    },
+    {
+      "id": 1014,
+      "kind": "say",
+      "jp": "何ｶﾄ聞ｷﾀｲｺﾄがｱｯﾀﾝだ｡",
+      "en": "about the Mainichi Press and Shibata."
+    },
+    {
+      "id": 1015,
+      "kind": "say",
+      "jp": "氷室刑事､ﾓｳ手ﾊ空ｲﾃﾙｶﾅ｡",
+      "en": "Detective Himuro might be free now."
+    },
+    {
+      "id": 1016,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ警察ﾆ行ｯﾃﾐﾖｳ･･｡",
+      "en": "Let us swing by the station..."
+    },
+    {
+      "id": 1017,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･氷室ｻﾝﾊｲﾙｶﾅ）",
+      "en": "(Now then... is Himuro in?)"
+    },
+    {
+      "id": 1018,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､聞ｲﾃﾐﾙｶ｡",
+      "en": "I will go ask him for now."
+    },
+    {
+      "id": 1019,
+      "kind": "say",
+      "jp": "俺ﾊ受付ﾆ向ｶｯﾀ｡",
+      "en": "I headed toward the reception desk."
+    },
+    {
+      "id": 1020,
+      "kind": "say",
+      "jp": "｢ﾖｵ､どｳｶｼﾀｶ?｣",
+      "en": "\"Yo, what is up?\""
+    },
+    {
+      "id": 1021,
+      "kind": "say",
+      "jp": "｢ｱ､氷室ｻﾝ｣",
+      "en": "\"Ah, Detective Himuro.\""
+    },
+    {
+      "id": 1022,
+      "kind": "say",
+      "jp": "受付ﾆ行ｺｳﾄｼﾀ時､",
+      "en": "Just as I was heading to reception,"
+    },
+    {
+      "id": 1023,
+      "kind": "say",
+      "jp": "ﾁｮｳど後ｶﾗ氷室刑事が現ﾚﾀ｡",
+      "en": "Detective Himuro appeared behind me."
+    },
+    {
+      "id": 1024,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ色々ﾄｵ聞ｷｼﾀｲ",
+      "en": "\"There are a few things I would like"
+    },
+    {
+      "id": 1025,
+      "kind": "say",
+      "jp": "ｺﾄがｱﾙﾝでｽが､時間ｱﾘﾏｽ?｣",
+      "en": "to ask you. Do you have a moment?\""
+    },
+    {
+      "id": 1026,
+      "kind": "say",
+      "jp": "｢ｱｱ｡ﾏｱ､立ﾁ話ﾓ何だｼ､",
+      "en": "\"Sure. Well, standing around is dull,"
+    },
+    {
+      "id": 1027,
+      "kind": "say",
+      "jp": "話ﾅﾗ中で聞ｺｳｶ｣",
+      "en": "let us talk inside.\""
+    },
+    {
+      "id": 1028,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｵ願ｲｼﾏｽ｣",
+      "en": "\"Right, thank you.\""
+    },
+    {
+      "id": 1029,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ俺ｦ刑事部屋ﾍﾄ",
+      "en": "Detective Himuro led me back"
+    },
+    {
+      "id": 1030,
+      "kind": "say",
+      "jp": "案内ｼﾃｸﾚﾀ｡",
+      "en": "to the detectives' room."
+    },
+    {
+      "id": 1031,
+      "kind": "say",
+      "jp": "氷室刑事達､捜査課員ﾉ部屋ﾊどｺﾄﾅｸ",
+      "en": "The room for the investigating division"
+    },
+    {
+      "id": 1032,
+      "kind": "say",
+      "jp": "雑然ﾄｼﾀ雰囲気だｯﾀ｡",
+      "en": "had a somewhat cluttered atmosphere."
+    },
+    {
+      "id": 1033,
+      "kind": "say",
+      "jp": "壁ﾆ染ﾐﾂｲﾃｲﾙﾉだﾛｳ､煙草ﾉ匂ｲが",
+      "en": "Soaked into the walls, the smell"
+    },
+    {
+      "id": 1034,
+      "kind": "say",
+      "jp": "部屋中ﾆ満ﾁﾃｲﾙ｡",
+      "en": "of tobacco filled the entire room."
+    },
+    {
+      "id": 1035,
+      "kind": "say",
+      "jp": "｢ﾏ､座ﾚﾔ｡",
+      "en": "\"Go ahead and sit."
+    },
+    {
+      "id": 1036,
+      "kind": "say",
+      "jp": "ｺﾉ席ﾉヤツ､今日ﾊ一日",
+      "en": "The guy at this desk is not coming back"
+    },
+    {
+      "id": 1037,
+      "kind": "say",
+      "jp": "戻ｯﾃｺﾅｲｶﾗ｣",
+      "en": "for the rest of the day.\""
+    },
+    {
+      "id": 1038,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ､自分ﾉ席ﾆ腰ｦｵﾛｼ",
+      "en": "Detective Himuro sat down at his seat"
+    },
+    {
+      "id": 1039,
+      "kind": "say",
+      "jp": "ﾅがﾗ､適当ﾅ椅子ｦ引ｯ張ｯﾃ",
+      "en": "while pulling out a spare chair"
+    },
+    {
+      "id": 1040,
+      "kind": "say",
+      "jp": "俺ﾆ勧ﾒﾙ｡",
+      "en": "and offering it to me."
+    },
+    {
+      "id": 1041,
+      "kind": "say",
+      "jp": "俺ﾊ言ﾜﾚﾙﾏﾏﾆ､ｿﾉ椅子ｦ",
+      "en": "I took him up on his offer"
+    },
+    {
+      "id": 1042,
+      "kind": "say",
+      "jp": "借ﾘﾙ事ﾆｼﾀ｡",
+      "en": "and borrowed the chair."
+    },
+    {
+      "id": 1043,
+      "kind": "say",
+      "jp": "警察ﾆ着ｲﾀ｡",
+      "en": "I arrived at the police station."
+    },
+    {
+      "id": 1044,
+      "kind": "say",
+      "jp": "氷室刑事ﾆ話ｼ聞ｷﾆ行ｺｳｶ･･･",
+      "en": "Shall I go ask Himuro some questions..."
+    },
+    {
+      "id": 1045,
+      "kind": "say",
+      "jp": "（ｱｯ･･･）",
+      "en": "(Ah...)"
+    },
+    {
+      "id": 1046,
+      "kind": "say",
+      "jp": "ベストタイミングだ｡",
+      "en": "Perfect timing."
+    },
+    {
+      "id": 1047,
+      "kind": "say",
+      "jp": "ﾁｮｳど氷室刑事が戻ｯﾃｷﾀ｡",
+      "en": "Detective Himuro had just returned."
+    },
+    {
+      "id": 1048,
+      "kind": "say",
+      "jp": "｢どｳﾓ､氷室ｻﾝ｣",
+      "en": "\"Hello, Detective Himuro.\""
+    },
+    {
+      "id": 1049,
+      "kind": "say",
+      "jp": "｢ｵｵ､どｳｶｼﾀｶ?｣",
+      "en": "\"Oh, what is up?\""
+    },
+    {
+      "id": 1050,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾁｮｯﾄ色々ﾄ",
+      "en": "\"Well, there are a few things"
+    },
+    {
+      "id": 1051,
+      "kind": "say",
+      "jp": "ｵ聞ｷｼﾀｲｺﾄがｱﾙﾝでｽが･･･｣",
+      "en": "I would like to ask you about...\""
+    },
+    {
+      "id": 1052,
+      "kind": "say",
+      "jp": "｢ｱｱ｡",
+      "en": "\"Sure."
+    },
+    {
+      "id": 1053,
+      "kind": "say",
+      "jp": "ﾏｱ､立ﾁ話ﾓ何だｼ､",
+      "en": "Well, standing around is dull,"
+    },
+    {
+      "id": 1054,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ中ﾆ入ｯﾃｲｸｶ｣",
+      "en": "let us head inside.\""
+    },
+    {
+      "id": 1055,
+      "kind": "say",
+      "jp": "俺ﾊ氷室刑事ﾆｳﾅがｻﾚﾃ､",
+      "en": "At Himuro's prompt,"
+    },
+    {
+      "id": 1056,
+      "kind": "say",
+      "jp": "一緒ﾆ警察署ﾍﾄ入ｯﾀ｡",
+      "en": "I stepped into the police station with him."
+    },
+    {
+      "id": 1057,
+      "kind": "say",
+      "jp": "氷室刑事達､捜査課員ﾉ部屋ﾊどｺﾄﾅｸ",
+      "en": "The room for the investigating division"
+    },
+    {
+      "id": 1058,
+      "kind": "say",
+      "jp": "雑然ﾄｼﾀ雰囲気だｯﾀ｡",
+      "en": "had a somewhat cluttered atmosphere."
+    },
+    {
+      "id": 1059,
+      "kind": "say",
+      "jp": "壁ﾆ染ﾐﾂｲﾃｲﾙﾉだﾛｳ､煙草ﾉ匂ｲが",
+      "en": "Soaked into the walls, the smell"
+    },
+    {
+      "id": 1060,
+      "kind": "say",
+      "jp": "部屋中ﾆ満ﾁﾃｲﾙ｡",
+      "en": "of tobacco filled the entire room."
+    },
+    {
+      "id": 1061,
+      "kind": "say",
+      "jp": "｢ﾏ､座ﾚﾔ｡",
+      "en": "\"Go ahead and sit."
+    },
+    {
+      "id": 1062,
+      "kind": "say",
+      "jp": "ｺﾉ席ﾉヤツ､今日ﾊ一日",
+      "en": "The guy at this desk is not coming back"
+    },
+    {
+      "id": 1063,
+      "kind": "say",
+      "jp": "戻ｯﾃｺﾅｲｶﾗ｣",
+      "en": "for the rest of the day.\""
+    },
+    {
+      "id": 1064,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ､自分ﾉ席ﾆ腰ｦｵﾛｼ",
+      "en": "Detective Himuro sat down at his seat"
+    },
+    {
+      "id": 1065,
+      "kind": "say",
+      "jp": "ﾅがﾗ､適当ﾅ椅子ｦ引ｯ張ｯﾃ",
+      "en": "while pulling out a spare chair"
+    },
+    {
+      "id": 1066,
+      "kind": "say",
+      "jp": "俺ﾆ勧ﾒﾙ｡",
+      "en": "and offering it to me."
+    },
+    {
+      "id": 1067,
+      "kind": "say",
+      "jp": "俺ﾊ言ﾜﾚﾙﾏﾏﾆ､ｿﾉ椅子ｦ",
+      "en": "I took him up on his offer"
+    },
+    {
+      "id": 1068,
+      "kind": "say",
+      "jp": "借ﾘﾙ事ﾆｼﾀ｡",
+      "en": "and borrowed the chair."
+    },
+    {
+      "id": 1069,
+      "kind": "say",
+      "jp": "（ｻﾃ･･･氷室ｻﾝﾊｲﾙｶﾅ）",
+      "en": "(Now then... is Himuro in?)"
+    },
+    {
+      "id": 1070,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､聞ｲﾃﾐﾙｶ｡",
+      "en": "I will go ask him for now."
+    },
+    {
+      "id": 1071,
+      "kind": "say",
+      "jp": "俺ﾊ受付ﾆ向ｶｯﾀ｡",
+      "en": "I headed toward the reception desk."
+    },
+    {
+      "id": 1072,
+      "kind": "say",
+      "jp": "｢ﾖｵ､どｳｶｼﾀｶ?｣",
+      "en": "\"Yo, what is up?\""
+    },
+    {
+      "id": 1073,
+      "kind": "say",
+      "jp": "｢ｱ､氷室ｻﾝ｣",
+      "en": "\"Ah, Detective Himuro.\""
+    },
+    {
+      "id": 1074,
+      "kind": "say",
+      "jp": "受付ﾆ行ｺｳﾄｼﾀ時､",
+      "en": "Just as I was heading to reception,"
+    },
+    {
+      "id": 1075,
+      "kind": "say",
+      "jp": "ﾁｮｳど後ｶﾗ氷室刑事が現ﾚﾀ｡",
+      "en": "Detective Himuro appeared behind me."
+    },
+    {
+      "id": 1076,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ色々ﾄｵ聞ｷｼﾀｲ",
+      "en": "\"There are a few things I would like"
+    },
+    {
+      "id": 1077,
+      "kind": "say",
+      "jp": "ｺﾄがｱﾙﾝでｽが､時間ｱﾘﾏｽ?｣",
+      "en": "to ask you. Do you have a moment?\""
+    },
+    {
+      "id": 1078,
+      "kind": "say",
+      "jp": "｢ｱｱ｡ﾏｱ､立ﾁ話ﾓ何だｼ､",
+      "en": "\"Sure. Well, standing around is dull,"
+    },
+    {
+      "id": 1079,
+      "kind": "say",
+      "jp": "話ﾅﾗ中で聞ｺｳｶ｣",
+      "en": "let us talk inside.\""
+    },
+    {
+      "id": 1080,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｵ願ｲｼﾏｽ｣",
+      "en": "\"Right, thank you.\""
+    },
+    {
+      "id": 1081,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ俺ｦ刑事部屋ﾍﾄ",
+      "en": "Detective Himuro led me back"
+    },
+    {
+      "id": 1082,
+      "kind": "say",
+      "jp": "案内ｼﾃｸﾚﾀ｡",
+      "en": "to the detectives' room."
+    },
+    {
+      "id": 1083,
+      "kind": "say",
+      "jp": "氷室刑事達､捜査課員ﾉ部屋ﾊどｺﾄﾅｸ",
+      "en": "The room for the investigating division"
+    },
+    {
+      "id": 1084,
+      "kind": "say",
+      "jp": "雑然ﾄｼﾀ雰囲気だｯﾀ｡",
+      "en": "had a somewhat cluttered atmosphere."
+    },
+    {
+      "id": 1085,
+      "kind": "say",
+      "jp": "壁ﾆ染ﾐﾂｲﾃｲﾙﾉだﾛｳ､煙草ﾉ匂ｲが",
+      "en": "Soaked into the walls, the smell"
+    },
+    {
+      "id": 1086,
+      "kind": "say",
+      "jp": "部屋中ﾆ満ﾁﾃｲﾙ｡",
+      "en": "of tobacco filled the entire room."
+    },
+    {
+      "id": 1087,
+      "kind": "say",
+      "jp": "｢ﾏ､座ﾚﾔ｡",
+      "en": "\"Go ahead and sit."
+    },
+    {
+      "id": 1088,
+      "kind": "say",
+      "jp": "ｺﾉ席ﾉヤツ､今日ﾊ一日",
+      "en": "The guy at this desk is not coming back"
+    },
+    {
+      "id": 1089,
+      "kind": "say",
+      "jp": "戻ｯﾃｺﾅｲｶﾗ｣",
+      "en": "for the rest of the day.\""
+    },
+    {
+      "id": 1090,
+      "kind": "say",
+      "jp": "氷室刑事ﾊ､自分ﾉ席ﾆ腰ｦｵﾛｼ",
+      "en": "Detective Himuro sat down at his seat"
+    },
+    {
+      "id": 1091,
+      "kind": "say",
+      "jp": "ﾅがﾗ､適当ﾅ椅子ｦ引ｯ張ｯﾃ",
+      "en": "while pulling out a spare chair"
+    },
+    {
+      "id": 1092,
+      "kind": "say",
+      "jp": "俺ﾆ勧ﾒﾙ｡",
+      "en": "and offering it to me."
+    },
+    {
+      "id": 1093,
+      "kind": "say",
+      "jp": "俺ﾊ言ﾜﾚﾙﾏﾏﾆ､ｿﾉ椅子ｦ",
+      "en": "I took him up on his offer"
+    },
+    {
+      "id": 1094,
+      "kind": "say",
+      "jp": "借ﾘﾙ事ﾆｼﾀ｡",
+      "en": "and borrowed the chair."
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "source": "STS6.DAT/s6_deb.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "title",
+      "jp": "デバッグ・モード",
+      "en": "Debug Mode"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "＜scene＞呼出",
+      "en": "《scene》 Call"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "人物ファイル",
+      "en": "Profiles"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "6話デバッグ",
+      "en": "Ch 6 Debug"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "ｺﾓﾝﾈｯﾄ",
+      "en": "Common Net"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "ﾒｲﾙ見ﾙ",
+      "en": "Read Mail"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "スナップ",
+      "en": "Snap"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "CG",
+      "en": "CG"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "1日目",
+      "en": "Day 1"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "2日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "3日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "4日目",
+      "en": "Day 4"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "次ﾍ",
+      "en": "Next"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "5日目",
+      "en": "Day 5"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "6日目",
+      "en": "Day 6"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "7日目",
+      "en": "Day 7"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "ED",
+      "en": "ED"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "警告確認",
+      "en": "Check Warning"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "ランク表示",
+      "en": "Show Rank"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "前ﾍ",
+      "en": "Prev"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 24,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 25,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 26,
+      "kind": "choice",
+      "jp": "･早朝ぴﾖ",
+      "en": "- Early Morning Piyo"
+    },
+    {
+      "id": 27,
+      "kind": "choice",
+      "jp": "･昼前ぴﾖ",
+      "en": "- Pre-noon Piyo"
+    },
+    {
+      "id": 28,
+      "kind": "choice",
+      "jp": "･夜ぴﾖ",
+      "en": "- Night Piyo"
+    },
+    {
+      "id": 29,
+      "kind": "choice",
+      "jp": "･深夜ぴﾖ",
+      "en": "- Late Night Piyo"
+    },
+    {
+      "id": 30,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 31,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 32,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 33,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 34,
+      "kind": "choice",
+      "jp": "･Aだぴﾖ",
+      "en": "- Route A Piyo"
+    },
+    {
+      "id": 35,
+      "kind": "choice",
+      "jp": "･ｿﾉ他ぴﾖ",
+      "en": "- Other Piyo"
+    },
+    {
+      "id": 36,
+      "kind": "choice",
+      "jp": "･下町ぴﾖ",
+      "en": "- Downtown Piyo"
+    },
+    {
+      "id": 37,
+      "kind": "choice",
+      "jp": "･古物ぴﾖ",
+      "en": "- Antiques Piyo"
+    },
+    {
+      "id": 38,
+      "kind": "choice",
+      "jp": "･ｵ昼ぴﾖ",
+      "en": "- Noon Piyo"
+    },
+    {
+      "id": 39,
+      "kind": "choice",
+      "jp": "･夕方ぴﾖ",
+      "en": "- Evening Piyo"
+    },
+    {
+      "id": 40,
+      "kind": "choice",
+      "jp": "･夜ぴﾖ",
+      "en": "- Night Piyo"
+    },
+    {
+      "id": 41,
+      "kind": "choice",
+      "jp": "･深夜ぴﾖ",
+      "en": "- Late Night Piyo"
+    },
+    {
+      "id": 42,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 43,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 44,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 45,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 46,
+      "kind": "choice",
+      "jp": "･早朝ぴﾖ",
+      "en": "- Early Morning Piyo"
+    },
+    {
+      "id": 47,
+      "kind": "choice",
+      "jp": "･朝ぴﾖ",
+      "en": "- Morning Piyo"
+    },
+    {
+      "id": 48,
+      "kind": "choice",
+      "jp": "･昼前ぴﾖ",
+      "en": "- Pre-noon Piyo"
+    },
+    {
+      "id": 49,
+      "kind": "choice",
+      "jp": "･夜ぴﾖ",
+      "en": "- Night Piyo"
+    },
+    {
+      "id": 50,
+      "kind": "choice",
+      "jp": "･夜半ぴﾖ",
+      "en": "- Midnight Piyo"
+    },
+    {
+      "id": 51,
+      "kind": "choice",
+      "jp": "･深夜ぴﾖ",
+      "en": "- Late Night Piyo"
+    },
+    {
+      "id": 52,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 53,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 54,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 55,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 56,
+      "kind": "choice",
+      "jp": "･早朝ぴﾖ",
+      "en": "- Early Morning Piyo"
+    },
+    {
+      "id": 57,
+      "kind": "choice",
+      "jp": "･朝ぴﾖ",
+      "en": "- Morning Piyo"
+    },
+    {
+      "id": 58,
+      "kind": "choice",
+      "jp": "･会場内ぴﾖ",
+      "en": "- Venue Piyo"
+    },
+    {
+      "id": 59,
+      "kind": "choice",
+      "jp": "･昼前ぴﾖ",
+      "en": "- Pre-noon Piyo"
+    },
+    {
+      "id": 60,
+      "kind": "choice",
+      "jp": "･AB",
+      "en": "- AB"
+    },
+    {
+      "id": 61,
+      "kind": "choice",
+      "jp": "･C",
+      "en": "- C"
+    },
+    {
+      "id": 62,
+      "kind": "choice",
+      "jp": "･AB",
+      "en": "- AB"
+    },
+    {
+      "id": 63,
+      "kind": "choice",
+      "jp": "･C",
+      "en": "- C"
+    },
+    {
+      "id": 64,
+      "kind": "choice",
+      "jp": "･ハードラック",
+      "en": "- Hard Luck"
+    },
+    {
+      "id": 65,
+      "kind": "choice",
+      "jp": "･不思議ﾏで",
+      "en": "- Mystery End"
+    },
+    {
+      "id": 66,
+      "kind": "choice",
+      "jp": "･ルート別説得",
+      "en": "- Route Persuasion"
+    },
+    {
+      "id": 67,
+      "kind": "choice",
+      "jp": "･親父帰還",
+      "en": "- Father Returns"
+    },
+    {
+      "id": 68,
+      "kind": "choice",
+      "jp": "･Aリレー",
+      "en": "- A Relay"
+    },
+    {
+      "id": 69,
+      "kind": "choice",
+      "jp": "･Bリレー",
+      "en": "- B Relay"
+    },
+    {
+      "id": 70,
+      "kind": "choice",
+      "jp": "･Cリレー",
+      "en": "- C Relay"
+    },
+    {
+      "id": 71,
+      "kind": "choice",
+      "jp": "･B→Cリレー",
+      "en": "- B->C Relay"
+    },
+    {
+      "id": 72,
+      "kind": "choice",
+      "jp": "･ｿﾉﾏﾏハード",
+      "en": "- Hard as Is"
+    },
+    {
+      "id": 73,
+      "kind": "choice",
+      "jp": "･ハード→次",
+      "en": "- Hard -> Next"
+    },
+    {
+      "id": 74,
+      "kind": "choice",
+      "jp": "･ルートA",
+      "en": "- Route A"
+    },
+    {
+      "id": 75,
+      "kind": "choice",
+      "jp": "･ルートA",
+      "en": "- Route A"
+    },
+    {
+      "id": 76,
+      "kind": "choice",
+      "jp": "･ルートA",
+      "en": "- Route A"
+    },
+    {
+      "id": 77,
+      "kind": "choice",
+      "jp": "･AB",
+      "en": "- AB"
+    },
+    {
+      "id": 78,
+      "kind": "choice",
+      "jp": "･C",
+      "en": "- C"
+    },
+    {
+      "id": 79,
+      "kind": "choice",
+      "jp": "･A",
+      "en": "- A"
+    },
+    {
+      "id": 80,
+      "kind": "choice",
+      "jp": "･B",
+      "en": "- B"
+    },
+    {
+      "id": 81,
+      "kind": "choice",
+      "jp": "･C",
+      "en": "- C"
+    },
+    {
+      "id": 82,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 83,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 84,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 85,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 86,
+      "kind": "choice",
+      "jp": "･朝ぴﾖ",
+      "en": "- Morning Piyo"
+    },
+    {
+      "id": 87,
+      "kind": "choice",
+      "jp": "･昼前ぴﾖ",
+      "en": "- Pre-noon Piyo"
+    },
+    {
+      "id": 88,
+      "kind": "choice",
+      "jp": "･夜ぴﾖ",
+      "en": "- Night Piyo"
+    },
+    {
+      "id": 89,
+      "kind": "choice",
+      "jp": "･深夜ぴﾖ",
+      "en": "- Late Night Piyo"
+    },
+    {
+      "id": 90,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 91,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 92,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 93,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 94,
+      "kind": "choice",
+      "jp": "･朝ぴﾖ",
+      "en": "- Morning Piyo"
+    },
+    {
+      "id": 95,
+      "kind": "choice",
+      "jp": "･病院ぴﾖ",
+      "en": "- Hospital Piyo"
+    },
+    {
+      "id": 96,
+      "kind": "choice",
+      "jp": "･B警察ぴﾖ",
+      "en": "- B Police Piyo"
+    },
+    {
+      "id": 97,
+      "kind": "choice",
+      "jp": "･A警察ぴﾖ",
+      "en": "- A Police Piyo"
+    },
+    {
+      "id": 98,
+      "kind": "choice",
+      "jp": "朝ぴﾖ",
+      "en": "Morning Piyo"
+    },
+    {
+      "id": 99,
+      "kind": "choice",
+      "jp": "昼ぴﾖ",
+      "en": "Midday Piyo"
+    },
+    {
+      "id": 100,
+      "kind": "choice",
+      "jp": "夜ぴﾖ",
+      "en": "Night Piyo"
+    },
+    {
+      "id": 101,
+      "kind": "choice",
+      "jp": "戻ﾙぴﾖ",
+      "en": "Return Piyo"
+    },
+    {
+      "id": 102,
+      "kind": "choice",
+      "jp": "･夜",
+      "en": "- Night"
+    },
+    {
+      "id": 103,
+      "kind": "choice",
+      "jp": "･爆弾ぴﾖ",
+      "en": "- Bomb Piyo"
+    },
+    {
+      "id": 104,
+      "kind": "choice",
+      "jp": "･朝ぴﾖ",
+      "en": "- Morning Piyo"
+    },
+    {
+      "id": 105,
+      "kind": "choice",
+      "jp": "･昼ぴﾖ",
+      "en": "- Midday Piyo"
+    },
+    {
+      "id": 106,
+      "kind": "choice",
+      "jp": "･EDぴﾖ",
+      "en": "- ED Piyo"
+    },
+    {
+      "id": 107,
+      "kind": "choice",
+      "jp": "･高貴ｶﾗ続ｹﾙﾉでｽ",
+      "en": "- Continue from Koki"
+    },
+    {
+      "id": 108,
+      "kind": "choice",
+      "jp": "･朝事務所ぴﾖ",
+      "en": "- Morning Office Piyo"
+    },
+    {
+      "id": 109,
+      "kind": "choice",
+      "jp": "･朝会場ぴﾖ",
+      "en": "- Morning Venue Piyo"
+    },
+    {
+      "id": 110,
+      "kind": "choice",
+      "jp": "･威ﾄ対決",
+      "en": "- Showdown"
+    },
+    {
+      "id": 111,
+      "kind": "choice",
+      "jp": "･高貴ﾄ対決1",
+      "en": "- Koki Showdown 1"
+    },
+    {
+      "id": 112,
+      "kind": "choice",
+      "jp": "･高貴ﾄ対決2",
+      "en": "- Koki Showdown 2"
+    },
+    {
+      "id": 113,
+      "kind": "choice",
+      "jp": "･S6EDA2",
+      "en": "- S6EDA2"
+    },
+    {
+      "id": 114,
+      "kind": "choice",
+      "jp": "･S6EDA3",
+      "en": "- S6EDA3"
+    },
+    {
+      "id": 115,
+      "kind": "choice",
+      "jp": "･S6EDB1",
+      "en": "- S6EDB1"
+    },
+    {
+      "id": 116,
+      "kind": "choice",
+      "jp": "･S6EDB2",
+      "en": "- S6EDB2"
+    },
+    {
+      "id": 117,
+      "kind": "choice",
+      "jp": "･S6EDB3",
+      "en": "- S6EDB3"
+    },
+    {
+      "id": 118,
+      "kind": "choice",
+      "jp": "･S6EDC",
+      "en": "- S6EDC"
+    },
+    {
+      "id": 119,
+      "kind": "choice",
+      "jp": "･S6EDD",
+      "en": "- S6EDD"
+    },
+    {
+      "id": 120,
+      "kind": "choice",
+      "jp": "･S6EDOTI",
+      "en": "- S6EDOTI"
+    },
+    {
+      "id": 121,
+      "kind": "choice",
+      "jp": "･1日目",
+      "en": "- Day 1"
+    },
+    {
+      "id": 122,
+      "kind": "choice",
+      "jp": "･2日目",
+      "en": "- Day 2"
+    },
+    {
+      "id": 123,
+      "kind": "choice",
+      "jp": "･4日目",
+      "en": "- Day 4"
+    },
+    {
+      "id": 124,
+      "kind": "choice",
+      "jp": "･5日目",
+      "en": "- Day 5"
+    },
+    {
+      "id": 125,
+      "kind": "choice",
+      "jp": "･6日目",
+      "en": "- Day 6"
+    },
+    {
+      "id": 126,
+      "kind": "choice",
+      "jp": "･全体WIN",
+      "en": "- Total WIN"
+    },
+    {
+      "id": 127,
+      "kind": "choice",
+      "jp": "･全体PS2",
+      "en": "- Total PS2"
+    },
+    {
+      "id": 128,
+      "kind": "choice",
+      "jp": "･終了",
+      "en": "- Exit"
+    },
+    {
+      "id": 129,
+      "kind": "choice",
+      "jp": "･同窓会",
+      "en": "- Reunion"
+    },
+    {
+      "id": 130,
+      "kind": "choice",
+      "jp": "･カオル",
+      "en": "- Kaoru"
+    },
+    {
+      "id": 131,
+      "kind": "choice",
+      "jp": "･WILD",
+      "en": "- WILD"
+    },
+    {
+      "id": 132,
+      "kind": "choice",
+      "jp": "･風ﾉ",
+      "en": "- Wind"
+    },
+    {
+      "id": 133,
+      "kind": "choice",
+      "jp": "･ﾄｵば",
+      "en": "- Far"
+    },
+    {
+      "id": 134,
+      "kind": "choice",
+      "jp": "･コロ",
+      "en": "- Roller"
+    },
+    {
+      "id": 135,
+      "kind": "choice",
+      "jp": "･雑学",
+      "en": "- Trivia"
+    },
+    {
+      "id": 136,
+      "kind": "choice",
+      "jp": "･ウィルス",
+      "en": "- Virus"
+    },
+    {
+      "id": 137,
+      "kind": "choice",
+      "jp": "･ｿﾉ他",
+      "en": "- Other"
+    },
+    {
+      "id": 138,
+      "kind": "choice",
+      "jp": "2日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 139,
+      "kind": "choice",
+      "jp": "3日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 140,
+      "kind": "choice",
+      "jp": "5日目",
+      "en": "Day 5"
+    },
+    {
+      "id": 141,
+      "kind": "choice",
+      "jp": "6日目",
+      "en": "Day 6"
+    },
+    {
+      "id": 142,
+      "kind": "choice",
+      "jp": "熱湯仮面",
+      "en": "Hot Water Mask"
+    },
+    {
+      "id": 143,
+      "kind": "choice",
+      "jp": "戻ﾙ",
+      "en": "Return"
+    }
+  ]
+}

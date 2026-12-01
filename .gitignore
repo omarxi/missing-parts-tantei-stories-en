@@ -1,0 +1,21 @@
+# Game binaries & copyrighted assets (do not commit)
+*.iso
+*.ISO
+*.xdelta
+*.DAT
+*.BIN
+*.IMY
+*.MPB
+NPJH50689_EBOOT.BIN
+
+# Working & build directories
+extracted/
+patched/
+backups/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

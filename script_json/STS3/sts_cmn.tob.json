@@ -1,0 +1,563 @@
+{
+  "source": "STS3.DAT/sts_cmn.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "say",
+      "jp": "自宅ﾉマンション前だ｡",
+      "en": "This is in front of my apartment."
+    },
+    {
+      "id": 1,
+      "kind": "say",
+      "jp": "家ﾆ帰ｯﾃｷﾀ｡",
+      "en": "I have returned home."
+    },
+    {
+      "id": 2,
+      "kind": "say",
+      "jp": "特ﾆ今思ｲ当ﾀﾙ用事ﾊﾅｲ｡",
+      "en": "There is nothing in particular to do."
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "ﾄｵば東通ﾘﾊ人で{賑/ﾆぎ}ﾜｯﾃｲﾙ｡",
+      "en": "Toba Street is bustling with people."
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "東公園ﾆ着ｲﾀ｡",
+      "en": "I arrived at East Park."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "天狗橋ﾆ来ﾀ｡",
+      "en": "I came to Tengubashi Bridge."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "ビジネス街ﾆ着ｲﾀ｡",
+      "en": "I arrived at the business district."
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "探偵事務所ﾉ下ﾆ来ﾀ｡",
+      "en": "I arrived below the agency."
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "探偵事務所ﾉ下ﾆ来ﾀ｡",
+      "en": "I arrived below the agency."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "誰ﾓｲﾅｲ｡",
+      "en": "There is no one here."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "出ﾖｳ｡",
+      "en": "Let us head out."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "セクンドゥムﾉ入ﾘ口ﾉ前だ｡",
+      "en": "This is in front of Secundum."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "中ﾆ入ﾛｳﾄｼﾀﾗ､鍵がｶｶｯﾃｲﾀ｡",
+      "en": "When I tried to enter, it was locked."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "仕方ﾅｲ｡",
+      "en": "It cannot be helped."
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "出直ｽｶ･･･",
+      "en": "I will try again later..."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "ご隠居ﾉ家ﾉ前だ｡",
+      "en": "This is in front of the old man's"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ご隠居ﾉ家ﾉ前だ｡",
+      "en": "house. This is in front of his"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "温泉旅行で留守ﾉﾖｳだ｡",
+      "en": "house. He seems away on a trip."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "ｵ邪魔ｽﾙﾉﾊﾖｿｳ｡",
+      "en": "I should avoid disturbing him."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "サイバリアﾆﾀどﾘ着ｲﾀ｡",
+      "en": "I reached Cyberia."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "満席で座ﾚﾅｲﾖｳだ｡",
+      "en": "It is full and there are no seats."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "諏訪ｻﾝﾉ事務所ﾉ前だ｡",
+      "en": "This is outside Suwa's office."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "{覗/ﾉぞ}ｲﾃﾐﾙﾄ",
+      "en": "When I peeked inside,"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "梨沙ｻﾝが忙ｼｿｳﾆ働ｲﾃｲﾙ｡",
+      "en": "Risa was working busily."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "邪魔ﾆﾅﾗﾅｲﾖｳﾆ退散ｼﾖｳ｡",
+      "en": "I should leave so as not to intrude."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "スピリットﾉ前だ｡",
+      "en": "This is in front of Spirit."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "スピリットﾉ前だ｡",
+      "en": "This is in front of Spirit."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "昼ﾉ開店時間前ﾅﾉで､ﾏだ開ｲﾃｲﾅｲ｡",
+      "en": "It is not yet open for daytime."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "スピリットﾉ前だ｡",
+      "en": "This is in front of Spirit."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "夜ﾉ開店時間前ﾅﾉで､ﾏだ開ｲﾃｲﾅｲ｡",
+      "en": "It is not yet open for nighttime."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "マスターﾊ留守ﾅﾉｶ､扉ﾊ閉ﾏｯﾃｲﾀ｡",
+      "en": "The master is out, the door is closed."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ｺｺﾊ遠羽警察署だ｡",
+      "en": "This is Toba Police Station."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "中ﾆ入ｯﾃﾐﾀﾓﾉﾉ､森川ﾆでﾓ",
+      "en": "I tried going inside, but if Morikawa"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "見ﾂｶｯﾀﾗ大変だ･･･",
+      "en": "were to find me, that would be bad..."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "用ﾓﾅｲｼ早ｸ出ﾖｳ･･･",
+      "en": "I have no business here, let us leave..."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "中ﾆ入ｯﾃﾐﾀが､",
+      "en": "I tried going inside, but"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "氷室ｻﾝﾊｲﾅｲﾗｼｲ･･･｡",
+      "en": "Himuro-san does not seem to be here..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "他ﾍｲｸｼｶﾅｲﾅ｡",
+      "en": "I have no choice but to go elsewhere."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "中ﾆ入ｯﾃﾐﾀが､",
+      "en": "I tried going inside, but"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "氷室ｻﾝﾊｲﾅｲｼ･･･｡",
+      "en": "Himuro-san is not here either..."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "他ﾍ行ｸｶ･･｡",
+      "en": "Should I go somewhere else..."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "遠羽埠頭ﾆ来ﾀ｡",
+      "en": "I came to Toba Wharf."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "質屋{阿舘/ｱだﾁ}だ｡",
+      "en": "This is Adachi Pawnshop."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "質屋{阿舘/ｱだﾁ}だ｡",
+      "en": "This is Adachi Pawnshop."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "『不在』ﾉ札が風ﾆ揺ﾚﾃｲﾙ｡",
+      "en": "An absence sign flutters in the wind."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "店ﾊ閉ﾏｯﾃｲﾙﾖｳだ｡",
+      "en": "The shop appears to be closed."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "下町ﾆ来ﾀ｡",
+      "en": "I came to the downtown area."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "ハードラックだ｡",
+      "en": "This is Hard Luck."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "ハードラックだ｡",
+      "en": "This is Hard Luck."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "昼間ﾊ閉ﾏｯﾃｲﾙ｡",
+      "en": "It is closed during the day."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ドブ川ﾆ来ﾀ｡",
+      "en": "I came to the drainage canal."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "相変ﾜﾗず異臭が漂ｯﾃｲﾙ｡",
+      "en": "A foul odor still lingers in the air."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "上遠羽ﾉ方ﾏで足ｦ伸ばｼﾃﾐﾙ｡",
+      "en": "I will extend my walk to Upper Toba."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "エイジﾉ死体が見ﾂｶｯﾀ現場だ｡",
+      "en": "The scene where Eiji's body was found."
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "グランパレス{江榮/ｺｳｴｲ}ﾉ前ﾆ来ﾀ",
+      "en": "I arrived before Grand Palace Kohei."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "涼雪ﾉマンションﾉ前ﾆ来ﾀ｡",
+      "en": "I arrived before Suzuyuki's apartment."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "今ﾊ特ﾆ用事ﾓﾅｲｶﾗ他ﾍ行ｺｳ",
+      "en": "I have no business here, let us move on."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "インターフォンｦ押ｼﾃﾐﾙ｡",
+      "en": "I press the intercom button."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "留守ﾉﾖｳだ｡",
+      "en": "It seems no one is home."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "インターフォンｦ押ｼﾃﾐﾙ｡",
+      "en": "I press the intercom button."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "『誰だ?』",
+      "en": "Who is it?"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ･･･",
+      "en": "Damn it..."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "紫宵ｲﾙﾉｶ･･･",
+      "en": "Is Shiyo in there...?"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､真神でｽが･･･｣",
+      "en": "Pardon me, I am Magami..."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｷ･･･切ﾗﾚﾀ｡",
+      "en": "She hung up on me..."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾔﾗﾚﾙﾄﾊ思ｯﾀｹど｡",
+      "en": "Though I figured she might."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ｼｶﾀﾅｲ他ﾍ行ｸｶ･･･",
+      "en": "Nothing for it, let us go elsewhere..."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "インターフォンｦ押ｼﾃﾐﾙ｡",
+      "en": "I press the intercom button."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "『ﾊｲ､どﾁﾗ様でｼｮｳ?』",
+      "en": "Yes, who might this be?"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､真神ﾄ申ｼﾏｽが",
+      "en": "Pardon me, my name is Magami."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "家人ﾉ方ﾊどﾅﾀｶｵﾗﾚﾏｽｶ?｣",
+      "en": "Is anyone from the household present?"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "『旦那様ﾓ坊ﾁｬﾝﾓｵﾗﾚﾏｾﾝ』",
+      "en": "Neither the master nor the boy is here."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ｡",
+      "en": "I see."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "失礼ｼﾏｽ｣",
+      "en": "Excuse me."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "留守ﾗｼｲ｡",
+      "en": "It seems they are out."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "インターフォンｦ押ｼﾃﾐﾙ｡",
+      "en": "I press the intercom button."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "『誰だ?』",
+      "en": "Who is it?"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ｽﾐﾏｾﾝ､真神ﾄ申ｼﾏｽが･･･｣",
+      "en": "Pardon me, my name is Magami..."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "『ﾏだｺﾉ辺ｦｳﾛﾂｲﾃﾙﾉｶ!",
+      "en": "You still lurking around this area?!"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "訴ｴﾙぞ!!』",
+      "en": "I will sue you!!"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢ｽ･･･ｽﾐﾏｾﾝ!!",
+      "en": "S-Sorry!!"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "失礼ｼﾏｽ｣",
+      "en": "Excuse me!"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "取ﾘ付ｸ間ﾓﾏｶｯﾀ｡",
+      "en": "She gave me no room to speak."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "インターフォンｦ押ｼﾃﾐﾙ｡",
+      "en": "I press the intercom button."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "『誰だ?』",
+      "en": "Who is it?"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､紫宵がｲﾙｶﾄ思ｯﾀﾗ",
+      "en": "Thinking Shiyo might be the one here,"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘｲﾙﾗｼｲ･･･",
+      "en": "she really is here after all..."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢･･････｣",
+      "en": "..."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "『答ｴﾅｲ所ｦ見ﾙﾄｵ前怪ｼｲ奴だﾅ?!",
+      "en": "Given your silence, you are suspicious?!"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ｵじｲ様ﾆｲｲﾂｹﾃﾔﾙ!』",
+      "en": "I will tell Grandpa about this!"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢･･････｣",
+      "en": "..."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､他ﾆｲｸｶ｡",
+      "en": "For now, I should go elsewhere."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "一本ｲｯﾄｸ?",
+      "en": "Care for one drink?"
+    }
+  ]
+}

@@ -1,0 +1,2807 @@
+{
+  "source": "STS4.DAT/s4_d06a_2.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･院長ﾄ話ｽ",
+      "en": "Talk to the Director"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･森川ﾄ話ｽ",
+      "en": "Talk to Morikawa"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･沖山ﾄ話ｽ",
+      "en": "Talk to Okiyama"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･ﾏどｶﾄ話ｽ",
+      "en": "Talk to Madoka"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･哲平ﾉ部屋",
+      "en": "Teppei's Room"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "陣堂ﾉ様子",
+      "en": "Check the surrounding area"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "周囲ﾉ様子",
+      "en": "Check the surroundings"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "誰ｶﾆ会ｯﾀｶ",
+      "en": "Did you meet anyone?"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･克明ﾆ話ｽ",
+      "en": "Speak in detail"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･普通ﾆ話ｽ",
+      "en": "Speak normally"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "｢君だｯﾀﾉｶﾈ･･･ｳﾜｯ!｣",
+      "en": "\"It's you... Whoa!\""
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "入ｯﾃｷﾀﾉﾊ､多々良院長だｯﾀ｡",
+      "en": "It was Director Tatara who entered."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "室内ﾉ{惨状/ｻﾝじｮｳ}ｦ一目見ﾃ､思ｲ切ﾘ後ずｻﾙ｡",
+      "en": "Taking in the grim scene, he recoiled."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "｢ﾊ､早ｸ出ﾀﾏｴ!",
+      "en": "\"H-Hurry and get out of here!"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "警察が来ﾙﾏで入ｯﾁｬｲｶﾝ!｣",
+      "en": "Don't enter until the police arrive!\""
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｡ｽﾐﾏｾﾝ｣",
+      "en": "\"Oh, right. Sorry about that.\""
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "警察がどｳﾉﾄ言ｳﾖﾘ､ｺﾝﾅ所ﾆ",
+      "en": "Rather than police orders, his tone"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "長居ｼﾀｸﾅｲﾄｲｯﾀ口ぶﾘだｯﾀ｡",
+      "en": "suggested he just wanted to leave."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "医者でﾓ見ﾙﾆ耐ｴﾅｲ光景ﾗｼｲ｡",
+      "en": "Even for a doctor, it was sickening."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢･･･{酷/ﾋど}ｲﾓﾉだ･･･｣",
+      "en": "\"...That is gruesome...\""
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "中央廊下ﾆ戻ﾙﾄ､院長ﾊ深ｸｳﾅだﾚﾃ",
+      "en": "Back in the hallway, the director hung"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "首ｦ振ｯﾀ｡",
+      "en": "his head and shook it."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢･･･ﾒﾁｬｸﾁｬﾆ",
+      "en": "\"...It was completely"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "切ﾘ裂ｶﾚﾃﾏｼﾀﾈ｣",
+      "en": "ripped to shreds.\""
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢ﾏｯﾀｸだ｡",
+      "en": "\"Indeed. Who on earth"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "誰がｱﾝﾅﾑごｲ事ｦﾔﾗｶｼﾀﾉｶ",
+      "en": "could do something so"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "知ﾗﾅｲが･･･｣",
+      "en": "brutal...\""
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢メスﾅど持ｯﾀ事ﾓﾅｲ",
+      "en": "\"Sounds like the work of"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "素人ﾉ{仕業/ｼﾜざ}だﾛｳﾅ｣",
+      "en": "an amateur with no scalpel skills.\""
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢メスﾉ{扱/ｱﾂｶ}ｲﾆﾅﾚﾃﾅｲ人間ﾉ",
+      "en": "\"You think it was cut by someone"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "切ﾘ方でｼﾀ?｣",
+      "en": "unused to handling scalpels?\""
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "｢当ﾀﾘ前じｬﾅｲｶﾈ｡",
+      "en": "\"Obviously. Does that look"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "ｱﾚが医者ﾉ{仕業/ｼﾜざ}ﾆ見ｴﾙｶﾈ｣",
+      "en": "like a doctor's work to you?\""
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ｲｴ･･･｣",
+      "en": "\"No...\""
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ﾏﾄﾓﾅ医者ﾅﾗ､ｱﾝﾅﾆズタズタﾆｽﾙ",
+      "en": "I doubt any sane doctor would tear"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "ﾜｹﾊﾅｲﾄ思ｳｹど･･･｡",
+      "en": "a body apart like that, but..."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢･･･ﾜざﾄﾒﾁｬｸﾁｬﾆ",
+      "en": "\"...Could it have been hacked up"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "切ｯﾀ風でﾓﾅｲﾝでｽｶ?｣",
+      "en": "like that on purpose?\""
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ﾜざﾄ?",
+      "en": "\"On purpose?"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "何ﾉﾀﾒﾆ､ｿﾝﾅ{真/ﾏ}{似/ﾈ}ｦ?｣",
+      "en": "Why would anyone do that?\""
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢だｶﾗ､刃物ﾉ{扱/ｱﾂｶ}ｲﾆﾅﾚﾃﾙﾄ",
+      "en": "\"To make it look like they weren't"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "バレﾅｲﾖｳﾆﾄｶ｣",
+      "en": "used to handling blades, maybe?\""
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "｢私ﾆﾊﾄﾃﾓｿｳﾊ",
+      "en": "\"It certainly didn't look"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "見ｴﾅｶｯﾀが｣",
+      "en": "that way to me.\""
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "\"I see...\""
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "ﾜざﾄﾆｼﾛ､本当ﾆﾅﾚﾃﾅｶｯﾀﾆｼﾛ､",
+      "en": "Intentional or not, spilling organs"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "臓器ｦ床ﾆぶﾁﾏｹﾀﾉﾊ間違ｲﾅｸ{意/ｲ}{図/ﾄ}的",
+      "en": "on the floor was definitely done on"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "だﾛｳﾅ･･･｡",
+      "en": "purpose..."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "手がｽべｯﾀﾄｶﾆｼﾃﾊ､ｱﾝﾏﾘﾅ状態",
+      "en": "It was far too messy to be"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "だｯﾀｼ｡",
+      "en": "just a slip of the hand."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "（じｬｱ､ｱｿｺﾏで{酷/ﾋど}ｲ状態ﾆｼﾃ",
+      "en": "(Then why leave it in"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "放置ｼﾀ理由ｯﾃ何だ･･･?）",
+      "en": "such a horrific state...?\n)"
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢･･･ﾄｺﾛで君･･･｣",
+      "en": "\"...By the way...\""
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢君が発見ｼﾀﾉｶﾈ｣",
+      "en": "\"Did you discover him?\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ､ｿｳでｽ｣",
+      "en": "\"Ah, yes, I did.\""
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢･･･どｳｼﾃ､ｺﾝﾅ所ﾆ?",
+      "en": "\"...Why were you in a place like this?"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ｺｺﾊ立ﾁ入ﾘ禁止ﾅﾝだが｣",
+      "en": "This area is off-limits.\""
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "｢ｱ･･･｣",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ･･･｡",
+      "en": "Damn..."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "衝撃的ﾅ光景ｶﾗ立ﾁ直ｯﾀﾗｼｲ院長ﾊ､",
+      "en": "Recovering from the shock, the director"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "非常ﾆｹげﾝｿｳﾆ俺ﾉ顔ｦ見ﾙ｡",
+      "en": "glared at me with intense suspicion."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢ｽ､ｽﾐﾏｾﾝ･･･｡",
+      "en": "\"S-Sorry..."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ｺﾉ廊下ﾆ陣堂先生ﾉ{幽霊/ﾕｳﾚｲ}が出ﾀｯﾃ",
+      "en": "I heard Jindo's ghost was in this"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "聞ｲﾀﾝで､辺ﾘｦ調べﾃﾀﾗ･･･｣",
+      "en": "hallway, so I was looking around...\""
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べ陣堂ｦ見ｶｹﾏｼﾀ､ﾅﾝﾃ言ｯﾀﾗ",
+      "en": "If I said I saw Jindo last night, it'd"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "夜中ｶﾗ忍び込ﾝでﾀ事ﾔ､物置ﾆﾏで",
+      "en": "reveal I snuck in and even entered"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "入ﾘ込ﾝだ事ﾏでバレﾃｼﾏｳ｡",
+      "en": "the storage room."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ｿｳﾅﾙﾄ､ﾏどｶﾁｬﾝﾆｶｸﾏｯﾃ",
+      "en": "And that might expose Madoka-chan"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾓﾗｯﾀ事ﾏでバレｶﾈﾅｲｶﾗﾅ･･･｡",
+      "en": "hiding me in her room..."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "悪ｲｹど､{誤/ご}{魔/ﾏ}{化/ｶ}ｼﾃｵｺｳ｡",
+      "en": "Sorry, but I'll have to play dumb."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｿﾚで､ｺﾝﾅ所ﾏで入ﾘ込ﾝだﾉｶﾈ｡",
+      "en": "\"So you wandered all the way in here."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "困ｯﾀ人だﾅ､君ﾊ｣",
+      "en": "You really are a troublesome fellow.\""
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "｢申ｼ訳ｱﾘﾏｾﾝ｡",
+      "en": "\"I am truly sorry."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "友人が入院ｼﾃﾙﾓﾉで､何が起ｺｯﾃﾙﾉｶ",
+      "en": "A friend of mine is hospitalized here,"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "どｳｼﾃﾓ気ﾆﾅｯﾃ･･･｣",
+      "en": "so I was worried about what's going on...\""
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢･･･ﾝ､ｲﾔ､ﾏｱ･･･｡",
+      "en": "\"...Nn, well..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "{不穏/ﾌｵﾝ}ﾅ事件ﾔ噂が続ｲﾀ事ﾆﾂｲﾃﾊ",
+      "en": "I am terribly sorry for all the"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "大変ﾆ申ｼ訳ﾅｸ思ｯﾃｲﾃだﾈ･･｣",
+      "en": "unsettling incidents and rumors...\""
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "院長ﾊ急ﾆ､バツが悪ｿｳﾆ{語/ご}{尾/び}ｦﾆごｽ｡",
+      "en": "The director abruptly trailed off."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ﾓｼｶｽﾙﾄ､他ﾉ患者ｻﾝｶﾗﾓ気持ﾁ悪ｲ",
+      "en": "Maybe other patients had been"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ﾄｶｯﾃ苦情が出ﾃﾀﾉｶﾓｼﾚﾅｲﾅ｡",
+      "en": "complaining about the creepy atmosphere."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "（･･･ﾁｮｯﾄ悪ｲ事",
+      "en": "(...Did I do"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "ｼﾁｬｯﾀｶﾅｧ･･･）",
+      "en": "something bad...?\n)"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "ｺｺﾉ病院ﾉ責任者ﾅﾝだｼ､院長ﾆﾄｯﾃﾓ",
+      "en": "As the head of the hospital, it's a"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "頭ﾉ痛ｲ事態だﾛｳｶﾗﾅ･･･｡",
+      "en": "major headache for him too..."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢で､でﾓｱﾉ､陣堂先生ﾊ",
+      "en": "\"B-But um, since Dr. Jindo"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "見ﾂｶｯﾀｶﾗ､{幽霊/ﾕｳﾚｲ}ﾉ噂ﾊﾓｳ",
+      "en": "has been found, the ghost rumors"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "出ﾅｲﾝじｬ･･･｣",
+      "en": "won't...\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ｱ､ｱｱ･･･ｿｳだﾅ｡",
+      "en": "\"Y-Yes... I suppose so."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ﾑごｲ{有様/ｱﾘｻﾏ}だが､行方がﾜｶｯﾀ事だｹﾊ",
+      "en": "It's a gruesome state, but at least"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "助ｶｯﾀﾅ･･･｣",
+      "en": "we know where he is...\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ｿﾚでﾓ院長ﾊ､気落ﾁｼﾀ様子ﾉﾏﾏで､",
+      "en": "Even so, the director remained crestfallen"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "顔色ﾓｽぐﾚﾅｲ｡",
+      "en": "and pale."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "外科医が1人急ﾆ亡ｸﾅｯﾀだｹでﾓ､ｶﾅﾘ",
+      "en": "Losing a surgeon so suddenly is a big deal"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "{大事/ｵｵごﾄ}ﾅﾉﾆ､ｺﾝﾅ状態で発見ｻﾚﾀﾝだｶﾗ",
+      "en": "already, let alone finding him like this."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "無理ﾓﾅｲｹど･･･｡",
+      "en": "Understandable, but..."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｿﾚ以上､ﾅﾝﾄ声ｦ掛ｹﾀﾓﾉｶﾜｶﾗず､",
+      "en": "Not knowing what else to say, I could"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ﾀﾒ息ｦ吐ｷ続ｹﾙ院長ｦ､見ﾃｲﾙｼｶ",
+      "en": "only watch him keep sighing."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀ｡",
+      "en": "It wasn't there."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "がﾔがﾔﾄ声がｼﾃ､{鑑識/ｶﾝｼｷ}ｦ引ｷ連ﾚﾀ警察が",
+      "en": "A commotion arose as the police arrived"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "到着ｼﾀ｡",
+      "en": "with the forensics team."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｺﾝﾅ朝ｯぱﾗｶﾗ",
+      "en": "\"Why the hell are you here"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｵ前がｲﾙﾝだｯ!?｣",
+      "en": "so damn early in the morning!?\""
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "例ﾆﾖｯﾃ､真ｯ先ﾆ俺ﾉ所ﾍｶﾐﾂｷﾆ来ﾙ",
+      "en": "True to form, Morikawa was the first"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "森川｡",
+      "en": "to rush over and snap at me."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "他ﾉ{鑑識/ｶﾝｼｷ}ﾉ人達ﾊ､院長ﾉ案内で手術室ﾉ",
+      "en": "The other forensics personnel headed"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "方ﾍ先ﾆ入ｯﾃｲｯﾀ｡",
+      "en": "into the operating room with the director."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "･･･ﾅﾝｶ､ｲﾂﾓﾉ事だﾄ思ﾜﾚﾃ",
+      "en": "...Are they just ignoring you"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "無視ｻﾚﾃﾅｲｶ､森川｡",
+      "en": "because this is normal, Morikawa?"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢ワケﾊ後で話ｽﾖ｡",
+      "en": "\"I'll explain later."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "ｱ､ｵﾊﾖｳござｲﾏｽ氷室ｻﾝ｣",
+      "en": "Ah, good morning, Detective Himuro.\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢････ﾖｫ｡",
+      "en": "\"......Yo."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ﾁｯﾄﾓｻﾜﾔｶじｬﾅｲ朝だﾅ｣",
+      "en": "This is far from a refreshing morning.\""
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "どｳﾔﾗ本部ﾆｶｹｱｯﾃｸﾚﾀﾗｼｸ",
+      "en": "He must have called headquarters,"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "今日ﾊﾁｬﾝﾄ氷室刑事ﾓ一緒だ｡",
+      "en": "because Detective Himuro was here too."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "助ｶｯﾀﾅ､森川だｹだｯﾀﾗ忍び込ﾝだ",
+      "en": "Thank goodness. If it was just Morikawa,"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ﾅﾝﾃ話ｽﾄ､ﾄﾝでﾓﾅｸ面倒ﾅｺﾄﾆ",
+      "en": "sneaking in would have turned into"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "ﾅｯﾃﾀだﾛｳｶﾗ｡",
+      "en": "a huge hassle."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢ｺﾉ後ﾓｯﾄ､ｻﾜﾔｶじｬ",
+      "en": "\"It's going to get even less"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "ﾅｸﾅﾘﾏｽﾖ､申ｼ訳ﾅｲでｽｹど｣",
+      "en": "refreshing, I'm afraid.\""
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "｢ﾅﾝだｯﾃ?｣",
+      "en": "\"What was that?\""
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢･･･ｵ前､朝飯食ｯﾀ?｣",
+      "en": "\"...Hey, did you eat breakfast?\""
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢ﾅﾝでｵ前ﾆ､ｿﾝﾅ事",
+      "en": "\"Why the hell do I need you"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "心配ｻﾚﾅｷｬﾅﾗﾝﾉだ!?",
+      "en": "worrying about that!?"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "ｿﾚｸﾗｲﾁｬﾝﾄ食ｯﾃﾙ!｣",
+      "en": "I ate properly!\""
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､運が悪ｶｯﾀﾅ｣",
+      "en": "\"I see. Too bad for you, then.\""
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢何ｦ言ｯﾃﾙﾝだ､ｵ前ﾊ!?｣",
+      "en": "\"What the hell are you talking about!?\""
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢見ﾚばﾜｶﾙﾖ｡",
+      "en": "\"You'll see for yourself."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "ｿﾉ奥だｶﾗ､行ｯﾃﾐﾛ｣",
+      "en": "It's just up ahead, go take a look.\""
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢ｿﾉ前ﾆ､ﾅﾝでｺﾝﾅ",
+      "en": "\"Before that, why are you at the"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "朝ｶﾗ病院ﾆｲﾙﾉｶ･･･｣",
+      "en": "hospital this early in the...\""
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "｢後で説明ｽﾙｯﾃば｡",
+      "en": "\"I told you I'd explain later."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "･･･ｺﾉ場で話ｼﾃｲｲﾅﾗ言ｳｹど｣",
+      "en": "...If it's okay to talk here, I will.\""
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "｢ﾅ･･･何ｦだ?｣",
+      "en": "\"W-What...?\""
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢小僧､ﾓｼｶｼﾃ何ｶ握ｯﾃﾙ?｣",
+      "en": "\"Kid, do you actually know something?\""
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾏｱ｣",
+      "en": "\"Yeah, pretty much.\""
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "情報がｱﾙ事ｦ匂ﾜｾﾙﾄ､森川ﾊ悔ｼｿｳﾆ",
+      "en": "Hinting that I had info made Morikawa"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "黙ﾘ込ﾝだ｡",
+      "en": "fall silent with frustration."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "｢ﾌｰﾝ･･･｡",
+      "en": "\"Huh..."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "じｬ､後で話聞ｸｶﾗ､残ｯﾃﾃ｣",
+      "en": "Well, I'll hear it later, so stay put.\""
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "｢了解｡",
+      "en": "\"Got it."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "病院ﾉ中ﾆｲﾏｽﾖ｣",
+      "en": "I'll be inside the hospital.\""
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢ｵｳ｡",
+      "en": "\"Alright."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "じｬ､行ｺｳｶ森川｡",
+      "en": "Let's go, Morikawa."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "ｻﾜﾔｶじｬﾅｲ現場ﾆ｣",
+      "en": "To our unrefreshing crime scene.\""
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢･･････ﾊｲ｣",
+      "en": "\"......Yes.\""
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ｾﾒﾃﾓﾉ抵抗ﾅﾉｶ､森川ﾊ思ｲｯｷﾘ",
+      "en": "As a parting act of defiance, Morikawa"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "俺ｦﾆﾗﾐﾂｹﾃ氷室刑事ﾉ後ｦ追ｯﾃ",
+      "en": "glared at me fiercely and followed"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "行ｯﾀ｡",
+      "en": "Detective Himuro."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "小学生ｶ､ｱｲﾂﾊ･･･｡",
+      "en": "Is he an elementary schooler...?"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "（･･･ﾏどｶﾁｬﾝ､ﾓｳ起ｷﾀｶﾅ）",
+      "en": "(...I wonder if Madoka-chan is awake yet)"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "行ｯﾃﾐﾖｳｶﾄ歩ｷ出ｽﾄ､前ｶﾗ",
+      "en": "As I started walking to check, I saw"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "沖山ｻﾝが来ﾙﾉが見ｴﾀ｡",
+      "en": "Okiyama coming toward me."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢ｱ､探偵ｻﾝ!｣",
+      "en": "\"Ah, Detective!\""
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢ｵﾊﾖｳござｲﾏｽ｡",
+      "en": "\"Good morning."
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "ｱ･･･今､ｱｯﾁ行ｶﾅｲ方が･･･｣",
+      "en": "Ah... You shouldn't go that way right...\""
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢ｴｯ!? じｬｱﾔｯぱﾘ本当ﾅﾉ?",
+      "en": "\"Eh!? Then is it really true?"
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "陣堂先生が見ﾂｶｯﾀｯﾃ･･･｣",
+      "en": "That Dr. Jindo was found...\""
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "ｿﾚｦ聞ｷﾂｹﾃ見ﾆ来ﾀﾉｶ｡",
+      "en": "She heard the news and came to check."
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "ｻｽが沖山ｻﾝ､気合ｲﾉ入ｯﾀミーハーぶﾘ",
+      "en": "Typical Okiyama, living up to"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "だﾅ･･･｡",
+      "en": "her nosy reputation..."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "｢ｴｴ､今警察が来ﾏｼﾀﾖ｡",
+      "en": "\"Yes, the police just arrived."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "ﾓｳ広ﾏｯﾃﾙﾝでｽｶ､ｿﾉ話?｣",
+      "en": "Has word already spread?\""
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "｢だｯﾃ婦長が大慌ﾃで院長ﾆ",
+      "en": "\"Well, the head nurse was reporting"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "報告ｼﾃﾀﾓﾝ｣",
+      "en": "to the director in a panic.\""
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾅﾙﾎど･･･｣",
+      "en": "\"Ah, I see...\""
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "｢･･･ｿﾚで探偵ｻﾝﾓ､",
+      "en": "\"...So is that why you came investigating"
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "ｺﾝﾅ朝早ｸｶﾗ調査ﾆ来ﾀﾉ?｣",
+      "en": "so early in the morning, Detective?\""
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "｢ｴ､ｴｰﾄ､ﾏｱ･･･｣",
+      "en": "\"U-Um, well...\""
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "{夕/ﾕｳ}べｶﾗｲﾃ､ｼｶﾓ俺が見ﾂｹﾏｼﾀﾅﾝﾃ",
+      "en": "If I said I was here last night and found"
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "言ｯﾀﾗ放ｼﾃﾓﾗｴｿｳﾆﾅｲ･･･｡",
+      "en": "him myself, she'd never let me go..."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "｢どｺﾆｲﾀﾉ､陣堂先生?｣",
+      "en": "\"Where is Dr. Jindo?\""
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢奥ﾉ手術室でｽｹど･･･｣",
+      "en": "\"In the operating room at the end...\""
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢探偵ｻﾝ､見ﾀﾉ?｣",
+      "en": "\"Detective, did you see him?\""
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "｢ﾏ､ﾏｱ･･･｡",
+      "en": "\"W-Well..."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "ｱﾉ､ﾏどｶﾁｬﾝﾓｳ起ｷﾃﾏｽ?｣",
+      "en": "Um, is Madoka-chan awake yet?\""
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝ?",
+      "en": "\"Madoka-chan?"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "ｿｳﾈ､ｺﾉ時間だｯﾀﾗ多分､",
+      "en": "Well, at this hour, she's probably"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "ﾓｳ起ｷﾃﾙﾝじｬﾅｲｶﾅ｣",
+      "en": "awake already.\""
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ､じｬｱ!｣",
+      "en": "\"I see, then see ya!\""
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢ｴ? ｱ･･･｣",
+      "en": "\"Eh? Ah...\""
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "ｺﾚ以上話ｼﾃﾙﾄ､どｳｲｳ状態だｯﾀｶ",
+      "en": "If I talk any longer, she'll worm out"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "ﾏで聞ｷ出ｻﾚﾃｼﾏｳ｡",
+      "en": "what the state of the body was."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "俺ﾊ無理矢理会話ｦ切ｯﾃ逃げだｼﾀ｡",
+      "en": "I forcefully cut the conversation and fled."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "ノックｽﾙﾄ､ﾊｰｲﾄｲｳ可愛ｲ声がｼﾀ｡",
+      "en": "I knocked, and a cute voice said come in."
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ起ｷﾃｲﾙﾖｳだ｡",
+      "en": "Madoka-chan seemed to be awake."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "｢ｵ邪魔ｼﾏｰｽ｣",
+      "en": "\"Pardon the intrusion.\""
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢ｱ､ｵﾆｰﾁｬﾝだ!",
+      "en": "\"Ah, Big Brother!"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "ｵﾊﾖｳｰ｣",
+      "en": "Morning!\""
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ｵﾊﾖｳ､ﾏどｶﾁｬﾝ｣",
+      "en": "\"Morning, Madoka-chan.\""
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵﾈｴﾁｬﾝﾊﾓｳ",
+      "en": "\"Say, did the big sister"
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "帰ｯﾁｬｯﾀﾉ?｣",
+      "en": "already go home?\""
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "｢奈々子?",
+      "en": "\"Nanako?"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "ｳﾝ､学校ﾆ行ｯﾀﾝだﾖ｣",
+      "en": "Yeah, she went to school.\""
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｯｶｧ｡",
+      "en": "\"Oh, I see."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "ﾌｰﾝ､学校ｯﾃｽごｸ朝早ｸ",
+      "en": "Man, school must be super early"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "行ｶﾅｸﾁｬだﾒﾅﾝだﾈｰ｣",
+      "en": "in the morning, huh?\""
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "･･･ｿｳｶ､行ｯﾀ事ﾅｲﾓﾝﾅ｡",
+      "en": "...Right, she's never been."
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "年齢ｶﾗｼﾀﾗ､ﾏだ幼稚園ｸﾗｲだﾛｳｹど",
+      "en": "For her age she's probably kindergarten"
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "ｿﾚﾓ通ｯﾀ事ﾅｲﾝだﾛｳﾅ･･･｡",
+      "en": "level, but she's never even attended..."
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢･･･ﾈｴ､何ｶｱｯﾀﾉ?",
+      "en": "\"...Say, did something happen?"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "ｻｯｷ婦長ｻﾝが来ﾃ､ｼばﾗｸｵ部屋",
+      "en": "The head nurse came by earlier and said"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "出ﾁｬだﾒｯﾃ言ｯﾀﾖ?｣",
+      "en": "we couldn't leave our room for a bit?\""
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢ｱ･･ﾁｮｯﾄﾈ｡",
+      "en": "\"Ah... Just a little."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "警察ﾉ人が来ﾃﾃ､大変ﾅﾝだｯﾃ｣",
+      "en": "Some police officers are here, it's a mess.\""
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "｢警察ﾉ人?",
+      "en": "\"Police officers?"
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "ﾌｰﾝ､何ﾉｵ仕事ﾅﾉｶﾅ｣",
+      "en": "Huh, what kind of work do they do?\""
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢ｴｰﾄﾈ･･･｣",
+      "en": "\"Well...\""
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "ｿｳだ､ﾏどｶﾁｬﾝﾓ陣堂ﾉ姿ｦ見ﾃﾙﾝ",
+      "en": "That's right, Madoka-chan saw Jindo"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "だｶﾗ後ｶﾗ話ｦ聞ｶﾚﾙｶﾓﾅ｡",
+      "en": "too, so they might ask her later."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "｢ｱﾉﾈ､ﾓｼｶｼﾀﾗ",
+      "en": "\"Um, you see,"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "後で警察ﾉ人がｺｺﾆﾓ来ﾙｶﾓ",
+      "en": "police officers might come here"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲﾝだｹど･･･｣",
+      "en": "later on, so...\""
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "｢ｴｯ? ﾅﾝで?",
+      "en": "\"Eh? Why?"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "ﾏどｶ､何ﾆﾓ悪ｲｺﾄｼﾃﾅｲﾖｰ?｣",
+      "en": "Madoka hasn't done anything bad?\""
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢ｱｱ､違ｳ違ｳ｡",
+      "en": "\"Ah, no, no."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "ｵ話聞ｷﾆ来ﾙだｹだｶﾗ｣",
+      "en": "They just want to ask you some questions.\""
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢･･･ｵ話ｯﾃ?｣",
+      "en": "\"...Questions?\""
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "｢ﾎﾗ､ﾏどｶﾁｬﾝ夜中ﾆ",
+      "en": "\"Remember how you said you met Dr. Jindo"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "陣堂先生ﾆ会ｯﾀｯﾃ言ｯﾃﾀだﾛ｣",
+      "en": "in the middle of the night?\""
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "｢･･･ｱ､階段で?｣",
+      "en": "\"...Ah, on the stairs?\""
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿｳ｡",
+      "en": "\"Yeah, exactly."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "ｿﾉ時ﾉ事聞ｶｾﾃﾎｼｲｯﾃ",
+      "en": "I figured they'd want to ask you"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ｲﾜﾚﾙﾄ思ｳｶﾗ｣",
+      "en": "about that time.\""
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"...-\"..."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>ｴｰﾄ｣",
+      "en": "\"...Um...\""
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ､{戸/ﾄ}{惑/ﾏど}ｯﾀ顔ｦｼﾃ",
+      "en": "Madoka-chan looked perplexed"
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "小首ｦｶｼげﾙ｡",
+      "en": "and tilted her head."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "｢ｹど､先生座ｯﾃ寝ﾃﾀ",
+      "en": "\"But the doctor was just"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "だｹだﾖ?｣",
+      "en": "sitting and sleeping, you know?\""
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "｢陣堂先生､どﾝﾅ感じだｯﾀ?｣",
+      "en": "\"What was Dr. Jindo like?\""
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢ﾝﾄﾈ､だｶﾗﾈ､",
+      "en": "\"Mm, well, you see,"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "階段ﾆ座ｯﾃｳﾂﾑｲﾃﾀﾉ｣",
+      "en": "he was sitting on the stairs looking down.\""
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢じｯﾄｼﾃﾀ?｣",
+      "en": "\"Was he staying still?\""
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ｳﾝ､何ｼﾃﾙﾉｯﾃ言ｯﾃﾓ",
+      "en": "\"Yeah, even when I asked what he was"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "ｵ返事ｼﾃｸﾚﾅｶｯﾀｼ｣",
+      "en": "doing, he didn't answer me.\""
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "ｿﾚﾊｿｳだﾛｳ･･･｡",
+      "en": "Well, of course not..."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "陣堂ﾊｿﾉ時{既/ｽで}ﾆ死ﾝでｲﾀﾊずﾅﾝだ",
+      "en": "Jindo was supposed to be dead"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "ｶﾗ･･･｡",
+      "en": "by that time..."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "｢ｿﾉ時ﾈ､周ﾘﾊどﾝﾅ",
+      "en": "\"What did it look like"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "感じだｯﾀ?｣",
+      "en": "around there then?\""
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢周ﾘｯﾃ?｣",
+      "en": "\"Around there?\""
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "｢ｴｰﾄ､何ｶ音がｼﾀﾄｶ､",
+      "en": "\"Um, like did you hear any sounds,"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "暗ｶｯﾀﾄｶ｣",
+      "en": "or was it dark?\""
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ暗ｶｯﾀﾖ､夜だｼ｡",
+      "en": "\"It was a bit dark, since it was night."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "ｹど廊下ﾊ明ｶﾘｱﾙｼｨ･･･｣",
+      "en": "But the hallway lights were on...\""
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "｢音ﾊ何ﾆﾓ聞ｺｴﾅｶｯﾀﾖ｣",
+      "en": "\"I didn't hear any sounds at all.\""
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢ｿｳｶ･･･｣",
+      "en": "\"I see...\""
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "ﾓｼｶｽﾙﾄ､死体ｦ運び出ｼﾀ犯人ﾊ",
+      "en": "Perhaps the culprit who carried"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "ｿﾉ時ｽぐ側ﾆｲﾀﾉｶﾓｼﾚﾅｲﾝ",
+      "en": "the body was right nearby"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "だｹど･･･｡",
+      "en": "at that moment..."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "･･･ﾏどｶﾁｬﾝﾉ安全ﾉﾀﾒﾆﾊ､誰ｶ",
+      "en": "...For Madoka-chan's safety, I'm glad"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "ｲﾀﾄｼﾃﾓ気付ｶﾅｸﾃﾖｶｯﾀﾅ｡",
+      "en": "she didn't notice even if someone was."
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢ｿﾉ､陣堂先生ﾆ会ｳ前ﾄｶ",
+      "en": "\"Did you meet anyone else before"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "後ﾄｶﾆﾈ､他ﾆ誰ｶﾆ会ﾜﾅｶｯﾀ?｣",
+      "en": "or after you met Dr. Jindo?\""
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢ｳｳﾝ､誰ﾓ｡",
+      "en": "\"Nope, no one."
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "･･･他ﾉ人ﾆ会ｯﾀﾗ怒ﾗﾚﾁｬｳﾖ｣",
+      "en": "...If I met others, I'd get scolded.\""
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢ｿｳｶ､ｿｳだﾈ｡",
+      "en": "\"I see, that's right."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "直接会ﾜﾅｸﾃﾓ､見ｶｹﾀﾘﾓ",
+      "en": "Even if you didn't meet directly,"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "ｼﾅｶｯﾀ?｣",
+      "en": "did you see anyone?\""
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "｢ﾝﾄ<w>･<w>･<w>･<w>ｳｳﾝ､見ﾅｶｯﾀ｣",
+      "en": "\"Mm... Nope, didn't see anyone.\""
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "｢ｿｳ････ﾝ?",
+      "en": "\"I see... Hm?"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､ｺﾉ前以外ﾆﾓ夜中ﾆ",
+      "en": "Have you met Dr. Jindo in the middle"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "陣堂先生ﾆ会ｯﾀｺﾄｱﾙﾉ?｣",
+      "en": "of the night other than this time?\""
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "他ﾆ人ﾆﾊ見ﾂｶｯﾀﾗ怒ﾗﾚﾙ･･･ﾄ",
+      "en": "She said she'd get scolded if others found"
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "言ｳﾉﾆ､陣堂ﾆﾊ声ﾏで掛ｹﾃｲﾙ｡",
+      "en": "her, yet she even spoke to Jindo."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ｿﾚﾊ陣堂ﾊ怒ﾗﾅｲﾄ知ｯﾃｲﾀｯﾃ",
+      "en": "That must mean she knew Jindo wouldn't"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "事ﾅﾝじｬ･･･｡",
+      "en": "scold her..."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "｢ｱ･･･ｴｯﾄﾈｪ､",
+      "en": "\"Ah... Um, well,"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "前ﾆ見ﾂｶｯﾁｬｯﾀﾝだｹど･･｣",
+      "en": "he found me before, but...\""
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ言ｲﾆｸｿｳﾆ首ｦｽｸﾒﾃ",
+      "en": "Madoka-chan shrank her neck"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "俺ｦ見上げﾙ｡",
+      "en": "hesitantly and looked up at me."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢･･･ﾓｼｶｼﾃ､内緒ﾅﾉ?｣",
+      "en": "\"...Is it a secret?\""
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"...-\"..."
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"...-\"..."
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "｢警察ﾉ人ﾆﾓ聞ｶﾚﾙ?｣",
+      "en": "\"Will the police officers ask too?\""
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "｢ｳﾝ､多分ﾈ｣",
+      "en": "\"Yeah, probably.\""
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢言ﾜﾅｲﾄ､怒ﾗﾚﾙ?｣",
+      "en": "\"Will I get scolded if I don't tell?\""
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "｢ｳｰﾝ､警察ﾉ人達が",
+      "en": "\"Mmm, the police officers"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "困ｯﾁｬｳだﾛｳｶﾗﾈ･･･｣",
+      "en": "would be troubled, so...\""
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"...-\"..."
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"...-\"..."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>ﾝﾄﾈ｣",
+      "en": "\"...Well, um.\""
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "ｶﾅﾘ迷ｯﾀｱげｸ､決心ｼﾀﾗｼｸ",
+      "en": "After hesitating a good deal, Madoka-chan"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ口ｦ開ｲﾀ｡",
+      "en": "seemed to make up her mind and opened up."
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "｢本当ﾊﾈ､内緒ﾆｼﾄｸ代ﾜﾘﾆ",
+      "en": "\"Actually, we promised that she wouldn't"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "ﾏどｶﾓ言ﾜﾅｲｯﾃ約束だｯﾀﾉ｣",
+      "en": "tell if I kept it a secret.\""
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢陣堂先生ﾄ?｣",
+      "en": "\"With Dr. Jindo?\""
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･････｣",
+      "en": "\"Yeah.........\""
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢ﾁｮｯﾄ前ﾆﾓ､夜中ﾆ",
+      "en": "\"A little while ago, when I went"
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "ジュース買ｲﾆ行ｯﾀ時会ｯﾀｺﾄ｣",
+      "en": "to buy juice in the night, I met him.\""
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "｢･･･陣堂先生ﾊ､ｿﾉ時会ｯﾀｺﾄ",
+      "en": "\"...Did Dr. Jindo tell you to keep"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "内緒ﾆｼﾃｸﾚｯﾃ言ｯﾀﾉ?｣",
+      "en": "meeting him a secret then?\""
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾅﾝｶﾈ､先生ﾓ見ﾂｶﾙﾄ",
+      "en": "\"Yeah, he said he'd get scolded"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "叱ﾗﾚﾁｬｳﾝだｯﾃ｣",
+      "en": "if he was found out too.\""
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "｢誰ﾆ?｣",
+      "en": "\"By who?\""
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ﾜｶﾝﾅｲ｡",
+      "en": "\"...Dunno."
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "婦長ｻﾝﾄｶｶﾅｧ｣",
+      "en": "The head nurse, maybe?\""
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "ｿﾚﾊﾏどｶﾁｬﾝﾉ場合ﾉﾖｳﾅ気が",
+      "en": "That sounds more like something"
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "ｽﾙｹど･･･｡",
+      "en": "for Madoka-chan, but..."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "でﾓ陣堂先生が見ﾂｶｯﾁｬﾏずｲ事ｦ",
+      "en": "Though if Dr. Jindo was doing something"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "ｼﾃﾀﾅﾗ､{叱/ｼｶ}ﾙｶﾓﾅ､ｱﾉ婦長ﾅﾗ｡",
+      "en": "wrong, that nurse might scold him."
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "｢ｿﾚ､どｺで会ｯﾀﾉｶﾅ｣",
+      "en": "\"Where did you meet him?\""
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "｢2階ﾉ廊下ﾆｲﾀﾖ｡",
+      "en": "\"He was in the 2nd floor hallway."
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "ﾏどｶ階段上ｯﾃﾀﾗ､廊下ﾆｲﾀﾉ｣",
+      "en": "When I went up the stairs, he was there.\""
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢中央廊下?｣",
+      "en": "\"Central hallway?\""
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｿｳ｡",
+      "en": "\"Yup, exactly."
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "ﾏどｶ見ﾃびｯｸﾘｼﾃﾈ､",
+      "en": "I was surprised when I saw him,"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "ｵばｹｶﾄ思ｯﾀｯﾃ言ｯﾃﾀ｣",
+      "en": "and said I thought he was a ghost.\""
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "｢･･･びｯｸﾘｼﾃ･･･｣",
+      "en": "\"...Surprised...\""
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "何ｦｼﾃﾀﾝだﾛｳ､陣堂ﾊ･･･｡",
+      "en": "What on earth was Jindo doing...?"
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "真夜中ﾆｳﾛﾂｲﾃﾀｯﾃ､夜勤ｶ何ｶ",
+      "en": "Wandering around in the middle of the night"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "だｯﾀﾗ口止ﾒｽﾙ必要ﾊﾅｲだﾛｳ｡",
+      "en": "wouldn't require secrecy if it was a shift."
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ｿﾉ場ﾆｲﾀ事がバレﾀﾗﾏずｲ理由が",
+      "en": "I can only think there was a bad reason"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "ｱｯﾀﾄｼｶ思ｴﾅｲｹど･･･｡",
+      "en": "for being caught there..."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢ﾈｴ､ｵﾆｲﾁｬﾝ｣",
+      "en": "\"Hey, Big Brother.\""
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "｢ｱ､ｳﾝ? ﾅﾆ?｣",
+      "en": "\"Ah, yeah? What?\""
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝ､",
+      "en": "\"Is it still no good"
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "ﾏだ包帯取ｯﾁｬだﾒﾅﾉ?｣",
+      "en": "to take Lou's bandage off?\""
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢ｱｱ､包帯ｶ･･･｣",
+      "en": "\"Ah, the bandage...\""
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば､成美ｻﾝﾆ右目ﾊ手ﾆ入ﾘｿｳｶ",
+      "en": "Come to think of it, I need to go ask"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "聞ｷﾆ行ｶﾅｷｬ･･･｡",
+      "en": "Narumi if I can get his right eye..."
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "（････右目･･･）",
+      "en": "(...The right eye...)"
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "――ｿｳだ･･･｡",
+      "en": "――That's right..."
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "ルークﾉ右目が失ｸﾅｯﾀ時､最後ﾆ持ｯﾃ",
+      "en": "When Lou lost his right eye, Dr. Jindo"
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "ﾀﾉﾓ陣堂先生だｯﾀﾊずだ･･･｡",
+      "en": "was supposed to be the last one holding it..."
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "（でﾓ階段ｶﾗ落ﾁﾀ陣堂ﾉ",
+      "en": "(But Lou wasn't near Jindo"
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "側ﾆﾊルークﾊｲﾅｶｯﾀ･･･）",
+      "en": "when he fell from the stairs...)"
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "どｺｶで陣堂ﾉ手ｦ離ﾚﾃ､ｿｼﾃ右目ﾓ",
+      "en": "He must have dropped it somewhere,"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "失ﾜﾚﾀﾝだ｡",
+      "en": "and lost the right eye too."
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "･････どｺで･･･?",
+      "en": ".....Where...?"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "｢どｳｼﾀﾉ?｣",
+      "en": "\"What's wrong?\""
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "｢ｱ､ｲﾔ･･･ﾅﾝでﾓﾅｲﾖ｣",
+      "en": "\"Ah, no... It's nothing.\""
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "ルークﾉ{紛失/ﾌﾝｼﾂ}が､何ﾆどｳ{絡/ｶﾗ}ﾝでﾙﾉｶﾊ",
+      "en": "I don't know how Lou's missing piece"
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲｹど･･･｡",
+      "en": "ties into all this, but..."
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず右目ﾓ治ｻﾅｷｬｲｹﾅｲｼ､",
+      "en": "I need to fix his right eye anyway, so"
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "貸ｼﾃﾓﾗｵｳｶ｡",
+      "en": "I might as well borrow him."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "｢･･･ﾓｳ一度､熊ﾉｵ医者ｻﾝﾆ",
+      "en": "\"...Let's have the bear doctor"
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "診察ｼﾃﾓﾗｯﾃ来ﾖｳｶ｡",
+      "en": "examine him once more."
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ連ﾚﾃｯﾃｲｲｶﾅ?｣",
+      "en": "Can I take Lou with me?\""
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "｢今度ﾊﾁｮｯﾄ･･･",
+      "en": "\"This time it might take a little"
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "治療ﾆ時間がｶｶﾙｶﾓｼﾚﾅｲﾝ",
+      "en": "longer for the treatment, but...\""
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "だｹど･･･｣",
+      "en": "\"Yeah, sure!"
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ｲｲﾖ!",
+      "en": "Don't worry, Madoka won't cry.\""
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "だｲじｮｰぶ､ﾏどｶ泣ｶﾅｲﾖ｣",
+      "en": "\"...Thank you."
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "｢･･･ｱﾘがﾄｳ｡",
+      "en": "I'll make sure to bring him back"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "治ｯﾀﾗ必ず､連ﾚﾃ帰ｯﾃｷﾃ",
+      "en": "once he's all fixed up.\""
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "ｱげﾙｶﾗﾈ｣",
+      "en": "\"Okay!"
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢ﾊｰｲ!",
+      "en": "Hope his bandage comes off soon, Lou.\""
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "早ｸ包帯取ﾚﾙﾄｲｲﾈｰ､ﾙｰｸﾝ｣",
+      "en": "Madoka-chan happily handed Lou over."
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ､喜ﾝでルークｦ差ｼ出ｼﾃ",
+      "en": "Seeing that innocent smile..."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "ｸﾚﾀ｡",
+      "en": "(...I sure hope Lou has nothing to do"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "ｿﾉ､無邪気ﾅ笑顔ｦ見ﾃｲﾙﾄ･･･｡",
+      "en": "with such a gruesome incident...)"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "（･･･ｺﾝﾅ{酷/ﾋど}ｲ事件ﾆﾅﾝﾃ､",
+      "en": "...I couldn't help but think that."
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "関係ﾅｲﾄｲｲﾉﾆﾅ､ルーク）",
+      "en": "Not wanting to tire her out with a long talk,"
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "･･･ｿｳ思ﾜずﾆﾊ､ｲﾗﾚﾅｶｯﾀ｡",
+      "en": "I borrowed Lou and left Madoka-chan's room."
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "ｱﾏﾘ長話ｦｼﾃ疲ﾚｻｾﾃﾓｲｹﾅｲﾉで､",
+      "en": "(Let's go to Teppei's...)"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "ルークｦ借ﾘﾃﾏどｶﾁｬﾝﾉ部屋ｦ出ﾀ｡",
+      "en": "\"Welcome backー\""
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "（哲平ﾝﾄｺ行ｺｳ･･･）",
+      "en": "\"Don't say it so loud!"
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "｢ｵｯｶｴﾘｰ｣",
+      "en": "...We're sneaking in here without permission.\""
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "｢でｶｲ声で言ｳﾅｯ!",
+      "en": "Fortunately, Tomino-san's bed still had"
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "･･･一応無断で入ﾘ込ﾝでﾝだｶﾗ｣",
+      "en": "the curtain drawn."
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "幸ｲ､富野ｻﾝﾉベッドﾊカーテンが",
+      "en": "He seemed to be away for tests or something."
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "引ｶﾚﾀﾏﾏだｯﾀ｡",
+      "en": "\"My bad, my bad."
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "どｳﾔﾗ検査ｶ何ｶで不在ﾗｼｲ｡",
+      "en": "Oh, you went to Madoka-chan's?\""
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "｢ごﾒﾝごﾒﾝ｡",
+      "en": "He asked, spotting Lou in my hand."
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "ｱｱ､ﾏどｶﾁｬﾝﾄｺ行ｯﾃﾀﾝｶ｣",
+      "en": "Saying yes, I sat on the chair beside"
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "手ﾆ持ｯﾀルークｦ見ﾃ言ｳ｡",
+      "en": "the bed and he asked eagerly."
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "ｿｳだ､ﾄ言ｲﾅがﾗベッドﾉ横ﾉ椅子ﾆ",
+      "en": "\"I've been waiting, man. Something happened, right?"
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "腰ｦ下ﾛｽﾄ待ﾁｶﾈﾀﾖｳﾆ聞ｲﾃｸﾙ｡",
+      "en": "The nurses and docs are all weirdly tense.\""
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢待ｯﾃﾀﾝﾔでｰ､ﾅﾝｶｱｯﾀﾝﾔﾛ?",
+      "en": "\"...Yeah, Jindo was found.\""
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "ナースﾓセンセﾓ異様ﾆ殺気立ｯﾄｫで｣",
+      "en": "The moment I said it, I vividly recalled"
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "｢･･･ｱｱ､陣堂が見ﾂｶｯﾀ｣",
+      "en": "what I saw..."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "言ｯﾀ瞬間､思ｲｯｷﾘ見ﾀ物ｦ思ｲ出ｼﾃ",
+      "en": "\"W-Why are you suddenly turning pale?\""
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ･･･｡",
+      "en": "\"I was the one who found him..."
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "｢ﾅ､ﾅﾝでｲｷﾅﾘ青ﾅﾙﾝﾔ?｣",
+      "en": "And the state he was in was crazy...\""
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "｢俺が見ﾂｹﾁｬｯﾀﾝだﾖ･･･｡",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ､ｽごｲ状態ﾆﾅｯﾃﾃ･･･｣",
+      "en": "I explained how I went to the back of the hallway"
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "｢ﾍ?｣",
+      "en": "where Jindo vanished last night and entered the OR."
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴず､{夕/ﾕｳ}べ陣堂が消ｴﾀ廊下ﾉ奥ﾍ",
+      "en": "\"...Kyo-chan,"
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "行ｯﾃﾐﾃ､手術室ﾆ入ﾘ込ﾝだ所ﾏで話ｽ｡",
+      "en": "you're normally straight-laced, but when it's"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "｢･･･恭ﾁｬﾝ､",
+      "en": "investigating you go all out without mercy.\""
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "普段真面目ﾔﾉﾆ調査ﾆﾅﾙﾄ",
+      "en": "\"Curiosity has always been a detective's"
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "ｲｷﾅﾘ{容赦/ﾖｳｼｬ}ﾅｲﾖﾅｰ｣",
+      "en": "greatest weapon and flaw.\""
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "｢{古来/ｺﾗｲ}ｶﾗ好奇心ﾊ",
+      "en": "\"Must be written in our genes."
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "探偵最大ﾉ武器で､欠点ﾅﾝだﾖ｣",
+      "en": "So, Jindo was in there?\""
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢ｷｯﾄ遺伝子ﾆ書ｲﾃｱﾙﾝﾔﾅ｡",
+      "en": "\"Yeah...\""
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "ﾎﾝで､ｿｺﾆ陣堂ｵｯﾀﾝｶ｣",
+      "en": "\"Wasn't it a normal corpse?\""
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "｢ｳﾝ･････｣",
+      "en": "\"...It was straight out of a splatter film.\""
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "｢ﾏﾄﾓﾅ死体ﾔﾅｶｯﾀﾝ?｣",
+      "en": "\".........In the operating room?\""
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢･･･スプラッタだｯﾀ｣",
+      "en": "\"In the operating room.\""
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "｢･････････手術室で?｣",
+      "en": "\"...Please don't ask for specifics."
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢手術室で｣",
+      "en": "If you don't want me to puke here.\""
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "｢･･･頼ﾑｶﾗ具体的ﾆ聞ｸﾅﾖ｡",
+      "en": "\"I'll pass."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "ｺｺで吐ｶﾅｲで欲ｼｲﾅﾗ｣",
+      "en": "Just that complexion makes me feel faint.\""
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "｢{遠慮/ｴﾝﾘｮ}ｼﾄｸﾜ｡",
+      "en": "My face must look pretty terrible."
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "ｿﾉ顔色だｹで貧血起ｺｼｿｳﾔ｣",
+      "en": "I'm pale enough for anyone to guess"
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "相当ｽごｲ顔色ﾆﾅｯﾃﾙﾗｼｲ｡",
+      "en": "what kind of state it was in."
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "どｳｲｳ状態だｯﾀｶ､想像がﾂｸｸﾗｲ",
+      "en": "\"Judging by that look, lunch...\""
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "ﾆﾊ真ｯ青ﾅﾝだﾛｳﾅ｡",
+      "en": "\"No way.\""
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "｢ｿﾉ様子じｬ､昼飯･･･｣",
+      "en": "If I ate now, I'd never keep it down."
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "｢無理｣",
+      "en": "It would definitely all go to waste..."
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "今食ｯﾀﾗ､消化出来ﾙ自信ﾅｲ｡",
+      "en": "\"Looks like it."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "確実ﾆ全部無駄ﾆﾅﾙﾆ違ｲﾅｲ･･･｡",
+      "en": "It's almost noon, though.\""
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "｢ﾐﾀｲﾔﾅ｡",
+      "en": "\"Is it already that time? ...I really"
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ昼ﾔｹど｣",
+      "en": "need to get back and show my face"
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "｢ﾓｳｿﾝﾅ時間ｶｧ｡",
+      "en": "at the office.\""
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "･･･一度事務所ﾆ顔出ｼﾆ",
+      "en": "Come to think of it, today's the deadline"
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "帰ﾗﾅｲﾄﾏずｲﾖﾅｧ｣",
+      "en": "for that request."
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば､例ﾉ依頼ﾉ{締/ｼ}ﾒ切ﾘﾓ今日だ｡",
+      "en": "I really need to head back."
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "一度戻ﾗﾅｲﾄ､ﾏずｲﾅｺﾚﾊ｡",
+      "en": "\"So, are you going home today?"
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "｢ﾎﾅ､今日ﾊ帰ﾙ?",
+      "en": "You haven't slept, Kyo-chan.\""
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "寝ﾃﾅｲﾝﾔﾛ､恭ﾁｬﾝ｣",
+      "en": "\"I haven't slept, and my back hurts."
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "｢寝ﾃﾅｲｼ､腰ﾓ痛ｲ｡",
+      "en": "Sitting in a weird spot all night will do that.\""
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "変ﾅﾄｺﾆ一晩中座ｯﾃﾀｶﾗﾅ｣",
+      "en": "\"See you tomorrow, then."
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "｢じｬｱﾏﾀ明日ﾔﾅ｡",
+      "en": "You better fix that complexion, strangers"
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "ｿﾉ顔色治ｼﾀ方がｴｴで､",
+      "en": "will recoil at the sight of you.\""
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "知ﾗﾝ人が見ﾀﾗ{退/ﾋ}ｸﾜ｣",
+      "en": "\"...I'll do that.\""
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｽﾙﾜ｣",
+      "en": "Once I find Detective Himuro and finish"
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "氷室刑事見ﾂｹﾃ､事情ﾉ説明が済ﾝだﾗ",
+      "en": "explaining, I'll head right back..."
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "ｽぐ戻ﾛｳ･･･｡",
+      "en": "See ya, I waved at Teppei and left the room."
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "じｬｱ､ﾄ哲平ﾆ手ｦ振ｯﾃ病室ｦ出ﾀ｡",
+      "en": "\"...I thought something was writhing on"
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "｢･･･床ﾉ上ﾆﾅﾝｶ",
+      "en": "the floor, and when I looked closer,"
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "ﾉﾀｳｯﾃﾙﾅｰﾄ思ｯﾃﾖｸ見ﾀﾗ",
+      "en": "it was his guts.\""
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "腹ﾉ中身だｯﾀ｣",
+      "en": "\".........Huh?\""
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "｢･････････ﾊ?｣",
+      "en": "\"Jindo's corpse was on the operating table,"
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "｢手術台ﾉ上ﾆﾅ､陣堂ﾉ死体がｱｯﾃ",
+      "en": "his belly split open, and his small"
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "腹が裂ｲﾃｱｯﾃｻ､{小腸/ｼｮｳﾁｮｳ}だｶ{十二指腸/じｭｳﾆｼﾁｮｳ}だｶ",
+      "en": "intestine or duodenum or whatever...\""
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "ﾖｸﾜｶﾝﾅｲﾝだｹど･･･｣",
+      "en": "\"You know, like in those movies where an"
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶﾎﾗ､腹ｶﾗエイリアンﾄｶ",
+      "en": "alien bursts out of someone's stomach,"
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "飛び出ｼﾃｸﾙ映画ｱﾙだﾛ､",
+      "en": "his intestines were sprawled everywhere...\""
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "ｱﾝﾅ感じで腸が四方八方ﾆ｣",
+      "en": "\"...Um......\""
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "｢･･･ｱﾉ･･････｣",
+      "en": "\"Just spilling all over the floor...\""
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "｢腹ｶﾗ､でﾛｰﾝｯﾃ",
+      "en": "\"STOP ITー!!"
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "床ﾆｲｯぱｲ････｣",
+      "en": "You're awful, Kyo-chan! You're trying"
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "｢ﾔﾒﾃｰｯ!!",
+      "en": "to drag me down with youー!!\""
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "恭ﾁｬﾝﾋでｴｯ､道連ﾚ作ﾛｳﾄ",
+      "en": "\"Well, Teppei, you asked.\""
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "ｼﾃﾙﾔﾛｰｯ!!｣",
+      "en": "\"Who asked you to teach me with"
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "｢だｯﾃ､哲平が聞ｸｶﾗ｣",
+      "en": "such specific imagery...?"
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "｢誰がｿｺﾏで具体的ﾆ",
+      "en": "Now I can't eat lunch...\""
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "想像出来ﾙﾎど教ｴｯﾁｭｰﾀ･･･｡",
+      "en": "\"I don't think I'll be able to eat"
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "オレ昼飯食ｴﾝﾔﾝｹ･･･｣",
+      "en": "yakiniku for a while either...\""
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "｢俺ﾅﾝｶ当分焼肉ﾆﾓ",
+      "en": "\"I told you to stop!"
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "行ｹｿｳﾆ････｣",
+      "en": "I was hungry until a second ago,"
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "｢ﾔﾒﾚｯﾁｭｰﾆ!",
+      "en": "now my appetite is totally gone...\""
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "ｻｯｷﾏで腹ﾍｯﾃﾀﾉﾆ､",
+      "en": "\"Me too. If I ate now, something"
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "一気ﾆ食欲ｳｾﾀﾜ･･･｣",
+      "en": "bad would definitely happen.\""
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "｢俺ﾓだﾖ､今食ｯﾀﾗ",
+      "en": "\"Man, is it noon already...?"
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "絶対ﾋどｲ目ﾆｱｲｿｳだ｣",
+      "en": "I really need to get back and show my face"
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "｢ｹど､ﾓｳ昼ｶｱ･･･",
+      "en": "at the office.\""
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "一度事務所ﾆ顔出ｼﾆ",
+      "en": "Come to think of it, today's the deadline"
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "帰ﾗﾅｲﾄﾏずｲﾖﾅｧ｣",
+      "en": "for that request."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば､例ﾉ依頼ﾉ{締/ｼ}ﾒ切ﾘﾓ今日だ｡",
+      "en": "I really need to head back."
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "一度戻ﾗﾅｲﾄ､ﾏずｲﾅｺﾚﾊ｡",
+      "en": "\"So, are you going home today?"
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "｢ﾎﾅ､今日ﾊ帰ﾙ?",
+      "en": "You haven't slept, Kyo-chan.\""
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "寝ﾃﾅｲﾝﾔﾛ､恭ﾁｬﾝ｣",
+      "en": "\"I haven't slept, and my back hurts."
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "｢寝ﾃﾅｲｼ､腰ﾓ痛ｲ｡",
+      "en": "Sitting in a weird spot all night will do that.\""
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "変ﾅﾄｺﾆ一晩中座ｯﾃﾀｶﾗﾅ｣",
+      "en": "\"See you tomorrow, then."
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "｢じｬｱﾏﾀ明日ﾔﾅ｡",
+      "en": "You better fix that complexion, strangers"
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "ｿﾉ顔色治ｼﾀ方がｴｴで､",
+      "en": "will recoil at the sight of you.\""
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "知ﾗﾝ人が見ﾀﾗ{退/ﾋ}ｸﾜ｣",
+      "en": "\"...I'll do that.\""
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "｢･･･ｿｳｽﾙﾜ｣",
+      "en": "Once I find Detective Himuro and finish"
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "氷室刑事見ﾂｹﾃ､事情ﾉ説明が済ﾝだﾗ",
+      "en": "explaining, I'll head right back..."
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "ｽぐ戻ﾛｳ･･･｡",
+      "en": "See ya, I waved at Teppei and left the room."
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "じｬｱ､ﾄ哲平ﾆ手ｦ振ｯﾃ病室ｦ出ﾀ｡",
+      "en": "I waved goodbye to Teppei"
+    }
+  ]
+}

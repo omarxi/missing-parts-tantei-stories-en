@@ -1,0 +1,2441 @@
+{
+  "source": "STS3.DAT/s3_ryota2b_1.to",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･柏木邸ﾆｵｯﾀ",
+      "en": "- Was at the Kashiwagi Residence"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･柏木邸ﾆｵﾗﾝｶｯﾀ",
+      "en": "- Wasn't at the Kashiwagi Residence"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･青島ﾆﾂｲﾃ",
+      "en": "- About Aoshima"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･渡瀬ﾆﾂｲﾃ",
+      "en": "- About Watase"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･密輸ルートﾆﾂｲﾃ",
+      "en": "- About the smuggling route"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･密輸品ﾆﾂｲﾃ",
+      "en": "- About the smuggled goods"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･ナイフ所持者ﾉ力ﾆﾂｲﾃ",
+      "en": "- About the knife owner's power"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･白虎会ﾉ見解ﾆﾂｲﾃ",
+      "en": "- About the Byakokai's view"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "｢ｵｵ､戻ｯﾃｵｯﾀﾉｶﾈ",
+      "en": "Oh, you're back, Magami-kun?"
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "真神ｸﾝ｣",
+      "en": "Magami."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｵ邪魔ｼﾃﾏｽ｣",
+      "en": "Yes, sorry to intrude."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "｢ﾅﾆ､自分ﾉ家だﾄ思ｯﾃ",
+      "en": "Nonsense, feel right at home."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "{遠慮/ｴﾝﾘｮ}ｽﾙ事ﾊﾅｲﾖ･･･",
+      "en": "No need to be shy."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "ｿｳだ､食事ﾊｽﾝだｶﾈ?｣",
+      "en": "Say, have you eaten yet?"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "｢ｲｴ､ﾏだでｽ｣",
+      "en": "No, not yet."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢ｿｳｶ｡",
+      "en": "I see."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ﾓｳｽぐ出来ﾙだﾛｳｶﾗ",
+      "en": "It'll be ready soon, so"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "一緒ﾆ食べﾃ行ｷﾅｻｲ｣",
+      "en": "stay and eat with us."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｡",
+      "en": "Oh, alright."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "ごﾁｿｳﾆﾅﾘﾏｽ｣",
+      "en": "Thank you for the meal."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "話ｼﾃｲﾙﾄ､通ｲﾉｵ手伝ｲｻﾝがｵ茶ｦ",
+      "en": "As we spoke, the part-time housekeeper brought us tea."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "持ｯﾃｷﾃｸﾚﾀ｡",
+      "en": "He brought it for me."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢ﾄｺﾛでﾅ､真神ｸﾝ｣",
+      "en": "By the way, Magami-kun."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "ｵ手伝ｲｻﾝが去ｯﾀﾄｺﾛで､ご隠居が",
+      "en": "Once the housekeeper left, the old man spoke up again."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "改ﾒﾃ口ｦ開ｸ｡",
+      "en": "He opens his mouth again."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾅﾝでｼｮｳ?｣",
+      "en": "Yes, what is it?"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "｢例ﾉペーパーナイフﾉ事･･･",
+      "en": "About that paper knife..."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ﾓｳ知ｯﾃｵﾙｶﾈ｣",
+      "en": "do you know about it yet?"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢ｴｯ?",
+      "en": "Eh?"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "何ｶﾜｶｯﾀﾝでｽｶ?｣",
+      "en": "Did you find something out?"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢ｱｱ､実ﾊﾅ･･･｡",
+      "en": "Yeah, actually..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ｱﾚﾊ青島甚六ﾉ持ﾁ物だ｣",
+      "en": "It belonged to Jinroku Aoshima."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢青島ﾉ･･･!｣",
+      "en": "Aoshima's...!"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢古ｲ知ﾘ合ｲで､ﾜｼﾄ同じｸ",
+      "en": "An old acquaintance of mine, another retiree"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ﾓｳ隠居ｼﾄﾙ奴が見ﾀ覚ｴがｱﾙﾄ",
+      "en": "like me, said he remembered seeing"
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "言ｯﾃｵｯﾀﾖ｣",
+      "en": "it."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "青島組ﾉ､組長ﾉ物だｯﾀﾉｶ･･･｡",
+      "en": "It belonged to the boss of the Aoshima clan..."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "ｿﾚｦどｳｼﾃ亮太が持ｯﾃｲﾀﾝだﾛｳ｡",
+      "en": "Why on earth did Ryota have it?"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ､価値ﾉｱﾙ品",
+      "en": "Is it really that valuable"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｶｱﾚﾊ?｣",
+      "en": "an item?"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢ｿｳだﾅ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "{骨董/ｺｯﾄｳ}価値ﾖﾘ別ﾉ意味がｱｯﾀ",
+      "en": "It seems to carry a different kind"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾖｳでﾅ｣",
+      "en": "of meaning beyond antique value."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢別ﾉ?｣",
+      "en": "Different?"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢青島甚六ﾊ､密輸でｱｿｺﾏで",
+      "en": "There's a rumor Jinroku Aoshima rose"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ﾉｼ上がｯﾀﾄｲｳ噂がｱﾙﾝだが､",
+      "en": "to power through smuggling, and"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "ｿﾚﾊｵｿﾗｸ本当だ｣",
+      "en": "that's probably true."
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "｢ｿｼﾃｱﾉナイフﾊ､",
+      "en": "And that knife is said to be"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ｿﾉルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証でｱﾙ",
+      "en": "the proof of whoever controls"
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ﾗｼｲﾉだ｣",
+      "en": "that smuggling route."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢密輸ﾉ､ルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}･･･｣",
+      "en": "The controller of the smuggling route..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢持ｯﾃｲﾚば､組織が抱ｴﾙ",
+      "en": "Holding it means you can take"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "密輸取引ﾉ権利ｦ一手ﾆ握ﾚﾙﾄｲｳ",
+      "en": "total control of the organization's"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "シロモノだｯﾀﾜｹだ｣",
+      "en": "smuggling operations."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ｿﾚが､ｱﾉナイフﾉ価値･･･｡",
+      "en": "So that was the knife's true value..."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "裏サイトで見ﾂｹﾀ300万円ﾄｲｳ買値ﾊ､",
+      "en": "The three million yen price tag on the dark web"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "破格だﾄ思ｯﾀｹど･･･｡",
+      "en": "seemed outrageous, but..."
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ｿﾉ程度吐ｷだｼﾀﾄｺﾛで､十分ﾆ取ﾘ",
+      "en": "It was an item easily worth coughing up"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "返ｾﾙﾎどﾉ品だｯﾀﾉだ｡",
+      "en": "that much to get back."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢ﾏｱ､他ﾆﾊﾜｼﾆﾜｶﾙﾉﾊ",
+      "en": "Well, that's all I know"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "ｺｯﾁﾉ世界ﾉ話だｹだがﾅ｣",
+      "en": "about this side of the world."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢他ﾆ何ｶ聞ｲﾃｵｷﾀｲ事が",
+      "en": "If there's anything else you want to ask,"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ｱﾙﾅﾗ力ﾆﾅﾛｳ｣",
+      "en": "I'll lend you a hand."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢本当でｽｶ?",
+      "en": "Really?"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "助ｶﾘﾏｽ｣",
+      "en": "That's a huge help."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ﾀだｼ､ﾜｼﾆﾓｲﾛｲﾛﾄ",
+      "en": "Though I've got various ties myself,"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ｼがﾗﾐがｱﾙﾝで1ﾂだｹﾅ｣",
+      "en": "so just one thing, alright?"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, okay."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､俺達ﾉ調査ﾉﾀﾒﾆ情報ｦ出ｼﾃ",
+      "en": "Could it be he managed to get permission to share information"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "ｲｲﾄｲｳ約束でﾓ取ﾘ付ｹﾃｸﾚﾀﾉｶﾅ｡",
+      "en": "to help with our investigation? If so, I better not waste it..."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "だｯﾀﾗ無駄ﾆｼﾅｲﾖｳﾆｼﾅｲﾄ･･･",
+      "en": "Then we must not let it go to waste..."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢ｴｯ?",
+      "en": "Eh?"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "何ｶﾜｶｯﾀﾝでｽｶ?｣",
+      "en": "Did you find something out?"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｱｱ､実ﾊﾅ･･･｡",
+      "en": "Yeah, actually..."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ｱﾚﾊ青島甚六ﾉ持ﾁ物だ｣",
+      "en": "It belonged to Jinroku Aoshima."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "｢ｱ･･ﾔｯぱﾘ･･･｣",
+      "en": "Ah... I knew it..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢ﾎｳ､調べﾃｷﾀｶﾈ｣",
+      "en": "Ho, you actually looked into it?"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢諏訪ｻﾝﾉ所で見ｾﾃﾓﾗｯﾀ",
+      "en": "I saw it in a magazine Suwa-san"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "雑誌ﾆ写ｯﾃﾀﾝでｽｹど･･･｣",
+      "en": "showed me, but..."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "青島ﾄ一緒ﾆ写ｯﾃｲﾀペン立ﾃﾆ､",
+      "en": "I explain that the knife was in the pen stand"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ｱﾉナイフがｱｯﾀﾄ説明ｽﾙ｡",
+      "en": "alongside Aoshima."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "｢ｿｳｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢ｺﾁﾗでﾓﾅ､古ｲ知ﾘ合ｲで",
+      "en": "An old acquaintance of mine,"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "ﾜｼﾄ同じｸﾓｳ隠居ｼﾄﾙ奴が見ﾀ覚ｴが",
+      "en": "another retiree like me here, said he"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "ｱﾙﾄ言ｯﾃｵｯﾀﾖ｣",
+      "en": "remembered seeing it."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ青島甚六ﾉ物だｯﾀﾉｶ｡",
+      "en": "So it really did belong to Jinroku Aoshima."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "ｹど､ｿﾚｦどｳｼﾃ亮太が･･･",
+      "en": "Then why did Ryota have it...?"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ､価値ﾉｱﾙ品",
+      "en": "Is it really that valuable"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｶｱﾚﾊ?｣",
+      "en": "an item?"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢ｿｳだﾅ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "{骨董/ｺｯﾄｳ}価値ﾖﾘ別ﾉ意味がｱｯﾀ",
+      "en": "It seems to carry a different kind"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ﾖｳでﾅ｣",
+      "en": "of meaning beyond antique value."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "｢別ﾉ?｣",
+      "en": "Different?"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "｢青島甚六ﾊ､密輸でｱｿｺﾏで",
+      "en": "There's a rumor Jinroku Aoshima rose"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ﾉｼ上がｯﾀﾄｲｳ噂がｱﾙﾝだが､",
+      "en": "to power through smuggling, and"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "ｿﾚﾊｵｿﾗｸ本当だ｣",
+      "en": "that's probably true."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢ｿｼﾃｱﾉナイフﾊ､",
+      "en": "And that knife is said to be"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ｿﾉルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証でｱﾙ",
+      "en": "the proof of whoever controls"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ﾗｼｲﾉだ｣",
+      "en": "that smuggling route."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢密輸ﾉ､ルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}･･･｣",
+      "en": "The controller of the smuggling route..."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢持ｯﾃｲﾚば､組織が抱ｴﾙ",
+      "en": "Holding it means you can take"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "密輸取引ﾉ権利ｦ一手ﾆ握ﾚﾙﾄｲｳ",
+      "en": "total control of the organization's"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "シロモノだｯﾀﾜｹだ｣",
+      "en": "smuggling operations."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "ｿﾚが､ｱﾉナイフﾉ価値･･･｡",
+      "en": "So that was the knife's true value..."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "裏サイトで見ﾂｹﾀ300万円ﾄｲｳ買値ﾊ､",
+      "en": "The three million yen price tag on the dark web"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "破格だﾄ思ｯﾀｹど･･･｡",
+      "en": "seemed outrageous, but..."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ｿﾉ程度吐ｷだｼﾀﾄｺﾛで､十分ﾆ取ﾘ",
+      "en": "It was an item easily worth coughing up"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "返ｾﾙﾎどﾉ品だｯﾀﾉだ｡",
+      "en": "that much to get back."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "｢ﾏｱ､他ﾆﾊﾜｼﾆﾜｶﾙﾉﾊ",
+      "en": "Well, that's all I know"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "ｺｯﾁﾉ世界ﾉ話だｹだがﾅ｣",
+      "en": "about this side of the world."
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢他ﾆ何ｶ聞ｲﾃｵｷﾀｲ事が",
+      "en": "If there's anything else you want to ask,"
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "ｱﾙﾅﾗ力ﾆﾅﾛｳ｣",
+      "en": "I'll lend you a hand."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢本当でｽｶ?",
+      "en": "Really?"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "助ｶﾘﾏｽ｣",
+      "en": "That's a huge help."
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢ﾀだｼ､ﾜｼﾆﾓｲﾛｲﾛﾄ",
+      "en": "Though I've got various ties myself,"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ｼがﾗﾐがｱﾙﾝで1ﾂだｹﾅ｣",
+      "en": "so just one thing, alright?"
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, okay."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､俺達ﾉ調査ﾉﾀﾒﾆ情報ｦ出ｼﾃ",
+      "en": "Could it be he managed to get permission to share information"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "ｲｲﾄｲｳ約束でﾓ取ﾘ付ｹﾃｸﾚﾀﾉｶﾅ｡",
+      "en": "to help with our investigation? If so, I better not waste it..."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "だｯﾀﾗ無駄ﾆｼﾅｲﾖｳﾆｼﾅｲﾄ･･･",
+      "en": "Then we must not let it go to waste..."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ､",
+      "en": "Then please,"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "青島甚六ﾆﾂｲﾃﾓｳ少ｼ",
+      "en": "tell me a bit more about"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "詳ｼｸ教ｴﾃ下ｻｲ｣",
+      "en": "Jinroku Aoshima."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢一代で青島組ｦ",
+      "en": "He built the Aoshima clan into a massive"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "巨大ﾅ組織ﾆｼﾀだｹｱｯﾃ",
+      "en": "organization all by himself, so he"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "ｶﾅﾘﾉ{暴君/ぼｳｸﾝ}だｯﾀﾗｼｲﾅ｣",
+      "en": "was quite the tyrant, apparently."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢組ﾉ内部ﾆﾓ､反発ｽﾙ{輩/ﾔｶﾗ}ﾊ",
+      "en": "Word is that even within the clan,"
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "年々増ｴﾃｲﾀﾄｲｳ噂だ｣",
+      "en": "defiant voices were growing year by year."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｳﾝ･･･特ﾆ､",
+      "en": "Yeah... Especially ever since"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "忠犬ﾄ呼ばﾚﾀ中崎が",
+      "en": "Nakazaki, the so-called loyal dog,"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "{潰/ﾂぶ}ﾚﾃｶﾗﾊﾅ｣",
+      "en": "went down."
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "｢中崎が･･･｣",
+      "en": "Nakazaki..."
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "中崎組が{壊滅/ｶｲﾒﾂ}ｼﾀ原因ｯﾃ哲平ﾄご隠居だﾖ",
+      "en": "The reason the Nakazaki clan collapsed was Teppei and the old man,"
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ﾅｧ･･･｡",
+      "en": "right...?"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "でﾓ､死ﾝでﾙﾉﾊ青島本人ﾄ側近ﾉ渡瀬だｼ",
+      "en": "Still, the ones who died were Aoshima and his close aide Watase,"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "第一ｿﾉ報復が今頃ｯﾃﾉﾊ変だﾖﾅ･･･｡",
+      "en": "so waiting this long for retaliation is weird..."
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "｢じｬｱ､ドブ川で死ﾝだ",
+      "en": "Then, could you tell me about Watase,"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "青島ﾉ側近ﾉ渡瀬ﾉ事ｦ･･･｣",
+      "en": "Aoshima's close aide who died in the ditch...?"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢青島ﾉ右腕ﾄ言ﾜﾚﾄｯﾀ男だﾅ｡",
+      "en": "He was known as Aoshima's right-hand man."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ｵｿﾗｸ青島本人以外で組ﾉ内情ｦ",
+      "en": "Watase was probably the only one besides Aoshima himself"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ｽべﾃ{把握/ﾊｱｸ}ｼﾃｲﾀﾉﾊ渡瀬だｹだﾛｳ｣",
+      "en": "who grasped everything about the clan's inner workings."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ重要ﾅ幹部だｯﾀﾝでｽﾈ｣",
+      "en": "He was that important of an executive?"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢ｳﾝ､密輸だﾉ何だﾉﾄ言ｳ",
+      "en": "Yeah, among all the shady dealings"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "裏でﾔｯﾄﾙ事ﾉ中ﾆﾊ､組員ﾆﾓ",
+      "en": "like smuggling, there were things kept"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "ｳｶﾂﾆ言ｴﾝ事ﾓｱｯﾀﾛｳが･･･｣",
+      "en": "from ordinary members, but..."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "｢渡瀬だｹﾊ､青島ﾆ万が一ﾉ",
+      "en": "Watase likely knew it all, so he could"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "事がｱｯﾃﾓ対応出来ﾙﾖｳﾆ",
+      "en": "handle things even if something happened"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "ｽべﾃ知ｯﾃｵｯﾀﾉでﾊﾅｲｶﾅ｣",
+      "en": "to Aoshima."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "名実ﾄﾓﾆ組ﾉナンバー2だｯﾀﾝだﾅ｡",
+      "en": "He was the true number two of the clan."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "1番ﾄ2番が立ﾃ続ｹﾆ殺ｻﾚﾀﾗ､組ﾊ相当",
+      "en": "If numbers one and two are killed back-to-back, the clan"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "混乱ｽﾙだﾛｳｹど･･･｡",
+      "en": "must be in quite the mess..."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "｢密輸ﾉルートｯﾃ､",
+      "en": "Just how large-scale"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "実際ﾊどｳｲｳ規模ﾅﾝでｼｮｳ｣",
+      "en": "are these smuggling routes anyway?"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "｢確ｶﾅ事ﾊ言ｴﾝが､",
+      "en": "Can't say for sure, but"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "ｵｿﾗｸアジア全域ﾆﾊｵﾖぶﾉでﾊ",
+      "en": "word is they likely extend across"
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "ﾅｲｶﾄｲｳ話だﾅ｣",
+      "en": "the entirety of Asia."
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ!?｣",
+      "en": "That big!?"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "ｿﾘｬｱ･･･ｿﾚが一手ﾆ{掌握/ｼｮｳｱｸ}出来ﾙﾅﾗ､",
+      "en": "If you could take total control of something like that..."
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "300万ｸﾗｲ払ｳ気ﾆﾅﾙｶﾓ･･･｡",
+      "en": "paying three million might actually make sense."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "ｲﾔ､ﾑｼﾛ安ｲｸﾗｲｶﾓｼﾚﾅｲ｡",
+      "en": "No, it might even be cheap."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "｢密輸ｯﾃ具体的ﾆﾊ",
+      "en": "What kind of goods were"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "どｳｲｳ品ｦ扱ｯﾃﾀﾝでｼｮｳ｣",
+      "en": "they smuggling, specifically?"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "｢ﾏｱ､拳銃ﾔﾗ薬ﾔﾗ･･･",
+      "en": "Well, handguns, drugs..."
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "ニュースでﾖｸ耳ﾆｽﾙﾖｳﾅ物ﾊ",
+      "en": "They probably handled all the usual suspects"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "一通ﾘ扱ｯﾄﾙだﾛｳﾅ｣",
+      "en": "you hear about on the news."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "｢ﾅﾙﾎど･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "｢ﾀだﾅ･･･青島ｦ一代で",
+      "en": "But... the commodity that allowed Aoshima"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "ｱﾚﾎどﾉ大ｷｻﾆﾉｼ上がﾗｾﾀ",
+      "en": "to grow to that size all by himself"
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "品ﾊ･･･｣",
+      "en": "was..."
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "｢･･･{人/･}{間/･}{だ/･}{ｯ/･}{ﾀ/･}ﾉでﾊﾅｲｶﾄ",
+      "en": "...rumored to be human"
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "言ﾜﾚﾃｵﾙﾝだﾖ｣",
+      "en": "beings, they say."
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "｢ｴｯ･･･!?｣",
+      "en": "Eh...!?not"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "人間ｯﾃ･･･｡",
+      "en": "Human beings...?"
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ人身売買ｯﾃ事ｶ･･･?",
+      "en": "Then does that mean human trafficking...?"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "ﾓｼｿﾉ噂が本当だｯﾀﾄｼﾃ､ｿﾚﾊ今でﾓ",
+      "en": "If that rumor is true, is it still going on"
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "行ﾜﾚﾃｲﾀﾝだﾛｳｶ･･･｡",
+      "en": "even now...?"
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "｢ｱﾉナイフｦ持ﾂ事ﾆﾖｯﾃ",
+      "en": "Just how much power can you actually gain"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "得ﾗﾚﾙ力ｯﾃ､実際ﾆﾊどﾉ程度ﾉ",
+      "en": "by possessing that knife?"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "規模ﾅﾝでｼｮｳ?｣",
+      "en": "scale, right?\""
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "｢密輸入ﾉルートｽべﾃﾉ",
+      "en": "You end up inheriting connections with"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "取引相手ﾄﾉコネクションが",
+      "en": "every single trade partner across all"
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "転がﾘ込ﾑ事ﾆﾅﾙｶﾗﾅ･･･｣",
+      "en": "smuggling routes..."
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "｢人脈的ﾆﾊ､普通ﾅﾗ数十年",
+      "en": "In terms of personal connections, a status"
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "単位で築ｷ上げﾙﾖｳﾅ地位が一瞬で",
+      "en": "that normally takes decades to build"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "手ﾆ入ﾙﾜｹだ｣",
+      "en": "is yours in an instant."
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "｢･･･ｿﾚﾊ欲ｼがﾙ奴ﾊ",
+      "en": "...Anyone who wants it"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "何ﾄｼﾃでﾓ欲ｼｲでｼｮｳﾈ｣",
+      "en": "would want it no matter what, huh."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "｢ｲﾜば､青島が人生ﾉ半分以上ｦ",
+      "en": "In a way, you're inheriting the entire"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "{費/ﾂｲ}ﾔｼﾃ発掘ｼﾀ{鉱脈/ｺｳﾐｬｸ}ｦｿｯｸﾘ",
+      "en": "mine of connections Aoshima spent half his life"
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "引ｷ継ぐﾜｹだｶﾗﾅ･･･｣",
+      "en": "digging out..."
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "犯人ﾊ､ｿﾚｦ金ﾔ暴力で奪ｵｳﾄｼﾃｲﾙ",
+      "en": "Is the culprit someone trying to seize that"
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "奴ﾅﾉｶ･･･｡",
+      "en": "through money or violence...?"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "人ｦ殺ｼﾃでﾓ手ﾆ入ﾚﾀｲﾄ思ｳ奴ﾊｲﾙ",
+      "en": "Maybe someone wanted it badly enough to kill for it, but if so,"
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "ｶﾓｼﾚﾅｲｹど､だｯﾀﾗｱﾉ見立ﾃﾆﾊ",
+      "en": "what's the point of that staged"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "何ﾉ意味が･･･?",
+      "en": "crime scene...?"
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "｢白虎会ﾉ方ﾊ､ｺﾉ事件ｦ",
+      "en": "How does the Byakokukai view"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "どｳ見ﾃﾙﾝでｽｶ?｣",
+      "en": "this incident?"
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢正直､ﾂｶﾐｶﾈﾃｲﾙﾖｳだ｡",
+      "en": "Honestly, they seem to be struggling to grasp it."
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "ﾀだ他ﾉ組織ﾄﾉ抗争でﾊﾅｸ､",
+      "en": "Though rather than a conflict with other groups,"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "内部分裂でﾊﾅｲｶﾄ思ｯﾃｲﾙﾗｼｲ｣",
+      "en": "they suspect it might be internal division."
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "｢青島組内部ﾆ犯人がｲﾙﾄ?｣",
+      "en": "You think the culprit is inside the Aoshima clan?"
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "｢ナイフﾉｾｲだﾛｳ｡",
+      "en": "Must be because of the knife."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "ｱﾚがどｳｲｳ品ｶ知ｯﾃｲﾀﾉﾊ",
+      "en": "Only people within the organization"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "組ﾉ者だｹだﾛｳｶﾗ｣",
+      "en": "would know what kind of item that is."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "｢ｱﾚｦ{廻/ﾒぐ}ｯﾃ内部で抗争が",
+      "en": "So they figure an internal conflict broke out"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "起ｺｯﾀﾝじｬﾅｲｶﾄ考ｴﾃﾙ",
+      "en": "over it, huh."
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "ﾜｹでｽﾈ｣",
+      "en": "I see.\""
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢ｿﾉﾖｳだﾅ｡",
+      "en": "Seems so."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "ﾏｱ､関ﾜﾙﾉﾊ得策でﾊﾅｲﾄ踏ﾝで",
+      "en": "Well, they've decided getting involved isn't smart"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "静観ｽﾙ気ﾉﾖｳだが･･･｣",
+      "en": "and plan to just watch from the sidelines, but..."
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "I see..."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "白虎会ﾉ方ﾊ多分､青島組が内部{崩壊/ﾎｳｶｲ}ｼﾃ",
+      "en": "The Byakokukai probably prefer seeing the Aoshima clan collapse"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "ｸﾚﾀ方が助ｶﾙｶﾗだﾛｳﾅ･･･｡",
+      "en": "from the inside anyway..."
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢･･･氷室ｻﾝｶﾗ･･･｡",
+      "en": "...From Himuro-san..."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "密輸ルートﾉ{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証じｬﾅｲｶ",
+      "en": "I heard that it's proof of controlling"
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "ﾄｲｳ話ｦ聞ｷﾏｼﾀ｣",
+      "en": "the smuggling routes."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "｢ｿｼﾃ持ｯﾃｲﾀﾉﾊ多分",
+      "en": "And the person who had it was definitely"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "青島甚六ﾆ間違ｲﾅｲﾄ思ｲﾏｽ｣",
+      "en": "Jinroku Aoshima, I believe."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "商業雑誌ﾆ写真が{掲載/ｹｲｻｲ}ｻﾚﾃｲﾃ､ナイフﾓ",
+      "en": "I explain that a photo of him was in a commercial magazine,"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "一緒ﾆ写ｯﾃｲﾀﾄ話ｽ｡",
+      "en": "with the knife pictured alongside him."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "｢･･･ｻｽがだﾅ｡",
+      "en": "...As expected."
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "ｿｺﾏで聞ｷ込ﾝでｵｯﾀｶ｣",
+      "en": "You dug that deep, huh."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "｢人ｶﾗ聞ｲﾀ話でｽが｣",
+      "en": "It's just something I heard from someone."
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "｢ﾅﾆ､情報ｦ得ﾙﾉﾆﾊ",
+      "en": "Well, connections are an important factor"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "コネクションﾊ大事ﾅ要素だ｡",
+      "en": "when it comes to getting information."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "ｲｲ人脈ｦ持ｯﾃｲﾙ｣",
+      "en": "You've got good contacts."
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "ご隠居ﾊ目ｦ細ﾒﾃ笑ｯﾀ｡",
+      "en": "The old man smiled, narrowing his eyes."
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "俺ﾊ少ｼ照ﾚｸｻｸﾅｯﾃ､どｳﾓ､ﾄ短ｲ",
+      "en": "Feeling a bit embarrassed, I gave a short"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "返事ｦｽﾙ｡",
+      "en": "reply of thanks."
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢ｿﾉ情報ﾊｵｿﾗｸ本当だ｡",
+      "en": "That information is likely true."
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ﾜｼが調べﾀ限ﾘでﾓ同じ話ｦ",
+      "en": "I heard the exact same thing"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "聞ｲﾀｶﾗﾅ｣",
+      "en": "from my own investigations."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "｢警察ｶﾗ聞ｲﾀﾅﾗ､",
+      "en": "If you heard it from the police,"
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "{出所/でどｺﾛ}ﾊ四課だﾛｳ｣",
+      "en": "its source is likely Division 4."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "｢ｿｳﾐﾀｲでｽ｣",
+      "en": "Seems that way."
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢ﾜｼﾗﾉ世界ﾄ､警察ﾄで",
+      "en": "When our world and the police"
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "情報が一致ｼﾄﾙﾝだ｡",
+      "en": "have matching information,"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "{信憑性/ｼﾝぴｮｳｾｲ}ﾊ高ｲだﾛｳﾅ｣",
+      "en": "its reliability is pretty high."
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢･･･ｿｳでｽﾈ･･･｣",
+      "en": "...I suppose so..."
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "警察内部でﾓ､暴力団担当ﾉ四課が極秘ﾆｼﾃ",
+      "en": "Knowing something kept strictly secret by Division 4,"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "ｲﾀ話ｦ知ｯﾃｲﾙﾝだｶﾗ､ご隠居ﾉ方ﾉ",
+      "en": "the yakuza unit inside the police, means the old man's"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "情報源ﾓｶﾅﾘｽごｲﾝだﾛｳﾅ｡",
+      "en": "information source must be pretty formidable."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "ご隠居ﾉｲﾀ白虎会ﾄ青島組ﾊ敵同士ﾉﾊず",
+      "en": "The Byakokukai and the Aoshima clan should be enemies,"
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "だｼ､どｳﾔｯﾃ調べﾀﾝだﾛｳ･･･｡",
+      "en": "so I wonder how he managed to look into this..."
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢ﾏｱ､他ﾆﾊﾜｼﾆﾜｶﾙﾉﾊ",
+      "en": "Well, that's all I know"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "ｺｯﾁﾉ世界ﾉ話だｹだがﾅ｣",
+      "en": "about this side of the world."
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "｢他ﾆ何ｶ聞ｲﾃｵｷﾀｲ事が",
+      "en": "If there's anything else you want to ask,"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "ｱﾙﾅﾗ力ﾆﾅﾛｳ｣",
+      "en": "I'll lend you a hand."
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢本当でｽｶ?",
+      "en": "Really?"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "助ｶﾘﾏｽ｣",
+      "en": "That's a huge help."
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢ﾀだｼ､ﾜｼﾆﾓｲﾛｲﾛﾄ",
+      "en": "Though I've got various ties myself,"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ｼがﾗﾐがｱﾙﾝで2ﾂﾏでだ｣",
+      "en": "so up to two things, alright?"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, okay."
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､俺達ﾉ調査ﾉﾀﾒﾆ情報ｦ出ｼﾃ",
+      "en": "Could it be he managed to get permission to share information"
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "ｲｲﾄｲｳ約束でﾓ取ﾘ付ｹﾃｸﾚﾀﾉｶﾅ｡",
+      "en": "to help with our investigation? If so, I better not waste it..."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "だｯﾀﾗ無駄ﾆｼﾅｲﾖｳﾆｼﾅｲﾄ･･･",
+      "en": "Then we must not let it go to waste..."
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "｢ｵ待ﾁｰ!",
+      "en": "Hold on!"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "ｱｰｻｯぱﾘｼﾀ｣",
+      "en": "Ah, refreshing."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "ﾁｮｳど会話が途切ﾚﾀﾄｺﾛﾆ､哲平が",
+      "en": "Right as our conversation paused,"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "入ｯﾃｷﾀ｡",
+      "en": "Teppei walked in."
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "｢目ｪ覚ﾒﾀｶ?｣",
+      "en": "Wake up?"
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ばｯﾁﾘ｡",
+      "en": "Yeah, completely."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "ｹど腹減ｯﾀ｣",
+      "en": "Man, I'm starving."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ､飯ﾆｽﾙｶ｣",
+      "en": "Then let's grab some grub."
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "ご隠居がｵ手伝ｲｻﾝｦ呼び､食事ﾉ用意が",
+      "en": "The old man called the housekeeper, and"
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "ｻﾚﾀ｡",
+      "en": "dinner was prepared."
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "ﾋﾄﾏず､一緒ﾆごﾁｿｳﾆﾅﾙ･･･｡",
+      "en": "For now, we joined in for the meal..."
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "柏木邸ﾆ戻ｯﾃｷﾀ｡",
+      "en": "We returned to the Kashiwagi residence."
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "｢ﾀだｲﾏｰ｣",
+      "en": "I'm back."
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "入ｯﾃｲｸﾄ､ﾁｮｳど奥ｶﾗご隠居が顔ｦ",
+      "en": "Stepping inside, the old man poked his head"
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "出ｼﾀ｡",
+      "en": "out from the back just then."
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢ｵｵ､真神ｸﾝ｡",
+      "en": "Oh, Magami-kun."
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "哲平ﾊ風呂ﾆ入ｯﾄﾙｶﾗ",
+      "en": "Teppei's taking a bath right now,"
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "座敷で待ｯﾃｲﾅｻｲ｣",
+      "en": "so wait for him in the parlor."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｱﾘがﾄｳござｲﾏｽ｣",
+      "en": "Yes, thank you very much."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "哲平ﾊﾏだ風呂ﾗｼｲﾉで､座敷ﾆ上がﾗｾﾃ",
+      "en": "Teppei was apparently still in the bath, so I went ahead"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "ﾓﾗｯﾃ待ﾂ事ﾆｽﾙ･･･｡",
+      "en": "and waited in the parlor..."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢ｿｳだ､真神ｸﾝ食事ﾊ?｣",
+      "en": "Oh right, Magami-kun, have you eaten?"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢ｲｴ､ﾏだでｽ｣",
+      "en": "No, not yet."
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "｢ｿｳｶ｡",
+      "en": "I see."
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "ﾓｳｽぐ出来ﾙだﾛｳｶﾗ",
+      "en": "It'll be ready soon, so"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "一緒ﾆ食べﾃ行ｷﾅｻｲ｣",
+      "en": "stay and eat with us."
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｡",
+      "en": "Ah, alright."
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "ごﾁｿｳﾆﾅﾘﾏｽ｣",
+      "en": "Thank you for the meal."
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "話ｼﾃｲﾙﾄ､通ｲﾉｵ手伝ｲｻﾝがｵ茶ｦ",
+      "en": "As we spoke, the part-time housekeeper brought us tea."
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "持ｯﾃｷﾃｸﾚﾀ｡",
+      "en": "He brought it for me."
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢ﾄｺﾛでﾅ､真神ｸﾝ｣",
+      "en": "By the way, Magami-kun."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "ｵ手伝ｲｻﾝが去ｯﾀﾄｺﾛで､ご隠居が",
+      "en": "Once the housekeeper left, the old man spoke up again."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "改ﾒﾃ口ｦ開ｸ｡",
+      "en": "He opens his mouth again."
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ﾅﾝでｼｮｳ?｣",
+      "en": "Yes, what is it?"
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "｢例ﾉペーパーナイフﾉ事･･･",
+      "en": "About that paper knife..."
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "ﾓｳ知ｯﾃｵﾙｶﾈ｣",
+      "en": "do you know about it yet?"
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "｢ｴｯ?",
+      "en": "Eh?"
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "何ｶﾜｶｯﾀﾝでｽｶ?｣",
+      "en": "Did you find something out?"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "｢ｱｱ､実ﾊﾅ･･･｡",
+      "en": "Yeah, actually..."
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "ｱﾚﾊ青島甚六ﾉ持ﾁ物だ｣",
+      "en": "It belonged to Jinroku Aoshima."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "｢青島ﾉ･･･!｣",
+      "en": "Aoshima's...!"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "｢古ｲ知ﾘ合ｲで､ﾜｼﾄ同じｸ",
+      "en": "An old acquaintance of mine, another retiree"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "ﾓｳ隠居ｼﾄﾙ奴が見ﾀ覚ｴがｱﾙﾄ",
+      "en": "like me, said he remembered seeing"
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "言ｯﾃｵｯﾀﾖ｣",
+      "en": "it."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "青島組ﾉ､組長ﾉ物だｯﾀﾉｶ･･･｡",
+      "en": "It belonged to the boss of the Aoshima clan..."
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "ｿﾚｦどｳｼﾃ亮太が持ｯﾃｲﾀﾝだﾛｳ｡",
+      "en": "Why on earth did Ryota have it?"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ､価値ﾉｱﾙ品",
+      "en": "Is it really that valuable"
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｶｱﾚﾊ?｣",
+      "en": "an item?"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "｢ｿｳだﾅ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "{骨董/ｺｯﾄｳ}価値ﾖﾘ別ﾉ意味がｱｯﾀ",
+      "en": "It seems to carry a different kind"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "ﾖｳでﾅ｣",
+      "en": "of meaning beyond antique value."
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "｢別ﾉ?｣",
+      "en": "Different?"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "｢青島甚六ﾊ､密輸でｱｿｺﾏで",
+      "en": "There's a rumor Jinroku Aoshima rose"
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ﾉｼ上がｯﾀﾄｲｳ噂がｱﾙﾝだが､",
+      "en": "to power through smuggling, and"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "ｿﾚﾊｵｿﾗｸ本当だ｣",
+      "en": "that's probably true."
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢ｿｼﾃｱﾉナイフﾊ､",
+      "en": "And that knife is said to be"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "ｿﾉルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証でｱﾙ",
+      "en": "the proof of whoever controls"
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "ﾗｼｲﾉだ｣",
+      "en": "that smuggling route."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "｢密輸ﾉ､ルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}･･･｣",
+      "en": "The controller of the smuggling route..."
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢持ｯﾃｲﾚば､組織が抱ｴﾙ",
+      "en": "Holding it means you can take"
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "密輸取引ﾉ権利ｦ一手ﾆ握ﾚﾙﾄｲｳ",
+      "en": "total control of the organization's"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "シロモノだｯﾀﾜｹだ｣",
+      "en": "smuggling operations."
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "ｿﾚが､ｱﾉナイフﾉ価値･･･｡",
+      "en": "So that was the knife's true value..."
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "裏サイトで見ﾂｹﾀ300万円ﾄｲｳ買値ﾊ､",
+      "en": "The three million yen price tag on the dark web"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "破格だﾄ思ｯﾀｹど･･･｡",
+      "en": "seemed outrageous, but..."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "ｿﾉ程度吐ｷだｼﾀﾄｺﾛで､十分ﾆ取ﾘ",
+      "en": "It was an item easily worth coughing up"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "返ｾﾙﾎどﾉ品だｯﾀﾉだ｡",
+      "en": "that much to get back."
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "｢ｱ･･一応｡",
+      "en": "Well... more or less."
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "諏訪ｻﾝﾉ所で見ｾﾃﾓﾗｯﾀ",
+      "en": "I saw it in a magazine Suwa-san"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "雑誌ﾆ写ｯﾃﾀﾝでｽｹど･･･｣",
+      "en": "showed me, but..."
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "青島ﾄ一緒ﾆ写ｯﾃｲﾀペン立ﾃﾆ､",
+      "en": "I explain that the knife was in the pen stand"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ｱﾉナイフがｱｯﾀﾄ説明ｽﾙ｡",
+      "en": "alongside Aoshima."
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "｢ﾎｳ､調べﾃｷﾀｶﾈ｣",
+      "en": "Ho, you actually looked into it?"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "｢ｺﾁﾗでﾓﾅ､古ｲ知ﾘ合ｲで",
+      "en": "An old acquaintance of mine, another retiree"
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "ﾜｼﾄ同じｸﾓｳ隠居ｼﾄﾙ奴が見ﾀ覚ｴが",
+      "en": "like me here, said he remembered seeing"
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "ｱﾙﾄ言ｯﾃｵｯﾀﾖ｣",
+      "en": "it."
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "Is that so..."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "ﾔｯぱﾘ青島甚六ﾉ物だｯﾀﾉｶ｡",
+      "en": "So it really did belong to Jinroku Aoshima."
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "ｹど､ｿﾚｦどｳｼﾃ亮太が･･･",
+      "en": "Then why did Ryota have it...?"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅﾆ､価値ﾉｱﾙ品",
+      "en": "Is it really that valuable"
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "ﾅﾝでｽｶｱﾚﾊ?｣",
+      "en": "an item?"
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "｢ｿｳだﾅ･･･｡",
+      "en": "Well..."
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "{骨董/ｺｯﾄｳ}価値ﾖﾘ別ﾉ意味がｱｯﾀ",
+      "en": "It seems to carry a different kind"
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "ﾖｳでﾅ｣",
+      "en": "of meaning beyond antique value."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "｢別ﾉ?｣",
+      "en": "Different?"
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "｢青島甚六ﾊ､密輸でｱｿｺﾏで",
+      "en": "There's a rumor Jinroku Aoshima rose"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "ﾉｼ上がｯﾀﾄｲｳ噂がｱﾙﾝだが､",
+      "en": "to power through smuggling, and"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "ｿﾚﾊｵｿﾗｸ本当だ｣",
+      "en": "that's probably true."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢ｿｼﾃｱﾉナイフﾊ､",
+      "en": "And that knife is said to be"
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "ｿﾉルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証でｱﾙ",
+      "en": "the proof of whoever controls"
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "ﾗｼｲﾉだ｣",
+      "en": "that smuggling route."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "｢密輸ﾉ､ルート{掌握/ｼｮｳｱｸ}{者/ｼｬ}･･･｣",
+      "en": "The controller of the smuggling route..."
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "｢持ｯﾃｲﾚば､組織が抱ｴﾙ",
+      "en": "Holding it means you can take"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "密輸取引ﾉ権利ｦ一手ﾆ握ﾚﾙﾄｲｳ",
+      "en": "total control of the organization's"
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "シロモノだｯﾀﾜｹだ｣",
+      "en": "smuggling operations."
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "ｿﾚが､ｱﾉナイフﾉ価値･･･｡",
+      "en": "So that was the knife's true value..."
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "裏サイトで見ﾂｹﾀ300万円ﾄｲｳ買値ﾊ､",
+      "en": "The three million yen price tag on the dark web"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "破格だﾄ思ｯﾀｹど･･･｡",
+      "en": "seemed outrageous, but..."
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "ｿﾉ程度吐ｷだｼﾀﾄｺﾛで､十分ﾆ取ﾘ",
+      "en": "It was an item easily worth coughing up"
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "返ｾﾙﾎどﾉ品だｯﾀﾉだ｡",
+      "en": "that much to get back."
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "｢･･･氷室ｻﾝｶﾗ･･･｡",
+      "en": "...From Himuro-san..."
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "密輸ルートﾉ{掌握/ｼｮｳｱｸ}{者/ｼｬ}ﾉ証じｬﾅｲｶ",
+      "en": "I heard that it's proof of controlling"
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "ﾄｲｳ話ｦ聞ｷﾏｼﾀ｣",
+      "en": "the smuggling routes."
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "｢ｿｼﾃ持ｯﾃｲﾀﾉﾊ多分",
+      "en": "And the person who had it was definitely"
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "青島甚六ﾆ間違ｲﾅｲﾄ思ｲﾏｽ｣",
+      "en": "Jinroku Aoshima, I believe."
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "商業雑誌ﾆ写真が{掲載/ｹｲｻｲ}ｻﾚﾃｲﾃ､ナイフﾓ",
+      "en": "I explain that a photo of him was in a commercial magazine,"
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "一緒ﾆ写ｯﾃｲﾀﾄ話ｽ｡",
+      "en": "with the knife pictured alongside him."
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "｢･･･ｻｽがだﾅ｡",
+      "en": "...As expected."
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "ｿｺﾏで聞ｷ込ﾝでｵｯﾀｶ｣",
+      "en": "You dug that deep, huh."
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "｢人ｶﾗ聞ｲﾀ話でｽが｣",
+      "en": "It's just something I heard from someone."
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "｢ﾅﾆ､情報ｦ得ﾙﾉﾆﾊ",
+      "en": "Well, connections are an important factor"
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "コネクションﾊ大事ﾅ要素だ｡",
+      "en": "when it comes to getting information."
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "ｲｲ人脈ｦ持ｯﾃｲﾙ｣",
+      "en": "You've got good contacts."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "ご隠居ﾊ目ｦ細ﾒﾃ笑ｯﾀ｡",
+      "en": "The old man smiled, narrowing his eyes."
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "俺ﾊ少ｼ照ﾚｸｻｸﾅｯﾃ､どｳﾓ､ﾄ短ｲ",
+      "en": "Feeling a bit embarrassed, I gave a short"
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "返事ｦｽﾙ｡",
+      "en": "reply of thanks."
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "｢ｿﾉ情報ﾊｵｿﾗｸ本当だ｡",
+      "en": "That information is likely true."
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "ﾜｼが調べﾀ限ﾘでﾓ同じ話ｦ",
+      "en": "I heard the exact same thing"
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "聞ｲﾀｶﾗﾅ｣",
+      "en": "from my own investigations."
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽｶ｣",
+      "en": "Is that so?"
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢警察ｶﾗ聞ｲﾀﾅﾗ､",
+      "en": "If you heard it from the police,"
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "{出所/でどｺﾛ}ﾊ四課だﾛｳ｣",
+      "en": "its source is likely Division 4."
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "｢ｿｳﾐﾀｲでｽ｣",
+      "en": "Seems that way."
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "｢ﾜｼﾗﾉ世界ﾄ､警察ﾄで",
+      "en": "When our world and the police"
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "情報が一致ｼﾄﾙﾝだ｡",
+      "en": "have matching information,"
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "信頼性ﾊ高ｲだﾛｳﾅ｣",
+      "en": "its reliability is pretty high."
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢･･･ｿｳでｽﾈ･･･｣",
+      "en": "...I suppose so..."
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "警察内部でﾓ､暴力団担当ﾉ四課が極秘ﾆｼﾃ",
+      "en": "Knowing something kept strictly secret by Division 4,"
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "ｲﾀ話ｦ知ｯﾃｲﾙﾝだｶﾗ､ご隠居ﾉ方ﾉ",
+      "en": "the yakuza unit inside the police, means the old man's"
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "情報源ﾓｶﾅﾘｽごｲﾝだﾛｳﾅ｡",
+      "en": "information source must be pretty formidable."
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "ご隠居ﾉｲﾀ白虎会ﾄ青島組ﾊ敵同士ﾉﾊず",
+      "en": "The Byakokukai and the Aoshima clan should be enemies,"
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "だｼ､どｳﾔｯﾃ調べﾀﾝだﾛｳ･･･｡",
+      "en": "so I wonder how he managed to look into this..."
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢ﾏｱ､他ﾆﾊﾜｼﾆﾜｶﾙﾉﾊ",
+      "en": "Well, that's all I know"
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "ｺｯﾁﾉ世界ﾉ話だｹだがﾅ｣",
+      "en": "about this side of the world."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "｢他ﾆ何ｶ聞ｲﾃｵｷﾀｲ事が",
+      "en": "If there's anything else you want to ask,"
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "ｱﾙﾅﾗ力ﾆﾅﾛｳ｣",
+      "en": "I'll lend you a hand."
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "｢本当でｽｶ?",
+      "en": "Really?"
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "助ｶﾘﾏｽ｣",
+      "en": "That's a huge help."
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "｢ﾀだｼ､ﾜｼﾆﾓｲﾛｲﾛﾄ",
+      "en": "Though I've got various ties myself,"
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "ｼがﾗﾐがｱﾙﾝで1ﾂだｹﾅ｣",
+      "en": "so just one thing, alright?"
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "｢ｱ､ﾊｲ｣",
+      "en": "Ah, okay."
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､俺達ﾉ調査ﾉﾀﾒﾆ情報ｦ出ｼﾃ",
+      "en": "Could it be he managed to get permission to share information"
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "ｲｲﾄｲｳ約束でﾓ取ﾘ付ｹﾃｸﾚﾀﾉｶﾅ｡",
+      "en": "to help with our investigation? If so, I better not waste it..."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "だｯﾀﾗ無駄ﾆｼﾅｲﾖｳﾆｼﾅｲﾄ･･･",
+      "en": "Then we must not let it go to waste..."
+    }
+  ]
+}

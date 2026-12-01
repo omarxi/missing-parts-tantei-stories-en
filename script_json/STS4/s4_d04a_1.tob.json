@@ -1,0 +1,719 @@
+{
+  "source": "STS4.DAT/s4_d04a_1.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ｵｷﾀ",
+      "en": "Woke up"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･ﾀﾝﾃｲ",
+      "en": "Detective"
+    },
+    {
+      "id": 2,
+      "kind": "say",
+      "jp": "･････････････｡",
+      "en": "..........................."
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "･････････｡",
+      "en": "..................."
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "･････｡",
+      "en": "........."
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "｢ﾝ･･･｣",
+      "en": "\"Ngh...\""
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "手ｦ伸ばｼﾃ､鳴ﾘ響ｲﾀ目覚ﾏｼｦ",
+      "en": "I stretch out my arm and swat"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "叩ｲﾃ止ﾒﾙ｡",
+      "en": "at the blaring alarm clock."
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "｢･･･ﾓｳ朝ｶ･･･｣",
+      "en": "\"Is it... morning already...?\""
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "{欠伸/ｱｸび}ｼﾅがﾗ起ｷｱがｯﾀ｡",
+      "en": "I get up with a yawn."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "朝日ﾉﾏぶｼｻﾆ､目ｦｺｽﾙ･･･｡",
+      "en": "Rubbing my eyes against the glare..."
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "（･･･夢､見ﾅｶｯﾀﾅ･･･）",
+      "en": "(...I didn't have any dreams...)"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "色ﾝﾅ事が積ﾐ重ﾅｯﾃ､疲ﾚﾃﾀﾉｶﾅ｡",
+      "en": "Maybe all the events piled up wore me out."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "ｺﾝﾅﾆｲﾂﾓ通ﾘﾉ朝ﾊ､久ｼぶﾘﾉ",
+      "en": "It feels like it's been ages since"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "ﾖｳﾅ気がｽﾙ｡",
+      "en": "such a normal morning."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "ﾌﾄ見ﾙﾄ､顔ﾆ包帯ｦ巻ｲﾀ熊が",
+      "en": "Glancing over, a bear with a bandage"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "目ﾆ入ﾙ｡",
+      "en": "wrapped around its face catches my eye."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "｢届ｹﾃｱげﾅｲﾄﾅ･･･｣",
+      "en": "\"I've gotta go deliver it...\""
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "昼ﾆﾅｯﾀﾗ､ｽぐ病院ﾆ行ｶﾅｲﾄ｡",
+      "en": "I need to head to the hospital by noon."
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ｿﾉﾀﾒﾆﾊ午前中ﾉｳﾁﾆ外で出来ﾙ事",
+      "en": "To do that, I should quickly finish"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "ｻｯｻﾄﾔｯﾁｬｯﾃ･･･｡",
+      "en": "whatever errands I have this morning..."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "考ｴﾅがﾗ出掛ｹﾙ{支度/ｼﾀｸ}ｦｼﾃｲﾙﾄ､",
+      "en": "As I prepared to head out while thinking that,"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "毎朝ﾉﾖｳﾆ悩ﾏｻﾚﾃｲﾀ悪夢ﾉ事ﾊ",
+      "en": "I didn't find myself dwelling much on"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "ｱﾏﾘ思ｲ出ｻﾅｶｯﾀ｡",
+      "en": "the nightmares that usually plagued me."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "｢ｻ､行ｺｳﾅルーク｣",
+      "en": "\"Well, let's go, Rook.\""
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "ぽﾝ､ﾄルークﾉ頭ｦ{撫/ﾅ}でﾃ手ﾆ持ﾂﾄ",
+      "en": "I pat Rook on the head, pick him up,"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "部屋ｦ出ﾃ事務所ﾆ向ｶｯﾀ･･･｡",
+      "en": "and leave the room for the office..."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "｢ｵﾊﾖｳござｲﾏｰｽ｣",
+      "en": "\"Good morning!\""
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "事務所ﾆ入ﾙﾄ､京香ｻﾝﾊﾓｳ来ﾃ",
+      "en": "When I stepped into the office, Kyoka"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "デスクｦ{拭/ﾌ}ｲﾃｲﾀ｡",
+      "en": "was already there wiping down a desk."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "｢ｵﾊﾖ･････｣",
+      "en": "\"Morning...\""
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "ぱｯﾄ顔ｦ上げﾃ､俺ﾉ方ｦ見ﾙﾅﾘﾅぜｶ",
+      "en": "She looks up quickly, and upon seeing me,"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "絶句ｽﾙ｡",
+      "en": "somehow loses her words."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "｢ｱﾉ､真神ｸﾝ･･･ｿﾚ｣",
+      "en": "\"Um, Magami-kun... that is...\""
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "｢････ｱｯ!!｣",
+      "en": "\"Ah...!!\""
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ､ルーク抱ｴﾃﾙﾝだｯﾀ｡",
+      "en": "Crap, I was still carrying Rook."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ｱ､でﾓｴｯﾄ､テディベアｯﾃ",
+      "en": "\"Ah, but you know, teddy bears are"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ﾓﾄﾓﾄ男ﾉ子ﾆプレゼントｽﾙﾓﾉだｼﾈ?",
+      "en": "usually presents for boys anyway, right?"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "強ｲ子ﾆ育ﾂﾖｳﾆｯﾃ･･･｣",
+      "en": "To help them grow up strong...\""
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "｢ｲﾔｯ､俺ﾉじｬﾅｲﾝでｽ!｣",
+      "en": "\"No, this isn't mine!\""
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ﾅぜｺﾉ人ﾊ､何ﾉﾀﾒﾗｲﾓﾅｸ俺ﾉだﾄ",
+      "en": "Why is this person assuming it's mine"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "判断ｼﾃフォローｼﾖｳﾄｽﾙﾝだ･･･｡",
+      "en": "without a second thought and trying to cover..."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢･･･ｴ? 違ｳﾉ?｣",
+      "en": "...Eh? It's not?\""
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "｢違ｲﾏｽｼ､実ﾊ俺ﾉだｯﾀﾄｼﾃﾓ",
+      "en": "\"It's not, and even if it were actually mine,"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ｻｽがﾆ職場ﾏでﾊ連ﾚﾃｷﾏｾﾝ･･･｣",
+      "en": "I wouldn't bring it all the way to work...\""
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "｢ｱ･･ｿ､ｿｳ?",
+      "en": "\"Ah... I, is that so?\""
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "だｯﾃ包帯巻ｲﾃﾙｶﾗｵｳﾁﾆ置ｲﾃ来ﾁｬ",
+      "en": "\"Well, it has bandages on it, so I thought"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "{可哀想/ｶﾜｲｿｳ}ﾅ事ﾆﾅｯﾃﾙﾉｶﾅｰｯﾃ｣",
+      "en": "leaving it at home would be too sad...\""
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ｱﾊﾊﾊﾊ､ﾄ京香ｻﾝﾊ照ﾚｸｻｿｳﾆ",
+      "en": "Ahahaha, Kyoka laughs awkwardly"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "笑ｯﾃ{誤/ご}{魔/ﾏ}{化/ｶ}ｽ｡",
+      "en": "to brush it off."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢ｲﾔ･･実際､右目がﾅｸﾅｯﾃﾊ",
+      "en": "\"Well... actually, it has lost"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "ｲﾙﾝでｽｹど･･･｣",
+      "en": "its right eye, so...\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢俺ﾉじｬﾅｸﾃ､哲平ﾄ同じ病院ﾆ",
+      "en": "\"It's not mine, it belongs to a child"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "入院ｼﾃﾙ子供ﾉﾅﾝでｽ｣",
+      "en": "hospitalized at the same place as Teppei.\""
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "｢ｴ? 真神ｸﾝﾉ知ｯﾃﾙ子ﾅﾉ?｣",
+      "en": "\"Eh? A kid you know, Magami-kun?\""
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢ﾓﾄｶﾗ知ﾘ合ｲだｯﾀﾜｹじｬ",
+      "en": "\"It's not like we knew each other"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ﾅｲﾝでｽｹどﾈ･･･｣",
+      "en": "from the start, though...\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "俺ﾊﾏどｶﾁｬﾝﾆ出会ｯﾀ{経/ｹｲ}{緯/ｲ}ｶﾗ､",
+      "en": "I gave her a rough explanation, starting from how"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "ルークﾉ治療ｦ引ｷ受ｹﾃ成美ｻﾝが",
+      "en": "I met Madoka, to taking on Rook's repairs,"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "包帯ｦ巻ｲﾃｸﾚﾀ話ﾏでざｯﾄ説明ｼﾀ｡",
+      "en": "and Narumi wrapping him in bandages."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢･･･ﾍｴ､成美がﾈｪ｣",
+      "en": "\"...Oh, Narumi did that.\""
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "珍ｼｸ反発ｾずﾆ感心ｼﾀﾖｳﾅ声ｦ",
+      "en": "The fact that she gave an impressed-sounding"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "出ｼﾃｲﾙﾉﾊ､小ｻﾅ子供が{絡/ｶﾗ}ﾝでﾙ",
+      "en": "voice instead of fighting back for once"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ｶﾗだﾛｳ｡",
+      "en": "is probably because a young child is involved."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ｹど､ｿﾉﾏどｶﾁｬﾝｯﾃ",
+      "en": "\"Still, does that Madoka kid"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ずｯﾄ入院ｼﾃﾙﾉ?｣",
+      "en": "stay in the hospital all the time?\""
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢生ﾏﾚﾃｶﾗ､ﾎﾄﾝど病院暮ﾗｼ",
+      "en": "\"They've practically lived in the hospital"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾗｼｲでｽﾖ｣",
+      "en": "ever since they were born, I think.\""
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢ｿﾉｾｲｶ､本人ﾊｱﾝﾏﾘ",
+      "en": "\"Maybe because of that, they don't really"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "病気だｯﾃ自覚がﾅｸﾃ｣",
+      "en": "have much awareness of being sick.\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢･･･ｿｳﾈ｡",
+      "en": "\"...True."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "ずｯﾄｿﾉ環境で育ｯﾀﾝじｬ",
+      "en": "Growing up in that environment all this"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲｶﾓ･･･｣",
+      "en": "time, they might not realize it...\""
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "｢普段ﾊ元気ﾅﾝでｽﾖ｡",
+      "en": "\"They're energetic most of the time."
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ﾀだﾔｯぱﾘ遊び相手が少ﾅｲｶﾗｶ",
+      "en": "It's just that they lack playmates, so"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "顔出ｽﾄ喜ぶﾝで､ﾂｲ寄ｯﾁｬｯﾃ｣",
+      "en": "they get happy when I show up, so I drop by.\""
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢ｱﾗ､ｲｲじｬﾅｲ｡",
+      "en": "\"My, that's fine."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ｿﾚﾊサボｯﾃﾙｳﾁﾆ入ﾗﾅｲﾜﾖ｣",
+      "en": "That doesn't count as slacking off.\""
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ｻｽが京香ｻﾝ･･･｡",
+      "en": "Classic Kyoka..."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "仕事ﾄﾊ実際ﾆﾊ何ﾉ関係ﾓﾅｲﾝだが",
+      "en": "It has nothing to do with actual work,"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "思ｲ切ﾘﾖｸサボﾘじｬﾅｲﾄ言ｲ切ﾙｼ｡",
+      "en": "yet she flatly declares it's not slacking off."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "｢ﾜﾀｼﾓ会ｯﾃﾐﾀｲﾅｧ･･･｡",
+      "en": "\"I want to meet them too..."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "一緒ﾆ行ｯﾁｬだﾒ?｣",
+      "en": "Would you mind if I came along?\""
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "｢ｴ? ｲｲでｽﾖ｡",
+      "en": "\"Eh? Sure, that's fine."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "喜ぶﾄ思ｲﾏｽﾖ､ﾏどｶﾁｬﾝ｣",
+      "en": "I'm sure Madoka will be happy about it.\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢本当? じｬｱ今日行ｸ時",
+      "en": "\"Really? Then will you invite me"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "誘ｯﾃｸﾚﾙ?｣",
+      "en": "when you go today?\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ｴｴ､ﾜｶﾘﾏｼﾀ｡",
+      "en": "\"Yeah, understood."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "面会ﾊ昼ｶﾗﾅﾝで､昼頃戻ｯﾃ",
+      "en": "Visiting hours start at noon, so I'll be back"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "来ﾏｽｶﾗ一緒ﾆ行ｷﾏｼｮｳ｣",
+      "en": "around then and we can head out together.\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "｢ｳﾝ､ﾜｶｯﾀ!",
+      "en": "\"Got it!"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "待ｯﾃﾙﾜ｣",
+      "en": "I'll be waiting.\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "京香ｻﾝﾊ嬉ｼｿｳﾆ{頷/ｳﾅず}ｲﾀ｡",
+      "en": "Kyoka nodded with a happy expression."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ｿｼﾃ､ｵ花買ｯﾃｲｺｳｶﾅｰﾅどﾄ",
+      "en": "Then, muttering about buying some flowers,"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "言ｲﾅがﾗ机{拭/ﾌ}ｷｦ再開ｽﾙ｡",
+      "en": "she resumed wiping the desk."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "（本当ﾆ可愛ｲ女ﾉ子",
+      "en": "(She really does love cute"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "好ｷだﾅｰ･･･）",
+      "en": "little girls...)"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "男ﾊ{異様/ｲﾖｳ}ﾆ{渋/ｼぶ}{好/ごﾉ}ﾐﾅﾉﾆ､ﾅﾝでだﾛｳ｡",
+      "en": "She has a bizarrely grim taste in men, though."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬｱ､俺昼ﾏで",
+      "en": "\"Well then, I'll be heading out"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "調査ﾆ行ｯﾃｷﾏｽ｣",
+      "en": "for some investigation until noon.\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢ｴｴ､頑張ｯﾃﾈ｣",
+      "en": "\"Right, do your best.\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢ｱ､ｺｲﾂ預ｶｯﾃﾃ下ｻｲ｡",
+      "en": "\"Ah, could you hold onto this for me?"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ルークｯﾃ言ｳﾝでｽｹど｣",
+      "en": "His name is Rook, by the way.\""
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "思ﾜず抱ｴﾀﾏﾏ出掛ｹｿｳﾆﾅｯﾀ",
+      "en": "I set Rook down on top of a chair,"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ルークｦ椅子ﾉ上ﾆ置ｲﾃｵｸ｡",
+      "en": "having almost headed out while still holding him."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "｢ｲｲﾜﾖ｡",
+      "en": "\"Sure thing."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ﾍｰ､ルークｯﾃ言ｳﾉ｣",
+      "en": "Huh, his name is Rook?\""
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝﾊ､ﾙｰｸﾝｯﾃ",
+      "en": "\"Madoka calls him Roouky, though.\""
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "呼ﾝでﾏｽｹどﾈ｣",
+      "en": "\"Roouky, got it."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "｢ﾙｰｸﾝﾈ､ﾜｶｯﾀ｡",
+      "en": "Roouky, let's be good house-sitters together.\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ﾙｰｸﾝ一緒ﾆｵ留守番ｼﾃﾖｳﾈｰ｣",
+      "en": "She talks to the bear on the chair, stroking it."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "椅子ﾉ上ﾉ熊ｦ{撫/ﾅ}で回ｼﾅがﾗ話ｼｶｹﾙ｡",
+      "en": "...Looks like she really took a liking to it."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "･･･ﾅﾝｶ気ﾆ入ｯﾀﾗｼｲ｡",
+      "en": "\"Well then, I'm heading out.\""
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､行ｯﾃｷﾏｰｽ｣",
+      "en": "\"See you later!\""
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢ｲｯﾃﾗｯｼｬｰｲ｣",
+      "en": "Seeing off by Kyoka and Rook,"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "京香ｻﾝﾄルークﾆ見送ﾗﾚﾃ､今日ﾓ",
+      "en": "I head out into the blazing sun today as well..."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "{炎/ｴﾝ}{天下/ﾃﾝｶ}ﾍﾄ出掛ｹﾃｲｸ･･･｡",
+      "en": "Going out into the scorching heat..."
+    }
+  ]
+}

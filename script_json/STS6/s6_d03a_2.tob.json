@@ -1,0 +1,995 @@
+{
+  "source": "STS6.DAT/s6_d03a_2.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･不思議ﾂｲﾀ",
+      "en": "Strange Tweet"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･受ｹ付ｹﾄ話",
+      "en": "Ask at Reception"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･柴田ﾉ話",
+      "en": "Talk about Shibata"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･庄司ﾄｱｳ",
+      "en": "Meet Shoji"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "イベント会場ﾉｺﾄ",
+      "en": "About the event venue"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "コンティニューﾉｺﾄ",
+      "en": "About the continue"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "サーバーダウンﾉｺﾄ",
+      "en": "About the server down"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "イベント会場ﾉｺﾄ",
+      "en": "About the event venue"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "コンティニューﾉｺﾄ",
+      "en": "About the continue"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "サーバーダウンﾉｺﾄ",
+      "en": "About the server down"
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "（･･･ｱ､ｺｺｶﾅ?）",
+      "en": "(...Ah, is this the place?)"
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "住所ｦ頼ﾘﾆ地下鉄ｦ乗ﾘ継ｲで来ﾙﾄ､",
+      "en": "Following the address and hopping"
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "比較的ｽぐﾆ会社ﾊ見ﾂｶｯﾀ｡",
+      "en": "subways, I found the office quickly."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "建ﾃﾀばｶﾘだﾄｲｳだｹｱｯﾃ､ｶﾅﾘ",
+      "en": "It was a large, beautiful building,"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "ｷﾚｲで大ｷﾅビルだｯﾀ｡",
+      "en": "which makes sense for being new."
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "（ｻﾃ･･どｳｼﾖｳｶﾅ）",
+      "en": "(Now... what should I do?)"
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "･･･ｲｷﾅﾘ探偵でｽが､ﾅﾝﾃ",
+      "en": "It's embarrassing to just say I'm"
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "正直ﾆ言ｳﾉﾊﾏずｲ気がｽﾙ｡",
+      "en": "a detective out of the blue."
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "SAKUﾉ疑惑が本当ﾅﾗ､向ｺｳﾊ意図的ﾆ",
+      "en": "If Saku's suspicions are true, they're"
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "サーバーｦ落ﾄｽﾄｶ何ﾗｶﾉ{隠蔽/ｲﾝぺｲ}工作ｦ",
+      "en": "hiding something like a server crash,"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "ｼﾃﾙﾜｹだｼ警戒ｻﾚﾁｬﾅｧ･･･｡",
+      "en": "so they'll be on guard..."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "（･･･どｳｾ中ﾏでﾊ",
+      "en": "(They probably won't even let me"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "入ﾚﾃﾓﾗｴﾅｲだﾛｳｶﾗ･･･）",
+      "en": "inside anyway...)"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "ｱ､ｿｳだ･･･｡",
+      "en": "Ah, that's it..."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "ﾌﾄ柴田ｻﾝﾉ事ｦ思ｲ出ｼﾀ｡",
+      "en": "I suddenly remembered Shibata-san."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "ｲﾔ実際ﾆﾊ柴田ｻﾝじｬﾅｲﾝだが｡",
+      "en": "Not that it's actually him, though."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "フリーライターｯﾃﾉﾊｲｲｶﾓ｡",
+      "en": "A freelance writer might work."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ﾁｮｳどイベントﾓｱﾙｺﾄだｼ､取材ﾄｶ",
+      "en": "With an event coming up, tons of"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "ｲｯぱｲ来ﾃﾙだﾛｳｶﾗ･･･｡",
+      "en": "reporters should be around..."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "（ｿﾚでｲｯﾃﾐﾙｶ･･･）",
+      "en": "(I'll try going with that...)"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "社内ﾆ入ｯﾃﾐﾙﾄ､広々ﾄｼﾀ",
+      "en": "Entering the office, I found the"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "ロビーﾉ奥ﾆ受付がｱｯﾀ｡",
+      "en": "reception desk behind a huge lobby."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "｢ｲﾗｯｼｬｲﾏｾ｣",
+      "en": "\"Welcome.\""
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "｢ｵﾊﾖｳござｲﾏｽ｡",
+      "en": "\"Good morning."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ｽﾐﾏｾﾝ､少ｼｵ時間ﾖﾛｼｲでｽｶ?｣",
+      "en": "Excuse me, do you have a moment?\""
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "丁寧ﾆ頭ｦ下げﾙ受付嬢ﾆ､フリーライター",
+      "en": "I bowed to the polite receptionist"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "だﾄ名乗ｯﾃイベントﾆﾂｲﾃ取材ｼﾃｲﾙﾄ",
+      "en": "and told her I was a freelance writer"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "告げﾙ｡",
+      "en": "covering the event."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "｢ｱﾗ､申ｼ訳ござｲﾏｾﾝ｡",
+      "en": "\"Oh, I am terribly sorry."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "社長ﾊ昨日ｶﾗ現地ﾉ会場ﾆ･･･｣",
+      "en": "The president went to the venue...\""
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "｢ｱ､知ｯﾃﾏｽ｡",
+      "en": "\"Ah, I know that."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "今日ﾊ社員ﾉ方ﾆｵ話ｦｳｶがｲﾀｸﾃ｣",
+      "en": "I wanted to talk to the staff today.\""
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "疑ﾜﾚﾃﾊﾏずｲﾉで､ﾄｯｻﾆどｳでﾓｲｲ",
+      "en": "I blurted out some random questions to"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "質問ｦ考ｴﾃ立ﾃ続ｹﾆ聞ｲﾃﾐﾙ｡",
+      "en": "avoid being suspicious."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "イベントﾆｱﾀｯﾃﾉ社員ﾉ意気込ﾐだﾄｶ",
+      "en": "Questions about the staff's passion"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "雰囲気だﾄｶ｡",
+      "en": "or the event's atmosphere."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "多分､似ﾀﾖｳﾅ取材ｦ何度ﾓ受ｹﾀﾉだﾛｳ",
+      "en": "She had probably heard it all before,"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "受付嬢ﾊｿﾂﾅｸ無難ﾅコメントｦ返ｼﾃ",
+      "en": "so she gave me safe, practiced"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "ｸﾚﾀ｡",
+      "en": "answers."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ｴｴﾄ､ｿﾚじｬｱ･･･｣",
+      "en": "\"Well then...\""
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "｢イベント会場ﾄﾊ落成式ｦ兼ﾈﾃﾉ",
+      "en": "\"Is the event a collaboration for the"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "タイアップだｿｳでｽｹど･･･｣",
+      "en": "building's opening ceremony?\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ウィングホールﾊ近未来的ﾅ",
+      "en": "\"Yes, Wing Hall is a high-quality"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "デザインﾉﾅｶﾆﾔｽﾗぎｦ兼ﾈ備ｴﾀ",
+      "en": "facility, combining a futuristic"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ハイクオリティﾅ施設ﾄｼﾃ･･･｣",
+      "en": "design with peace and comfort...\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "｢ｺﾉﾀびﾉイベントﾉ趣旨ﾆ",
+      "en": "\"We decided it was the perfect fit for"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ぴｯﾀﾘでｼｮｳﾄｲｳｺﾄで",
+      "en": "this event's purpose, so we"
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "ご協力ｦｵ願ｲｲﾀｼﾏｼﾀ｣",
+      "en": "requested your cooperation.\""
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "･･･文章丸ごﾄ暗記ｼﾃｿｳﾅ答ｴだ｡",
+      "en": "That answer sounded memorized."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "ｹど､ﾖｸ考ｴﾙﾄどｳｲｳデザイン",
+      "en": "Still, come to think of it, that's"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "ﾅﾝだｶ要点がﾖｸﾜｶﾗﾅｲ表現だﾅ｡",
+      "en": "a vague description of the design."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "｢ｱ､ｿﾚじｬｱ会場がｱﾉ場所ﾆ",
+      "en": "\"Oh, so you asked for that specific"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "決ﾏｯﾀﾉﾊ､ｺﾁﾗｶﾗｵ願ｲ",
+      "en": "location to be the venue?\""
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ｼﾀﾝでｽｶ｣",
+      "en": "\"That is what I have heard.\""
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "｢ｿﾉﾖｳﾆｳｶがｯﾃｵﾘﾏｽが｣",
+      "en": "\"I see, interesting...\""
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢ﾍｴ､ﾅﾙﾎど･･･｣",
+      "en": "So Fushigi Reverets chose and"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "不思議ビバレーツﾉ方が､ｱﾉ会場ｦ",
+      "en": "requested that venue, huh..."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "選ﾝで頼ﾝだﾜｹｶ･･･｡",
+      "en": "\"Fushigi Reverets has also invested"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢不思議ビバレーツｻﾝﾊ",
+      "en": "in Continue Japan, right?\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "コンティニュージャパンﾆﾓ",
+      "en": "\"Yes, that is correct.\""
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "元々出資ｻﾚﾃﾏｽﾖﾈ?｣",
+      "en": "\"So, was the event organized at their"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "｢ｴｴ､ｿｳでｽ｣",
+      "en": "request as well?\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ､今回ﾉイベント主催ﾓ",
+      "en": "\"Well... I assume so, but I'm not"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "向ｺｳｶﾗﾉ依頼で?｣",
+      "en": "entirely sure about that...\""
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢ｻｱ･･･｡",
+      "en": "She doesn't know that level of detail."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ｵｿﾗｸｿｳだﾄ思ｲﾏｽが",
+      "en": "\"I heard a rumor that the server went"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "私ﾆﾊﾁｮｯﾄ･･･｣",
+      "en": "down. Does that affect the event?\""
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "ｿｺﾏでﾉ事情ﾊ知ﾗﾅｲｶ･･･｡",
+      "en": "\"The manager is handling it urgently,"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "｢サーバーがダウンｼﾀｯﾃ",
+      "en": "so there are no issues affecting our"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "噂ｦ聞ｲﾀﾝでｽｹど､",
+      "en": "operations.\""
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "イベントﾉ方ﾆ支障ﾊ･･･｣",
+      "en": "\"And of course, I heard it won't"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢責任者が早急ﾅ対応ﾆ当ﾀｯﾃ",
+      "en": "affect 'Aim' either.\""
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "ｵﾘﾏｽﾉで､業務ﾆﾊ支障が",
+      "en": "\"Ah, I see. I hope it's fixed soon.\""
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "出ﾙﾖｳﾅ事ﾊござｲﾏｾﾝ｣",
+      "en": "\"Thank you.\""
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "｢ﾓﾁﾛﾝ､『Aim』ﾆﾓ",
+      "en": "She answered so quickly, it's like she"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "影響ﾊﾅｲﾄ聞ｲﾃｵﾘﾏｽ｣",
+      "en": "was instructed what to say."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳでｽｶ｡",
+      "en": "\"Thank you very much."
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "早ｸ直ﾙﾄｲｲでｽﾈ｣",
+      "en": "Sorry to bother you while you're busy.\""
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢ｵｿﾚｲﾘﾏｽ｣",
+      "en": "\"Not at all, PR told us to cooperate"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ﾔｹﾆ即答ｼﾀｯﾃ事ﾊ､ﾓｼ聞ｶﾚﾀﾗ",
+      "en": "with event interviews, so...\""
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ｿｳ言ｳﾖｳﾆ指導ｻﾚﾃﾀﾉｶﾅ｡",
+      "en": "\"Oh, I see, so a lot of people are"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "｢･･･ｱﾘがﾄｳござｲﾏｽ｡",
+      "en": "coming by then?\""
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ｵ忙ｼｲ所ｽﾐﾏｾﾝでｼﾀ｣",
+      "en": "\"Yes... actually, you are the second"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "｢ｲｴ､広報ｶﾗﾓイベントﾉ",
+      "en": "person this morning.\""
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "取材ﾆﾊ協力ｽﾙﾖｳ言ﾜﾚﾃ",
+      "en": "Maybe because the interview was over,"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "ｵﾘﾏｽﾉで･･･｣",
+      "en": "the receptionist smiled weakly."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "｢ｱｱ､ﾔｯぱﾘﾀｸｻﾝ",
+      "en": "\"Oh? Someone else came this early?\""
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "来ﾗﾚﾃﾙﾝでｽﾈ｣",
+      "en": "\"Yes. I was quite surprised.\""
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢ｴｴ･･･実ﾊ､今朝ﾊﾓｳ",
+      "en": "(...Someone I know? What were they like?)"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "ｱﾅﾀで2人目ﾅﾝでｽ｣",
+      "en": "I asked out of curiosity, and she"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "取材ｿﾉﾓﾉが終ﾜｯﾀｾｲｶ､",
+      "en": "tilted her head to recall."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "受付嬢ﾊﾁｮｯﾄｸだｹﾀ感じﾆ",
+      "en": "\"I believe it was a Mr. Shibata...\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "苦笑ｼﾀ｡",
+      "en": "\"What!?\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢ﾍｴ? ｺﾝﾅ朝早ｸｶﾗ",
+      "en": "\"Oh, do you really know him?\""
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "ﾓｳ他ﾆﾓｺﾗﾚﾀ方が?｣",
+      "en": "\"Uh... is it Toshiya Shibata?\""
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "｢ｿｳﾅﾝでｽ｡",
+      "en": "\"Wearing glasses, about 50, quite"
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄ驚ｷﾏｼﾀ｣",
+      "en": "tall...?\""
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "｢･･･知ﾘ合ｲｶﾅｧ?",
+      "en": "\"Yes, that's him.\""
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "どﾝﾅ人でｼﾀ?｣",
+      "en": "What the hell is that guy doing..."
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ気ﾆﾅｯﾀﾉで聞ｲﾃﾐﾙﾄ､",
+      "en": "He should've left Tohane City, but he's"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "受付嬢ﾊﾁｮｯﾄ思ｲ出ｽﾖｳﾆ小首ｦ",
+      "en": "nearby..."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "傾げﾙ｡",
+      "en": "\"Uh, was he there for the event too?\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢確ｶ･･柴田様ﾄｲｳ方で･･｣",
+      "en": "\"Yes. He asked similar questions..."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢ｴｯ!?｣",
+      "en": "But you are the first customer to"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "｢ｱﾗ､本当ﾆｵ知ﾘ合ｲでｽｶ?｣",
+      "en": "ask about the server issue.\""
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢ｴ･･ｴｴﾄ･･･",
+      "en": "\"Oh, is that so?\""
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "柴田､敏哉ｻﾝでｽｶ?｣",
+      "en": "Right, I asked someone special like"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "｢･･･眼鏡掛ｹﾀ､50歳ｸﾗｲﾉ",
+      "en": "Saku. Maybe the director doesn't know."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "ｶﾅﾘ背ﾉ高ｲ･･?｣",
+      "en": "\"I see. Thank you very much.\""
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢ｱｱ､ｿﾉ方でｽ｣",
+      "en": "I was about to lose my cool, so I"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "･･･何ﾔｯﾃﾝだ､ｱﾉ人ﾊ･･･｡",
+      "en": "thanked her and left quickly..."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "遠羽市ｶﾗﾊ姿ｦ消ｼﾃﾙﾊずだｹど､",
+      "en": "(Wow, that was a surprise...)"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "近ｸﾆﾊｲﾙﾝだ･･･｡",
+      "en": "I never expected to hear Shibata-san's"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "｢･･･ｴｯﾄ､ﾔｯぱﾘ",
+      "en": "name in a place like this..."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "イベントﾉ取材で?｣",
+      "en": "And it has to be the director."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢ﾊｲ､ｿｳでｽ｡",
+      "en": "If I'd arrived a bit earlier, I might"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "同じﾖｳﾅ事ｦ聞ｶﾚﾃ",
+      "en": "have run into him."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "ｲｷﾏｼﾀｹど･･･｣",
+      "en": "(I wanted to see him, though...)"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢ｱ､でﾓサーバーﾉ事ﾏで",
+      "en": "I have tons of things I want to ask."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "ご存じだｯﾀﾉﾊ､ｵ客様が",
+      "en": "I looked around, but naturally,"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "初ﾒﾃでｽﾈ｣",
+      "en": "he was nowhere to be found."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢ｱ･･ｿｳﾅﾝでｽｶ｣",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "ｿｳｶ､俺ﾊSAKUﾐﾀｲﾅ",
+      "en": "Someone who got out of a nearby car"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "特殊ﾅ奴ﾆ聞ｲﾀｶﾗﾅ｡",
+      "en": "walked toward me."
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "所長ﾊ知ﾗﾅｲﾉｶﾓ･･･｡",
+      "en": "(...It's Shoji-san.)"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｡",
+      "en": "It was the secretary who pushed Mrs."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "どｳﾓｱﾘがﾄｳござｲﾏｼﾀ｣",
+      "en": "Sandy's wheelchair."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "動揺が顔ﾆ出ｿｳだｯﾀﾉで､ｿｿｸｻﾄ",
+      "en": "\"............\""
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "礼ｦ言ｯﾃ出ﾙ事ﾆｼﾀ･･･｡",
+      "en": "Shoji-san noticed me, nodded subtly,"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "（ｱｰ､びｯｸﾘｼﾀ･･･）",
+      "en": "and walked past me."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ﾏｻｶ､ｺﾝﾅ所で本当ﾆ柴田ｻﾝﾉ",
+      "en": "Maybe she's here for an event meeting."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "名前ｦ聞ｸ事ﾆﾅﾙﾄﾊ･･･｡",
+      "en": "President Shiomi isn't here, but there"
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "ｼｶﾓどｳ考ｴﾃﾓ所長だﾄ思ｳﾝだｹど｡",
+      "en": "might be other staff left..."
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ﾓｳﾁｮｯﾄ早ｸ着ｲﾃﾀﾗ､ﾊﾁ合ﾜｾﾃ",
+      "en": "(...For now, I'll go back.)"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "ﾀｶﾓｼﾚﾅｲﾉｶ｡",
+      "en": "The trip took a while, so it'll be"
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "（会ｲﾀｶｯﾀｹどﾅｧ･･･）",
+      "en": "nearly noon when I get back..."
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "会ｴﾀﾗ聞ｲﾃﾐﾀｲ事が山ﾎど",
+      "en": "I have so many things I want to"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "ｱﾙｼ｡",
+      "en": "ask if I ever see her."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ﾅﾝﾄﾅｸ辺ﾘｦ見回ｼﾃﾐﾀが､",
+      "en": "I glanced around the area, but..."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "当然ｲﾙﾜｹがﾅｶｯﾀ｡",
+      "en": "Naturally, she was nowhere in sight."
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢ｱ･･･｣",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "近ｸﾆ停ﾏｯﾀ車ｶﾗ降ﾘﾀ人が､",
+      "en": "Someone got out of a parked car"
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "ｺﾁﾗﾆ歩ｲﾃｸﾙ｡",
+      "en": "nearby and started walking this way."
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "（･･･庄司ｻﾝだ）",
+      "en": "(...It's Shoji.)"
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "ミセス・サンディﾉ車椅子ｦ押ｼﾃｲﾀ",
+      "en": "It was the secretary who had been"
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "秘書ﾉ人だｯﾀ｡",
+      "en": "pushing Mrs. Sandino's wheelchair."
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "\"............\""
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "庄司ｻﾝﾓ俺ﾆ気付ｲﾀﾗｼｸ､",
+      "en": "Shoji seemed to notice me as well,"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "ｽｯﾄ目礼ｼﾃ横ｦ通ﾘ過ぎﾃｲｸ｡",
+      "en": "bowed slightly, and walked past me."
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "イベントﾉ打ﾁ合ﾜｾﾆでﾓ来ﾀﾉｶﾅ｡",
+      "en": "Maybe she came for event planning."
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "塩武社長ﾊｲﾅｲﾐﾀｲだｹど､ｺｯﾁﾆ",
+      "en": "President Shiotake isn't here, but"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "残ｯﾃﾙスタッフﾓｲﾙだﾛｳｼﾅ･･･｡",
+      "en": "some staff might still be around..."
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "（･･･ﾋﾄﾏず､事務所ﾆ戻ﾙｶ）",
+      "en": "(...For now, I should head back.)"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "ｻｽがﾆ移動だｹで時間がｶｶｯﾀｶﾗ",
+      "en": "Traveling took quite a bit of time,"
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "戻ｯﾀﾗﾓｳ昼近ｲﾅｧ･･･｡",
+      "en": "so it'll be almost noon by then."
+    }
+  ]
+}

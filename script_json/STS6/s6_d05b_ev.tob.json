@@ -1,0 +1,947 @@
+{
+  "source": "STS6.DAT/s6_d05b_ev.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ﾏどｶ",
+      "en": "Madoka"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･朱原氏",
+      "en": "Mr. Shuhara"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･入ﾘ口ﾆ戻ﾙ",
+      "en": "Return to Entrance"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･潤",
+      "en": "Jun"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･浩司",
+      "en": "Koji"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･スタッフ",
+      "en": "Staff"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･入ﾘ口ﾆ戻ﾙ",
+      "en": "Return to Entrance"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･睦美",
+      "en": "Mutsumi"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･明日香",
+      "en": "Asuka"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･入ﾘ口ﾆ戻ﾙ",
+      "en": "Return to Entrance"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･睦美",
+      "en": "Mutsumi"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･明日香",
+      "en": "Asuka"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･奏",
+      "en": "Kanade"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･入ﾘ口ﾆ戻ﾙ",
+      "en": "Return to Entrance"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "正面玄関ｦｸぐﾙﾄ､見覚ｴﾉｱﾙ",
+      "en": "Stepping past the front entrance, I"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "人影ｦ見ﾂｹﾀ｡",
+      "en": "spotted a familiar silhouette."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢ｱ､諏訪ｻﾝだ･･･｣",
+      "en": "Ah, Suwa-san..."
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "諏訪ｻﾝﾊコンティニューﾉ理事ﾉ",
+      "en": "Suwa-san seemed to be talking to"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "人ﾄ話ｦｼﾃｲﾙﾖｳだｯﾀ｡",
+      "en": "someone on the board of Continue."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "邪魔ｼﾁｬ悪ｲｶﾅ･･･｡",
+      "en": "Would it be wrong to interrupt?"
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "玄関ホールﾆ来ﾀ｡",
+      "en": "I've arrived in the entrance hall."
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "コンティニューﾉ理事ﾉ人ﾄ",
+      "en": "Suwa-san and a board member from"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "諏訪ｻﾝが談笑ｦｼﾃｲﾙ｡",
+      "en": "Continue are chatting and laughing."
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "（ｱﾉ人､ｺﾉ前車で",
+      "en": "(That guy was the one who gave me"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "送ｯﾃｸﾚﾀ人だﾖﾅ･･）",
+      "en": "a ride in his car earlier...)"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "玄関ホールでﾊコンティニューﾉ理事ﾉ人ﾄ",
+      "en": "In the entrance hall, Suwa-san and"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "諏訪ｻﾝが何ﾔﾗ難ｼｲ顔で話ｦｼﾃｲﾙ｡",
+      "en": "a board member are talking grimly."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "ﾅﾝｶ大事ﾅ話ﾐﾀｲだ｡",
+      "en": "It looks like a serious discussion."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "割ﾘ込ﾑﾉﾊﾖｿｳ｡",
+      "en": "I should probably avoid intruding."
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "玄関ホールﾆ入ﾙﾄ､コンティニューﾉ",
+      "en": "Entering the hall, I found Suwa-san"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "理事ﾉ人ﾄ諏訪ｻﾝが雑談ｦｼﾃｲﾀ｡",
+      "en": "and the Continue board member chatting."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "（･･･全部英語だｼ",
+      "en": "(...It's all in English, so I can't"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "早口で何喋ｯﾃﾙﾉｶ",
+      "en": "really tell what they're saying"
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ﾜｶﾝﾅｲﾅ･･･）",
+      "en": "at such a fast pace...)"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "玄関ホールﾆ着ｲﾀ｡",
+      "en": "I've reached the entrance hall."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "諏訪ｻﾝがコンティニューﾉ理事ﾉ人ﾄ",
+      "en": "Suwa-san is deeply engaged in talk"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "話ｼ込ﾝでｲﾙ｡",
+      "en": "with a Continue board member."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "玄関ホールﾆ来ﾀ｡",
+      "en": "I've arrived in the entrance hall."
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "諏訪ｻﾝがコンティニューﾉ理事ﾉ人ﾄ",
+      "en": "Suwa-san and a Continue board member"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "談笑ｦｼﾃｲﾙ｡",
+      "en": "are chatting away."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "玄関ホールだ｡",
+      "en": "This is the entrance hall."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "諏訪ｻﾝがコンティニューﾉ理事ﾉ人ﾄ",
+      "en": "Suwa-san is having some sort of"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "何ｶ相談ｼﾃﾙ･･･｡",
+      "en": "consultation with a board member..."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "玄関ホールだ｡",
+      "en": "This is the entrance hall."
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "諏訪ｻﾝﾄコンティニューﾉ偉ｲｻﾝが",
+      "en": "Suwa-san and a high-up from Continue"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "何ﾔﾗ真剣ﾆ話ｼ合ｯﾃｲﾙ｡",
+      "en": "are holding a serious discussion."
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "ホテルﾉロビーﾍ来ﾀ｡",
+      "en": "I've come to the hotel lobby."
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "（ｱ､ﾏどｶﾁｬﾝ達だ･･）",
+      "en": "(Ah, it's Madoka and the others...)"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "ソファﾉ方ﾆ朱原ｻﾝ一家が",
+      "en": "I spotted the Auhara family over"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "ｲﾙﾉが見ｴﾀ｡",
+      "en": "by the sofas."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "会場入ﾘ口ﾆ戻ﾛｳ･･｡",
+      "en": "I should head back to the entrance..."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "ホテルﾉロビーﾆ戻ｯﾃｷﾀ｡",
+      "en": "I'm back in the hotel lobby."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "他ﾉ人ﾆﾓ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone else..."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "ロビーﾆ入ﾙﾄ､ﾏどｶﾁｬﾝが",
+      "en": "Entering the lobby, I heard the sound"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "ﾊｼｬｲでｲﾙ声が聞ｺｴﾀ｡",
+      "en": "of Madoka cheering excitedly."
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "一家揃ｯﾃソファﾉ所ﾆｲﾙ｡",
+      "en": "The whole family is by the sofa."
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ホテルﾉロビーだ｡",
+      "en": "This is the hotel lobby."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "朱原一家が､ソファﾉ所で",
+      "en": "The Auhara family was relaxing"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ｸﾂﾛｲでｲﾀ｡",
+      "en": "over by the sofas."
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "ホテルﾉロビーﾆ来ﾀ｡",
+      "en": "I've come to the hotel lobby."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "ソファーﾆ腰ｦ下ﾛｼﾃ談笑ｽﾙ",
+      "en": "The Auhara family can be seen"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "朱原一家ﾉ姿が見ｴﾙ｡",
+      "en": "relaxing and chatting on the sofa."
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "ホテルﾉロビーだ｡",
+      "en": "This is the hotel lobby."
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾉ一家がソファﾉ所で",
+      "en": "Madoka's family is relaxing"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｸﾂﾛｲでｲﾙ｡",
+      "en": "by the sofas."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ロビーでﾊ､朱原一家が",
+      "en": "In the lobby, the Auhara family"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "ソファﾉ回ﾘﾆ集ﾏｯﾃｲﾀ｡",
+      "en": "had gathered around the sofa."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "ロビーﾆ来ﾙﾄ､ﾏどｶﾁｬﾝﾄ",
+      "en": "Entering the lobby, Madoka and"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "朱原夫妻が一緒ﾆソファﾉ所ﾆｲﾀ｡",
+      "en": "her parents were together by the sofa."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ロビーﾆﾊ朱原一家ﾉ姿がｱｯﾀ｡",
+      "en": "The Auhara family was in the lobby."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "ソファｦ立ｯﾃどｺｶﾍ行ｺｳﾄ",
+      "en": "It looks like they're about to get"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "ｼﾃｲﾙﾐﾀｲだｹど･･･",
+      "en": "up from the sofa and go somewhere..."
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "イベントホールﾍ来ﾃﾐﾀ｡",
+      "en": "I decided to check the event hall."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "どｳﾔﾗリハーサルが行ﾜﾚﾃｲﾙ",
+      "en": "It seems a rehearsal is underway,"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ﾖｳでスタッフﾉ動ｷが慌ﾀだｼｲ｡",
+      "en": "and the staff are moving frantically."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "（潤ﾁｬﾝ達ﾊ舞台ﾉ方ﾆ",
+      "en": "(Looks like Jun and the others"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ｲﾙﾐﾀｲだﾅ･･･）",
+      "en": "are over toward the stage...)"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "スタッフﾉ人ﾓ近ｸﾆｲﾙｹど",
+      "en": "Some staff are nearby too, but"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "どｳｼﾖｳ･･･?",
+      "en": "what should I do...?"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "他ﾉ人ﾆﾓ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone else..."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "イベントホールﾍ戻ｯﾃｷﾀ･･･｡",
+      "en": "I've returned to the event hall..."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "入ﾘ口ﾆ戻ﾛｳ･･･｡",
+      "en": "Let's head back to the entrance..."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "イベント会場ﾉ中だ｡",
+      "en": "I'm inside the event venue."
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "スタッフﾉ人ﾄ､潤ﾁｬﾝﾄ",
+      "en": "A staff member, Jun, and Koji"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "浩司ｻﾝがｲﾙ｡",
+      "en": "are here."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "イベント会場ﾉ中だ｡",
+      "en": "I'm inside the event venue."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾊリハーサルﾉ休憩中",
+      "en": "Jun seems to be on a break from"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "ﾐﾀｲだﾅ｡",
+      "en": "rehearsals."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "イベント会場だ｡",
+      "en": "This is the event venue."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾄ浩司ｻﾝがｲﾙ｡",
+      "en": "Jun and Koji are here."
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "イベント会場だ｡",
+      "en": "This is the event venue."
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾄ浩司ｻﾝがｲﾙ｡",
+      "en": "Jun and Koji are here."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "イベント会場だ｡",
+      "en": "This is the event venue."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾄ浩司ｻﾝがｲﾙ｡",
+      "en": "Jun and Koji are here."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "イベント会場だ｡",
+      "en": "This is the event venue."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾄ浩司ｻﾝがｲﾙ｡",
+      "en": "Jun and Koji are here."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "イベント会場だ｡",
+      "en": "This is the event venue."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "潤ﾁｬﾝﾄ浩司ｻﾝがｲﾙ｡",
+      "en": "Jun and Koji are here."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "スタッフﾉ人達がｶﾅﾘ",
+      "en": "The staff members are talking"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "焦ｯﾀ様子で話ｼ合ｯﾃｲﾙ｡",
+      "en": "amongst themselves, looking quite frantic."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "どｳﾓコンサートﾉ人員誘導ﾉ人手が",
+      "en": "It seems they don't have enough"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "足ﾘﾅｲﾐﾀｲだ｡",
+      "en": "people to guide concert attendees."
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "声掛ｹﾃﾓ大丈夫ｶﾅ･･･",
+      "en": "Is it okay to call out to them..."
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "入ﾘ口ﾆ戻ﾛｳ･･･｡",
+      "en": "Let's head back to the entrance..."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "プレハブﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned to the prefab."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "他ﾉ人ﾆﾓ話ｦ聞ｺｳｶ･･･",
+      "en": "Should I ask someone else too..."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "プレハブﾆ戻ｯﾃｷﾀ｡",
+      "en": "I've returned to the prefab."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "他ﾉ人ﾆﾓ話ｦ聞ｺｳｶ･･･",
+      "en": "Should I ask someone else too..."
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "プレハブﾆ入ﾙﾄ､スタッフﾉ",
+      "en": "Entering the prefab, the staff"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "人達が腕章ﾉ数が足ﾘﾅｲﾄ､",
+      "en": "were in a fluster, complaining"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "何ﾔﾗ慌ｼｲ雰囲気ﾆﾅｯﾃｲﾙ｡",
+      "en": "they didn't have enough armbands."
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "睦美ﾁｬﾝﾄ明日香ﾁｬﾝﾊ中ﾆ",
+      "en": "Mutsumi and Asuka seem to be"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｲﾙﾖｳだｹど･･･",
+      "en": "inside, but..."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢パンフレットﾉ",
+      "en": "Where is the general pamphlet"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "一般ブースｯﾃどｺだｯｹ!?｣",
+      "en": "booth again!?"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "｢ｵ前､ｿﾚぐﾗｲ覚ｴﾄｹﾖ!｣",
+      "en": "You should remember that much!"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "プレハブﾉ中ﾊｶﾅﾘ",
+      "en": "The atmosphere inside the prefab"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "慌ｼｲ雰囲気だ｡",
+      "en": "is extremely hectic."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "誰ｶﾆ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone..."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "｢チーフﾉ携帯が{繋/ﾂﾅ}がﾘﾏｾﾝが･･･｣",
+      "en": "I can't reach the chief's cell..."
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢ﾏﾀ圏外ﾉ場所ﾆｲﾙﾝじｬﾅｲﾉｶ｡",
+      "en": "Must be in a dead zone again."
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "誰ｶ探ｼﾃ連絡ｼﾃ来ｲ!!｣",
+      "en": "Someone go find him and get word!!"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "何ｶトラブルが起ｷﾃｲﾙﾗｼｲ｡",
+      "en": "It seems some trouble has occurred."
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "声掛ｹﾃ大丈夫ｶﾅ･･･",
+      "en": "Is it safe to call out to them..."
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢遅ﾚﾃｽﾐﾏｾｰﾝ!｣",
+      "en": "Sorry I'm late!"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "｢ｱｰ､助ｶｯﾀ!",
+      "en": "Oh, thank goodness!"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "ｺｯﾁ手伝ｯﾃ!!｣",
+      "en": "Help out over here!!"
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "遅刻ｼﾀﾗｼｲ奏ﾁｬﾝが",
+      "en": "Kanade rushed in, apparently"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "駆ｹｺﾝで来ﾀ｡",
+      "en": "having arrived late."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "ｶﾅﾘ忙ｼｿｳﾅ雰囲気だ｡",
+      "en": "The atmosphere is quite busy."
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "誰ｶﾆ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone..."
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢遅ﾚﾃｽﾐﾏｾｰﾝ!｣",
+      "en": "Sorry I'm late!"
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "｢ｱｰ､助ｶｯﾀ!",
+      "en": "Oh, thank goodness!"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "ｺｯﾁ手伝ｯﾃ!!｣",
+      "en": "Help out over here!!"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "遅刻ｼﾀﾗｼｲ奏ﾁｬﾝが",
+      "en": "Kanade rushed in, apparently"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "駆ｹｺﾝで来ﾀ｡",
+      "en": "having arrived late."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "ｶﾅﾘ忙ｼｿｳﾅ雰囲気だ｡",
+      "en": "The atmosphere is quite busy."
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "誰ｶﾆ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone..."
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "プレハブﾆ入ﾙﾄ､",
+      "en": "Entering the prefab, it seemed things"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "一段落ｼﾀ様子でスタッフﾉ",
+      "en": "had calmed down and the staff"
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "人達が休憩ｦ取ｯﾃｲﾀ｡",
+      "en": "were taking a break."
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢ｵ疲ﾚｻﾝ､差ｼ入ﾚが来ﾀぞｰ｣",
+      "en": "Good work everyone, snacks are here."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "スタッフﾉ1人がジュースﾉペットボトルﾄ",
+      "en": "One staff member walked in carrying"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "ｵ菓子ﾉ袋ｦ持ｯﾃ入ｯﾃｷﾀ｡",
+      "en": "bottled drinks and a bag of sweets."
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "今ﾅﾗ話ｼｶｹﾃﾓ大丈夫ｶﾅ･･･",
+      "en": "Would it be okay to talk to them now..."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "休憩中ﾗｼｸ､スタッフﾉ人達ﾊ",
+      "en": "Seeming to be on break, the staff"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "椅子ﾆ腰ｦ下ﾛｼﾃコーヒーｦ飲ﾝでｲﾀ｡",
+      "en": "sat down in chairs to drink coffee."
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "誰ｶﾆ話ｼｶｹﾖｳｶ･･･",
+      "en": "Should I talk to someone..."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "プレハブﾉ中ﾊ異様ﾅ雰囲気だｯﾀ｡",
+      "en": "The atmosphere inside was bizarre."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "｢何度ﾓチェックｼﾀﾊずﾅﾉﾆ･･･｣",
+      "en": "We checked it so many times..."
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢どｳｽﾙﾝだﾖ､ｺﾚ!｣",
+      "en": "What are we supposed to do, then?!"
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢修正ペーパーｦ挟ﾐﾏｼｮｳﾖ｣",
+      "en": "Let's just use correction tape."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "どｳﾔﾗパンフレットﾉ印刷ﾆ",
+      "en": "It seems there was a typo in"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "誤字がｱｯﾀﾗｼｲ｡",
+      "en": "the printed pamphlets."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "誰ｶﾆ話ｼｶｹﾃﾓｲｲｶﾅ･･･",
+      "en": "Maybe I should talk to someone..."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "（少ｼ長居ｼｽぎﾀｶﾅ･･･｡",
+      "en": "(Did I stay too long...?"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ出ﾙｶ）",
+      "en": "Time to head out soon.)"
+    }
+  ]
+}

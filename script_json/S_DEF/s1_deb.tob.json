@@ -1,0 +1,617 @@
+{
+  "source": "S_DEF.DAT/s1_deb.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "title",
+      "jp": "デバッグ・モード",
+      "en": "Debug Mode"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "＜scene＞呼出",
+      "en": "Call 《scene》"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "1話デバッグ",
+      "en": "Ep. 1 Debug"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "メール",
+      "en": "Mail"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "人物ファイル",
+      "en": "Profiles"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "スナップ",
+      "en": "Snapshots"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "ムービー",
+      "en": "Movies"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "ムービーフラグ",
+      "en": "Movie Flags"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "ｼﾝどｰ",
+      "en": "Vibration"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "一日目",
+      "en": "Day 1"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "二日目",
+      "en": "Day 2"
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "三日目",
+      "en": "Day 3"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "四日目",
+      "en": "Day 4"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "次ﾍ",
+      "en": "Next"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "五日目",
+      "en": "Day 5"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "六日目",
+      "en": "Day 6"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "七日目",
+      "en": "Day 7"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "ED",
+      "en": "ED"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "次ﾍ",
+      "en": "Next"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "前ﾍ",
+      "en": "Prev"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "5日目ｶﾗ",
+      "en": "From Day 5"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "6日目ｶﾗ",
+      "en": "From Day 6"
+    },
+    {
+      "id": 24,
+      "kind": "choice",
+      "jp": "7日目ｶﾗ",
+      "en": "From Day 7"
+    },
+    {
+      "id": 25,
+      "kind": "choice",
+      "jp": "6日目後半ｶﾗ",
+      "en": "From Day 6 (2nd Half)"
+    },
+    {
+      "id": 26,
+      "kind": "choice",
+      "jp": "前ﾍ",
+      "en": "Prev"
+    },
+    {
+      "id": 27,
+      "kind": "choice",
+      "jp": "･1日目",
+      "en": "- Day 1"
+    },
+    {
+      "id": 28,
+      "kind": "choice",
+      "jp": "･2日目",
+      "en": "- Day 2"
+    },
+    {
+      "id": 29,
+      "kind": "choice",
+      "jp": "･3日目",
+      "en": "- Day 3"
+    },
+    {
+      "id": 30,
+      "kind": "choice",
+      "jp": "･4日目",
+      "en": "- Day 4"
+    },
+    {
+      "id": 31,
+      "kind": "choice",
+      "jp": "･5日目",
+      "en": "- Day 5"
+    },
+    {
+      "id": 32,
+      "kind": "choice",
+      "jp": "･6日目",
+      "en": "- Day 6"
+    },
+    {
+      "id": 33,
+      "kind": "choice",
+      "jp": "･7日･ED",
+      "en": "- Day 7 / ED"
+    },
+    {
+      "id": 34,
+      "kind": "choice",
+      "jp": "･ｽべﾃ",
+      "en": "- All"
+    },
+    {
+      "id": 35,
+      "kind": "choice",
+      "jp": "･戻ﾙ",
+      "en": "- Back"
+    },
+    {
+      "id": 36,
+      "kind": "choice",
+      "jp": "･Win",
+      "en": "- Win"
+    },
+    {
+      "id": 37,
+      "kind": "choice",
+      "jp": "･PS2",
+      "en": "- PS2"
+    },
+    {
+      "id": 38,
+      "kind": "choice",
+      "jp": "･戻ﾙ",
+      "en": "- Back"
+    },
+    {
+      "id": 39,
+      "kind": "choice",
+      "jp": "怒ｯﾃﾙ?",
+      "en": "Are you mad?"
+    },
+    {
+      "id": 40,
+      "kind": "choice",
+      "jp": "怒ｯﾃﾅｲ??",
+      "en": "You're not mad??"
+    },
+    {
+      "id": 41,
+      "kind": "choice",
+      "jp": "1話",
+      "en": "Episode 1"
+    },
+    {
+      "id": 42,
+      "kind": "choice",
+      "jp": "ML1",
+      "en": "ML1"
+    },
+    {
+      "id": 43,
+      "kind": "choice",
+      "jp": "ML2",
+      "en": "ML2"
+    },
+    {
+      "id": 44,
+      "kind": "choice",
+      "jp": "ML3",
+      "en": "ML3"
+    },
+    {
+      "id": 45,
+      "kind": "choice",
+      "jp": "ML4",
+      "en": "ML4"
+    },
+    {
+      "id": 46,
+      "kind": "choice",
+      "jp": "ML5",
+      "en": "ML5"
+    },
+    {
+      "id": 47,
+      "kind": "choice",
+      "jp": "ML6",
+      "en": "ML6"
+    },
+    {
+      "id": 48,
+      "kind": "choice",
+      "jp": "終了",
+      "en": "Quit"
+    },
+    {
+      "id": 49,
+      "kind": "choice",
+      "jp": "OP1",
+      "en": "OP1"
+    },
+    {
+      "id": 50,
+      "kind": "choice",
+      "jp": "OP2",
+      "en": "OP2"
+    },
+    {
+      "id": 51,
+      "kind": "choice",
+      "jp": "OP3",
+      "en": "OP3"
+    },
+    {
+      "id": 52,
+      "kind": "choice",
+      "jp": "ED1",
+      "en": "ED1"
+    },
+    {
+      "id": 53,
+      "kind": "choice",
+      "jp": "ED2",
+      "en": "ED2"
+    },
+    {
+      "id": 54,
+      "kind": "choice",
+      "jp": "ED3",
+      "en": "ED3"
+    },
+    {
+      "id": 55,
+      "kind": "choice",
+      "jp": "ED4",
+      "en": "ED4"
+    },
+    {
+      "id": 56,
+      "kind": "choice",
+      "jp": "ED5",
+      "en": "ED5"
+    },
+    {
+      "id": 57,
+      "kind": "choice",
+      "jp": "ED6",
+      "en": "ED6"
+    },
+    {
+      "id": 58,
+      "kind": "choice",
+      "jp": "EDex",
+      "en": "EDex"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "<fs150>5割増ｼ<fs>",
+      "en": "<fs150>50% Boost<fs>"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "<fs150>ﾗ ﾄ<fs>",
+      "en": "<fs150>Ra To<fs>"
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "<fs200>2倍2倍<fs>",
+      "en": "<fs200>Double Double<fs>"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "<fs200>ﾗ ﾄ<fs>",
+      "en": "<fs200>Ra To<fs>"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "<fs300>3倍界王拳ッﾗﾄ<fs>",
+      "en": "<fs300>Triple Kaioken Ra To<fs>"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "机ｦ叩ｸﾉでｽ",
+      "en": "Hitting the desk."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "心臓ﾅﾉでｽ",
+      "en": "It is a heart."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "軽ｸ叩ｶﾚﾙﾄｺｳﾅﾙﾉでｽ｡",
+      "en": "Tap it lightly and this happens."
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "HitAﾅﾉでｽ",
+      "en": "It is HitA."
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "蹴ﾙﾉでｽ",
+      "en": "Kick it."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾓｯﾄ軽ｸ叩ｸﾉでｽ",
+      "en": "Tap it even lighter."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "HitHﾆﾂｹﾙﾉでｽ",
+      "en": "Attach to HitH."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "frq:5 pow:3 t:10",
+      "en": "frq:5 pow:3 t:10"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "frq:5 pow:4 t:10",
+      "en": "frq:5 pow:4 t:10"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "frq:10 pow:1 t:10",
+      "en": "frq:10 pow:1 t:10"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "frq:10 pow:3 t:10",
+      "en": "frq:10 pow:3 t:10"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "frq:10 pow:4 t:10",
+      "en": "frq:10 pow:4 t:10"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "frq:10 pow:5 t:10",
+      "en": "frq:10 pow:5 t:10"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "frq:10 pow:7 t:10",
+      "en": "frq:10 pow:7 t:10"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "frq:30 pow:4 t:10",
+      "en": "frq:30 pow:4 t:10"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "frq:30 pow:7 t:10",
+      "en": "frq:30 pow:7 t:10"
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "frq:40 pow:1 t:10",
+      "en": "frq:40 pow:1 t:10"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "frq:40 pow:3 t:10",
+      "en": "frq:40 pow:3 t:10"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "frq:40 pow:4 t:10",
+      "en": "frq:40 pow:4 t:10"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "frq:40 pow:5 t:10",
+      "en": "frq:40 pow:5 t:10"
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "frq:40 pow:7 t:10",
+      "en": "frq:40 pow:7 t:10"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "frq:45 pow:3 t:10",
+      "en": "frq:45 pow:3 t:10"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "frq:45 pow:4 t:10",
+      "en": "frq:45 pow:4 t:10"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "frq:45 pow:5 t:10",
+      "en": "frq:45 pow:5 t:10"
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "frq:45 pow:6 t:10",
+      "en": "frq:45 pow:6 t:10"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "frq:45 pow:7 t:10",
+      "en": "frq:45 pow:7 t:10"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "frq:50 pow:3 t:10",
+      "en": "frq:50 pow:3 t:10"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "frq:50 pow:4 t:10",
+      "en": "frq:50 pow:4 t:10"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "frq:50 pow:5 t:10",
+      "en": "frq:50 pow:5 t:10"
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "frq:50 pow:7 t:10",
+      "en": "frq:50 pow:7 t:10"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "frq:55 pow:7 t:10",
+      "en": "frq:55 pow:7 t:10"
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "frq:59 pow:1 t:10",
+      "en": "frq:59 pow:1 t:10"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "frq:59 pow:2 t:10",
+      "en": "frq:59 pow:2 t:10"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "frq:59 pow:3 t:10",
+      "en": "frq:59 pow:3 t:10"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "frq:59 pow:4 t:10",
+      "en": "frq:59 pow:4 t:10"
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "frq:59 pow:5 t:10",
+      "en": "frq:59 pow:5 t:10"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "frq:59 pow:6 t:10",
+      "en": "frq:59 pow:6 t:10"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "frq:59 pow:7 t:10",
+      "en": "frq:59 pow:7 t:10"
+    }
+  ]
+}

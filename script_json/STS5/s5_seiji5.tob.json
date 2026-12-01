@@ -1,0 +1,2231 @@
+{
+  "source": "STS5.DAT/s5_seiji5.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･真神恭介",
+      "en": "- Kyosuke Magami"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･枕ヶ碕",
+      "en": "- Makuragasaki"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･殺人者",
+      "en": "- Murderer"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･青島組",
+      "en": "- Aoshima Clan"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･青島真理子",
+      "en": "- Mariko Aoshima"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･青島甚六",
+      "en": "- Jinroku Aoshima"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･友凛寺院",
+      "en": "- Yurin Temple"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･友凛学園",
+      "en": "- Yurin Academy"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･友凛病院",
+      "en": "- Yurin Hospital"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･GODﾉG",
+      "en": "- GOD's \"G\""
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･剛三ﾉG",
+      "en": "- Gozo's \"G\""
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･五芒星ﾉG",
+      "en": "- Pentagram's \"G\""
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･ｲﾙ",
+      "en": "- Yes, there is"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･ｲﾅｲﾝじｬ･･･",
+      "en": "- Maybe there isn't..."
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "･何ｶ盗ﾝだ",
+      "en": "- Stole something"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "･誰ｶ連ﾚだｼﾀ",
+      "en": "- Took someone away"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "･何ｶ隠ｼﾀ",
+      "en": "- Hid something"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "･医療ミス",
+      "en": "- Medical malpractice"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "･カルテﾉ偽造",
+      "en": "- Falsified medical records"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "･不正臓器移植",
+      "en": "- Illegal organ transplants"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "ファイル棚",
+      "en": "File Shelf"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "手帳",
+      "en": "Notebook"
+    },
+    {
+      "id": 22,
+      "kind": "choice",
+      "jp": "･諦ﾒﾙ",
+      "en": "- Give Up"
+    },
+    {
+      "id": 23,
+      "kind": "choice",
+      "jp": "･ﾏだ頑張ﾙ",
+      "en": "- Keep Trying"
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "･･･ｺﾉ分類ﾊｺﾚで正ｼｲだﾛｳ｡",
+      "en": "...I guess this classification is right."
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "だｯﾀﾗ､ｱﾄﾊｻｯｷ保留ﾆｼﾀメモﾉ",
+      "en": "In that case, next is the stuff I"
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "方ﾅﾝだｹど･･･",
+      "en": "left pending earlier..."
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "（･･･ｴｯﾄ･･･）",
+      "en": "(...Let's see...)"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "石がどｳﾄｶｯﾃ言ｳﾉﾊ抽象的で",
+      "en": "Saying things like 'stones' is too"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "ﾜｶﾘﾆｸｲｶﾗ･･･｡",
+      "en": "vague and hard to understand..."
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "｢･･･ｺﾚｶﾅ｣",
+      "en": "'...Is this it?'"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "アルファベットがメモｻﾚﾀファイルｦ",
+      "en": "I open the file with the alphabet"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "開ｲﾃﾐﾙ｡",
+      "en": "memoed on it."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "『?』ﾄ『G』ﾊ他ﾉﾄ違ｳﾐﾀｲだｯﾃ",
+      "en": "I already thought about how '?' and 'G'"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "ﾄｺﾛﾏでﾊｻｯｷ考ｴﾀﾝだﾖﾅ｡",
+      "en": "seem different from the rest."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "じｬｱ後3ﾂだｹど･･･",
+      "en": "Now for the other three..."
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "（･･･3ﾂ･･･）",
+      "en": "(...Three...)"
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "ﾌﾄ､ﾀｯﾀ今分類ｼﾀ3種類ﾉファイルが",
+      "en": "Suddenly, the three file categories I"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "目ﾆﾄﾏﾙ｡",
+      "en": "just sorted catch my eye."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "3ﾂ･･･｡",
+      "en": "Three..."
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ･･･）",
+      "en": "(Could this be...)"
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "ﾏｻﾆ『A』ｯﾃファイルﾓｱﾙｼ･･",
+      "en": "There is a file marked 'A' and..."
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "（･･･当ﾀﾘだｯﾀﾝじｬ",
+      "en": "(...Was I right about this..."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ﾅｲｶ･･･?）",
+      "en": "...after all?)"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "だｯﾀﾗ､MﾄYﾓ･･･",
+      "en": "Then M and Y as well..."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "（どｯﾁだ･･･?）",
+      "en": "(Which is which...?)"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "どｯﾁがMでどｯﾁがYだ?",
+      "en": "Which one is M and which is Y?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "多分､ｺﾚﾊイニシャル・・何ｶﾉ名称ﾉ",
+      "en": "They're probably initials... or"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "略だﾛｳ･･･｡",
+      "en": "abbreviations for some name."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "･･･ﾖｼ｡",
+      "en": "...Alright."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ﾄﾘｱｴずMｶﾗ考ｴﾖｳ｡",
+      "en": "Let's start by thinking about M."
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "イニシャルがMで始ﾏﾙ名前･･･",
+      "en": "A name starting with the initial M..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "（選ﾝだファイルﾉ中ﾆﾓ､",
+      "en": "(The files I chose also have a name"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "Mで始ﾏﾙ名称ﾊｱﾙﾖﾅ･･･）",
+      "en": "that starts with M...)"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢･･･俺ﾉイニシャルﾓM",
+      "en": "'...My own initial is M"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "だｹど･･･｣",
+      "en": "though...'"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "･･･関係ﾅｲだﾛｳ､どｳ考ｴﾃﾓ｡",
+      "en": "...That probably doesn't matter."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢Mﾊ･･枕ヶ碕ﾉM､ﾅﾉｶﾅ･･･｣",
+      "en": "'Could M be... Makurazaki?'"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "『失踪』ﾆ分類ｼﾀファイルﾆ入ｯﾃﾀ",
+      "en": "This map, found in the file categorized"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "ｺﾉ地図ﾓ枕ヶ碕ﾉだｼ･･･｡",
+      "en": "as 'Disappearance', is for Makurazaki."
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "事実､ｱﾉ辺一体ﾊ失踪者ﾓ多ｲ｡",
+      "en": "In fact, many have gone missing there."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "じｬｱ『失踪』がMで､Mﾊ枕ヶ碕ｶ･･･｡",
+      "en": "So 'Disappearance' is M, and M is it?"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "｢マーダーﾉMﾄｶ･･?｣",
+      "en": "'Or is M for Murder...?'"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "･･･ﾅﾝｶ違ｳ気がｽﾙ｡",
+      "en": "...Something feels wrong about that."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "次ﾊAだｹど･･･",
+      "en": "Next is A..."
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢Aﾊ間違ｲﾅｸ､",
+      "en": "'A is definitely,"
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "青島組だﾖﾅｧ･･･｣",
+      "en": "the Aoshima Group, right...'"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "何ｾ､ファイルﾉタイトルﾓ『A』ｯﾃ",
+      "en": "After all, one of the file titles is"
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "ﾉがｱﾙｼ｡",
+      "en": "actually 'A'."
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "『江榮』ﾆ分類ｼﾀﾉがAだﾅ｡",
+      "en": "I categorized the Aoshima stuff as A."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢青島真理子･･･ｯﾃ､",
+      "en": "'There was a woman named..."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "名前ﾉ人がｲﾀﾖﾅｧ･･･｣",
+      "en": "Mariko Aoshima, right...'"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "確ｶ､青島組ﾉ組長ﾉ若ｲ奥ｻﾝだｯｹ｡",
+      "en": "She was the boss's young wife, right?"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "･･･でﾓファイルﾆﾊ関係ﾅｲﾖﾅ｡",
+      "en": "...But that's not related to the file."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "｢青島甚六ﾉAｶﾅ?｣",
+      "en": "'Is the A for Jinroku Aoshima?'"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "人名だﾄｼﾀﾗ､他ﾆ該当ｼｿｳﾅ人ﾊ",
+      "en": "If it were a person's name, I don't"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "ｲﾅｲﾄ思ｳﾝだｹど･･･｡",
+      "en": "think anyone else fits..."
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "ｹど､個人名ｦ指ｼﾃﾙﾄｽﾙﾄ､何ｶ",
+      "en": "But if it refers to a personal name,"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "変ﾅ気がｽﾙﾅｧ･･･｡",
+      "en": "something feels strange."
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "残ﾘﾊYだ｡",
+      "en": "The last one is Y."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "イニシャルYで始ﾏﾙﾉﾊ･･",
+      "en": "Starting with the initial Y..."
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢友凛･･寺院だｯｹ｣",
+      "en": "'Yurin... Temple, was it?'"
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "･･･ｲﾔ､どｺだｿﾚﾊ｡",
+      "en": "...Wait, where is that?"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "何ｶ混乱ｼﾃﾙぞ､俺･･･｡",
+      "en": "I'm getting all confused..."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "｢友凛学園ｶﾅ?｣",
+      "en": "'Could it be Yurin Academy?'"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "間違ｲﾅｸYだｼ･･･｡",
+      "en": "It definitely starts with Y..."
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｲﾔ､でﾓ分類ﾊ『病院』でファイルﾓ",
+      "en": "Wait, the category is 'Hospital' and the"
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "医療関係ﾉ資料ばｯｶﾘだ｡",
+      "en": "files are full of medical data."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "学園ﾊ関係ﾅｲﾖｳﾅ気がｽﾙ･･･｡",
+      "en": "I don't think it's the academy..."
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢･･･ﾔｯぱﾘ､友凛病院ﾉY",
+      "en": "'...It's got to be Y for,"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "ﾅﾉｶﾅｧ･･･?｣",
+      "en": "Yurin Hospital, right...?'"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "他ﾆ思ｲﾂｶﾅｲｼ､多分ｺﾚだﾛｳ｡",
+      "en": "I can't think of anything else."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "『病院』がYﾅﾝだﾛｳ･･･｡",
+      "en": "So 'Hospital' must be Y..."
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "ｺﾚで､M､A､Yﾉ意味ﾊ出ｿﾛｯﾀﾅ｡",
+      "en": "Now the meanings of M, A, and Y are out."
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "Mﾊ枕ヶ碕｡",
+      "en": "M is Makurazaki."
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "Aﾊ青島組｡",
+      "en": "A is Aoshima Group."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ｿｼﾃYﾊ友凛病院･･･｡",
+      "en": "And Y is Yurin Hospital..."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢ｱﾄﾊGｶ･･･｣",
+      "en": "'What about G...?'"
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ｺﾚが一番重要ﾗｼｲｹど･･･｡",
+      "en": "This seems to be the most important one."
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "今､分類ｼﾃ推理ｼﾀ3ﾂﾆ関係ｱﾙﾓﾉ",
+      "en": "I wonder what it has to do with the"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "ﾅﾝだﾛｳﾅｧ･･･｡",
+      "en": "three things I just analyzed..."
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "（ｿﾚﾆ､Gﾓ何ｶﾉ名称ﾉ略",
+      "en": "(Besides, G must be an abbreviation"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "だﾛｳｶﾗ･･･）",
+      "en": "for some name...)"
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "ｻｯｷﾉ3ﾂﾆ関係ｱﾙﾓﾉで､頭文字が",
+      "en": "Something related to those three that"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "Gで始ﾏﾙ何ｶｯﾃ事ｶ･･･｡",
+      "en": "starts with the letter G..."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "･･･ｺﾚﾓﾋﾄﾏず先ﾆファイルｦ",
+      "en": "...I should extract the files first."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "抜ｷ出ｼﾃﾐﾙｶ｡",
+      "en": "Maybe that will help."
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "（･･･ｹど､ｺｺで間違ｴﾀﾗ",
+      "en": "(...But if I make a mistake here, I"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "ﾓｳﾔﾘ直ｼﾃﾙ暇ﾅｲﾅ･･･）",
+      "en": "don't have time to redo it...)"
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "慎重ﾆﾔﾗﾅｷｬ･･･｡",
+      "en": "I have to be careful."
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "何ｶ意味ｱﾘｿｳﾅファイルﾅﾉﾆ､",
+      "en": "There are some files that seem"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "他ﾉ所ﾆ分類ｽﾙﾆﾊ変ﾅﾉが何冊ｶ",
+      "en": "meaningful, but would be weird if I"
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "ｱｯﾀﾖﾅ･･･｡",
+      "en": "put them anywhere else..."
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢ｳｰﾝ･･･GODﾉGﾄｶ･･｣",
+      "en": "'Hmm... G for GOD...?'"
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "ﾅﾝで神が出ﾃ来ﾙﾝだ･･･｡",
+      "en": "Why would God come up here...?"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "確ｶﾆ最ﾓ重要だﾄｶ､妙ﾆ大げｻﾅ書ｶﾚ方",
+      "en": "They do call it the most important one,"
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "ｼﾃﾙｹど･･･｡",
+      "en": "which sounds a bit exaggerated..."
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "ｲｸﾗﾅﾝでﾓ違ｳ気がｽﾙ｡",
+      "en": "Somehow, I don't think that's it."
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢ｱ･･ﾓｼｶｼﾃ･･",
+      "en": "'Ah... could it be..."
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "剛三ﾉGﾅﾉｶﾅ･･･?｣",
+      "en": "G for Gozo...?'"
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "木原グループじｬﾅｸﾃ､木原剛三氏個人ｦ",
+      "en": "Not the Kihara Group, but Gozo Kihara"
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "指ｼﾃﾙﾅﾗ､Gでﾓﾜｶﾙﾅ｡",
+      "en": "himself, then G makes sense."
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "ｹど､ﾅﾝで個人ｦ指ｼﾃﾙﾉﾆ",
+      "en": "But why would there be a continue list"
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "コンティニューﾉ名簿ﾏでｱﾙﾝだﾛｳ?",
+      "en": "if it just points to an individual?"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢でﾓ､他ﾆﾅｲｼﾅｧ｡",
+      "en": "'Still, there's nothing else."
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "Kﾅﾗ木原ﾉKﾅﾝだﾛｳｹど･･｣",
+      "en": "K would be Kihara, I guess...'"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "Kﾅﾝﾃﾅｲｼﾅ｡",
+      "en": "But there's no K."
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "コンティニューでﾓCだｼ｡",
+      "en": "Continue starts with C, anyway."
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "｢Gｯﾃｲｳﾄガ行だﾖﾅ･･｡",
+      "en": "'G could mean Go-gyo (Five Elements)..."
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "五芒星､ﾉGﾄｶ･･?｣",
+      "en": "Or maybe G for Gobo-sei (Pentagram)?'"
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "･･･ｺﾉ資料ﾉどｺﾆ五芒星が｡",
+      "en": "...Where is a pentagram in this data?"
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "前ﾉ事件､ﾏだ引ｷずｯﾃﾙﾅ､俺･･｡",
+      "en": "I'm still dragging on that last case."
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "･･･Gﾊ剛三ﾉ頭文字だﾄ思ｳｹど､",
+      "en": "...I think G is the initial for Gozo,"
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "ﾅﾝで個人名ﾅﾝだﾛｳ?",
+      "en": "but why is it a person's name?"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "他ﾉ3ﾂｶﾗｼﾃ､木原グループﾉ名前だｹ",
+      "en": "Judging by the other three, it's weird"
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "出ﾃｺﾅｲﾉﾓ変だｼﾅ｡",
+      "en": "that Kihara Group's name isn't there."
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "（ﾅﾝｶ理由がｱﾙﾄｼﾀﾗ･･･）",
+      "en": "(If there's a reason...)"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "木原グループﾉ中ﾆﾊ､組織ﾆ関ﾜｯﾃﾅｲ",
+      "en": "There were people in the Kihara Group"
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "人ﾓｲﾀｶﾗ､グループでｸｸﾙﾜｹﾆﾊ",
+      "en": "not involved with the organization, so"
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "ｲｶﾅｶｯﾀ･･･ﾄｶｶﾅ｡",
+      "en": "they couldn't group them together..."
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "ｹど､ｱﾉグループﾉ中で､組織ﾆ関ﾜｯﾃ",
+      "en": "But people in that group not"
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀ人ｯﾃ･･･｡",
+      "en": "involved in the organization..."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "（･･･ｲﾙﾅ､少ﾅｸﾄﾓ1人）",
+      "en": "(...There's one, at least.)"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "裏帳簿ｦ公開ｼﾀ張本人､浩司ｻﾝﾊ",
+      "en": "Koji, the one who leaked the hidden"
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "組織ﾆﾊ無関係だﾛｳ｡",
+      "en": "ledger, is unrelated to it."
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "（ｴｯﾄ､ｿｳｽﾙﾄ･･･）",
+      "en": "(Alright, so...)"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "ｺﾉメモﾉ順番で行ｸﾄ､",
+      "en": "Following the order of this memo,"
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "『M→A→Y→?』で､『Gが鍵』ﾄｲｳ",
+      "en": "M -> A -> Y -> ?, with G as the key."
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "ｺﾄだｶﾗ･･･｡",
+      "en": "It means..."
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "『枕ヶ碕→青島組→友凛病院→?』",
+      "en": "Makurazaki -> Aoshima -> Yurin -> ?"
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "『木原剛三が鍵』",
+      "en": "Gozo Kihara is the key."
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "･･･ｯﾃ事ﾆﾅﾙﾉｶ｡",
+      "en": "...That's what it comes down to."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "枕ヶ碕ﾉファイルﾊﾎﾄﾝど家出人ﾄｶ",
+      "en": "The Makurazaki files are mostly lists"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "失踪者ﾉリストだﾅ｡",
+      "en": "of runaways and missing persons."
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "『ハーメルン』ﾄｶｯﾃ謎ﾉメモﾓｱｯﾀﾅ｡",
+      "en": "There was a note about 'Hamelin' too."
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "『ハーメルンﾉ笛吹ｷ』ﾉハーメルンｶﾅ･･･?",
+      "en": "Like the Pied Piper of Hamelin...?"
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "確ｶ､大量ﾉネズミが笛吹ｷﾉ後ｦﾂｲﾃ",
+      "en": "A bunch of rats followed the piper"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "行ｯﾃ､海ﾆ入ｯﾃｲｸ話だｹど･･･｡",
+      "en": "and marched into the sea, right?"
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "何ｶｦ暗示ｼﾃﾙﾉｶﾅ･･･｡",
+      "en": "Is it hinting at something...?"
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "（Yﾉファイルﾆﾓ､枕ヶ碕ﾆ関係ｱﾙ",
+      "en": "(The Y files also had data related"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "データが入ｯﾃﾀﾖﾅ･･･）",
+      "en": "to Makurazaki...)"
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "遠羽浜で見ﾂｶｯﾀバラバラ殺人ﾉ記事だ｡",
+      "en": "It's the article about the body part"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "ｱﾚﾊ恵美ｻﾝ達ﾉ話ﾆﾖﾙﾄハードラックﾉ",
+      "en": "found at Oribe Beach."
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "常連だｯﾀ奴ﾉ死体ﾗｼｲ･･･｡",
+      "en": "According to Emi, it's a regular."
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "（ｿﾚﾆAﾉ青島組関係ﾉファイルﾆﾓ",
+      "en": "(And the Aoshima files also had a"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "枕ヶ碕ﾉ地図がｱｯﾀ･･･）",
+      "en": "map of Makurazaki...)"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "中崎組がｲﾀ頃ﾉ拠点ｶ何ｶｦ記ｼﾀﾓﾉ",
+      "en": "It seems to mark a base or something"
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "ﾗｼｲｹど･･･｡",
+      "en": "from when Nakazaki Group was there."
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "･･･ﾃｺﾄﾊ､M→Aｯﾃｲｳﾉﾊ･･･",
+      "en": "...Does M -> A mean..."
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "枕ヶ碕ｶﾗ､青島組が･･･",
+      "en": "That the Aoshima Group stole..."
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "（何ｶ盗ﾝだｯﾃｺﾄｶ･･･?）",
+      "en": "(...from Makurazaki?)"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "ｲﾔ､ｿﾚﾊ何ｶ変だﾅ･･･｡",
+      "en": "No, that feels weird..."
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "ｱﾝﾅ所ｶﾗ何ｦ盗ﾑﾝだ一体｡",
+      "en": "What would they steal from there?"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "ｿﾚﾆ次ﾆ繋がﾗﾅｲ気がｽﾙｼ･･･｡",
+      "en": "And it doesn't seem to connect."
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "（誰ｶ､連ﾚだｼﾀ･･･ｯﾃ",
+      "en": "(...Did someone take them out?)"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "事ﾅﾉｶ･･･）",
+      "en": "Otherwise, the massive list of missing"
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "でﾅｲﾄ､枕ヶ碕ﾉファイルﾆｱﾙ膨大ﾅ量ﾉ",
+      "en": "persons in Makurazaki makes no sense."
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "行方不明者リストﾉ意味がﾜｶﾗﾅｲ｡",
+      "en": "The 'Hamelin' note hints that someone"
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "『ハーメルン』ｯﾃｲｳ書ｷ込ﾐﾓ､誰ｶが",
+      "en": "was lured away."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "連ﾚ出ｻﾚﾀ事ｦ暗示ｼﾃﾙ気がｽﾙｼ｡",
+      "en": "So, those missing persons were..."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "ｿﾚじｬ､連ﾚ出ｻﾚﾀﾉﾊｺﾉリストﾉ",
+      "en": "(...kidnapped by the Aoshima Group"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "行方不明者達で･･･",
+      "en": "from Makurazaki...)"
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "（彼ﾗﾊ､枕ヶ碕ｶﾗ",
+      "en": "(Did they hide something...?"
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "青島組ﾆ拉致ｻﾚﾀﾝだ･･･）",
+      "en": "No, that's weird...)"
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "（何ｶ隠ｼﾀ･･･?",
+      "en": "If so, the arrow would be reversed."
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "ｲﾔ､ｿﾚﾊ変だﾅ･･･）",
+      "en": "The arrow points from Makurazaki to"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "ｿﾚだﾄ矢印が逆ﾆﾅﾙﾊずだｼ｡",
+      "en": "Aoshima, so hiding something in"
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "枕ヶ碕ｶﾗ青島組ﾍ向ｶｯﾃ矢印が引ｲﾃｱﾙ",
+      "en": "Makurazaki doesn't make sense."
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "ｶﾗﾆﾊ､枕ヶ碕ﾆ何ｶ隠ｼﾀｯﾃﾉﾊ変だ｡",
+      "en": "...Then what does it mean...?"
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "･･･じｬｱ一体､どｳｲｳ意味だ･･･?",
+      "en": "If the Aoshima Group was kidnapping"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "枕ヶ碕ﾆ住ﾐ着ｲﾃｲﾀ不良少年ｦ",
+      "en": "troubled youths from Makurazaki..."
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "青島組が拉致ｼﾃｲﾀﾄｼﾃ･･･",
+      "en": "(...Next is...)"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "（･･･次ﾊ･･･）",
+      "en": "From Aoshima Group to Yurin Hospital..."
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "青島組ｶﾗ､友凛病院･･･｡",
+      "en": "Assuming this is right, the kidnapped"
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "前提が間違ｯﾃﾅｹﾚば､拉致ｻﾚﾀ被害者が",
+      "en": "victims were sent to Yurin Hospital."
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "友凛病院ﾍ運び込ﾏﾚﾀｺﾄﾆﾅﾙ｡",
+      "en": "They were sent there, and then...?"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "運び込ﾏﾚﾃ､ｿﾚで･･･?",
+      "en": "A chill ran down my spine."
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "ぞｸ､ﾄ背筋ﾆ冷ﾀｲﾓﾉが走ｯﾀ｡",
+      "en": "I'm starting to remember something"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "今何ｶ･･･ﾓﾉ凄ｸ嫌ﾅ事ｦ思ｲ出ｼｿｳﾆ",
+      "en": "extremely unpleasant..."
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "ﾅｯﾃｲﾙ･･･｡",
+      "en": "(...What did I hear...?)"
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "（･･･何ｦ聞ｲﾀ･･･?）",
+      "en": "(After the incident at that hospital,"
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "（ｱﾉ病院でﾉ事件ﾉ後､最後ﾆ･･）",
+      "en": "among the evidence found...)"
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "（見ﾂｶｯﾀ､不正ﾉ証拠ﾉ中ﾆ",
+      "en": "(...Was it...)"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "ｱｯﾀﾉﾊ･･･）",
+      "en": "(...Medical malpractice?)"
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "（医療ミス・・ｶ･･･?）",
+      "en": "No, that was a different case."
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "ｲﾔ､ｿﾚﾊ同じ時ﾆ調べﾃﾀ別ﾉ事件だ｡",
+      "en": "Not what happened at Yurin Hospital..."
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "友凛病院で起ｷﾀ話じｬﾅｲ･･･｡",
+      "en": "...Damn it, what was it...?"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "･･･ｼﾏｯﾀ､ﾅﾝだｯﾀｶﾅ･･･｡",
+      "en": "It happened just recently..."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "ﾂｲｺﾉ前ﾉ事ﾅﾝだｹど･･･｡",
+      "en": "I just can't remember..."
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "どｳｼﾃﾓ思ｲ出ｾﾅｲ･･･｡",
+      "en": "(Falsifying medical records...)"
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "（カルテﾉ偽造･･･だｯｹ?）",
+      "en": "...Was that it?"
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "･････ｿﾝﾅ話ｱｯﾀｯｹ｡",
+      "en": "Where did that thought come from...?"
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "どｺｶﾗ出ﾃｷﾀ発想だ､一体･･･｡",
+      "en": "Oh, forget it..."
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "ｱ､駄目だ･･｡",
+      "en": "I was about to remember, but it flew"
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "何ｶ思ｲ出ｼｶｹﾃﾀﾉﾆ､飛ﾝじｬｯﾀ｡",
+      "en": "away. Damn it..."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀﾅｧ･･･｡",
+      "en": "(...Illegal, organ transplant"
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "（･･･不正ﾅ､臓器移植ﾉ記録･･･）",
+      "en": "records...)"
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ･･･｡",
+      "en": "Then..."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "青島組ﾆ連ﾚ去ﾗﾚﾀ彼ﾗﾊ･･･｡",
+      "en": "Those taken by the Aoshima Group..."
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "遠羽浜ﾆ､浮ｶﾝだ死体ﾊ･･･｡",
+      "en": "The corpses floating at Oribe Beach..."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "（･･････臓器ｦ･･･）",
+      "en": "(...The organs...)"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "一瞬､目ﾉ前が暗ｸﾅｯﾀ｡",
+      "en": "My vision went dark for a second."
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "ｺﾐ上げﾃｷﾀ嘔吐感ｦｺﾗｴ､目ｦ閉じﾙ｡",
+      "en": "I fought back the urge to vomit and"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "（落ﾁ着ｹ･･･）",
+      "en": "closed my eyes."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "（動揺ｼﾃﾙ場合じｬﾅｲぞ､",
+      "en": "(Calm down...)"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "落ﾁ着ｹ････）",
+      "en": "(This is no time to panic,"
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "ﾋﾄｼｷﾘ深呼吸ｼﾃ､ファイルﾉ山ﾆ",
+      "en": "calm down...)"
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "目ｦ戻ｽ｡",
+      "en": "I take a deep breath and look back"
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "（････････）",
+      "en": "at the pile of files."
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "（ｿｳｲｳ････）",
+      "en": "(...So that's how it is,"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "（･･･ｿｳｲｳ､事ﾅﾝでｽｶ",
+      "en": "Director...)"
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "所長････）",
+      "en": "The list of missing persons..."
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "ｱﾉ､大量ﾉ家出人リストﾊ･･･｡",
+      "en": "The Director wasn't chasing runaways,"
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "所長が追ｯﾃｲﾀﾉﾊ､本当ﾊ家出少年じｬ",
+      "en": "he was chasing..."
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "ﾅｸﾃ･･･｡",
+      "en": "(...the victims of illegal organ"
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "（･･･非合法ﾅ臓器移植ﾔ密売ﾉ､",
+      "en": "trafficking...)"
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "被害者だｯﾀﾝだ･･･）",
+      "en": "If so, could the smuggling done by the"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "ｿﾚﾅﾗ､青島組ﾔ江榮が行ｯﾃｲﾀ密輸ｯﾃ",
+      "en": "Aoshima Group and Eiei be...?"
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "ｲｳﾉﾓﾓｼｶｼﾃ･･･｡",
+      "en": "(...Is that why the end is '?'...?)"
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "（･･･だｶﾗ､最後が『?』ﾅﾉｶ･･?）",
+      "en": "In the Director's memo, after Yurin"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "所長ﾉメモでﾊ､『Y』でｱﾙ友凛病院ﾉ次ﾊ",
+      "en": "Hospital, it's marked with '?'."
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "『?』ﾆﾅｯﾃｲﾙ｡",
+      "en": "Does it mean they don't know where the"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "ｿﾚﾊ臓器がどｺﾍ売ﾗﾚﾀｶﾜｶﾗﾅｲﾄ",
+      "en": "organs were sold to?"
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "ｲｳ意味ﾅﾝだﾛｳｶ｡",
+      "en": "(So, 'G is the key'...)"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "（ｿﾚじｬ､『Gが鍵』ｯﾃ･･･）",
+      "en": "Is the Kihara Group involved in this"
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "ｺﾉ臓器密売ﾆ､木原グループが関ﾜｯﾃ",
+      "en": "organ trafficking...?"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "ｲﾀｯﾃｺﾄﾅﾉｶ･･･?",
+      "en": "(...The key... right, the stones...)"
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "（･･･鍵･･･ｿｳだ､石ﾉ話･･･）",
+      "en": "I open the file titled 'Memorandum'."
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "『覚ｴ書ｷ』ﾄ題ｻﾚﾀファイルｦ開ｲﾃ",
+      "en": "(This memo says G is the most"
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "ﾐﾙ｡",
+      "en": "important stone...)"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "（ｺｯﾁﾉメモﾆﾊ､",
+      "en": "'There seem to be five stones. When the"
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "Gﾊ最ﾓ重要ﾅ石だﾄｶ書ｲﾃｱﾙｶﾗ･･）",
+      "en": "biggest one breaks, stability is lost.'"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "『石ﾊ5ﾂｱﾙﾗｼｲ｡",
+      "en": "'But the problem is where the wave"
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "最ﾓ大ｷﾅ物が壊ﾚﾀ時ｿﾉ安定ﾊ",
+      "en": "awaiting the collapse comes from.'"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "失ﾜﾚﾙだﾛｳ』",
+      "en": "'It is clear it is not very far, but I"
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "『だがｿﾉ崩壊ｦ待ﾂ波が",
+      "en": "cannot find the source.'"
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "どｺｶﾗ来ﾙﾉｶが問題だ』",
+      "en": "(Is the 'biggest one' out of the five,"
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "『ｱﾏﾘ遠ｸﾅｲｺﾄﾊ明白だが､",
+      "en": "Gozo himself...?)"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "どｳｼﾃﾓ源が見ﾂｶﾗﾅｲ』",
+      "en": "Stability is lost when he breaks..."
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "（5ﾂｱﾙｳﾁﾉ､『最ﾓ大ｷﾅ物』ｯﾃ",
+      "en": "(...Sure enough, after he died,"
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "ｲｳﾉが剛三氏ﾉｺﾄﾆﾅﾙﾉｶﾅ･･･）",
+      "en": "there's been a lot of trouble...)"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "ｿﾚが壊ﾚﾙﾄ安定が失ﾜﾚﾙ･･･｡",
+      "en": "The Aoshima Group is crumbling, and"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "（･･･確ｶﾆ剛三氏が亡ｸﾅｯﾀ後､",
+      "en": "the scandal at Yurin is huge."
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "ｲﾛｲﾛ騒ぎが起ｷﾃﾙﾖﾅ･･･）",
+      "en": "(But what is the wave waiting for the"
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "青島組ﾊ崩壊ｼｶｹだｼ､友凛病院ﾓ不正が",
+      "en": "collapse...? Someone wants to break it?)"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "発覚ｼﾃ大騒ぎだ｡",
+      "en": "And... there are five stones."
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "（ｹど､崩壊ｦ待ﾂ波ｯﾃﾅﾝだ･･?",
+      "en": "But the alphabet is M, A, Y, G..."
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "安定ｦ壊ｼﾀがｯﾃﾙ奴がｲﾙｯﾃ事ｶ?）",
+      "en": "only four, and M is a place."
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "ｿﾚﾆ･･･石ﾊ5ﾂｱﾙﾗｼｲｯﾃ･･｡",
+      "en": "The last '?' means we don't know where"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "ｹど､ｻｯｷﾉアルファベットﾊ",
+      "en": "the organs went, so I shouldn't count it."
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "『M』『A』『Y』『G』で4ﾂｼｶﾅｲｼ､",
+      "en": "Then what are the five stones...?"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "『M』だｹ地名だｼﾅｧ･･･｡",
+      "en": "(If one is Gozo, are the rest"
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "最後ﾉ『?』ﾊ臓器がどｺﾍ行ｯﾀｶ",
+      "en": "individuals too...?)"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲｯﾃ意味だﾛｳｶﾗ､数ﾆ",
+      "en": "He is an individual, but you could"
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "入ﾚﾁｬ駄目だﾖﾅ･･･｡",
+      "en": "think of him as the Kihara leader."
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "だｯﾀﾗ､5ﾂﾉ石ｯﾃｲｳﾉﾊ･･･｡",
+      "en": "Based on the M->A->Y memo, the"
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "（1ﾂが木原剛三ｯﾃｺﾄﾊ､",
+      "en": "Aoshima boss and Yurin director"
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "残ﾘﾓ個人ﾅﾉｶﾅ･･･?）",
+      "en": "might be counted..."
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "個人ﾄﾊ言ｴ､剛三氏ﾊ木原グループﾉ",
+      "en": "(Gozo, Aoshima boss, Yurin director...)"
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "代表ﾄｲｳ考ｴ方ﾓ出来ﾙｹど｡",
+      "en": "(Still... two short...)"
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "『M→A→Y』ﾉメモｶﾗｽﾙﾄ､",
+      "en": "But judging from my analysis, the"
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "青島組組長ﾄ友凛病院ﾉ多々良院長ﾓ",
+      "en": "other two were likely involved in the"
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "数ﾆ入ｯﾃｿｳだﾖﾅ･･･｡",
+      "en": "kidnapping or organ trafficking."
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "（剛三氏､青島組長､多々良院長･･）",
+      "en": "(Wait... then...)"
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "（ｿﾚでﾓ･･･2ﾂ足ﾘﾅｲ･･･）",
+      "en": "Kihara Group, Aoshima Group,"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "でﾓ､今ﾏでﾉ推理ｶﾗｽﾙﾄ､残ﾘﾉ2ﾂﾓ",
+      "en": "Yurin Hospital."
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "拉致ﾔ臓器密売ﾆ関ﾜｯﾃﾀ可能性が高ｲ気が",
+      "en": "Two more groups of the same scale...?"
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "ｽﾙﾅ･･･｡",
+      "en": "(...That would mean...)"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "（ｴ･･だｯﾀﾗ･･･）",
+      "en": "(...an incredibly huge organization...)"
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "木原グループﾄ､青島組ﾄ友凛病院｡",
+      "en": "Is that why the Director disappeared?"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "更ﾆ同規模ﾉ勢力が2ﾂ･･･?",
+      "en": "He realized the enemy was huge..."
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "（･･･ｿﾚﾊ･･･）",
+      "en": "Could Kyoka be..."
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "（ﾓｼｶｼﾃ､ﾄﾝでﾓﾅｸ",
+      "en": "The murder was a threat to him..."
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "でｶｲ組織ﾅﾝじｬ･･･）",
+      "en": "(...Director...)"
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "ｿﾚで･･ｿﾚで所長ﾊ姿ｦ消ｼﾃﾙﾉｶ?",
+      "en": "He's running for his life..."
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "ｱﾏﾘﾆﾓ相手が巨大ﾅ事ﾆ気がﾂｲﾃ･･｡",
+      "en": "To protect Kyoka, the only one"
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､清香ｻﾝﾓ･･･｡",
+      "en": "left behind..."
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "ｱﾉ殺人ﾓ､所長ﾆ対ｽﾙ脅ｼだｯﾀﾄ",
+      "en": "'This is tough...'"
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "ｼﾀﾗ････｡",
+      "en": "If I don't know the meaning of G,"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "（･･･所長････）",
+      "en": "the most important key, it's useless."
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "ｱﾉ人ﾊ､命がｹで逃げﾃﾙﾝだ･･･｡",
+      "en": "The other letters are probably right."
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "ﾀｯﾀﾋﾄﾘ残ｻﾚﾀ､京香ｻﾝｦ守ﾙ",
+      "en": "But if they don't all connect..."
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "ﾀﾒﾆ･･･｡",
+      "en": "'Something is weird...'"
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "｢参ｯﾀﾅ･･･｣",
+      "en": "I feel like I got close, but nothing"
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "肝心ﾉ､一番重要ﾅ鍵だｯﾃｲｳGﾉ意味が",
+      "en": "connects well."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲﾝじｬ何ﾆﾓﾅﾗﾅｲﾖﾅ･･｡",
+      "en": "(The meaning of the alphabet must be"
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "他ﾉアルファベットﾊ､ｺﾚでｱｯﾃﾙﾄ",
+      "en": "wrong...)"
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "思ｳﾝだｹど･･･｡",
+      "en": "Until I understand what these"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "全部がﾂﾅがﾗﾅｲｺﾄﾆﾊ･･･｡",
+      "en": "letters mean, the puzzle remains."
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶｵｶｼｲﾅ･･･｣",
+      "en": "'...'"
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "ｲｲﾄｺﾛﾏで行ｯﾀﾄ思ｳﾝだｹど､",
+      "en": "I think I picked the wrong files."
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "どｳﾓ全体が上手ｸ繋がﾗﾅｲ｡",
+      "en": "(...But still...)"
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "（ﾔｯぱﾘアルファベットﾉ",
+      "en": "There are just so many of them..."
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "意味が違ｳﾝだﾛｳﾅ･･･）",
+      "en": "I was almost there, but now my head"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "ｺﾉ文字が何ｦ示ｼﾃﾙｶﾁｬﾝﾄ",
+      "en": "is just spinning..."
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｲﾄ､ファイルﾉ謎ﾊ解ｹﾅｲ",
+      "en": "(Maybe I should just give up...)"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "ﾐﾀｲだ･･･｡",
+      "en": "'...Fine, I'll give up.'"
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢････････｣",
+      "en": "It's frustrating, but if I keep going,"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "ﾅﾝｶ違ｳ気がｽﾙ｡",
+      "en": "I'll just get more confused."
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "ファイルﾉ選び方が間違ｯﾃﾙ･･･ﾝ",
+      "en": "These three files..."
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "だﾛｳﾅ･･･｡",
+      "en": "They all seem important, but I"
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "（････でﾓﾅｧ･･･）",
+      "en": "couldn't categorize them elsewhere."
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "ｱﾏﾘﾆﾓ大量ﾆｱﾙﾝだﾓﾝﾅ､",
+      "en": "(But I don't know what this address"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "ｺﾉファイル・・・｡",
+      "en": "book is even a list of...)"
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "ﾓｳﾁｮｯﾄで何ｶ繋がﾘｿｳﾅﾝだｹど､",
+      "en": "I know what the other two are."
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "ﾅﾝｶ頭が混乱ｼﾃｷﾀｼ･･･｡",
+      "en": "(And it doesn't look like an original...)"
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "（ｺﾚﾊ諦ﾒﾁｬｵｳｶﾅｧ･･）",
+      "en": "The same address..."
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "｢･･･仕方ﾅｲ､諦ﾒﾖｳ｣",
+      "en": "The same address is in the Continue"
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "悔ｼｲが､ｺﾚ以上ﾔﾙﾄﾖｹｲ混乱ｼﾃ",
+      "en": "board member list."
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "ｼﾏｲｿｳﾅﾉでｺｺﾏででﾔﾒﾀ･･｡",
+      "en": "(...Looks like the address of a"
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "ｺﾉ3冊ｶﾅ･･･｡",
+      "en": "politician in some region...)"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "3冊ﾄﾓ､重要ｿｳﾅ感じﾅﾝだｹど､",
+      "en": "Is this copy just part of the"
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "他ﾉﾄｺﾛﾆﾊ分類出来ﾅｶｯﾀ",
+      "en": "Continue board list, then?"
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "ﾓﾉばｶﾘだ｡",
+      "en": "(But not all the addresses match...)"
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "（ﾀだ､ｺﾉ住所録だｹ､",
+      "en": "Comparing them, some addresses were"
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "何ﾉリストﾅﾉｶﾜｶﾗﾅｲﾝだﾖﾅ･･）",
+      "en": "in the Continue board member list."
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "他ﾉ2冊ﾊ一応何でｱﾙｶﾊﾜｶｯﾃﾙﾝ",
+      "en": "(...Kihara's address is there too...)"
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "だｹど･･･｡",
+      "en": "Gozo's address is in both."
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "（ｼｶﾓ原本じｬﾅｻｿｳだｼ･･ｱｯ!）",
+      "en": "But they weren't all the same."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "同じ住所が･･･｡",
+      "en": "So, whose address list is it...?"
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "コンティニューﾉ理事名簿ﾉ方ﾆ､",
+      "en": "(...But at least now I know these three"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "コピーﾉ住所録ﾄ同じ住所がｱﾙ｡",
+      "en": "have something in common...)"
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "（･･･どｺｶﾉ地方ﾉ政治家ﾉ",
+      "en": "Maybe the commonality is 'G'..."
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "住所ﾐﾀｲだﾅ･･･）",
+      "en": "Then what does 'G' mean...?"
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "じｬｱ､ｺﾉコピーﾉ方ﾓコンティニューﾉ",
+      "en": "'Isn't there anyone like that...'"
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "理事名簿ﾉ一部ﾅﾝだﾛｳｶ｡",
+      "en": "Between the ledger and this, the"
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "（ｿﾚﾆｼﾃﾊ･･全部ﾉ住所が",
+      "en": "Kihara group was clearly connected."
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "ｶぶｯﾃﾙﾜｹじｬﾅｲﾝだﾖﾅ･･･）",
+      "en": "(...Then why does G only point to a"
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "見比べﾃﾐﾀﾄｺﾛ､ｲｸﾂｶﾉ住所ﾊ",
+      "en": "person's name...?)"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "コンティニューﾉ理事名簿ﾉ方ﾆﾓ入ｯﾃ",
+      "en": "This is strange, it doesn't connect."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "ｲﾀ｡",
+      "en": "Did I miss something...?"
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "（･･･木原邸ﾉ住所ﾓだﾅ･･）",
+      "en": "(...And Kihara's address too...)"
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "木原剛三氏ﾉ住所ﾓ､両方ﾉ名簿ﾆ入ｯﾃ",
+      "en": "Gozo Kihara's address is in both"
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "ｲﾙ｡",
+      "en": "rosters."
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "ｼｶｼ､全部が全部共通ｼﾃｲﾙﾜｹでﾊ",
+      "en": "However, they don't seem to match"
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "ﾅｲﾖｳだｯﾀ｡",
+      "en": "completely."
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "じｬｱ､何ﾉ住所録ﾅﾝだﾛｳ･･･?",
+      "en": "Then what kind of address book is this...?"
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "（･･･ｹど､一応ｺﾚで､",
+      "en": "(...Still, this at least gives us"
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "ｺﾉ3冊ﾆｵぼﾛげﾅがﾗ共通点",
+      "en": "a vague sense of a common thread"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "ﾗｼｷﾓﾉがｱﾙﾉﾊﾜｶｯﾀﾅ･･･）",
+      "en": "running through these three books...)"
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "ｿﾉ共通点が『G』ﾅﾉｶﾓ･･･｡",
+      "en": "Could that common thread be \"G\"...?"
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "ｿﾚじｬｱ『G』ﾉ意味ﾊ･･･｡",
+      "en": "Then what does \"G\" mean...?"
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "｢ｲﾅｲﾝじｬﾅｲﾉｶ､",
+      "en": "\"No such person exists..."
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "ｿﾝﾅ人ﾊ･･･｣",
+      "en": "Do they...?\""
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "ｱﾉ裏帳簿ﾉｺﾄﾄｲｲ､木原グループﾊ",
+      "en": "Between that secret ledger and everything else,"
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "全面的ﾆ組織ﾄ繋がﾘがｱｯﾀﾄｼｶ",
+      "en": "it seems clear the Kihara Group was fully"
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "思ｴﾅｲﾝだｹど･･･｡",
+      "en": "connected to the organization..."
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "（･･･でﾓ､ｿｳｽﾙﾄﾅﾝで",
+      "en": "(...If so, why is only G"
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "Gだｹ個人名ｦ指ｼﾃﾙﾝだ･･･?）",
+      "en": "referring to an individual's name...?\t)"
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "ｵｶｼｲﾅ､話が繋がﾗﾅｸﾅｯﾃｷﾀ｡",
+      "en": "This is strange, things aren't adding up."
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "何ｶ見落ﾄｼﾃﾙﾉｶ､俺ﾊ･･･｡",
+      "en": "Am I overlooking something...?"
+    }
+  ]
+}

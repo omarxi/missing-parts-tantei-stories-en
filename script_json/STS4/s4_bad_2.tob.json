@@ -1,0 +1,653 @@
+{
+  "source": "STS4.DAT/s4_bad_2.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･患者死亡",
+      "en": "- Patient Death"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･患者死亡ﾆﾂｲﾃ",
+      "en": "- About Patient Death"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･ニュース",
+      "en": "- News"
+    },
+    {
+      "id": 3,
+      "kind": "say",
+      "jp": "ｿﾛｿﾛ面会時間ﾓ終ﾜﾘｶｹﾃｲﾙが､",
+      "en": "Visiting hours were almost over, but"
+    },
+    {
+      "id": 4,
+      "kind": "say",
+      "jp": "どｳﾆﾓ気ﾆﾅﾙﾉで病院ﾆ戻ｯﾃ来ﾃ",
+      "en": "something felt off, so I decided to"
+    },
+    {
+      "id": 5,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ｡",
+      "en": "head back to the hospital."
+    },
+    {
+      "id": 6,
+      "kind": "say",
+      "jp": "（･･･ｱ､永田ｻﾝだ）",
+      "en": "(...Ah, it's Mr. Nagata.)"
+    },
+    {
+      "id": 7,
+      "kind": "say",
+      "jp": "ロビーｦ抜ｹﾃｲｺｳﾄｽﾙﾄ､喫煙室ﾆ",
+      "en": "Passing through the lobby, I saw"
+    },
+    {
+      "id": 8,
+      "kind": "say",
+      "jp": "永田ｻﾝが座ｯﾃｲﾙﾉが見ｴﾀ｡",
+      "en": "Mr. Nagata sitting in the smoking room."
+    },
+    {
+      "id": 9,
+      "kind": "say",
+      "jp": "ﾁｮｳどｲｲｶﾗ話ｦ聞ｺｳ｡",
+      "en": "Good timing, I can ask him a few things."
+    },
+    {
+      "id": 10,
+      "kind": "say",
+      "jp": "｢ｺﾝﾆﾁﾊ､永田ｻﾝ｣",
+      "en": "\"Hello, Mr. Nagata.\""
+    },
+    {
+      "id": 11,
+      "kind": "say",
+      "jp": "声ｦ掛ｹﾅがﾗ喫煙室ﾆ入ﾙ｡",
+      "en": "I called out as I entered the room."
+    },
+    {
+      "id": 12,
+      "kind": "say",
+      "jp": "････返事ﾊﾅｶｯﾀ｡",
+      "en": "...There was no reply."
+    },
+    {
+      "id": 13,
+      "kind": "say",
+      "jp": "ｺﾝﾅﾄｺﾛで居眠ﾘｼﾃﾙﾉｶ｡",
+      "en": "Was he dozing off in a place like this?"
+    },
+    {
+      "id": 14,
+      "kind": "say",
+      "jp": "起ｺｼﾃｱげﾅｲﾄ風邪ｦ引ｲﾃｼﾏｲ",
+      "en": "I should wake him up, or he'll catch"
+    },
+    {
+      "id": 15,
+      "kind": "say",
+      "jp": "ｿｳだ｡",
+      "en": "a cold."
+    },
+    {
+      "id": 16,
+      "kind": "say",
+      "jp": "｢永田ｻﾝ･･･｣",
+      "en": "\"Mr. Nagata...\""
+    },
+    {
+      "id": 17,
+      "kind": "say",
+      "jp": "肩ﾆ手ｦ置ｲﾀ{途/ﾄ}{端/ﾀﾝ}､ぐﾗﾘ､ﾄｿﾉ",
+      "en": "The moment I placed a hand on his shoulder"
+    },
+    {
+      "id": 18,
+      "kind": "say",
+      "jp": "身体が揺ﾚﾀ｡",
+      "en": "his body swayed limply."
+    },
+    {
+      "id": 19,
+      "kind": "say",
+      "jp": "｢ｴ･･･｣",
+      "en": "\"Eh...?\""
+    },
+    {
+      "id": 20,
+      "kind": "say",
+      "jp": "･･･ｿﾉﾏﾏ､崩ﾚ落ﾁﾙﾖｳﾆ",
+      "en": "And just like that, he collapsed"
+    },
+    {
+      "id": 21,
+      "kind": "say",
+      "jp": "床ﾆ倒ﾚﾙ｡",
+      "en": "onto the floor."
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "｢ﾅ･･永田ｻﾝ!?",
+      "en": "\"Wh--Mr. Nagata!?"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "どｳｼﾀﾝでｽｶ､永田ｻﾝ!!｣",
+      "en": "What's wrong, Mr. Nagata!?\""
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢ｽｲﾏｾﾝ､誰ｶ!!",
+      "en": "\"Excuse me, someone!"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "ｵ医者ｻﾝ呼ﾝでｷﾃ下ｻｲ!!｣",
+      "en": "Please call a doctor!\""
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "外ﾆ向ｶｯﾃ叫ぶﾄ､人が倒ﾚﾃｲﾙﾉﾆ",
+      "en": "When I cried out toward the hallway, a nurse"
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "気付ｲﾀ看護婦ｻﾝが慌ﾃﾃ走ｯﾃｲｯﾀ｡",
+      "en": "who noticed the fallen body came running over."
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "（････脈が･･･）",
+      "en": "(...His pulse...)"
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "呼吸ｦ確ｶﾒﾖｳﾄ手ｦ触ﾚﾙﾄ､永田ｻﾝﾊ",
+      "en": "When I touched him to check his breathing,"
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "ｽでﾆ息ｦｼﾃｲﾅｶｯﾀ･･･｡",
+      "en": "Mr. Nagata was already gone..."
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "駆ｹﾂｹﾃ来ﾀ医師ﾔ看護婦が永田ｻﾝｦ",
+      "en": "The rushing doctors and nurses examined him,"
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "診ﾙが､ﾔﾊﾘｽでﾆ死亡ｼﾃｲﾀ｡",
+      "en": "but sure enough, he was already dead."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "ｽぐﾆ警察ﾆ連絡が行ｷ､喫煙室ﾊ立ﾁ入ﾘ",
+      "en": "The police were quickly notified, and the"
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "禁止ﾆﾅﾙ｡",
+      "en": "smoking room was placed off-limits."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "（･･･ﾅﾝで永田ｻﾝが･･･）",
+      "en": "(...Why did Mr. Nagata...)"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "自然死でﾊﾅｲﾖｳﾅ気がｼﾀ｡",
+      "en": "I had a feeling this wasn't a natural death."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "確ｶﾆｱﾉ人ﾊ病気で入院ｼﾃﾊｲﾀｹど",
+      "en": "I was sure he had been hospitalized for"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "{胃/ｲ}{潰瘍/ｶｲﾖｳ}だｯﾀﾊずだｼ･･･｡",
+      "en": "a stomach ulcer..."
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "ｱﾝﾅ風ﾆ突然亡ｸﾅﾙﾖｳﾅ病気じｬ",
+      "en": "It wasn't the kind of illness where you"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ﾅｲﾊずだ｡",
+      "en": "suddenly drop dead."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "（本人が知ﾗﾅｲだｹで､",
+      "en": "(Unless he didn't know himself,"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "実ﾊﾓｯﾄ悪ｲ病気だｯﾀﾄｶ･･･?）",
+      "en": "and it was actually a worse disease...)"
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "ｼｶｼ､ｿﾚだｯﾀﾗ看護婦ｻﾝ達がﾓｯﾄ",
+      "en": "Still, if that were true, the nurses would"
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "普段ｶﾗ気ｦ配ｯﾃｿｳﾅﾓﾉだﾖﾅ｡",
+      "en": "surely have been paying closer attention."
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "だｶﾗﾄ言ｯﾃ殺ｻﾚﾀﾉｶﾄ言ｳﾄ､何が",
+      "en": "And if he was murdered, what on earth"
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "原因でｿﾝﾅ事ﾆﾅｯﾀﾉｶ･･･｡",
+      "en": "led to something like this...?"
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "（･･･他殺だﾄｼﾀﾗ､",
+      "en": "(...If it was murder,"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "外傷ﾊﾏｯﾀｸﾅｲｶﾗ･･･）",
+      "en": "there are no external wounds at all...)"
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "池辺先生ﾄ同じ､毒殺･･･｡",
+      "en": "Just like Professor Ikebe, poisoning..."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "だｯﾀﾗ､<co 0f0>犯人ﾊ同じ奴でｱﾙ可能性<co>が",
+      "en": "If so, there's a high chance the culprit"
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "高ｲｹど･･･｡",
+      "en": "is the same, but..."
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "どｳｼﾃ永田ｻﾝﾏで･･･?",
+      "en": "Why go as far as Mr. Nagata...?"
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "（･･･同じ犯人だﾄｼﾀﾗ･･･）",
+      "en": "(...If it's the same culprit...)"
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "動機ﾆﾅﾘｿｳﾅﾉﾊ､池辺先生が亡ｸﾅﾙ",
+      "en": "The only motive I can think of is that"
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "少ｼ前ﾆｺﾉ喫煙室ﾆ一緒ﾆｲﾀｯﾃｺﾄ",
+      "en": "he was in this smoking room with Ikebe"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "ｸﾗｲｼｶ思ｲﾂｶﾅｲ･･･｡",
+      "en": "shortly before the professor died..."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢ｺﾗ､探偵!",
+      "en": "\"Hey, detective!"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ｿﾝﾅﾄｺﾛﾆぼｰｯﾄ突ｯ立ｯﾃﾙﾝ",
+      "en": "Don't just stand around spacing out"
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "じｬﾅｲ!!｣",
+      "en": "like that!!\""
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "｢･･･早ｶｯﾀﾅ｣",
+      "en": "\"...You're fast.\""
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "｢何ｦ呑気ﾅ事ｦ･･･｡",
+      "en": "\"What are you joking about...?"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "邪魔だｶﾗどｲﾃﾛ､早ｸ!｣",
+      "en": "You're in the way, move it, quickly!\""
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "｢邪魔ｯﾃ､俺､第一発見者",
+      "en": "\"In the way? I'm the primary"
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ﾅﾝだｹど｣",
+      "en": "witness here, you know.\""
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "｢ｱｰ､ﾜｶｯﾀﾜｶｯﾀ｡",
+      "en": "\"Ah, fine, fine."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "話ﾊ後で聞ｲﾃﾔﾙｶﾗ下がｯﾃﾛ､",
+      "en": "I'll hear your story later, so step back,"
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "邪魔だｶﾗ!｣",
+      "en": "you're in the way!\""
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "｢･･･ﾊｲﾊｲ｣",
+      "en": "\"...Yes, yes.\""
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "ﾄﾘﾂｸシマﾓﾅｲﾉで､仕方ﾅｸ",
+      "en": "She was completely unreceptive, so I had"
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "引ｷ下がﾙ｡",
+      "en": "no choice but to back off."
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "同行ｼﾃｲﾀ別ﾉ警官ﾆ発見ｼﾀ時ﾉ",
+      "en": "After answering a few questions from another"
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "状況ｦ聞ｶﾚﾙﾄ､ｽぐﾆ追ｲ返ｻﾚﾃ",
+      "en": "officer about finding the body, I was"
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ｡",
+      "en": "promptly chased away."
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "ﾓｼｶｼﾃ､殺人だﾄ思ｯﾃﾅｲﾉｶﾓ",
+      "en": "Could it be they don't even realize"
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲﾅ･･･｡",
+      "en": "this is a murder...?"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "病院ｶﾗ追ｲ出ｻﾚﾃｼﾏｯﾀﾉで､",
+      "en": "Having been kicked out of the hospital,"
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "一度部屋ﾆ戻ｯﾃｷﾀ｡",
+      "en": "I returned to my room for the time being."
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "（ﾓｳニュースﾔｯﾃﾙｶﾅ･･･）",
+      "en": "(I wonder if they're broadcasting news yet...)"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "テレビｦﾂｹﾃﾐﾙ｡",
+      "en": "I turned on the television."
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "ﾔｯﾃｲﾙどｺﾛｶ､何ﾔﾗ大騒ぎﾆ",
+      "en": "Far from nothing, it seemed to have"
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "ﾅｯﾃｲﾙﾖｳだｯﾀ｡",
+      "en": "become a massive uproar."
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "『･･･ﾉ医療ミスで患者1人が",
+      "en": "\"---a medical malpractice incident"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "死亡ｼﾀﾄｲｳｺﾄでｽ』",
+      "en": "resulting in a patient's death.\""
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "『ｱｯ､今事故ｦ起ｺｼﾀ同病院ﾉ",
+      "en": "\"Ah, it looks like a nurse from the hospital"
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "看護婦が出ﾃｷﾀﾓﾖｳでｽ!』",
+      "en": "involved in the accident is coming out now!\""
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "｢ﾅﾝだﾖ医療ミスｯﾃ!?｣",
+      "en": "\"What do you mean, medical malpractice!?\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "思ﾜずテレビﾆ向ｶｯﾃ叫ﾝでｼﾏｯﾀ｡",
+      "en": "I found myself shouting at the screen."
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "事故だｯﾀｯﾃ言ｳﾉｶ､永田ｻﾝが死ﾝだ",
+      "en": "Are they really saying Mr. Nagata's death"
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "ﾉﾊ･･･｡",
+      "en": "was just an accident...?"
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "慌ﾃﾃ携帯ｦ取ﾘ出ｼﾃ､氷室刑事ﾆ",
+      "en": "Panicking, I pulled out my cell phone"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "電話ｦ掛ｹﾙ｡",
+      "en": "and called Detective Himuro."
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "『･･･小僧ｶ?』",
+      "en": "\"...Kid?\""
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "｢ｱ､氷室ｻﾝｯ!!",
+      "en": "\"Ah, Himuro!!"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "どｳｲｳ事でｽｶ､医療ミスｯﾃ!?｣",
+      "en": "What is the meaning of this malpractice nonsense!?\""
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "『ニュース見ﾀﾉｶ･･･｡",
+      "en": "\"You saw the news..."
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "俺ﾓﾏｻｶﾄﾊ思ｯﾀﾝだがﾅｧ､",
+      "en": "I didn't think so either, but"
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "証拠が出ﾁﾏｯﾃ･･･』",
+      "en": "the evidence turned up...\""
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "｢証拠!?｣",
+      "en": "\"Evidence!?\""
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "『投与ｽﾙ薬ｦ間違ｴﾃﾀﾉｦ",
+      "en": "\"It seems they were hiding the fact that"
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "隠ｼﾃﾀﾗｼｸﾃ､偽造ｼﾀ書類が",
+      "en": "they gave him the wrong medication, and"
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "出ﾃｷﾀﾝだｿｳだ』",
+      "en": "forged documents surfaced.\"\""
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ<w>･<w>･<w>･｣",
+      "en": "\"No way...\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "俺ﾊ携帯ｦ握ﾘｼﾒﾀﾏﾏ､{呆然/ぼｳぜﾝ}ﾄテレビｦ",
+      "en": "Clutching my phone tightly, I stared"
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "見ﾂﾒﾀ｡",
+      "en": "blankly at the television."
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "絶対何ｶﾉ間違ｲだ･･･｡",
+      "en": "There was no way this was a mistake..."
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "ｿｳﾄｼｶ思ｴﾅｶｯﾀが､俺ﾆﾊﾓｳ手ﾉ",
+      "en": "That's all it could be, but I was left"
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "出ｼﾖｳがﾅｸﾅｯﾃｲﾀ<w>･<w>･<w>･<w>･｡",
+      "en": "with nothing I could do..."
+    }
+  ]
+}

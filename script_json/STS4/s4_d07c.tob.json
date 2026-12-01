@@ -1,0 +1,3437 @@
+{
+  "source": "STS4.DAT/s4_d07c.tob",
+  "lines": [
+    {
+      "id": 0,
+      "kind": "choice",
+      "jp": "･ﾏどｶｦ探ｽ",
+      "en": "Search for Madoka"
+    },
+    {
+      "id": 1,
+      "kind": "choice",
+      "jp": "･院長発見",
+      "en": "Director Found"
+    },
+    {
+      "id": 2,
+      "kind": "choice",
+      "jp": "･フィルムﾊｱﾙ?",
+      "en": "Have the Film?"
+    },
+    {
+      "id": 3,
+      "kind": "choice",
+      "jp": "･院長追ｲ詰ﾒ",
+      "en": "Director Cornered"
+    },
+    {
+      "id": 4,
+      "kind": "choice",
+      "jp": "･院長生",
+      "en": "Director Lives"
+    },
+    {
+      "id": 5,
+      "kind": "choice",
+      "jp": "･院長死",
+      "en": "Director Dies"
+    },
+    {
+      "id": 6,
+      "kind": "choice",
+      "jp": "･ﾓｯﾃﾙ",
+      "en": "Have it"
+    },
+    {
+      "id": 7,
+      "kind": "choice",
+      "jp": "･ﾓｯﾃﾅｲ",
+      "en": "Don't have it"
+    },
+    {
+      "id": 8,
+      "kind": "choice",
+      "jp": "･ﾓｯﾃﾙ",
+      "en": "Have it"
+    },
+    {
+      "id": 9,
+      "kind": "choice",
+      "jp": "･ﾓｯﾃﾅｲ",
+      "en": "Don't have it"
+    },
+    {
+      "id": 10,
+      "kind": "choice",
+      "jp": "･ﾏどｶﾁｬﾝｦ放ｾ",
+      "en": "Let Madoka go!"
+    },
+    {
+      "id": 11,
+      "kind": "choice",
+      "jp": "･ﾓｳ諦ﾒﾃ下ｻｲ",
+      "en": "Please, give it up."
+    },
+    {
+      "id": 12,
+      "kind": "choice",
+      "jp": "･銃ｦ下ﾛｽﾖｳﾆ言ｳ",
+      "en": "Tell him to lower the gun"
+    },
+    {
+      "id": 13,
+      "kind": "choice",
+      "jp": "･俺が人質ﾆﾅﾙﾄ言ｳ",
+      "en": "Offer to be the hostage"
+    },
+    {
+      "id": 14,
+      "kind": "choice",
+      "jp": "･ｿﾉ子ﾆ恨ﾐﾊﾅｲだﾛｳ",
+      "en": "You have no grudge against her"
+    },
+    {
+      "id": 15,
+      "kind": "choice",
+      "jp": "･メスｦ放ｾば道ｦ譲ﾙﾄ言ｳ",
+      "en": "Offer to step aside if he drops the scalpel"
+    },
+    {
+      "id": 16,
+      "kind": "choice",
+      "jp": "･銃ｦ下ﾛｾﾄ強ｸ頼ﾑ",
+      "en": "Firmly urge him to lower the gun"
+    },
+    {
+      "id": 17,
+      "kind": "choice",
+      "jp": "･先ﾆﾏどｶｦ放ｾﾄｲｳ",
+      "en": "Tell him to let Madoka go first"
+    },
+    {
+      "id": 18,
+      "kind": "choice",
+      "jp": "･一ｶ八ｶ突ｯ込ﾑ",
+      "en": "Risk it all and rush him"
+    },
+    {
+      "id": 19,
+      "kind": "choice",
+      "jp": "･ﾅﾝﾄｶ交渉ｽﾙ",
+      "en": "Try to negotiate somehow"
+    },
+    {
+      "id": 20,
+      "kind": "choice",
+      "jp": "･院長ﾉ要求ｦ飲ﾑｼｶﾅｲ",
+      "en": "No choice but to meet the Director's demands"
+    },
+    {
+      "id": 21,
+      "kind": "choice",
+      "jp": "･院長ﾉ言ｲ分ﾊ信じﾗﾚﾅｲ",
+      "en": "I can't trust the Director's word"
+    },
+    {
+      "id": 22,
+      "kind": "say",
+      "jp": "エレベーターﾊ森川が乗ｯﾃｷﾀﾏﾏ",
+      "en": "The elevator was left there by Morikawa"
+    },
+    {
+      "id": 23,
+      "kind": "say",
+      "jp": "だｯﾀﾗｼｸｿｺﾆｱｯﾀ｡",
+      "en": "who had just ridden up in it, it seemed."
+    },
+    {
+      "id": 24,
+      "kind": "say",
+      "jp": "｢でﾓエレベーターで移動",
+      "en": "\"Moving by elevator would stand"
+    },
+    {
+      "id": 25,
+      "kind": "say",
+      "jp": "ｼﾀﾝじｬ目立ﾁｽぎﾙ･･･",
+      "en": "out way too much..."
+    },
+    {
+      "id": 26,
+      "kind": "say",
+      "jp": "階段ｶ･･･｣",
+      "en": "Stairs it is...\""
+    },
+    {
+      "id": 27,
+      "kind": "say",
+      "jp": "｢森川､ｵ前ｿｯﾁﾉ階段ｶﾗ",
+      "en": "\"Morikawa, you go by"
+    },
+    {
+      "id": 28,
+      "kind": "say",
+      "jp": "行ｯﾃｸﾚ!｣",
+      "en": "those stairs over there!\""
+    },
+    {
+      "id": 29,
+      "kind": "say",
+      "jp": "｢{指図/ｻｼず}ｽﾙﾅｯﾃﾉﾆ･･･!｣",
+      "en": "\"Don't boss me around...!\""
+    },
+    {
+      "id": 30,
+      "kind": "say",
+      "jp": "文句ｦ言ｲﾅがﾗﾓ､非常事態だﾄﾊ",
+      "en": "Despite grumbling, he seemed to realize"
+    },
+    {
+      "id": 31,
+      "kind": "say",
+      "jp": "了解ｼﾃｲﾙﾗｼｸ､森川ﾊ素直ﾆ従ｳ｡",
+      "en": "it was an emergency and obeyed quietly."
+    },
+    {
+      "id": 32,
+      "kind": "say",
+      "jp": "俺ﾊ､旧病棟前ﾉ階段ｶﾗ回ﾛｳ｡",
+      "en": "I'd take the stairs before the old ward."
+    },
+    {
+      "id": 33,
+      "kind": "say",
+      "jp": "病室前ﾉ廊下ｦ抜ｹﾃ､階段ﾍ向ｶｳ｡",
+      "en": "I slipped past the ward hallway and head out."
+    },
+    {
+      "id": 34,
+      "kind": "say",
+      "jp": "窓ﾉ外ﾊ､ﾓｳ暗ｸﾅｯﾃｲﾙ｡",
+      "en": "Outside the window, it was already dark."
+    },
+    {
+      "id": 35,
+      "kind": "say",
+      "jp": "駆ｹ降ﾘﾃｲｸﾄ3階ﾉ方ｶﾗ人ﾉ声が",
+      "en": "As I dashed down, I heard a voice"
+    },
+    {
+      "id": 36,
+      "kind": "say",
+      "jp": "ｼﾀ｡",
+      "en": "coming from the third floor."
+    },
+    {
+      "id": 37,
+      "kind": "say",
+      "jp": "<fs 110>｢――院長ｯ!!｣<fs>",
+      "en": "<fs 110>\"--Director!!\"<fs>"
+    },
+    {
+      "id": 38,
+      "kind": "say",
+      "jp": "<fs 130>｢!!｣<fs>",
+      "en": "<fs 130>\"!?\"<fs>"
+    },
+    {
+      "id": 39,
+      "kind": "say",
+      "jp": "3階ﾍﾉ踊ﾘ場ﾆ降ﾘﾀｯﾀ時､眼下ﾆ",
+      "en": "As I stepped onto the third-floor landing,"
+    },
+    {
+      "id": 40,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ抱ｴﾀ多々良院長がｲﾀ｡",
+      "en": "I saw Director Tatara holding Madoka."
+    },
+    {
+      "id": 41,
+      "kind": "say",
+      "jp": "俺ﾉ顔ｦ見ﾃ､ぎｮｯﾄｼﾀ顔で固ﾏｯﾃ",
+      "en": "He saw my face, looked startled,"
+    },
+    {
+      "id": 42,
+      "kind": "say",
+      "jp": "ｼﾏｯﾀ｡",
+      "en": "and froze in place."
+    },
+    {
+      "id": 43,
+      "kind": "say",
+      "jp": "｢ｵﾆｲﾁｬｰﾝ!!｣",
+      "en": "\"Big bro!!\""
+    },
+    {
+      "id": 44,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝ､",
+      "en": "\"Madoka,"
+    },
+    {
+      "id": 45,
+      "kind": "say",
+      "jp": "ﾓｳ大丈夫だｶﾗﾅ｣",
+      "en": "you're safe now, okay?\""
+    },
+    {
+      "id": 46,
+      "kind": "say",
+      "jp": "｢ｳ<w>･<w>･<w>･<w>｣",
+      "en": "\"N<w>.<w>.<w>.<w>\""
+    },
+    {
+      "id": 47,
+      "kind": "say",
+      "jp": "院長ﾊ追ｲﾂﾒﾗﾚﾀ表情で､俺ﾉ方ｦ",
+      "en": "With a cornered look, the director glared"
+    },
+    {
+      "id": 48,
+      "kind": "say",
+      "jp": "見ﾀﾏﾏ後ずｻﾛｳﾄｽﾙ｡",
+      "en": "at me and tried to back away."
+    },
+    {
+      "id": 49,
+      "kind": "say",
+      "jp": "｢ﾓｳ逃げﾗﾚﾏｾﾝﾖ､院長｡",
+      "en": "\"You can't run anymore, Director."
+    },
+    {
+      "id": 50,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ離ｼﾃ下ｻｲ｣",
+      "en": "Let Madoka go.\""
+    },
+    {
+      "id": 51,
+      "kind": "say",
+      "jp": "｢ﾖ､寄ﾙﾅ!｣",
+      "en": "\"S-Stay back!\""
+    },
+    {
+      "id": 52,
+      "kind": "say",
+      "jp": "一歩､院長ﾊ階段ｦ下ﾘﾙ｡",
+      "en": "The director took a step down the stairs."
+    },
+    {
+      "id": 53,
+      "kind": "say",
+      "jp": "｢探偵､ｿｺｶ!?｣",
+      "en": "\"Detective, are you there!?\""
+    },
+    {
+      "id": 54,
+      "kind": "say",
+      "jp": "｢森川!!｣",
+      "en": "\"Morikawa!!\""
+    },
+    {
+      "id": 55,
+      "kind": "say",
+      "jp": "ｼｶｼ､階段ﾉ下ｶﾗﾊ3階ﾆ{辿/ﾀど}ﾘ着ｲﾀ",
+      "en": "Just then, Morikawa rushed up"
+    },
+    {
+      "id": 56,
+      "kind": "say",
+      "jp": "森川が駆ｹﾂｹﾃｷﾃｲﾀ｡",
+      "en": "from the bottom of the stairs."
+    },
+    {
+      "id": 57,
+      "kind": "say",
+      "jp": "｢･･･院長!?",
+      "en": "\"...Director!?"
+    },
+    {
+      "id": 58,
+      "kind": "say",
+      "jp": "ﾅ､ﾅﾆﾔｯﾃﾝだ､子供ｦ放ｾ!｣",
+      "en": "W-What the hell, let the kid go!\""
+    },
+    {
+      "id": 59,
+      "kind": "say",
+      "jp": "人質がｲﾙﾉｦ見ﾃ取ｯﾀ森川ﾊ､ｽｶｻず",
+      "en": "Seeing the hostage, Morikawa didn't hesitate"
+    },
+    {
+      "id": 60,
+      "kind": "say",
+      "jp": "銃ｦ院長ﾆ向ｹﾙ｡",
+      "en": "to point his gun at the director."
+    },
+    {
+      "id": 61,
+      "kind": "say",
+      "jp": "（ｵ､ｵ前､射撃下手ﾅクセﾆ･･･!）",
+      "en": "(Y-You idiot, you're terrible at shooting...!)"
+    },
+    {
+      "id": 62,
+      "kind": "say",
+      "jp": "ｺﾉ状況で森川が発砲ｼﾀﾗ､誰ﾆ当ﾀﾙｶ",
+      "en": "If Morikawa fired in this situation, there's"
+    },
+    {
+      "id": 63,
+      "kind": "say",
+      "jp": "ﾜｶｯﾀﾓﾝじｬﾅｲ｡",
+      "en": "no telling who he might hit."
+    },
+    {
+      "id": 64,
+      "kind": "say",
+      "jp": "ｼｶｼ､ｿﾝﾅ事ﾊ知ﾗﾅｲ院長ﾊ真ｯ青ﾆ",
+      "en": "However, oblivious to that, the pale-faced"
+    },
+    {
+      "id": 65,
+      "kind": "say",
+      "jp": "ﾅｯﾃ俺ﾉ方ﾆ怒鳴ｯﾃｷﾀ｡",
+      "en": "director barked at me."
+    },
+    {
+      "id": 66,
+      "kind": "say",
+      "jp": "｢ど･･･どｹ､ｿｺｦどｹ!!｣",
+      "en": "\"G-Get away, get out of my way!!\""
+    },
+    {
+      "id": 67,
+      "kind": "say",
+      "jp": "｢ｷｬｱ!!｣",
+      "en": "\"Agh!!\""
+    },
+    {
+      "id": 68,
+      "kind": "say",
+      "jp": "握ﾘｼﾒﾃｲﾀﾗｼｲメスｦ､ﾏどｶﾁｬﾝﾆ",
+      "en": "He pressed what looked like a scalpel"
+    },
+    {
+      "id": 69,
+      "kind": "say",
+      "jp": "当ﾃﾃﾐｾﾙ｡",
+      "en": "right against Madoka."
+    },
+    {
+      "id": 70,
+      "kind": "say",
+      "jp": "｢ｻｱ､どｹ若造!",
+      "en": "\"Now, move, brat!"
+    },
+    {
+      "id": 71,
+      "kind": "say",
+      "jp": "娘ﾉ{喉/ﾉど}が裂ｹﾃﾓｲｲﾉｶ?｣",
+      "en": "Or do you want this girl's throat slit?\""
+    },
+    {
+      "id": 72,
+      "kind": "say",
+      "jp": "･･･ﾓｳ目が正気じｬﾅｲ･･･｡",
+      "en": "...His eyes were no longer sane."
+    },
+    {
+      "id": 73,
+      "kind": "say",
+      "jp": "追ｲﾂﾒﾗﾚﾃ､焦ﾘが{臨界点/ﾘﾝｶｲﾃﾝ}ｦ超ｴﾀﾖｳﾅ",
+      "en": "Cornered, he had the wild look of someone"
+    },
+    {
+      "id": 74,
+      "kind": "say",
+      "jp": "異常ﾅ目ｦｼﾃｲﾙ｡",
+      "en": "whose panic had broken all limits."
+    },
+    {
+      "id": 75,
+      "kind": "say",
+      "jp": "｢･･･院長､ﾓｳ逃げﾃﾓ",
+      "en": "\"...Director, running away"
+    },
+    {
+      "id": 76,
+      "kind": "say",
+      "jp": "無駄ﾅﾝでｽﾖ｣",
+      "en": "is pointless now.\""
+    },
+    {
+      "id": 77,
+      "kind": "say",
+      "jp": "｢池辺先生ｦ死ﾅｾﾃｼﾏｯﾀﾉﾓ",
+      "en": "\"You're the one who killed Dr. Ikebe"
+    },
+    {
+      "id": 78,
+      "kind": "say",
+      "jp": "陣堂ｦ殺ｼﾀﾉﾓ､ｱﾅﾀだｯﾃ事ﾊ",
+      "en": "and murdered Jindo. We know"
+    },
+    {
+      "id": 79,
+      "kind": "say",
+      "jp": "ﾜｶｯﾃﾙﾝでｽ｣",
+      "en": "it was you.\""
+    },
+    {
+      "id": 80,
+      "kind": "say",
+      "jp": "｢ｼ･･･証拠がｱﾙﾉｶﾈ｣",
+      "en": "\"P-...Proof? Do you have proof?\""
+    },
+    {
+      "id": 81,
+      "kind": "say",
+      "jp": "｢マイクロフィルム｣",
+      "en": "\"The microfilm.\""
+    },
+    {
+      "id": 82,
+      "kind": "say",
+      "jp": "<fs 140>｢････!!｣<fs>",
+      "en": "<fs 140>\"......!!\"<fs>"
+    },
+    {
+      "id": 83,
+      "kind": "say",
+      "jp": "院長ﾉ顔ｶﾗ､ｻﾗﾆ血ﾉ気が失ｾﾙ｡",
+      "en": "The blood drained completely from his face."
+    },
+    {
+      "id": 84,
+      "kind": "say",
+      "jp": "｢見ﾂｹﾏｼﾀﾖ｡",
+      "en": "\"I found it."
+    },
+    {
+      "id": 85,
+      "kind": "say",
+      "jp": "陣堂ｦ殺ｼﾀﾉﾊ､ｿﾚｦ取ﾘ戻ｼﾀ",
+      "en": "You killed Jindo because you wanted"
+    },
+    {
+      "id": 86,
+      "kind": "say",
+      "jp": "ｶｯﾀｶﾗでｽﾈ?｣",
+      "en": "to get that back, didn't you?\""
+    },
+    {
+      "id": 87,
+      "kind": "say",
+      "jp": "｢ﾄ･･取ﾘ戻ｼﾀ?｣",
+      "en": "\"G-Get it back?\""
+    },
+    {
+      "id": 88,
+      "kind": "say",
+      "jp": "｢テディベアﾉ中ｶﾗﾈ｣",
+      "en": "\"From inside the teddy bear.\""
+    },
+    {
+      "id": 89,
+      "kind": "say",
+      "jp": "｢ﾅ･･･｣",
+      "en": "\"Th-...\""
+    },
+    {
+      "id": 90,
+      "kind": "say",
+      "jp": "｢院長が殺ｼﾀ時､",
+      "en": "\"When you killed him,"
+    },
+    {
+      "id": 91,
+      "kind": "say",
+      "jp": "陣堂ﾊﾓｳフィルムｦ持ｯﾃ",
+      "en": "Jindo no longer had the film"
+    },
+    {
+      "id": 92,
+      "kind": "say",
+      "jp": "ﾅｶｯﾀﾝでｽﾖ｣",
+      "en": "on him anymore.\""
+    },
+    {
+      "id": 93,
+      "kind": "say",
+      "jp": "｢フィルムﾊ熊ﾉ中ﾆ隠ｻﾚﾃ",
+      "en": "\"The film was hidden inside the bear"
+    },
+    {
+      "id": 94,
+      "kind": "say",
+      "jp": "裏庭ﾆ転がｯﾃｲﾀ･･･｣",
+      "en": "and rolled into the backyard...\""
+    },
+    {
+      "id": 95,
+      "kind": "say",
+      "jp": "院長ﾊ､{呆然/ぼｳぜﾝ}ﾄｼﾀ顔ﾂｷで俺ﾉ向ｺｳﾆ",
+      "en": "The director looked up in a daze at the window"
+    },
+    {
+      "id": 96,
+      "kind": "say",
+      "jp": "ｱﾙ窓ｦ見上げﾀ｡",
+      "en": "situated behind me."
+    },
+    {
+      "id": 97,
+      "kind": "say",
+      "jp": "｢フィルムﾊ警察が回収ｼﾏｼﾀ｡",
+      "en": "\"The police have recovered the film."
+    },
+    {
+      "id": 98,
+      "kind": "say",
+      "jp": "ﾓｳ言ｲ逃ﾚﾓ出来ﾏｾﾝﾖ｣",
+      "en": "You can't make excuses anymore.\""
+    },
+    {
+      "id": 99,
+      "kind": "say",
+      "jp": "｢ﾅ､何ﾉ事だﾈ･･･",
+      "en": "\"W-What are you talking about..."
+    },
+    {
+      "id": 100,
+      "kind": "say",
+      "jp": "知ﾗﾝ! ﾜｼﾊ知ﾗﾝ!!｣",
+      "en": "I know nothing! I know nothing!!\""
+    },
+    {
+      "id": 101,
+      "kind": "say",
+      "jp": "｢池辺ﾄｶ言ｳ男ﾓ､",
+      "en": "\"I don't remember killing a man"
+    },
+    {
+      "id": 102,
+      "kind": "say",
+      "jp": "陣堂ﾓ殺ｼﾀ覚ｴﾊﾅｲ!!｣",
+      "en": "named Ikebe, nor Jindo!!\""
+    },
+    {
+      "id": 103,
+      "kind": "say",
+      "jp": "｢ｱﾅﾀｼｶｲﾅｲﾝでｽﾖ｡",
+      "en": "\"It has to be you."
+    },
+    {
+      "id": 104,
+      "kind": "say",
+      "jp": "陣堂ﾉ死体が放置ｻﾚﾃｲﾀﾉﾊ､",
+      "en": "Jindo's body was left where it was"
+    },
+    {
+      "id": 105,
+      "kind": "say",
+      "jp": "急患ﾉｾｲで呼び出ｻﾚﾀｶﾗでｼｮｳ｣",
+      "en": "because you were called for an emergency.\""
+    },
+    {
+      "id": 106,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 107,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗｱﾉ時､治療ﾆ当ﾀｯﾀ",
+      "en": "\"Then that means the culprit was"
+    },
+    {
+      "id": 108,
+      "kind": "say",
+      "jp": "人間ﾉ中ﾆ犯人がｲﾙ事ﾆﾅﾙ｣",
+      "en": "among those who treated him.\""
+    },
+    {
+      "id": 109,
+      "kind": "say",
+      "jp": "｢ｼｶｼｱﾅﾀﾊ､陣堂ﾉ死体ｦ",
+      "en": "\"Yet you took one look at Jindo's body"
+    },
+    {
+      "id": 110,
+      "kind": "say",
+      "jp": "一目見ﾃ医者じｬﾅｲ素人ﾉ{仕業/ｼﾜざ}だﾄ",
+      "en": "and claimed it was the work of an amateur"
+    },
+    {
+      "id": 111,
+      "kind": "say",
+      "jp": "言ｲ切ﾘﾏｼﾀﾖﾈ?｣",
+      "en": "who wasn't a doctor, didn't you?\""
+    },
+    {
+      "id": 112,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 113,
+      "kind": "say",
+      "jp": "｢･･･嘘でｼｮｳ｡",
+      "en": "\"...That was a lie."
+    },
+    {
+      "id": 114,
+      "kind": "say",
+      "jp": "ﾜざﾄ乱雑ﾆ切ｯﾃｵｲﾃ､",
+      "en": "You purposely slashed it to look messy"
+    },
+    {
+      "id": 115,
+      "kind": "say",
+      "jp": "俺ﾆ先入観ｦ吹ｷ込ﾝだﾝだ｣",
+      "en": "to plant that preconception in me.\""
+    },
+    {
+      "id": 116,
+      "kind": "say",
+      "jp": "｢ｱ･･ｱﾉ時治療ﾆ当ﾀｯﾀﾉﾊ",
+      "en": "\"B-But I wasn't the only one"
+    },
+    {
+      "id": 117,
+      "kind": "say",
+      "jp": "何ﾓﾜｼだｹでﾊ･･･｣",
+      "en": "who treated him at the time...\""
+    },
+    {
+      "id": 118,
+      "kind": "say",
+      "jp": "｢ｼｶｼ沖山ｻﾝﾔ婦長ﾆﾊ",
+      "en": "\"However, Okiyama and the head nurse"
+    },
+    {
+      "id": 119,
+      "kind": "say",
+      "jp": "陣堂ｦ殺ｽ動機が見ｱﾀﾘﾏｾﾝ｣",
+      "en": "have no motive to kill Jindo.\""
+    },
+    {
+      "id": 120,
+      "kind": "say",
+      "jp": "｢ﾜｼﾆﾊｱﾙﾄでﾓ言ｳﾉｶ!｣",
+      "en": "\"Are you saying I do!?\""
+    },
+    {
+      "id": 121,
+      "kind": "say",
+      "jp": "｢陣堂ﾊｱﾙ人ﾆ､金ﾆﾅﾙネタｦ",
+      "en": "\"Jindo told someone that he had"
+    },
+    {
+      "id": 122,
+      "kind": "say",
+      "jp": "持ｯﾃｲﾙﾄ話ｼﾃｲﾀﾝでｽ｣",
+      "en": "valuable information.\""
+    },
+    {
+      "id": 123,
+      "kind": "say",
+      "jp": "<fs 130>｢･･･!!｣<fs>",
+      "en": "<fs 130>\"...!!\"<fs>"
+    },
+    {
+      "id": 124,
+      "kind": "say",
+      "jp": "｢海外ﾍ高飛びｽﾙﾎどﾉネタｦ",
+      "en": "\"You're the only one who'd have a reason"
+    },
+    {
+      "id": 125,
+      "kind": "say",
+      "jp": "持ｯﾃｲｿｳﾅﾉﾊ院長､ｱﾅﾀｸﾗｲ",
+      "en": "to flee abroad with that kind of info,"
+    },
+    {
+      "id": 126,
+      "kind": "say",
+      "jp": "じｬﾅｲでｽｶ?｣",
+      "en": "aren't you?\""
+    },
+    {
+      "id": 127,
+      "kind": "say",
+      "jp": "｢ｿｼﾃ､ｿﾉネタﾄｲｳﾉが",
+      "en": "\"And that information"
+    },
+    {
+      "id": 128,
+      "kind": "say",
+      "jp": "マイクロフィルムだ｣",
+      "en": "was the microfilm.\""
+    },
+    {
+      "id": 129,
+      "kind": "say",
+      "jp": "｢･･･････｣",
+      "en": "\".......\""
+    },
+    {
+      "id": 130,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>院長｣",
+      "en": "\"<w>.<w>.<w>Director.\""
+    },
+    {
+      "id": 131,
+      "kind": "say",
+      "jp": "｢犯人ﾊ､ｱﾅﾀでｽ｣",
+      "en": "\"You are the killer.\""
+    },
+    {
+      "id": 132,
+      "kind": "say",
+      "jp": "｢観念ｼﾀ方が身ﾉﾀﾒだﾅ｡",
+      "en": "\"You'd better face facts."
+    },
+    {
+      "id": 133,
+      "kind": "say",
+      "jp": "ｺﾚ以上余計ﾅ事ｦｽﾙﾄ､",
+      "en": "Making things harder for yourself"
+    },
+    {
+      "id": 134,
+      "kind": "say",
+      "jp": "罪状が増ｴﾙだｹだぞ｣",
+      "en": "will only add to your charges.\""
+    },
+    {
+      "id": 135,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 136,
+      "kind": "say",
+      "jp": "｢院長･･･池辺先生ｦ死ﾅｾﾃ､",
+      "en": "\"Director... You killed Dr. Ikebe"
+    },
+    {
+      "id": 137,
+      "kind": "say",
+      "jp": "陣堂ｦ殺ｼﾀﾉﾊ､ｱﾅﾀでｽﾈ｣",
+      "en": "and murdered Jindo, didn't you?\""
+    },
+    {
+      "id": 138,
+      "kind": "say",
+      "jp": "｢･･･ﾅﾝﾉｺﾄだﾈ｣",
+      "en": "\"...What are you talking about?\""
+    },
+    {
+      "id": 139,
+      "kind": "say",
+      "jp": "｢ｺﾉ状況でｼﾗばｯｸﾚﾙ気ｶ?｣",
+      "en": "\"You still intend to play dumb?\""
+    },
+    {
+      "id": 140,
+      "kind": "say",
+      "jp": "｢何ｶ証拠がｱﾙﾉｶ､証拠が!!｣",
+      "en": "\"Do you have any proof, proof!!\""
+    },
+    {
+      "id": 141,
+      "kind": "say",
+      "jp": "｢ｱﾅﾀｼｶｲﾅｲﾝでｽﾖ｡",
+      "en": "\"It has to be you."
+    },
+    {
+      "id": 142,
+      "kind": "say",
+      "jp": "陣堂ﾉ死体が放置ｻﾚﾃｲﾀﾉﾊ､",
+      "en": "Jindo's body was left where it was"
+    },
+    {
+      "id": 143,
+      "kind": "say",
+      "jp": "急患ﾉｾｲで呼び出ｻﾚﾀｶﾗでｼｮｳ｣",
+      "en": "because you were called for an emergency.\""
+    },
+    {
+      "id": 144,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 145,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗｱﾉ時治療ﾆ当ﾀｯﾀ",
+      "en": "\"Then that means the culprit was"
+    },
+    {
+      "id": 146,
+      "kind": "say",
+      "jp": "人間ﾉ中ﾆ犯人がｲﾙ事ﾆﾅﾙ｣",
+      "en": "among those who treated him.\""
+    },
+    {
+      "id": 147,
+      "kind": "say",
+      "jp": "｢ｼｶｼｱﾅﾀﾊ､陣堂ﾉ死体ｦ",
+      "en": "\"Yet you took one look at Jindo's body"
+    },
+    {
+      "id": 148,
+      "kind": "say",
+      "jp": "一目見ﾃ医者じｬﾅｲ素人ﾉ{仕業/ｼﾜざ}だﾄ",
+      "en": "and claimed it was the work of an amateur"
+    },
+    {
+      "id": 149,
+      "kind": "say",
+      "jp": "言ｲ切ﾘﾏｼﾀﾖﾈ?｣",
+      "en": "who wasn't a doctor, didn't you?\""
+    },
+    {
+      "id": 150,
+      "kind": "say",
+      "jp": "｢･･･････････｣",
+      "en": "\"...................\""
+    },
+    {
+      "id": 151,
+      "kind": "say",
+      "jp": "｢･･･嘘でｼｮｳ｡",
+      "en": "\"...That was a lie."
+    },
+    {
+      "id": 152,
+      "kind": "say",
+      "jp": "ﾜざﾄ乱雑ﾆ切ｯﾃｵｲﾃ､",
+      "en": "You purposely slashed it to look messy"
+    },
+    {
+      "id": 153,
+      "kind": "say",
+      "jp": "俺ﾆ先入観ｦ吹ｷ込ﾝだﾝだ｣",
+      "en": "to plant that preconception in me.\""
+    },
+    {
+      "id": 154,
+      "kind": "say",
+      "jp": "｢ｱ･･ｱﾉ時治療ﾆ当ﾀｯﾀﾉﾊ",
+      "en": "\"B-But I wasn't the only one"
+    },
+    {
+      "id": 155,
+      "kind": "say",
+      "jp": "何ﾓﾜｼだｹでﾊ･･･｣",
+      "en": "who treated him at the time...\""
+    },
+    {
+      "id": 156,
+      "kind": "say",
+      "jp": "｢ｼｶｼ沖山ｻﾝﾔ婦長ﾆﾊ",
+      "en": "\"However, Okiyama and the head nurse"
+    },
+    {
+      "id": 157,
+      "kind": "say",
+      "jp": "陣堂ｦ殺ｽ動機が見ｱﾀﾘﾏｾﾝ｣",
+      "en": "have no motive to kill Jindo.\""
+    },
+    {
+      "id": 158,
+      "kind": "say",
+      "jp": "｢ﾜｼﾆﾊｱﾙﾄでﾓ!?｣",
+      "en": "\"And you're saying I do!?\""
+    },
+    {
+      "id": 159,
+      "kind": "say",
+      "jp": "｢陣堂ﾊｱﾙ人ﾆ､金ﾆﾅﾙネタｦ",
+      "en": "\"Jindo told someone that he had"
+    },
+    {
+      "id": 160,
+      "kind": "say",
+      "jp": "持ｯﾃｲﾙﾄ話ｼﾃｲﾀﾝでｽ｣",
+      "en": "valuable information.\""
+    },
+    {
+      "id": 161,
+      "kind": "say",
+      "jp": "<fs 130>｢･･･!!｣<fs>",
+      "en": "<fs 130>\"...!!\"<fs>"
+    },
+    {
+      "id": 162,
+      "kind": "say",
+      "jp": "｢犯人ﾉ動機ﾊｿﾉ証拠ｦ奪ｲ返ｼ",
+      "en": "\"The killer's motive was to take back"
+    },
+    {
+      "id": 163,
+      "kind": "say",
+      "jp": "口ｦ封じﾙ事でｼｮｳ｣",
+      "en": "that evidence and silence him.\""
+    },
+    {
+      "id": 164,
+      "kind": "say",
+      "jp": "｢海外ﾍ高飛びｽﾙﾎどﾉネタｦ",
+      "en": "\"You're the only one who'd have a reason"
+    },
+    {
+      "id": 165,
+      "kind": "say",
+      "jp": "持ｯﾃｲｿｳﾅﾉﾊ院長､ｱﾅﾀｸﾗｲ",
+      "en": "to flee abroad with that kind of info,"
+    },
+    {
+      "id": 166,
+      "kind": "say",
+      "jp": "じｬﾅｲでｽｶ?｣",
+      "en": "aren't you?\""
+    },
+    {
+      "id": 167,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ事ﾊ･･･",
+      "en": "\"That's... I have no idea"
+    },
+    {
+      "id": 168,
+      "kind": "say",
+      "jp": "ﾜｼﾆﾊｿﾝﾅ心当ﾀﾘﾊ･･･｣",
+      "en": "what you're talking about...\""
+    },
+    {
+      "id": 169,
+      "kind": "say",
+      "jp": "｢{往生際/ｵｳじｮｳぎﾜ}ﾉ悪ｲヤツだﾅ!",
+      "en": "\"What a stubborn old fool!"
+    },
+    {
+      "id": 170,
+      "kind": "say",
+      "jp": "だｯﾀﾗﾅﾝで人質ﾏでﾄｯﾃ",
+      "en": "Then why are you trying to escape"
+    },
+    {
+      "id": 171,
+      "kind": "say",
+      "jp": "逃げﾖｳﾄｼﾃﾙﾝだ!?｣",
+      "en": "with a hostage!?\""
+    },
+    {
+      "id": 172,
+      "kind": "say",
+      "jp": "｢ｷ･･･貴様ﾗが!!",
+      "en": "\"Y-...You bastards!!"
+    },
+    {
+      "id": 173,
+      "kind": "say",
+      "jp": "貴様ﾗが追ｯﾃｸﾙｶﾗだ!!｣",
+      "en": "It's because you keep chasing me!!\""
+    },
+    {
+      "id": 174,
+      "kind": "say",
+      "jp": "｢ｿｺｦどｹ!!",
+      "en": "\"Get out of my way!!"
+    },
+    {
+      "id": 175,
+      "kind": "say",
+      "jp": "ｻｱ､若造ｿｺｦどｸﾝだ!!｣",
+      "en": "Now move, brat!\""
+    },
+    {
+      "id": 176,
+      "kind": "say",
+      "jp": "｢･･･無茶苦茶言ｯﾃﾔがﾙ｣",
+      "en": "\"Talk about unreasonable.\""
+    },
+    {
+      "id": 177,
+      "kind": "say",
+      "jp": "森川ﾊ{呆/ｱｷ}ﾚﾀﾖｳﾆ{呟/ﾂぶﾔ}ｲﾀ｡",
+      "en": "Morikawa muttered in disgust."
+    },
+    {
+      "id": 178,
+      "kind": "say",
+      "jp": "ｼｶｼ今度ばｶﾘﾊ同感だｯﾀ｡",
+      "en": "Though for once, I felt the same way."
+    },
+    {
+      "id": 179,
+      "kind": "say",
+      "jp": "ﾓｳ､逃ﾚﾙ事ｼｶ頭ﾆﾅｲﾉだﾛｳ｡",
+      "en": "He must only have escape on his mind now."
+    },
+    {
+      "id": 180,
+      "kind": "say",
+      "jp": "自分がどﾚだｹ{滅裂/ﾒﾂﾚﾂ}ﾅ事ｦ言ｯﾃｲﾙｶﾓ",
+      "en": "He seemed to have lost all sense of"
+    },
+    {
+      "id": 181,
+      "kind": "say",
+      "jp": "ﾜｶﾗﾅｸﾅｯﾃｲﾙﾖｳだ･･･｡",
+      "en": "how absurd he was being."
+    },
+    {
+      "id": 182,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝｦ放ｼﾃ下ｻｲ｡",
+      "en": "\"Please let Madoka go."
+    },
+    {
+      "id": 183,
+      "kind": "say",
+      "jp": "でﾅｲﾄｺｺﾊどｹﾏｾﾝﾖ｣",
+      "en": "Otherwise, we won't move.\""
+    },
+    {
+      "id": 184,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>駄目だ､",
+      "en": "\"<w>.<w>.<w>No, I'm taking this girl.\""
+    },
+    {
+      "id": 185,
+      "kind": "say",
+      "jp": "ｺﾉ娘ﾊ連ﾚﾃ行ｸ｣",
+      "en": "\"I'm unarmed, so you don't"
+    },
+    {
+      "id": 186,
+      "kind": "say",
+      "jp": "｢俺ﾊ丸腰ﾅﾝでｽｶﾗ､",
+      "en": "need a hostage, right?\""
+    },
+    {
+      "id": 187,
+      "kind": "say",
+      "jp": "人質ﾊｲﾗﾅｲでｼｮｳ?｣",
+      "en": "\"With a gun pointed at my back?"
+    },
+    {
+      "id": 188,
+      "kind": "say",
+      "jp": "｢背中ﾆ銃口がｱﾙﾉﾆｶﾈ?",
+      "en": "Don't be absurd.\""
+    },
+    {
+      "id": 189,
+      "kind": "say",
+      "jp": "無茶ｦ言ｳﾝじｬﾅｲ｣",
+      "en": "\"...Like you'll ever get away"
+    },
+    {
+      "id": 190,
+      "kind": "say",
+      "jp": "｢･･･どｳｾ逃げﾗﾚﾔ",
+      "en": "anyway...\""
+    },
+    {
+      "id": 191,
+      "kind": "say",
+      "jp": "ｼﾅｲｯﾃﾉﾆ･･･｣",
+      "en": "\"Shut your trap!"
+    },
+    {
+      "id": 192,
+      "kind": "say",
+      "jp": "｢黙ｯﾃｵﾚ!",
+      "en": "Now, won't you clear a path?"
+    },
+    {
+      "id": 193,
+      "kind": "say",
+      "jp": "ｻｱ､道ｦｱｹﾃｸﾚﾅｲｶﾈ｡",
+      "en": "You want to save the girl, don't you?\""
+    },
+    {
+      "id": 194,
+      "kind": "say",
+      "jp": "娘ｦ助ｹﾀｲﾉだﾛｳ?｣",
+      "en": "\"Please give it up..."
+    },
+    {
+      "id": 195,
+      "kind": "say",
+      "jp": "｢ﾓｳ{諦/ｱｷﾗ}ﾒﾃ下ｻｲ･･･",
+      "en": "Where do you expect to go"
+    },
+    {
+      "id": 196,
+      "kind": "say",
+      "jp": "ｺｺｶﾗ逃げ出ｼﾀﾄｺﾛで､",
+      "en": "even if you run from here?\""
+    },
+    {
+      "id": 197,
+      "kind": "say",
+      "jp": "どｳﾅﾙｯﾃ言ｳﾝでｽ?｣",
+      "en": "\"I have no reason"
+    },
+    {
+      "id": 198,
+      "kind": "say",
+      "jp": "｢ｿﾝﾅ事ﾊ君ﾆ",
+      "en": "to explain that to you.\""
+    },
+    {
+      "id": 199,
+      "kind": "say",
+      "jp": "説明ｽﾙ道理ﾊﾅｲﾅ｣",
+      "en": "\"Do you even have a place to hide?\""
+    },
+    {
+      "id": 200,
+      "kind": "say",
+      "jp": "｢逃げ込ﾒﾙアテでﾓｱﾙﾉｶ?｣",
+      "en": "\"Shut your mouth!\""
+    },
+    {
+      "id": 201,
+      "kind": "say",
+      "jp": "｢貴様ﾊ黙ｯﾃｲﾛ!｣",
+      "en": "\"Now, make way.\""
+    },
+    {
+      "id": 202,
+      "kind": "say",
+      "jp": "｢ｻｱ､道ｦｱｹﾃﾓﾗｵｳ｣",
+      "en": "Sweat beading on his forehead, the director"
+    },
+    {
+      "id": 203,
+      "kind": "say",
+      "jp": "院長ﾊ､額ﾆ汗ｦﾆじﾏｾﾅがﾗ､血走ｯﾀ",
+      "en": "glared at me with bloodshot eyes."
+    },
+    {
+      "id": 204,
+      "kind": "say",
+      "jp": "目で俺ｦﾆﾗﾐﾂｹﾙ｡",
+      "en": "In his arms, Madoka was trembling."
+    },
+    {
+      "id": 205,
+      "kind": "say",
+      "jp": "ｿﾉ腕ﾉ中でﾊ､ﾏどｶﾁｬﾝが震ｴﾃｲﾀ｡",
+      "en": "\"...Don't come any closer!!\""
+    },
+    {
+      "id": 206,
+      "kind": "say",
+      "jp": "｢･･･来ﾙﾝじｬﾅｲ!!｣",
+      "en": "Shouting at Morikawa who tried to creep up,"
+    },
+    {
+      "id": 207,
+      "kind": "say",
+      "jp": "ﾆじﾘ寄ﾛｳﾄｽﾙ森川ｦ怒鳴ﾘ､院長ﾊ",
+      "en": "the director pressed the scalpel to Madoka."
+    },
+    {
+      "id": 208,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾆメスｦ当ﾃﾅｵｽ｡",
+      "en": "\"Take one more step, and God"
+    },
+    {
+      "id": 209,
+      "kind": "say",
+      "jp": "｢ｿﾚ以上近寄ｯﾀﾗ､",
+      "en": "knows what happens to this girl.\""
+    },
+    {
+      "id": 210,
+      "kind": "say",
+      "jp": "ｺﾉ娘がどｳﾅｯﾃﾓ知ﾗﾝぞ｣",
+      "en": "\".........\""
+    },
+    {
+      "id": 211,
+      "kind": "say",
+      "jp": "｢･････････｣",
+      "en": "Terrified, Madoka couldn't even make a sound..."
+    },
+    {
+      "id": 212,
+      "kind": "say",
+      "jp": "{怯/ｵび}ｴｷｯﾀﾏどｶﾁｬﾝﾊ､声ﾓ出ｾﾅｲ",
+      "en": "(But the director is terrified, too...)"
+    },
+    {
+      "id": 213,
+      "kind": "say",
+      "jp": "でｲﾙ･･･｡",
+      "en": "He was never a tough guy to begin with."
+    },
+    {
+      "id": 214,
+      "kind": "say",
+      "jp": "（でﾓ､院長ﾓ{怯/ｵび}ｴﾃﾙﾝだ･･･）",
+      "en": "He was just cornered and lashing out..."
+    },
+    {
+      "id": 215,
+      "kind": "say",
+      "jp": "ﾓﾄｶﾗ気ﾉ強ｲ人じｬﾅｶｯﾀ｡",
+      "en": "\"<w>.<w>.<w>Morikawa, lower your gun.\""
+    },
+    {
+      "id": 216,
+      "kind": "say",
+      "jp": "追ｲﾂﾒﾗﾚﾃ逆上ｼﾃﾙだｹで･･･｡",
+      "en": "\"What did you say!?\""
+    },
+    {
+      "id": 217,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>森川､銃ｦ下ﾛｾ｣",
+      "en": "\"Not right away."
+    },
+    {
+      "id": 218,
+      "kind": "say",
+      "jp": "｢ﾅﾝだﾄ!?｣",
+      "en": "In exchange for Madoka.\""
+    },
+    {
+      "id": 219,
+      "kind": "say",
+      "jp": "｢ｽぐじｬﾅｲ｡",
+      "en": "\"Director, please let Madoka go."
+    },
+    {
+      "id": 220,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾄ交換だ｣",
+      "en": "If you do, I'll ask him"
+    },
+    {
+      "id": 221,
+      "kind": "say",
+      "jp": "｢院長､ﾏどｶﾁｬﾝｦ放ｼﾃ下ｻｲ｡",
+      "en": "to lower his gun.\""
+    },
+    {
+      "id": 222,
+      "kind": "say",
+      "jp": "ｿｳｼﾀﾗ森川ﾆ銃ｦ下ﾛｽﾖｳﾆ",
+      "en": "Morikawa gave me a silent look of protest"
+    },
+    {
+      "id": 223,
+      "kind": "say",
+      "jp": "頼ﾐﾏｽｶﾗ｣",
+      "en": "for deciding on my own, but I couldn't care."
+    },
+    {
+      "id": 224,
+      "kind": "say",
+      "jp": "勝手ﾆ決ﾒﾙﾅ､ﾄ森川ﾊ無言で{訴/ｳｯﾀ}ｴﾃ",
+      "en": "As long as that gun pressure remained,"
+    },
+    {
+      "id": 225,
+      "kind": "say",
+      "jp": "来ﾃｲﾀがｶﾏｯﾃｲﾗﾚﾅｲ｡",
+      "en": "the director wouldn't calm down..."
+    },
+    {
+      "id": 226,
+      "kind": "say",
+      "jp": "拳銃ﾉプレッシャーがｱﾙ限ﾘ､院長ﾊ",
+      "en": "\"...You expect me to trust you?\""
+    },
+    {
+      "id": 227,
+      "kind": "say",
+      "jp": "平静ｦ取ﾘ戻ｻﾅｲだﾛｳ･･･｡",
+      "en": "\"Madoka's life is on the line."
+    },
+    {
+      "id": 228,
+      "kind": "say",
+      "jp": "｢･･･信用出来ﾙﾄ思ｳﾉｶ?｣",
+      "en": "I'll keep my word.\""
+    },
+    {
+      "id": 229,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝﾉ命がｶｶｯﾃﾙﾝでｽ｡",
+      "en": "The director looked between my face"
+    },
+    {
+      "id": 230,
+      "kind": "say",
+      "jp": "言ｯﾀ事ﾊ守ﾘﾏｽﾖ｣",
+      "en": "and Morikawa's, deep in thought..."
+    },
+    {
+      "id": 231,
+      "kind": "say",
+      "jp": "院長ﾊ､俺ﾄ森川ﾉ顔ｦ見比べﾃ､",
+      "en": "\"N-...No good!"
+    },
+    {
+      "id": 232,
+      "kind": "say",
+      "jp": "じｯﾄ考ｴ込ﾝだ･･･｡",
+      "en": "Lower your weapon first!\""
+    },
+    {
+      "id": 233,
+      "kind": "say",
+      "jp": "｢だ･･･駄目だ!",
+      "en": "\"Then this isn't even"
+    },
+    {
+      "id": 234,
+      "kind": "say",
+      "jp": "先ﾆ銃ｦ下ﾛｼﾃﾓﾗｵｳ!｣",
+      "en": "an exchange at all, is it!?\""
+    },
+    {
+      "id": 235,
+      "kind": "say",
+      "jp": "｢ｿﾚじｬ交換ﾆﾓ",
+      "en": "\"Don't yell, Morikawa."
+    },
+    {
+      "id": 236,
+      "kind": "say",
+      "jp": "ﾅｯﾃﾅｲだﾛｳが!?｣",
+      "en": "If he lowers his gun, will you"
+    },
+    {
+      "id": 237,
+      "kind": "say",
+      "jp": "｢怒鳴ﾙﾅ､森川｡",
+      "en": "return Madoka?\""
+    },
+    {
+      "id": 238,
+      "kind": "say",
+      "jp": "銃ｦ下ﾛｾば､ﾏどｶﾁｬﾝｦ",
+      "en": "\"...Throw away the gun."
+    },
+    {
+      "id": 239,
+      "kind": "say",
+      "jp": "返ｼﾃｸﾚﾏｽｶ?｣",
+      "en": "Then clear the path, and I'll leave"
+    },
+    {
+      "id": 240,
+      "kind": "say",
+      "jp": "｢･･･銃ｦ捨ﾃｻｾﾛ｡",
+      "en": "the girl right here.\""
+    },
+    {
+      "id": 241,
+      "kind": "say",
+      "jp": "ｿｼﾃ道ｦｱｹﾚば､娘ﾊｺｺﾆ",
+      "en": "\"Then I'll become the hostage,"
+    },
+    {
+      "id": 242,
+      "kind": "say",
+      "jp": "置ｲﾃｲｯﾃﾔﾙ｣",
+      "en": "so let Madoka...\""
+    },
+    {
+      "id": 243,
+      "kind": "say",
+      "jp": "｢だｯﾀﾗ､俺が人質ﾆﾅﾙｶﾗ",
+      "en": "\"Don't mess with me!!"
+    },
+    {
+      "id": 244,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ･･･｣",
+      "en": "I'm not falling for that...\""
+    },
+    {
+      "id": 245,
+      "kind": "say",
+      "jp": "｢ﾌざｹﾙﾅ!!",
+      "en": "Unwilling to listen, the director shook his head"
+    },
+    {
+      "id": 246,
+      "kind": "say",
+      "jp": "ｿﾝﾅ手ﾆﾊﾉﾗﾝぞ･･･｣",
+      "en": "and refused to let go of Madoka..."
+    },
+    {
+      "id": 247,
+      "kind": "say",
+      "jp": "聞ｸ耳持ﾀﾅｲﾖｳで､院長ﾊ首ｦ振ﾘ",
+      "en": "\"Director, you have nothing"
+    },
+    {
+      "id": 248,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ放ｿｳﾄｼﾅｲ･･･｡",
+      "en": "against Madoka, do you?\""
+    },
+    {
+      "id": 249,
+      "kind": "say",
+      "jp": "｢院長､ﾏどｶﾁｬﾝﾆﾊ",
+      "en": "\"Please let her go,"
+    },
+    {
+      "id": 250,
+      "kind": "say",
+      "jp": "何ﾓ恨ﾐﾊﾅｲでｼｮｳ?｣",
+      "en": "I'm begging you...\""
+    },
+    {
+      "id": 251,
+      "kind": "say",
+      "jp": "｢放ｼﾃｱげﾃ下ｻｲ､",
+      "en": "\"Grudges have nothing to do with this!"
+    },
+    {
+      "id": 252,
+      "kind": "say",
+      "jp": "ｵ願ｲｼﾏｽ･･･｣",
+      "en": "Just clear the way!!\""
+    },
+    {
+      "id": 253,
+      "kind": "say",
+      "jp": "｢恨ﾐﾅど関係ｱﾙｶ!",
+      "en": "\"I'll make way if you promise"
+    },
+    {
+      "id": 254,
+      "kind": "say",
+      "jp": "貴様が道ｦ空ｹﾚばｲｲﾝだ!!｣",
+      "en": "not to drag Madoka into this.\""
+    },
+    {
+      "id": 255,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝｦ巻ｷ添ｴﾆ",
+      "en": "\"I can't trust you!!\""
+    },
+    {
+      "id": 256,
+      "kind": "say",
+      "jp": "ｼﾅｲﾅﾗ道ﾊ譲ﾘﾏｽﾖ｣",
+      "en": "\"What the hell do you want...\""
+    },
+    {
+      "id": 257,
+      "kind": "say",
+      "jp": "｢信用出来ﾝﾅ!!｣",
+      "en": "\"Drop your gun and clear the path!"
+    },
+    {
+      "id": 258,
+      "kind": "say",
+      "jp": "｢どｳｼﾛｯﾃﾝだﾖ･･･｣",
+      "en": "Otherwise this girl's life is forfeit!!\""
+    },
+    {
+      "id": 259,
+      "kind": "say",
+      "jp": "｢銃ｦ捨ﾃﾃ､道ｦ空ｹﾛ!",
+      "en": "Morikawa threw a sideways glance at me."
+    },
+    {
+      "id": 260,
+      "kind": "say",
+      "jp": "でﾅｲﾄｺﾉ娘ﾉ命ﾊﾅｲぞ!!｣",
+      "en": "(Normal negotiations"
+    },
+    {
+      "id": 261,
+      "kind": "say",
+      "jp": "どｳｽﾙ気だ､ﾄ森川が視線ｦ投げﾃ{寄/ﾖ}{越/ｺ}ｽ｡",
+      "en": "aren't going to work here...)"
+    },
+    {
+      "id": 262,
+      "kind": "say",
+      "jp": "（普通ﾆ交渉ｼﾃﾓ､",
+      "en": "I had to somehow find an opening"
+    },
+    {
+      "id": 263,
+      "kind": "say",
+      "jp": "聞ｲﾃｸﾚﾅｲｶﾗﾅ･･･）",
+      "en": "and snatch Madoka back, but..."
+    },
+    {
+      "id": 264,
+      "kind": "say",
+      "jp": "どｳﾆｶ{隙/ｽｷ}ｦ見ﾂｹﾃﾏどｶﾁｬﾝｦ",
+      "en": "\"Then, Director,"
+    },
+    {
+      "id": 265,
+      "kind": "say",
+      "jp": "奪ｲ返ｽｼｶﾅｻｿｳﾅﾝだｹど･･･｡",
+      "en": "please put down that scalpel.\""
+    },
+    {
+      "id": 266,
+      "kind": "say",
+      "jp": "｢じｬｱ院長､",
+      "en": "\"Then I'll clear the way.\""
+    },
+    {
+      "id": 267,
+      "kind": "say",
+      "jp": "ｿﾉメスｦ放ｼﾃ下ｻｲ｣",
+      "en": "\"Are you insane?"
+    },
+    {
+      "id": 268,
+      "kind": "say",
+      "jp": "｢ｿｳｼﾀﾗ道ｦ空ｹﾏｽ｣",
+      "en": "You'd pounce the moment I let go,"
+    },
+    {
+      "id": 269,
+      "kind": "say",
+      "jp": "｢冗談じｬﾅｲ!",
+      "en": "I'm not falling for that...\""
+    },
+    {
+      "id": 270,
+      "kind": "say",
+      "jp": "手放ｼﾀﾗ飛びｶｶﾙ気だﾛｳ､",
+      "en": "\"What an inflexible"
+    },
+    {
+      "id": 271,
+      "kind": "say",
+      "jp": "ｿｳﾊｲｶﾝぞ･･･｣",
+      "en": "old geezer...\""
+    },
+    {
+      "id": 272,
+      "kind": "say",
+      "jp": "｢どｺﾏでﾓ{融通/ﾕｳずｳ}ﾉ{利/ｷ}ｶﾅｲ",
+      "en": "\"Shut up, drop your gun!"
+    },
+    {
+      "id": 273,
+      "kind": "say",
+      "jp": "じｲｻﾝだﾅ･･･｣",
+      "en": "Don't come near me!!\""
+    },
+    {
+      "id": 274,
+      "kind": "say",
+      "jp": "｢ﾔｶﾏｼｲ､銃ｦ捨ﾃﾛ!",
+      "en": "\"<w>.<w>.<w>Morikawa, lower your gun.\""
+    },
+    {
+      "id": 275,
+      "kind": "say",
+      "jp": "ﾜｼﾆ近寄ﾙﾅ!!｣",
+      "en": "\"Are you out of your mind!?\""
+    },
+    {
+      "id": 276,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>森川､銃ｦ下ﾛｾ｣",
+      "en": "\"I'm serious, please.\""
+    },
+    {
+      "id": 277,
+      "kind": "say",
+      "jp": "｢ｵ前､正気ｶ!?｣",
+      "en": "\"<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>\""
+    },
+    {
+      "id": 278,
+      "kind": "say",
+      "jp": "｢正気だﾖ､頼ﾑ｣",
+      "en": "This time, Morikawa started hesitating."
+    },
+    {
+      "id": 279,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "Can't really blame him, though..."
+    },
+    {
+      "id": 280,
+      "kind": "say",
+      "jp": "今度ﾊ森川ﾉ方が悩ﾐ始ﾒﾙ｡",
+      "en": "\"Hurry up and do it!!\""
+    },
+    {
+      "id": 281,
+      "kind": "say",
+      "jp": "無理ﾓﾅｲﾄﾊ思ｳが･･･｡",
+      "en": "\"I suppose you won't agree to all of it."
+    },
+    {
+      "id": 282,
+      "kind": "say",
+      "jp": "｢早ｸｼﾅｲｶ!!｣",
+      "en": "Once he lowers his gun, release"
+    },
+    {
+      "id": 283,
+      "kind": "say",
+      "jp": "｢ｻｽがﾆ全部ﾊ飲ﾒﾏｾﾝﾈ｡",
+      "en": "Madoka first.\""
+    },
+    {
+      "id": 284,
+      "kind": "say",
+      "jp": "銃ｦ下ﾛｼﾀﾗ先ﾆﾏどｶﾁｬﾝｦ",
+      "en": "\"No way!"
+    },
+    {
+      "id": 285,
+      "kind": "say",
+      "jp": "放ｼﾃ下ｻｲ｣",
+      "en": "Drop the gun!!"
+    },
+    {
+      "id": 286,
+      "kind": "say",
+      "jp": "｢駄目だ!",
+      "en": "And get out of my way!\""
+    },
+    {
+      "id": 287,
+      "kind": "say",
+      "jp": "銃ﾊ捨ﾃﾙﾝだ!!",
+      "en": "\"That's why, if you let"
+    },
+    {
+      "id": 288,
+      "kind": "say",
+      "jp": "ｵ前ﾊｿｺｦどｹ!!｣",
+      "en": "Madoka go, the gun will...\""
+    },
+    {
+      "id": 289,
+      "kind": "say",
+      "jp": "｢だｶﾗ､ﾏどｶﾁｬﾝｦ",
+      "en": "\"Drop it first!!"
+    },
+    {
+      "id": 290,
+      "kind": "say",
+      "jp": "放ｼﾃｸﾚﾚば銃ﾊ･･･｣",
+      "en": "Until you do, I'm never letting"
+    },
+    {
+      "id": 291,
+      "kind": "say",
+      "jp": "｢先ﾆ捨ﾃﾙﾝだ!!",
+      "en": "this brat go!!\""
+    },
+    {
+      "id": 292,
+      "kind": "say",
+      "jp": "捨ﾃﾙﾏでｺﾉガキﾊ絶対ﾆ",
+      "en": "\"You can't even run anymore,"
+    },
+    {
+      "id": 293,
+      "kind": "say",
+      "jp": "離ｻﾝ!!｣",
+      "en": "where on earth do you plan to go!?\""
+    },
+    {
+      "id": 294,
+      "kind": "say",
+      "jp": "｢ﾓｳ逃げﾗﾚﾔｼﾅｲｯﾃﾉﾆ",
+      "en": "\"Shut up!"
+    },
+    {
+      "id": 295,
+      "kind": "say",
+      "jp": "どｺﾍ行ｸ気ﾅﾝだ､一体!?｣",
+      "en": "Just drop your gun!!\""
+    },
+    {
+      "id": 296,
+      "kind": "say",
+      "jp": "｢ﾔｶﾏｼｲ!",
+      "en": "The director was arguing with Morikawa."
+    },
+    {
+      "id": 297,
+      "kind": "say",
+      "jp": "貴様ﾊ銃ｦ捨ﾃﾚばｲｲﾝだ!!｣",
+      "en": "Now's my chance..."
+    },
+    {
+      "id": 298,
+      "kind": "say",
+      "jp": "院長ﾊ､森川ﾄ言ｲ争ｯﾃｲﾙ｡",
+      "en": "\"Dammit, get out of the way!!"
+    },
+    {
+      "id": 299,
+      "kind": "say",
+      "jp": "今ﾅﾗ････",
+      "en": "Get out of here!!\""
+    },
+    {
+      "id": 300,
+      "kind": "say",
+      "jp": "｢ｴｴｲ､どｹ!!",
+      "en": "\"Like I'm going to move!!\""
+    },
+    {
+      "id": 301,
+      "kind": "say",
+      "jp": "ｿｺｦどｸﾝだ!!｣",
+      "en": "I make a desperate rush"
+    },
+    {
+      "id": 302,
+      "kind": "say",
+      "jp": "｢どｹﾙﾜｹﾅｲだﾛｯ!!｣",
+      "en": "at the approaching director."
+    },
+    {
+      "id": 303,
+      "kind": "say",
+      "jp": "迫ｯﾃｷﾀ院長ﾆ､一ｶ八ｶ突ｯ込ﾝで",
+      "en": "<w>.<w>.<w>On these treacherous stairs,"
+    },
+    {
+      "id": 304,
+      "kind": "say",
+      "jp": "行ｸ｡",
+      "en": "I couldn't do anything reckless..."
+    },
+    {
+      "id": 305,
+      "kind": "say",
+      "jp": "･<w>･<w>･<w>足場ﾉ悪ｲ階段で､無茶ﾊ",
+      "en": "\"<w>.<w>.<w>Morikawa, lower your gun.\""
+    },
+    {
+      "id": 306,
+      "kind": "say",
+      "jp": "出来ﾅｲ･･･｡",
+      "en": "\"What was that?\""
+    },
+    {
+      "id": 307,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>森川､銃ｦ下げﾛ｣",
+      "en": "\"We won't get anywhere"
+    },
+    {
+      "id": 308,
+      "kind": "say",
+      "jp": "｢何だｯﾃ?｣",
+      "en": "if you stay this worked up...\""
+    },
+    {
+      "id": 309,
+      "kind": "say",
+      "jp": "｢ｺﾝﾅﾆ興奮ｻﾚﾀﾝじｬ",
+      "en": "\"Director, please let Madoka...\""
+    },
+    {
+      "id": 310,
+      "kind": "say",
+      "jp": "話ﾆﾅﾗﾅｲだﾛ･･･｣",
+      "en": "\"Drop it! Drop it!"
+    },
+    {
+      "id": 311,
+      "kind": "say",
+      "jp": "｢院長､ﾏどｶﾁｬﾝｦ･･･｣",
+      "en": "Stop pointing that gun!!\""
+    },
+    {
+      "id": 312,
+      "kind": "say",
+      "jp": "｢捨ﾃﾛ! 捨ﾃﾙﾝだ!",
+      "en": "\"Hey, Morikawa...\""
+    },
+    {
+      "id": 313,
+      "kind": "say",
+      "jp": "銃ｦ向ｹﾙﾅ!!｣",
+      "en": "\"Don't be absurd!"
+    },
+    {
+      "id": 314,
+      "kind": "say",
+      "jp": "｢ｵｲ､森川･･･｣",
+      "en": "Can you trust an old coot like this!?\""
+    },
+    {
+      "id": 315,
+      "kind": "say",
+      "jp": "｢無茶言ｳﾅ!",
+      "en": "\"If you don't drop it, I won't hand"
+    },
+    {
+      "id": 316,
+      "kind": "say",
+      "jp": "信用出来ﾙｶ､ｺﾝﾅじｲｻﾝ!?｣",
+      "en": "over this girl either. Got it!?\""
+    },
+    {
+      "id": 317,
+      "kind": "say",
+      "jp": "｢捨ﾃﾅｲﾅﾗ､ｺﾉ娘ﾓ",
+      "en": "The director tried to press the scalpel"
+    },
+    {
+      "id": 318,
+      "kind": "say",
+      "jp": "渡ｾﾝぞ､ｲｲﾉｶ!?｣",
+      "en": "deeper against her throat."
+    },
+    {
+      "id": 319,
+      "kind": "say",
+      "jp": "院長ﾊ､手ﾆｼﾀメスｦ更ﾆﾉど元深ｸ",
+      "en": "\"...Nph...\""
+    },
+    {
+      "id": 320,
+      "kind": "say",
+      "jp": "当ﾃﾖｳﾄｽﾙ｡",
+      "en": "\"Director!!\""
+    },
+    {
+      "id": 321,
+      "kind": "say",
+      "jp": "｢･･･ﾌｪ････｣",
+      "en": "\"Damn you...!!\""
+    },
+    {
+      "id": 322,
+      "kind": "say",
+      "jp": "｢院長!!｣",
+      "en": "\"I said drop it!!"
+    },
+    {
+      "id": 323,
+      "kind": "say",
+      "jp": "｢ｺﾉ･･･!!｣",
+      "en": "Hurry up, or I'll cut!"
+    },
+    {
+      "id": 324,
+      "kind": "say",
+      "jp": "｢捨ﾃﾛﾄ言ｯﾃﾙﾝだ!!",
+      "en": "I'll really slit her throat!?\""
+    },
+    {
+      "id": 325,
+      "kind": "say",
+      "jp": "早ｸｼﾛ､切ﾚﾙぞ!?",
+      "en": "\"Morikawa, just trust me for once.\""
+    },
+    {
+      "id": 326,
+      "kind": "say",
+      "jp": "本当ﾆ喉が切ﾚﾙぞ!?｣",
+      "en": "\"<w>.<w>.<w>Don't act so high and mighty.\""
+    },
+    {
+      "id": 327,
+      "kind": "say",
+      "jp": "｢森川､ﾀﾏﾆﾊ信用ｼﾛﾖ｣",
+      "en": "With a click of his tongue, Morikawa lowered his gun."
+    },
+    {
+      "id": 328,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>偉ｿｳﾆ言ｳﾅ｣",
+      "en": "\"Drop it!!\""
+    },
+    {
+      "id": 329,
+      "kind": "say",
+      "jp": "舌打ﾁｼﾃ､森川ﾊ銃口ｦ下げﾙ｡",
+      "en": "\"I lowered it, didn't I?\""
+    },
+    {
+      "id": 330,
+      "kind": "say",
+      "jp": "｢捨ﾃﾙﾝだ!!｣",
+      "en": "\"Let it leave your hand!!"
+    },
+    {
+      "id": 331,
+      "kind": "say",
+      "jp": "｢下げﾀだﾛｳが?｣",
+      "en": "Until you drop it, I'm not letting the girl go!!\""
+    },
+    {
+      "id": 332,
+      "kind": "say",
+      "jp": "｢手ｶﾗ放ｻｾﾛ!!",
+      "en": "...The director was distracted by the gun."
+    },
+    {
+      "id": 333,
+      "kind": "say",
+      "jp": "捨ﾃﾙﾏで､娘ﾊ離ｻﾝぞ!!｣",
+      "en": "Arguing about lowering it made him fixate"
+    },
+    {
+      "id": 334,
+      "kind": "say",
+      "jp": "･･･院長が､銃ﾆ気ｦ取ﾗﾚﾃﾙ｡",
+      "en": "even more on the muzzle..."
+    },
+    {
+      "id": 335,
+      "kind": "say",
+      "jp": "下げﾙ下げﾅｲﾉ問答で､ﾖｹｲﾆ銃口ﾆ",
+      "en": "\"Morikawa, don't shoot!"
+    },
+    {
+      "id": 336,
+      "kind": "say",
+      "jp": "注意が行ｯﾃﾙﾝだ･･･｡",
+      "en": "You're terrible at it anyway!!\""
+    },
+    {
+      "id": 337,
+      "kind": "say",
+      "jp": "｢森川撃ﾂﾅﾖ!",
+      "en": "\"What was that!?\""
+    },
+    {
+      "id": 338,
+      "kind": "say",
+      "jp": "ｵ前下手ﾅﾝだｶﾗ!!｣",
+      "en": "Startled, the director turned toward Morikawa."
+    },
+    {
+      "id": 339,
+      "kind": "say",
+      "jp": "｢ﾅﾝだﾄｫ!?｣",
+      "en": "<fs 110>\"--Madoka!!\"<fs>"
+    },
+    {
+      "id": 340,
+      "kind": "say",
+      "jp": "ぎｮｯﾄｼﾃ､院長ﾊ森川ﾉ方ｦ向ｸ｡",
+      "en": "I reached out from the director's blind spot"
+    },
+    {
+      "id": 341,
+      "kind": "say",
+      "jp": "<fs 110>｢――ﾏどｶﾁｬﾝｯ!!｣<fs>",
+      "en": "and pulled Madoka's body toward me."
+    },
+    {
+      "id": 342,
+      "kind": "say",
+      "jp": "院長ﾉ死角ｶﾗ手ｦ伸ばｼ､ﾏどｶﾁｬﾝﾉ",
+      "en": "\"B-...Big bro!!\""
+    },
+    {
+      "id": 343,
+      "kind": "say",
+      "jp": "身体ｦ引ｷ寄ｾﾀ｡",
+      "en": "A small hand clutched tightly onto my arm."
+    },
+    {
+      "id": 344,
+      "kind": "say",
+      "jp": "｢ｵ･･ｵﾆｲﾁｬﾝｯ!!｣",
+      "en": "Keeping clear of the director, I backed away"
+    },
+    {
+      "id": 345,
+      "kind": "say",
+      "jp": "ぎｭｯﾄ小ｻﾅ手が俺ﾉ腕ﾆｼがﾐﾂｲﾃ",
+      "en": "until my back hit the wall."
+    },
+    {
+      "id": 346,
+      "kind": "say",
+      "jp": "来ﾀ｡",
+      "en": "\"You bastard...!?\""
+    },
+    {
+      "id": 347,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ院長ｦ避ｹﾅがﾗ､背中ｶﾗ壁ﾆ",
+      "en": "\"It's over, Director!!\""
+    },
+    {
+      "id": 348,
+      "kind": "say",
+      "jp": "ぶﾂｶﾙﾖｳﾆ下がﾙ｡",
+      "en": "With my back to the wall, shielding Madoka,"
+    },
+    {
+      "id": 349,
+      "kind": "say",
+      "jp": "｢貴様･･･!?｣",
+      "en": "I retreated toward Morikawa."
+    },
+    {
+      "id": 350,
+      "kind": "say",
+      "jp": "｢ｿｺﾏでだ､院長!!｣",
+      "en": "\"...Th-...\""
+    },
+    {
+      "id": 351,
+      "kind": "say",
+      "jp": "俺ﾊ壁ｦ背ﾆ､ﾏどｶﾁｬﾝｦｶばｲﾅがﾗ",
+      "en": "Morikawa, re-aiming his gun,"
+    },
+    {
+      "id": 352,
+      "kind": "say",
+      "jp": "森川ﾉ方ﾍﾄ下がｯﾃｲｸ｡",
+      "en": "climbed the stairs step by step."
+    },
+    {
+      "id": 353,
+      "kind": "say",
+      "jp": "｢･･･ｵ････｣",
+      "en": "Having lost his trump card, the director"
+    },
+    {
+      "id": 354,
+      "kind": "say",
+      "jp": "銃ｦ構ｴﾅｵｼﾀ森川が､一歩ずﾂ階段ｦ",
+      "en": "retreated with his eyes wide in absolute panic."
+    },
+    {
+      "id": 355,
+      "kind": "say",
+      "jp": "上がｯﾃｸﾙ｡",
+      "en": "\"...Give it up, this time for real.\""
+    },
+    {
+      "id": 356,
+      "kind": "say",
+      "jp": "切ﾘ札ｦ失ｯﾀ院長ﾊ､ｺﾚ以上ﾅｲﾎど",
+      "en": "\"Damn you...\""
+    },
+    {
+      "id": 357,
+      "kind": "say",
+      "jp": "目ｦ見開ｲﾃ{退/ｼﾘぞ}ｲﾃｲｸ｡",
+      "en": "<fs 120>\"I won't... let you catch me!!\"<fs>"
+    },
+    {
+      "id": 358,
+      "kind": "say",
+      "jp": "｢･･･観念ｼﾛﾖ､今度ｺｿ｣",
+      "en": "Shouting that, the director suddenly whirled"
+    },
+    {
+      "id": 359,
+      "kind": "say",
+      "jp": "｢ｵﾉﾚ･･･｣",
+      "en": "around and bolted up the stairs."
+    },
+    {
+      "id": 360,
+      "kind": "say",
+      "jp": "<fs 120>｢ﾂ･･･捕ﾏｯﾃ､ﾀﾏﾙｶｧ!!｣<fs>",
+      "en": "\"W-Wait...!\""
+    },
+    {
+      "id": 361,
+      "kind": "say",
+      "jp": "ｿｳ叫ぶﾄ､院長ﾊ突然ｷびｽｦ返ｼ",
+      "en": "He hurled his entire body"
+    },
+    {
+      "id": 362,
+      "kind": "say",
+      "jp": "階段ｦ駆ｹ上がｯﾀ｡",
+      "en": "straight at the closed window――"
+    },
+    {
+      "id": 363,
+      "kind": "say",
+      "jp": "｢ﾏ､待ﾃ･･･!｣",
+      "en": "<fs 120>\"Director!?\"<fs>"
+    },
+    {
+      "id": 364,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ､閉ﾏｯﾃｲﾀ窓ﾆ全身ｦ",
+      "en": "――And threw himself right out of it..."
+    },
+    {
+      "id": 365,
+      "kind": "say",
+      "jp": "叩ｷﾂｹ――",
+      "en": "\"W-What an idiot!\""
+    },
+    {
+      "id": 366,
+      "kind": "say",
+      "jp": "<fs 120>｢院長!?｣<fs>",
+      "en": "\"Below!"
+    },
+    {
+      "id": 367,
+      "kind": "say",
+      "jp": "――窓ﾉ外ﾍ､身ｦ{躍/ｵど}ﾗｾﾀ･･･｡",
+      "en": "He should be in the backyard!!\""
+    },
+    {
+      "id": 368,
+      "kind": "say",
+      "jp": "｢ﾅ･･･何ﾃ事ｼﾔがﾙ!｣",
+      "en": "\"Kyo-chan!?"
+    },
+    {
+      "id": 369,
+      "kind": "say",
+      "jp": "｢下だ!",
+      "en": "What's all the noise about?\""
+    },
+    {
+      "id": 370,
+      "kind": "say",
+      "jp": "裏庭ﾆｲﾙﾊずだｶﾗ!!｣",
+      "en": "\"Ah, Teppei!"
+    },
+    {
+      "id": 371,
+      "kind": "say",
+      "jp": "｢恭ﾁｬﾝ!?",
+      "en": "Watch Madoka for a second!\""
+    },
+    {
+      "id": 372,
+      "kind": "say",
+      "jp": "何ﾉ騒ぎﾔ､一体?｣",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 373,
+      "kind": "say",
+      "jp": "｢ｱ､哲平!",
+      "en": "Leaving Madoka with Teppei, who had popped"
+    },
+    {
+      "id": 374,
+      "kind": "say",
+      "jp": "ﾁｮｯﾄﾏどｶﾁｬﾝ頼ﾑ!｣",
+      "en": "out upon hearing the commotion, I rushed outside."
+    },
+    {
+      "id": 375,
+      "kind": "say",
+      "jp": "｢ﾍ?｣",
+      "en": "\"There, on the shrubbery!\""
+    },
+    {
+      "id": 376,
+      "kind": "say",
+      "jp": "騒ぎｦ聞ｷﾂｹﾃ顔ｦ出ｼﾀ哲平ﾆ､",
+      "en": "\"Is he alive!?\""
+    },
+    {
+      "id": 377,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ預ｹﾃ裏庭ﾍ急ｲだ｡",
+      "en": "I rushed out to the backyard, hurrying"
+    },
+    {
+      "id": 378,
+      "kind": "say",
+      "jp": "｢ｲﾀぞ､植ｴ込ﾐﾉ上だ!｣",
+      "en": "to check the fallen director's pulse."
+    },
+    {
+      "id": 379,
+      "kind": "say",
+      "jp": "｢生ｷﾃﾙﾉｶ!?｣",
+      "en": "\"<w>.<w>.<w>He has a pulse...\""
+    },
+    {
+      "id": 380,
+      "kind": "say",
+      "jp": "裏庭ﾆ出ﾃ､倒ﾚﾀﾏﾏﾉ院長ﾆ駆ｹﾖｯﾃ",
+      "en": "\"He made it...\""
+    },
+    {
+      "id": 381,
+      "kind": "say",
+      "jp": "息ｦ確ｶﾒﾙ｡",
+      "en": "Landing in the bushes seemed to have"
+    },
+    {
+      "id": 382,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>脈ﾊｱﾙﾅ･･･｣",
+      "en": "saved him from a fatal injury."
+    },
+    {
+      "id": 383,
+      "kind": "say",
+      "jp": "｢無事だｯﾀｶ･･･｣",
+      "en": "Though he appeared to be unconscious..."
+    },
+    {
+      "id": 384,
+      "kind": "say",
+      "jp": "植ｴ込ﾐﾆ落ﾁﾀﾉで､致命傷ﾆﾊ至ﾗずﾆ",
+      "en": "\"Ah, there you are.\""
+    },
+    {
+      "id": 385,
+      "kind": "say",
+      "jp": "ｽﾝだﾗｼｲ｡",
+      "en": "\"Detective Himuro!\""
+    },
+    {
+      "id": 386,
+      "kind": "say",
+      "jp": "意識ﾊﾅｲﾖｳだｹど･･･｡",
+      "en": "Detective Himuro emerged from the hospital."
+    },
+    {
+      "id": 387,
+      "kind": "say",
+      "jp": "｢ｱ､ｲﾀｲﾀ｣",
+      "en": "\"...What happened here?"
+    },
+    {
+      "id": 388,
+      "kind": "say",
+      "jp": "｢氷室ｻﾝ!｣",
+      "en": "Is he alive?\""
+    },
+    {
+      "id": 389,
+      "kind": "say",
+      "jp": "病院ﾉ中ｶﾗ､氷室刑事が出ﾃｷﾀ｡",
+      "en": "\"Ah... I'll go call a doctor!\""
+    },
+    {
+      "id": 390,
+      "kind": "say",
+      "jp": "｢･･･何がｱｯﾀﾝだ､ｺﾚ｡",
+      "en": "Morikawa panicked and ran back inside."
+    },
+    {
+      "id": 391,
+      "kind": "say",
+      "jp": "生ｷﾃﾙﾉｶ?｣",
+      "en": "\"He got cornered and jumped...\""
+    },
+    {
+      "id": 392,
+      "kind": "say",
+      "jp": "｢ｱ･･･医者呼ﾝでｷﾏｽ!｣",
+      "en": "\"What about the bear girl?\""
+    },
+    {
+      "id": 393,
+      "kind": "say",
+      "jp": "森川ﾊ慌ﾃﾃ院内ﾆ戻ｯﾃｲｯﾀ｡",
+      "en": "\"Madoka is safe."
+    },
+    {
+      "id": 394,
+      "kind": "say",
+      "jp": "｢追ｲﾂﾒﾗﾚﾃ､",
+      "en": "Teppei is watching her...\""
+    },
+    {
+      "id": 395,
+      "kind": "say",
+      "jp": "飛び降ﾘﾁｬｯﾀﾝでｽﾖ･･･｣",
+      "en": "\"I see."
+    },
+    {
+      "id": 396,
+      "kind": "say",
+      "jp": "｢熊ﾉｵ嬢ﾁｬﾝﾊ?｣",
+      "en": "Though he really didn't need to jump.\""
+    },
+    {
+      "id": 397,
+      "kind": "say",
+      "jp": "｢ﾏどｶﾁｬﾝﾊ無事でｽ｡",
+      "en": "\"Hey, seal off the backyard,"
+    },
+    {
+      "id": 398,
+      "kind": "say",
+      "jp": "哲平が見ﾃﾏｽｶﾗ･･･｣",
+      "en": "you can lift the perimeter alert now.\""
+    },
+    {
+      "id": 399,
+      "kind": "say",
+      "jp": "｢ｿｯｶ｡",
+      "en": "At Himuro's orders, the accompanying"
+    },
+    {
+      "id": 400,
+      "kind": "say",
+      "jp": "何ﾓ飛び降ﾘﾙｺﾀｱﾅｲﾉﾆﾅｧ｣",
+      "en": "police officers scrambled into action..."
+    },
+    {
+      "id": 401,
+      "kind": "say",
+      "jp": "｢ｱｰ､裏庭封鎖ｼﾃ､",
+      "en": "The director was carried away for treatment."
+    },
+    {
+      "id": 402,
+      "kind": "say",
+      "jp": "ｱﾄ病院周辺ﾉ警戒解ｲﾃｲｲぞ｣",
+      "en": "Whether he'd regain consciousness was fifty-fifty."
+    },
+    {
+      "id": 403,
+      "kind": "say",
+      "jp": "氷室刑事ﾉ指示で､ﾂｲﾃ来ﾃｲﾀ警官達が",
+      "en": "Madoka was brought back"
+    },
+    {
+      "id": 404,
+      "kind": "say",
+      "jp": "慌ﾀだｼｸ動ｷ出ｽ･･･｡",
+      "en": "to her grandfather."
+    },
+    {
+      "id": 405,
+      "kind": "say",
+      "jp": "院長ﾊ治療ﾉﾀﾒ運ばﾚﾃｲｯﾀ｡",
+      "en": "Having apparently heard the whole story from Kyoka,"
+    },
+    {
+      "id": 406,
+      "kind": "say",
+      "jp": "意識が戻ﾙｶどｳｶﾊ､五分だﾄｲｳ｡",
+      "en": "he tearfully hugged Madoka and thanked us, but..."
+    },
+    {
+      "id": 407,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊリジーｻﾝﾉ元ﾍ連ﾚﾃ",
+      "en": "\"So gloomy, kid."
+    },
+    {
+      "id": 408,
+      "kind": "say",
+      "jp": "帰ｯﾀ｡",
+      "en": "The director isn't even dead yet.\""
+    },
+    {
+      "id": 409,
+      "kind": "say",
+      "jp": "京香ｻﾝｶﾗ事情ｦ聞ｲﾃｲﾀﾗｼｸ､",
+      "en": "\"Even so..."
+    },
+    {
+      "id": 410,
+      "kind": "say",
+      "jp": "泣ｷｿｳﾅ顔でﾏどｶﾁｬﾝｦ抱ｷｼﾒﾃ",
+      "en": "We couldn't catch him safely, after all...\""
+    },
+    {
+      "id": 411,
+      "kind": "say",
+      "jp": "ｵ礼ｦ言ｯﾃｸﾚﾀが･･･｡",
+      "en": "We'd chased him right up to the very end."
+    },
+    {
+      "id": 412,
+      "kind": "say",
+      "jp": "｢暗ｲﾅｧ､小僧｡",
+      "en": "Why is it that every time, something fatal"
+    },
+    {
+      "id": 413,
+      "kind": "say",
+      "jp": "ﾏだ死ﾝでﾅｲﾝだｶﾗ院長ﾓ｣",
+      "en": "happens right at the finish line..."
+    },
+    {
+      "id": 414,
+      "kind": "say",
+      "jp": "｢でﾓ･･･｡",
+      "en": "\"Don't beat yourself up."
+    },
+    {
+      "id": 415,
+      "kind": "say",
+      "jp": "無事ﾆ捕ﾏｴﾗﾚﾅｶｯﾀ",
+      "en": "You can head back for today.\""
+    },
+    {
+      "id": 416,
+      "kind": "say",
+      "jp": "でｽｶﾗﾈ･･･｣",
+      "en": "\"I told him he could go home early, but"
+    },
+    {
+      "id": 417,
+      "kind": "say",
+      "jp": "ｱﾄ一歩ﾏで追ｲﾂﾒﾀﾉﾆ｡",
+      "en": "somebody insisted on waiting around.\""
+    },
+    {
+      "id": 418,
+      "kind": "say",
+      "jp": "どｳｼﾃ俺ﾊｺｳ､ｲﾂﾓ詰ﾒで致命的ﾅ",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 419,
+      "kind": "say",
+      "jp": "事が起ｷﾙﾉｶ･･･｡",
+      "en": "With that, Detective Himuro glanced"
+    },
+    {
+      "id": 420,
+      "kind": "say",
+      "jp": "｢ｿｳ落ﾁ込ﾑﾅ｡",
+      "en": "toward the entrance."
+    },
+    {
+      "id": 421,
+      "kind": "say",
+      "jp": "今日ﾊ､ﾓｳ戻ｯﾃｲｲぞ｣",
+      "en": "\"......Kyoka-san.\""
+    },
+    {
+      "id": 422,
+      "kind": "say",
+      "jp": "｢先ﾆ帰ｯﾃｲｲｯﾃ言ｯﾀﾉﾆ､",
+      "en": "Following his gaze, I saw Kyoka-san"
+    },
+    {
+      "id": 423,
+      "kind": "say",
+      "jp": "待ｯﾃﾙｯﾃ聞ｶﾅｲﾉがｲﾙｼﾅｧ｣",
+      "en": "waiting for me."
+    },
+    {
+      "id": 424,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Good work, Magami-kun.\""
+    },
+    {
+      "id": 425,
+      "kind": "say",
+      "jp": "ｿｳ言ｯﾃ氷室刑事ﾊ､ｽｯﾄ入ﾘ口ﾉ方ﾍ",
+      "en": "\"......Yes.\""
+    },
+    {
+      "id": 426,
+      "kind": "say",
+      "jp": "視線ｦ向ｹﾙ｡",
+      "en": "\"Don't be like that, feeling so down.\""
+    },
+    {
+      "id": 427,
+      "kind": "say",
+      "jp": "｢････京香ｻﾝ｣",
+      "en": "\"You still have the most important job left?\""
+    },
+    {
+      "id": 428,
+      "kind": "say",
+      "jp": "視線ﾉ先ｦ追ｳﾄ､京香ｻﾝが待ｯﾃｲﾃ",
+      "en": "\"Eh?\""
+    },
+    {
+      "id": 429,
+      "kind": "say",
+      "jp": "ｸﾚﾃｲﾀ｡",
+      "en": "At Kyoka-san's whisper, I finally remembered."
+    },
+    {
+      "id": 430,
+      "kind": "say",
+      "jp": "｢ｵ疲ﾚ様､真神ｸﾝ｣",
+      "en": "That's right."
+    },
+    {
+      "id": 431,
+      "kind": "say",
+      "jp": "｢･････ﾊｲ｣",
+      "en": "I couldn't afford to forget about that..."
+    },
+    {
+      "id": 432,
+      "kind": "say",
+      "jp": "｢駄目ﾖ､落ﾁ込ﾝじｬ｣",
+      "en": "Hesitating quite a bit, Morikawa"
+    },
+    {
+      "id": 433,
+      "kind": "say",
+      "jp": "｢ﾏだ一番大事ﾅ仕事が残ｯﾃﾙでｼｮ?｣",
+      "en": "reluctantly lowered his gun."
+    },
+    {
+      "id": 434,
+      "kind": "say",
+      "jp": "｢ｴ?｣",
+      "en": "\"Throw it away!"
+    },
+    {
+      "id": 435,
+      "kind": "say",
+      "jp": "京香ｻﾝﾆ耳打ﾁｻﾚﾃ､ﾖｳﾔｸ",
+      "en": "I won't trust you until you do!!\""
+    },
+    {
+      "id": 436,
+      "kind": "say",
+      "jp": "思ｲ出ｼﾀ｡",
+      "en": "\"<w>.<w>.<w>Fine, I just have to throw it!\""
+    },
+    {
+      "id": 437,
+      "kind": "say",
+      "jp": "ｿｳだｯﾀ｡",
+      "en": "Seeing Madoka looking ready to pass out,"
+    },
+    {
+      "id": 438,
+      "kind": "say",
+      "jp": "ｿﾚｦ忘ﾚﾙﾜｹﾆｲｶﾅｲ･･･｡",
+      "en": "Morikawa gave in."
+    },
+    {
+      "id": 439,
+      "kind": "say",
+      "jp": "ｶﾅﾘ{逡巡/ｼｭﾝじｭﾝ}ｼﾅがﾗ､森川ﾊ仕方ﾅｼﾆ",
+      "en": "He quickly tossed his handgun aside."
+    },
+    {
+      "id": 440,
+      "kind": "say",
+      "jp": "銃口ｦ下げﾙ｡",
+      "en": "Just as the director's eyes opened wide"
+    },
+    {
+      "id": 441,
+      "kind": "say",
+      "jp": "｢投げ捨ﾃﾛ!",
+      "en": "in triumph――"
+    },
+    {
+      "id": 442,
+      "kind": "say",
+      "jp": "捨ﾃﾙﾏで信用ｾﾝｶﾗﾅ!!｣",
+      "en": "<fs 120>\"Out of my wayyy!!\"<fs>"
+    },
+    {
+      "id": 443,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>捨ﾃﾚばｲｲﾝだﾛ!｣",
+      "en": "\"Agh...!!\""
+    },
+    {
+      "id": 444,
+      "kind": "say",
+      "jp": "気ｦ失ｲｿｳﾆﾅｯﾃｲﾙﾏどｶﾁｬﾝｦ見ﾃ",
+      "en": "<fs 110>\"Madoka!?\"<fs>"
+    },
+    {
+      "id": 445,
+      "kind": "say",
+      "jp": "森川ﾊ観念ｼﾀ｡",
+      "en": "Her small body vanished beyond the railing."
+    },
+    {
+      "id": 446,
+      "kind": "say",
+      "jp": "拳銃ｦ､ｻｯﾄｿﾉ場ﾆ投げ捨ﾃﾙ｡",
+      "en": "I had lunged forward by reflex."
+    },
+    {
+      "id": 447,
+      "kind": "say",
+      "jp": "院長ﾉ眼が､勝ﾁ誇ｯﾀﾖｳﾆ見開ｶﾚﾀ",
+      "en": "Swinging his scalpel, the director rushed Morikawa."
+    },
+    {
+      "id": 448,
+      "kind": "say",
+      "jp": "ｶﾄ思ｳﾄ――",
+      "en": "\"Whoa...!!\""
+    },
+    {
+      "id": 449,
+      "kind": "say",
+      "jp": "<fs 120>｢どｹｴｴｴｴｯ!!｣<fs>",
+      "en": "He instinctively dodged it-or so I thought."
+    },
+    {
+      "id": 450,
+      "kind": "say",
+      "jp": "｢ｷｬ････!!｣",
+      "en": "The two of them collided, tangled together,"
+    },
+    {
+      "id": 451,
+      "kind": "say",
+      "jp": "<fs 110>｢ﾏどｶﾁｬﾝ!?｣<fs>",
+      "en": "and tumbled down the stairs."
+    },
+    {
+      "id": 452,
+      "kind": "say",
+      "jp": "小ｻﾅ身体が､手ｽﾘﾉ向ｺｳﾍ消ｴﾙ｡",
+      "en": "I leaped off the landing and leaned"
+    },
+    {
+      "id": 453,
+      "kind": "say",
+      "jp": "反射的ﾆ飛び出ｼﾃｲﾀ｡",
+      "en": "over the railing, shouting."
+    },
+    {
+      "id": 454,
+      "kind": "say",
+      "jp": "院長ﾊメスｦ振ﾘｶざｼﾃ､森川ﾉ方ﾍ走ﾙ｡",
+      "en": "<fs 110>\"Madoka!!\"<fs>"
+    },
+    {
+      "id": 455,
+      "kind": "say",
+      "jp": "｢ｳﾜ･･･!!｣",
+      "en": "\"......Big bro...\""
+    },
+    {
+      "id": 456,
+      "kind": "say",
+      "jp": "ﾄｯｻﾆｿﾚﾊ{避/ﾖ}ｹﾀ――ﾄ思ｳ｡",
+      "en": "\"...Guess cute girls really are"
+    },
+    {
+      "id": 457,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ2人ﾊぶﾂｶｯﾃﾓﾂﾚｱｲ､",
+      "en": "supposed to fall from the sky?\""
+    },
+    {
+      "id": 458,
+      "kind": "say",
+      "jp": "階段ｦ転げ落ﾁﾀﾖｳだｯﾀ｡",
+      "en": "\"Teppei...\""
+    },
+    {
+      "id": 459,
+      "kind": "say",
+      "jp": "俺ﾊ踊ﾘ場ｦ飛び降ﾘ､手ｽﾘｶﾗ身ｦ",
+      "en": "Teppei had caught Madoka,"
+    },
+    {
+      "id": 460,
+      "kind": "say",
+      "jp": "乗ﾘ出ｼﾃ叫ﾝでｲﾀ｡",
+      "en": "who was crying and in a daze."
+    },
+    {
+      "id": 461,
+      "kind": "say",
+      "jp": "<fs 110>｢ﾏどｶﾁｬﾝｯ!!｣<fs>",
+      "en": "\"Yep, I arrive instantly upon request."
+    },
+    {
+      "id": 462,
+      "kind": "say",
+      "jp": "｢･･････ｵﾆｲﾁｬｧﾝ｣",
+      "en": "Though I'm still in rehab so it's extra fee.\""
+    },
+    {
+      "id": 463,
+      "kind": "say",
+      "jp": "｢･･･ﾔｯぱ美少女ﾊ､空ｶﾗ降ｯﾃ",
+      "en": "\"<w>.<w>.<w>I'll treat you to whatever you want.\""
+    },
+    {
+      "id": 464,
+      "kind": "say",
+      "jp": "来ﾙﾓﾝﾔｯﾃ決ﾏｯﾄﾝﾉｶ?｣",
+      "en": "\"You okay, Madoka?\""
+    },
+    {
+      "id": 465,
+      "kind": "say",
+      "jp": "｢哲平･････｣",
+      "en": "\"<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>\""
+    },
+    {
+      "id": 466,
+      "kind": "say",
+      "jp": "べｿｦｶｷﾅがﾗ{呆然/ぼｳぜﾝ}ﾄｼﾃｲﾙ",
+      "en": "\"<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>.<w>\""
+    },
+    {
+      "id": 467,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝｦ､哲平が受ｹ止ﾒﾃｲﾀ｡",
+      "en": "\"What's an extra fee?\""
+    },
+    {
+      "id": 468,
+      "kind": "say",
+      "jp": "｢ｵｳ､ｵ呼びﾄｱﾗば即参上ﾔ｡",
+      "en": "...She seemed okay."
+    },
+    {
+      "id": 469,
+      "kind": "say",
+      "jp": "リハビリ中ﾔｶﾗ別料金ﾔぞ｣",
+      "en": "\"Oh right, Morikawa!\""
+    },
+    {
+      "id": 470,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>好ｷﾅだｹ､ｵごｯﾃﾔﾙﾖ｣",
+      "en": "Snapping back to reality, I looked downstairs."
+    },
+    {
+      "id": 471,
+      "kind": "say",
+      "jp": "｢大丈夫ｶ､ﾏどｶﾁｬﾝ?｣",
+      "en": "\"Something's rolling down there, y'know.\""
+    },
+    {
+      "id": 472,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "\"Morikawa!!"
+    },
+    {
+      "id": 473,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･<w>･｣",
+      "en": "Hey, you alright!?\""
+    },
+    {
+      "id": 474,
+      "kind": "say",
+      "jp": "｢べﾂﾘｮｰｷﾝｯﾃﾅﾆ?｣",
+      "en": "I hurriedly ran over to Morikawa and the director."
+    },
+    {
+      "id": 475,
+      "kind": "say",
+      "jp": "･･･大丈夫ｿｳだｯﾀ｡",
+      "en": "Figuring it might be bad to move him, I first"
+    },
+    {
+      "id": 476,
+      "kind": "say",
+      "jp": "｢ｱ､ｿｳだ森川!｣",
+      "en": "just checked his pulse."
+    },
+    {
+      "id": 477,
+      "kind": "say",
+      "jp": "ﾊｯﾄ我ﾆ返ｯﾃ､階段ﾉ下ｦ見ﾙ｡",
+      "en": "\"<w>.<w>.<w>Phew, he's alive...\""
+    },
+    {
+      "id": 478,
+      "kind": "say",
+      "jp": "｢ﾅﾝｶｿｯﾁﾆ転がｯﾄｫで｣",
+      "en": "\"Ugh...\""
+    },
+    {
+      "id": 479,
+      "kind": "say",
+      "jp": "｢森川ｰｯ!!",
+      "en": "He seemed to have just passed out."
+    },
+    {
+      "id": 480,
+      "kind": "say",
+      "jp": "ｵｲ､大丈夫ｶ!?｣",
+      "en": "As for the director..."
+    },
+    {
+      "id": 481,
+      "kind": "say",
+      "jp": "慌ﾃﾃ森川ﾄ院長ﾆ駆ｹ寄ﾙ｡",
+      "en": "\"..............\""
+    },
+    {
+      "id": 482,
+      "kind": "say",
+      "jp": "動ｶｼﾃﾊﾏずｲだﾛｳﾄ､ﾄﾘｱｴず",
+      "en": "His neck was twisted at an unnatural angle."
+    },
+    {
+      "id": 483,
+      "kind": "say",
+      "jp": "脈ｦ取ｯﾃﾐﾀ｡",
+      "en": "When I touched his body, he was no longer"
+    },
+    {
+      "id": 484,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ｱ､生ｷﾃﾀ･･･｣",
+      "en": "breathing..."
+    },
+    {
+      "id": 485,
+      "kind": "say",
+      "jp": "｢ｳ････｣",
+      "en": "I called a doctor, left Morikawa in their care,"
+    },
+    {
+      "id": 486,
+      "kind": "say",
+      "jp": "気絶ｼﾃﾙだｹﾗｼｲ｡",
+      "en": "and brought Madoka back to her grandfather."
+    },
+    {
+      "id": 487,
+      "kind": "say",
+      "jp": "院長ﾉ方ﾊ･･･｡",
+      "en": "Having apparently heard the whole story from Kyoka,"
+    },
+    {
+      "id": 488,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": "he tearfully hugged Madoka and thanked us, but..."
+    },
+    {
+      "id": 489,
+      "kind": "say",
+      "jp": "首が､ｱﾗﾇ方ｦ向ｲﾃｲﾀ｡",
+      "en": "\"So gloomy, kid.\""
+    },
+    {
+      "id": 490,
+      "kind": "say",
+      "jp": "触ﾚﾃﾐﾀ身体ﾊ､ﾓｳ呼吸ｦｼﾃ",
+      "en": "\"...It wasn't exactly"
+    },
+    {
+      "id": 491,
+      "kind": "say",
+      "jp": "ｲﾅｶｯﾀ･･･｡",
+      "en": "an amicable resolution, you see.\""
+    },
+    {
+      "id": 492,
+      "kind": "say",
+      "jp": "医者ｦ呼ﾝで､森川ﾉ事ｦ任ｾﾃｵｲﾃ",
+      "en": "Detective Himuro, who must have rushed"
+    },
+    {
+      "id": 493,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊリジーｻﾝﾉ元ﾍ連ﾚﾃ",
+      "en": "over immediately, was waiting in the lobby."
+    },
+    {
+      "id": 494,
+      "kind": "say",
+      "jp": "帰ｯﾀ｡",
+      "en": "I'd just finished explaining what happened"
+    },
+    {
+      "id": 495,
+      "kind": "say",
+      "jp": "京香ｻﾝｶﾗ事情ｦ聞ｲﾃｲﾀﾗｼｸ､",
+      "en": "after Morikawa and I reached the hospital."
+    },
+    {
+      "id": 496,
+      "kind": "say",
+      "jp": "泣ｷｿｳﾅ顔でﾏどｶﾁｬﾝｦ抱ｷｼﾒﾃ",
+      "en": "\"It's unfortunate about the director, but it can't be helped."
+    },
+    {
+      "id": 497,
+      "kind": "say",
+      "jp": "ｵ礼ｦ言ｯﾃｸﾚﾀが･･･｡",
+      "en": "He threw himself down there, after all.\""
+    },
+    {
+      "id": 498,
+      "kind": "say",
+      "jp": "｢暗ｲﾅｧ､小僧｣",
+      "en": "His neck was broken, resulting in instant death."
+    },
+    {
+      "id": 499,
+      "kind": "say",
+      "jp": "｢･･･{円満/ｴﾝﾏﾝ}解決ｯﾃ",
+      "en": "We were just a second away"
+    },
+    {
+      "id": 500,
+      "kind": "say",
+      "jp": "ﾜｹﾆｲｷﾏｾﾝでｼﾀｶﾗﾈ｣",
+      "en": "from capturing him safely, too..."
+    },
+    {
+      "id": 501,
+      "kind": "say",
+      "jp": "ｽぐﾆ駆ｹﾂｹﾃｲﾀﾗｼｲ氷室刑事が",
+      "en": "\"Ah, Morikawa seems fine."
+    },
+    {
+      "id": 502,
+      "kind": "say",
+      "jp": "ロビーで待ｯﾃｲﾀ｡",
+      "en": "He's apparently regained consciousness.\""
+    },
+    {
+      "id": 503,
+      "kind": "say",
+      "jp": "俺ﾄ森川が病院ﾆ着ｲﾃｶﾗ何がｱｯﾀ",
+      "en": "\"Is that so...\""
+    },
+    {
+      "id": 504,
+      "kind": "say",
+      "jp": "ﾉｶﾊ､ｻｯｷ説明ｼﾀばｶﾘだ｡",
+      "en": "The only relief was that Morikawa"
+    },
+    {
+      "id": 505,
+      "kind": "say",
+      "jp": "｢院長ﾊ残念だが仕方ﾅｲｻ｡",
+      "en": "didn't get dragged into it as well..."
+    },
+    {
+      "id": 506,
+      "kind": "say",
+      "jp": "自分ｶﾗ突ｯ込ﾝでｯﾀﾝだｼ｣",
+      "en": "\"...Where is he, Morikawa?\""
+    },
+    {
+      "id": 507,
+      "kind": "say",
+      "jp": "首ﾉ骨が折ﾚﾃ､即死だｯﾀｿｳだ｡",
+      "en": "\"They dumped him in an empty room."
+    },
+    {
+      "id": 508,
+      "kind": "say",
+      "jp": "ﾓｳﾁｮｯﾄで､無事ﾆ捕ﾏｴﾗﾚﾀｶﾓ",
+      "en": "Well, go show your face, he's taking"
+    },
+    {
+      "id": 509,
+      "kind": "say",
+      "jp": "ｼﾚﾅｲﾉﾆ･･･｡",
+      "en": "it harder than you are.\""
+    },
+    {
+      "id": 510,
+      "kind": "say",
+      "jp": "｢ｱｱ､森川ﾊ平気ｿｳだぞ｡",
+      "en": "\".........\""
+    },
+    {
+      "id": 511,
+      "kind": "say",
+      "jp": "ﾓｳ意識戻ｯﾀﾗｼｲｶﾗ｣",
+      "en": "I suppose so..."
+    },
+    {
+      "id": 512,
+      "kind": "say",
+      "jp": "｢ｿｳでｽｶ･･･｣",
+      "en": "He probably feels the most responsible..."
+    },
+    {
+      "id": 513,
+      "kind": "say",
+      "jp": "森川ﾏで巻ｷ添ｴﾆﾅﾗﾅｶｯﾀｺﾄ",
+      "en": "At least Morikawa wasn't"
+    },
+    {
+      "id": 514,
+      "kind": "say",
+      "jp": "だｹが救ｲだｯﾀﾅ･･･｡",
+      "en": "caught up in it..."
+    },
+    {
+      "id": 515,
+      "kind": "say",
+      "jp": "｢･･･どｺでｽｶ､森川｣",
+      "en": "\"Where is he, Morikawa?\""
+    },
+    {
+      "id": 516,
+      "kind": "say",
+      "jp": "｢空ｲﾃﾀ病室ﾆ放ﾘ込ﾏﾚﾃﾙ｡",
+      "en": "\"He's in an empty hospital room.\""
+    },
+    {
+      "id": 517,
+      "kind": "say",
+      "jp": "ﾏｱ､顔出ｼﾃﾔｯﾄｲﾃ､",
+      "en": "\"Go see him. He's taking this"
+    },
+    {
+      "id": 518,
+      "kind": "say",
+      "jp": "ｵ前ｻﾝﾖﾘ落ﾁ込ﾝでﾙｶﾗ｣",
+      "en": "even harder than you are.\""
+    },
+    {
+      "id": 519,
+      "kind": "say",
+      "jp": "｢････････｣",
+      "en": "\"...\""
+    },
+    {
+      "id": 520,
+      "kind": "say",
+      "jp": "ｿﾘｬｿｳｶ･･･｡",
+      "en": "I suppose that makes sense."
+    },
+    {
+      "id": 521,
+      "kind": "say",
+      "jp": "一番責任感じﾃﾙｶﾓﾅ･･･｡",
+      "en": "He might feel the most responsible."
+    },
+    {
+      "id": 522,
+      "kind": "say",
+      "jp": "病室ﾆ顔ｦ出ｽﾄ､森川ﾊ世ﾆﾓ",
+      "en": "When I visited the hospital room, Morikawa"
+    },
+    {
+      "id": 523,
+      "kind": "say",
+      "jp": "暗ｲ顔ｦｼﾃ部屋ﾉ中ｦｳﾛﾂｲﾃｲﾀ｡",
+      "en": "was pacing around with a grim look."
+    },
+    {
+      "id": 524,
+      "kind": "say",
+      "jp": "｢寝ﾃﾅｸﾃｲｲﾉｶ?｣",
+      "en": "\"Shouldn't you be resting?\""
+    },
+    {
+      "id": 525,
+      "kind": "say",
+      "jp": "｢寝ﾃﾗﾚﾙｶ､ｺﾚが｣",
+      "en": "\"How can I possibly rest now?\""
+    },
+    {
+      "id": 526,
+      "kind": "say",
+      "jp": "｢･･･事故だﾖ｡",
+      "en": "\"...It was an accident."
+    },
+    {
+      "id": 527,
+      "kind": "say",
+      "jp": "氷室ｻﾝﾓ仕方ﾅｲｯﾃ",
+      "en": "Even Himuro said it couldn't"
+    },
+    {
+      "id": 528,
+      "kind": "say",
+      "jp": "言ｯﾃﾀｼ･･･｣",
+      "en": "be helped...\""
+    },
+    {
+      "id": 529,
+      "kind": "say",
+      "jp": "｢ｵ前ﾅﾝｶﾆ",
+      "en": "\"I don't need your pity"
+    },
+    {
+      "id": 530,
+      "kind": "say",
+      "jp": "ﾅぐｻﾒﾗﾚﾃﾓ嬉ｼｸﾅｲ!｣",
+      "en": "coming from a guy like you!\""
+    },
+    {
+      "id": 531,
+      "kind": "say",
+      "jp": "可愛ｸﾅｲ事ｦ言ｯﾃ､森川ﾊ顔ｦ",
+      "en": "Making an unchildlike retort, Morikawa"
+    },
+    {
+      "id": 532,
+      "kind": "say",
+      "jp": "背ｹﾀ｡",
+      "en": "turned his face away."
+    },
+    {
+      "id": 533,
+      "kind": "say",
+      "jp": "｢･･･事故ﾅﾓﾝｶ｣",
+      "en": "\"...An accident, huh.\""
+    },
+    {
+      "id": 534,
+      "kind": "say",
+      "jp": "｢でﾓ､ｱﾚﾊ･･･｣",
+      "en": "\"But that was...\""
+    },
+    {
+      "id": 535,
+      "kind": "say",
+      "jp": "｢陣堂ﾆ呼ばﾚﾀﾝだﾛｳﾖ｣",
+      "en": "\"Jindo must have called you there.\""
+    },
+    {
+      "id": 536,
+      "kind": "say",
+      "jp": "｢陣堂ﾆ?｣",
+      "en": "\"Jindo?\""
+    },
+    {
+      "id": 537,
+      "kind": "say",
+      "jp": "ｿｳ言ｴば･･･ｱﾉ場所ﾊﾏｻﾆ､",
+      "en": "Now that he mentions it... that place"
+    },
+    {
+      "id": 538,
+      "kind": "say",
+      "jp": "陣堂が死ﾝだﾉﾄ同じ場所だｯﾀ｡",
+      "en": "was right where Jindo had died."
+    },
+    {
+      "id": 539,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>ｿｳｶﾓﾅ｣",
+      "en": "...<w>...<w>...<w>Maybe so."
+    },
+    {
+      "id": 540,
+      "kind": "say",
+      "jp": "｢･･･捨ﾃﾀﾗ､本当ﾆ",
+      "en": "\"...If I throw it away, will you"
+    },
+    {
+      "id": 541,
+      "kind": "say",
+      "jp": "ﾏどｶﾁｬﾝﾊ返ｼﾃｸﾚﾙﾝでｽﾈ?｣",
+      "en": "really give Madoka back?\""
+    },
+    {
+      "id": 542,
+      "kind": "say",
+      "jp": "｢ｱｱ､捨ﾃﾛ!",
+      "en": "\"Yeah, throw it away!"
+    },
+    {
+      "id": 543,
+      "kind": "say",
+      "jp": "早ｸ捨ﾃｻｾﾅｲｶ!!｣",
+      "en": "Hurry up and get rid of it!!\""
+    },
+    {
+      "id": 544,
+      "kind": "say",
+      "jp": "｢･･･ﾄﾃﾓ信用ｽﾙ気ﾆﾊ",
+      "en": "\"...I really can't bring"
+    },
+    {
+      "id": 545,
+      "kind": "say",
+      "jp": "ﾅﾚﾅｲぞ､俺ﾊ｣",
+      "en": "myself to trust you, you know.\""
+    },
+    {
+      "id": 546,
+      "kind": "say",
+      "jp": "｢ﾔｶﾏｼｲｨ!!",
+      "en": "\"Shut up!!\""
+    },
+    {
+      "id": 547,
+      "kind": "say",
+      "jp": "ｵ前ﾊ黙ｯﾃ銃ｦ捨ﾃﾚばｲｲﾝだ!｣",
+      "en": "Just shut up and throw the gun away!"
+    },
+    {
+      "id": 548,
+      "kind": "say",
+      "jp": "｢････････････｣",
+      "en": "........................"
+    },
+    {
+      "id": 549,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>森川､捨ﾃﾃｸﾚ｣",
+      "en": "...<w>...<w>...<w>Morikawa, throw it away."
+    },
+    {
+      "id": 550,
+      "kind": "say",
+      "jp": "｢正気ｶ､探偵!?｣",
+      "en": "\"Are you out of your mind, Detective?!\""
+    },
+    {
+      "id": 551,
+      "kind": "say",
+      "jp": "（･･･信じﾗﾚﾅｲﾅ･･）",
+      "en": "(...I just can't believe this...)"
+    },
+    {
+      "id": 552,
+      "kind": "say",
+      "jp": "ｱﾚだｹ銃ﾆｺだﾜﾙｯﾃ事ﾊ､ｱﾚｻｴ",
+      "en": "To be this obsessed with a gun... could"
+    },
+    {
+      "id": 553,
+      "kind": "say",
+      "jp": "ﾅｸﾅﾚば森川ﾆ飛びｶｶﾙ気ﾅﾝじｬﾅｲ",
+      "en": "he be planning to pounce on Morikawa"
+    },
+    {
+      "id": 554,
+      "kind": "say",
+      "jp": "だﾛｳｶ･･･｡",
+      "en": "the moment it's gone...?"
+    },
+    {
+      "id": 555,
+      "kind": "say",
+      "jp": "｢何ｦｼﾄﾙ!!",
+      "en": "\"What are you doing?!"
+    },
+    {
+      "id": 556,
+      "kind": "say",
+      "jp": "捨ﾃﾛﾄ言ｯﾃﾙだﾛｳが!?｣",
+      "en": "Didn't I tell you to throw it away?!\""
+    },
+    {
+      "id": 557,
+      "kind": "say",
+      "jp": "｢･<w>･<w>･<w>森川､ﾄﾘｱｴず",
+      "en": "...<w>...<w>...<w>Morikawa, for now,"
+    },
+    {
+      "id": 558,
+      "kind": "say",
+      "jp": "銃口ｦ下げﾃｸﾚ･･･｣",
+      "en": "please lower your gun..."
+    },
+    {
+      "id": 559,
+      "kind": "say",
+      "jp": "｢･･････････｣",
+      "en": ".................."
+    },
+    {
+      "id": 560,
+      "kind": "say",
+      "jp": "｢ﾔｶﾏｼｲ､どｹｴｯ!!｣",
+      "en": "\"Shut up, get out of my way!!\""
+    },
+    {
+      "id": 561,
+      "kind": "say",
+      "jp": "<fs 110>｢院長･･･!!｣<fs>",
+      "en": "<fs 110>\"Director...!!\"<fs>"
+    },
+    {
+      "id": 562,
+      "kind": "say",
+      "jp": "ﾋｭ､ﾄ{喉/ﾉど}ｶﾗ妙ﾅ音が{漏/ﾓ}ﾚﾀ｡",
+      "en": "A strange sound leaked from my throat."
+    },
+    {
+      "id": 563,
+      "kind": "say",
+      "jp": "<fs 110>｢探偵ｯ･･･!?｣<fs>",
+      "en": "<fs 110>\"Detective...?!\"<fs>"
+    },
+    {
+      "id": 564,
+      "kind": "say",
+      "jp": "――視界が､赤ｸ染ﾏﾙ｡",
+      "en": "--My vision dyed in red."
+    },
+    {
+      "id": 565,
+      "kind": "say",
+      "jp": "何ｶ叫ぼｳﾄｼﾀﾉﾆ､出ﾃ来ﾙﾉﾊ",
+      "en": "I tried to scream, but all that came"
+    },
+    {
+      "id": 566,
+      "kind": "say",
+      "jp": "ゴボゴボﾄｲｳ嫌ﾅ水音だｹで･･･｡",
+      "en": "out was an ugly, gurgling sound..."
+    },
+    {
+      "id": 567,
+      "kind": "say",
+      "jp": "<fs 120>｢ｷｬｱｱｱｱｱ･･･!!｣<fs>",
+      "en": "<fs 120>\"Kyaaaaaaa...!!\"<fs>"
+    },
+    {
+      "id": 568,
+      "kind": "say",
+      "jp": "背後で窓が割ﾚﾙ音がｼﾃﾏどｶﾁｬﾝﾉ",
+      "en": "Behind me, glass shattered as Madoka's"
+    },
+    {
+      "id": 569,
+      "kind": "say",
+      "jp": "悲鳴が遠ざｶｯﾃｲｸ｡",
+      "en": "screams faded into the distance."
+    },
+    {
+      "id": 570,
+      "kind": "say",
+      "jp": "ﾕｯｸﾘﾄ風景が斜ﾒﾆ倒ﾚﾃ･･･",
+      "en": "The scenery slowly tilted sideways..."
+    },
+    {
+      "id": 571,
+      "kind": "say",
+      "jp": "ｿﾉﾏﾏ意識が暗ｸ沈ﾝでｲｯﾀ････",
+      "en": "And my consciousness sank into darkness..."
+    }
+  ]
+}
