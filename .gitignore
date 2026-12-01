@@ -19,3 +19,11 @@ __pycache__/
 *.pyo
 .DS_Store
 Thumbs.db
+
+# Local translation helper scripts
+tools/gui.py
+tools/translate_gemini.py
+tools/translate_workflow.py
+tools/translate_profiles_workflow.py
+tools/finish_sts2_to_5_workflow.py
+tools/merge_op49.py
