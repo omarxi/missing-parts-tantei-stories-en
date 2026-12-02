@@ -2,6 +2,12 @@
 
 An English fan-translation patch and modding toolkit for **Missing Parts: The Tantei Stories Complete** (`NPJH-50689`, PSP, v1.01).
 
+## Screenshots
+
+| Title Screen | Dialogue (Proportional VWF) | Investigation Menu |
+| :---: | :---: | :---: |
+| ![Title Screen](screenshots/title_screen.jpg) | ![Dialogue](screenshots/dialogue.jpg) | ![Investigation Menu](screenshots/investigation_menu.jpg) |
+
 ## What's Translated
 - **All Story Scripts & Mail/BBS (`351` files / `267,460` lines):**
   - Episodes 1–6 (*Silent Music Box*, *Red Cameo*, *Entrusted Paper Knife*, *Scarred Teddy Bear*, *Lost Pocket Watch*, *Memory Pendant*)
