@@ -338,7 +338,24 @@ def patch_sys01_imy(orig_bytes: bytes) -> bytes:
         draw.text((2, y_off), "System", font=font_cmd, fill=fill)
         draw.text((63, y_off), "Profiles", font=font_cmd, fill=fill)
 
-    return imy.encode_imy_from_rgba(img, orig_bytes)
+    # Replace the split CHARACTER FILE / 人物ファイル header banner:
+    # Left half sits at (0..96, 96..128), right half sits at (0..96, 128..160) (keeping cursor at x>=100 intact).
+    banner = Image.new("RGBA", (192, 32), (0, 0, 0, 0))
+    bdraw = ImageDraw.Draw(banner)
+    cond_path = "/usr/share/fonts/google-noto/NotoSans-ExtraCondensedBlack.ttf"
+    if not os.path.exists(cond_path):
+        cond_path = FONT_PATH
+    f_bg = ImageFont.truetype(cond_path, 19)
+    f_fg = ImageFont.truetype(FONT_PATH, 21)
+    # Subtle gray background label + metallic-blue white-outlined foreground title
+    bdraw.text((2, 6), "CHARACTER FILE", font=f_bg, fill=(115, 115, 120, 210))
+    _draw_outlined_text(bdraw, (74, 3), "PROFILES", f_fg, (16, 102, 196, 255), (248, 252, 255, 255))
+    draw.rectangle([0, 96, 95, 127], fill=(0, 0, 0, 0))
+    draw.rectangle([0, 128, 95, 159], fill=(0, 0, 0, 0))
+    img.paste(banner.crop((0, 0, 96, 32)), (0, 96))
+    img.paste(banner.crop((96, 0, 192, 32)), (0, 128))
+
+    return imy.encode_imy_from_rgba(img, orig_bytes, compress=True)
 
 
 if __name__ == "__main__":

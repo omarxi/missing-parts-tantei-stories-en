@@ -9,8 +9,10 @@ from typing import Dict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import patch_eboot
+import patch_graphics
 import patch_menus
 import patch_speakers
+import patch_web_news
 import pspfs
 import sts_archive
 import tob
@@ -153,7 +155,14 @@ def build_patched_data_dat() -> Dict[str, bytes]:
             pspfs.read_file(ORIG_DATA_DAT, "MOJI.INB"),
         )
 
-    print(f"Modified {modified_scripts} script/mail files + speaker tables across {len(replacements)} archives.")
+    # Patch all remaining UI screens, title cards, Jukebox titles (MUSTTL.DAT), credits,
+    # reports, case notes, props, DD-Net news archive articles, snapshots, and websites.
+    print("Patching UI, title cards, Jukebox, credits, reports, notes, and props...")
+    replacements.update(patch_graphics.patch_all_graphics(ORIG_DATA_DAT))
+    print("Patching DD-Net news archive, zoomed snapshots, and in-game websites...")
+    replacements.update(patch_web_news.patch_all_web_news(ORIG_DATA_DAT))
+
+    print(f"Modified {modified_scripts} script/mail files + speaker/mail tables across {len(replacements)} archives/assets.")
     pspfs.repack(ORIG_DATA_DAT, OUT_DATA_DAT, replacements)
     return replacements
 

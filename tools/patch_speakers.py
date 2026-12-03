@@ -6,6 +6,7 @@ import struct
 from typing import Dict, Set
 
 PROFILES_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "profiles.json")
+MAILS_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "mails.json")
 
 
 def _load_profile_map() -> Dict[str, str]:
@@ -13,6 +14,26 @@ def _load_profile_map() -> Dict[str, str]:
         return {}
     with open(PROFILES_PATH, "r", encoding="utf-8") as f:
         return {it["jp"]: it["en"] for it in json.load(f) if it.get("en")}
+
+
+def _load_mail_map() -> Dict[str, str]:
+    if not os.path.exists(MAILS_PATH):
+        return {}
+    with open(MAILS_PATH, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+COMMAND_VERBS: Dict[str, str] = {
+    "移動": "Move",
+    "話す": "Talk",
+    "聞く": "Ask",
+    "調べる": "Check",
+    "使う": "Use",
+    "見る": "Look",
+    "そのほか": "Other",
+    "メモ": "Memo",
+    "システム": "System",
+}
 
 XOR_KEY = 0xDA
 SPEAKER_TABLE_OFF = 0x2010
@@ -223,9 +244,65 @@ def patch_def_tob(data: bytes, priority_ids: Set[int] | None = None) -> bytes:
     if cur < block_end:
         pool[cur:block_end] = b"\x00" * (block_end - cur)
 
-    # Also patch location/move-menu strings strictly in-place at the end of pool
-    loc_marker = "中に入る".encode("shift_jis")
+    # Patch the 9 investigation submenu command headers (移動/話す/聞く/調べる/使う/見る/そのほか/メモ/システム)
+    # strictly in-place right after the speaker block.
+    cmd_marker = "移動".encode("cp932") + b"\x00" + "話す".encode("cp932") + b"\x00"
+    cmd_pos = pool.find(cmd_marker, block_end)
+    if cmd_pos != -1:
+        p = cmd_pos
+        for _ in range(len(COMMAND_VERBS)):
+            z = pool.find(b"\x00", p)
+            if z == -1:
+                break
+            jp_cmd = pool[p:z].decode("cp932", errors="replace")
+            en_cmd = COMMAND_VERBS.get(jp_cmd)
+            if en_cmd:
+                en_b = en_cmd.encode("cp932")
+                if len(en_b) <= (z - p):
+                    pool[p:z] = en_b.ljust(z - p, b"\x00")
+            p = z + 1
+
+    # Patch in-game email subjects & senders strictly in-place inside the mail pool block
+    # (between the last .vag SE filename and the location table "中に入る").
+    mail_map = _load_mail_map()
+    loc_marker = "中に入る".encode("cp932")
     loc_start = pool.rfind(loc_marker)
+    if mail_map and loc_start != -1:
+        vag_idx = pool.rfind(b".vag\x00", 0, loc_start)
+        if vag_idx != -1:
+            mail_start = vag_idx + 5
+            mail_end = loc_start
+            mail_spans = []
+            p = mail_start
+            while p < mail_end:
+                z = pool.find(b"\x00", p)
+                if z == -1 or z >= mail_end:
+                    break
+                if z > p:
+                    mail_spans.append((p, pool[p:z].decode("cp932", errors="replace")))
+                p = z + 1
+
+            mail_ptr_map: Dict[int, int] = {}
+            mcur = mail_start
+            for old_off, jp_s in mail_spans:
+                en_s = mail_map.get(jp_s, jp_s)
+                raw = en_s.encode("cp932", errors="replace") + b"\x00"
+                if mcur + len(raw) > mail_end:
+                    raise ValueError(
+                        f"Mail block overflow at {jp_s!r} -> {en_s!r} ({mcur + len(raw)} > {mail_end})"
+                    )
+                pool[mcur : mcur + len(raw)] = raw
+                mail_ptr_map[old_off] = mcur
+                mcur += len(raw)
+            if mcur < mail_end:
+                pool[mcur:mail_end] = b"\x00" * (mail_end - mcur)
+
+            for ptr_off in range(0x30, txt_off - 3, 4):
+                val = struct.unpack_from("<I", buf, ptr_off)[0]
+                if val in mail_ptr_map:
+                    struct.pack_into("<I", buf, ptr_off, mail_ptr_map[val])
+
+    # Also patch location/move-menu strings strictly in-place at the end of pool
     if loc_start != -1:
         loc_end = len(pool)
         loc_spans = []
@@ -235,14 +312,14 @@ def patch_def_tob(data: bytes, priority_ids: Set[int] | None = None) -> bytes:
             if z == -1:
                 break
             if z > p:
-                loc_spans.append((p, pool[p:z].decode("shift_jis", errors="replace")))
+                loc_spans.append((p, pool[p:z].decode("cp932", errors="replace")))
             p = z + 1
 
         loc_map: Dict[int, int] = {}
         lcur = loc_start
         for old_off, jp_loc in loc_spans:
             en_loc = LOCATION_NAMES.get(jp_loc, jp_loc)
-            raw = en_loc.encode("shift_jis", errors="replace") + b"\x00"
+            raw = en_loc.encode("cp932", errors="replace") + b"\x00"
             if lcur + len(raw) <= loc_end:
                 pool[lcur : lcur + len(raw)] = raw
                 loc_map[old_off] = lcur
@@ -256,7 +333,7 @@ def patch_def_tob(data: bytes, priority_ids: Set[int] | None = None) -> bytes:
             if val in loc_map:
                 struct.pack_into("<I", buf, ptr_off, loc_map[val])
 
-    # Also patch <br> character profile strings strictly in-place (preserving exact byte slots)
+    # Also patch ALL character profile strings strictly in-place (preserving exact byte slots)
     prof_map = _load_profile_map()
     if prof_map:
         pos = 0
@@ -265,11 +342,11 @@ def patch_def_tob(data: bytes, priority_ids: Set[int] | None = None) -> bytes:
             if z == -1:
                 break
             raw = pool[pos:z]
-            if b"<br>" in raw:
-                jp_s = raw.decode("shift_jis", errors="replace")
+            if raw:
+                jp_s = raw.decode("cp932", errors="replace")
                 en_s = prof_map.get(jp_s)
                 if en_s:
-                    en_b = en_s.encode("shift_jis", errors="replace")
+                    en_b = en_s.encode("cp932", errors="replace")
                     if len(en_b) <= len(raw):
                         pool[pos:z] = en_b.ljust(len(raw), b"\x00")
             pos = z + 1

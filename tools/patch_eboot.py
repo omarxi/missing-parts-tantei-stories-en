@@ -70,15 +70,28 @@ EBOOT_PATCHES: List[Tuple[int, str, str, str]] = [
     (0x74518, "shift_jis", "が選択できるようになりました。", " is now selectable."),
     (0x74538, "shift_jis", "おまけ%s", "Extra:%s"),
     (0x74544, "shift_jis", "が追加されました。", " has been added."),
-    # Unread mail prompt (Shift-JIS)
+    # Unread mail prompt & in-game menu/mail/dialog UI labels (Shift-JIS)
+    (0x74668, "shift_jis", "（Ｎｏｔｈｉｎｇ）", "(Nothing)"),
     (0x746AC, "shift_jis", "まだ見ていないメールがある。", "I still have unread mail."),
     (0x746CC, "shift_jis", "とりあえず全部見ないとな・・・", "I should read them all first."),
-    # Quit / Save / Cancel dialog (Shift-JIS)
+    (0x748D8, "shift_jis", "はい", "Yes"),
+    (0x748E0, "shift_jis", "いいえ", "No"),
+    (0x74914, "shift_jis", "〈戻ﾙ〉", "<Back>"),
+    (0x7491C, "shift_jis", "中ﾆ入ﾙ", "Enter"),
+    (0x7492C, "shift_jis", "送信者：%s", "From: %s"),
+    (0x74938, "shift_jis", "件名：%s", "Subj: %s"),
+    (0x74944, "shift_jis", "中に入る", "Go In"),
+    # Quit / Save / Cancel dialog & debug labels (Shift-JIS)
     (0x771AC, "shift_jis", "終了", "Quit"),
     (0x771B4, "shift_jis", "セーブ", "Save"),
     (0x771BC, "shift_jis", "キャンセル", "Cancel"),
     (0x771C8, "shift_jis", "ゲームを終了してタイトル画面に戻りますか？", "Quit the game and return to Title?"),
+    (0x77268, "shift_jis", "変数", "Var"),
+    (0x77270, "shift_jis", "フラグ", "Flag"),
+    (0x77278, "cp932", "%s %3d:%3d(%d～%d)", "%s %3d:%3d(%d-%d)"),
+    (0x7728C, "shift_jis", "※\u3000←→：値変更\u3000\u3000Ａ：決定\u3000＿＿＿＿＿＿＿＿＿＿＿＿＿", "* L/R: Change Value   A: Confirm"),
     (0x772DC, "shift_jis", "（セーブされていません）", "(Not Saved)"),
+    (0x77324, "shift_jis", "←→ファイル選択\u3000\u3000↑↓シーン選択＿＿＿＿＿＿＿_＿＿", "L/R: Select File   U/D: Select Scene"),
     # Jukebox track titles (Shift-JIS)
     (0x76B68, "shift_jis", "福音を君に", "Glad News"),
     (0x76BF8, "shift_jis", "麗しき湖畔の城", "Lakeside Manor"),
