@@ -29,7 +29,7 @@ STS_ARCHIVES = [f"STS{i}.DAT" for i in range(1, 9)] + ["S_DEF.DAT"]
 MAO_FILES = [f"STS{i}.MAO" for i in range(1, 9)] + ["S_DEF.MAO"]
 
 
-MAX_SAY_LEN = 45
+MAX_SAY_LEN = 54
 
 
 def _load_translations(json_path: str) -> Dict[int, str]:

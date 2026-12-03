@@ -197,8 +197,9 @@ def patch_eboot_bytes(eboot_data: bytes) -> bytes:
         (0x3C63C + 0xC0, b"\x26\x00\x44\x92", b"\x08\x00\x04\x34"),  # lbu a0, 38(s2) -> ori a0, zero, 8
         (0x3C794 + 0xC0, b"\x26\x00\x11\x92", b"\x08\x00\x11\x34"),  # lbu s1, 38(s0) -> ori s1, zero, 8
         (0x3C92C + 0xC0, b"\x26\x00\x05\x92", b"\x08\x00\x05\x34"),  # lbu a1, 38(s0) -> ori a1, zero, 8
-        # Reduce normal inter-character padding in 0x3b9f4 prepass from +2px to +1px
-        # (long lines still auto-compress down to +0px without overlapping).
+        # Remove extra +2px inflation on spaces/periods/commas in 0x3b9f4 prepass so s1 is exact
+        (0x3BC24 + 0xC0, b"\x02\x00\x31\x26", b"\x00\x00\x00\x00"),  # addiu s1, s1, 2 -> nop
+        # Normal inter-character gap in 0x3b9f4 prepass: +1px (always preserved!)
         (0x3BC8C + 0xC0, b"\x02\x00\x31\x26", b"\x01\x00\x31\x26"),  # addiu s1, s1, 2 -> addiu s1, s1, 1
     ]
     for vwf_off, orig_insn, new_insn in vwf_patches:
@@ -208,53 +209,96 @@ def patch_eboot_bytes(eboot_data: bytes) -> bytes:
         else:
             raise ValueError(f"Unexpected instruction at 0x{vwf_off:x}: {buf[vwf_off:vwf_off+n].hex()}")
 
-    # Tune the game's native 9-class proportional VWF width & left-bearing initializer
-    # at 0x3a6f4..0x3a844 (preserves all 18 relocated lui/addiu pointer instructions untouched):
-    #   Class 0 (M,W,?,default): W=12, LB=1 | Class 1 (■―＿): W=15, LB=0
-    #   Class 2 (0-9,A-Z,m,w):   W=11, LB=2 | Class 3 (a-z):  W=7,  LB=4
-    #   Class 4 ((,[):           W=6,  LB=8 | Class 5 (),",'):W=4,  LB=1
-    #   Class 6 (I,i,l,j,!,:):   W=4,  LB=5 | Class 7 (sp.,): W=4,  LB=0
-    #   Class 8 (‘):             W=4,  LB=1 | Class 9:        W=0,  LB=0
-    class_vwf_words = {
-        0x3A6F4: 0x340A000C, 0x3A6F8: 0x34090001, 0x3A6FC: 0x00000000,
-        0x3A700: 0x00000000, 0x3A704: 0x00000000, 0x3A708: 0xA08A0053,
-        0x3A710: 0xA089005D, 0x3A71C: 0x3405000F, 0x3A720: 0xA0850054,
-        0x3A728: 0xA080005E, 0x3A730: 0x3403000B, 0x3A734: 0x34080002,
-        0x3A73C: 0x00000000, 0x3A740: 0x00000000, 0x3A744: 0x00000000,
-        0x3A748: 0xA0830055, 0x3A74C: 0xA088005F, 0x3A754: 0x34060007,
-        0x3A75C: 0x34080004, 0x3A764: 0x00000000, 0x3A768: 0x00000000,
-        0x3A76C: 0x00000000, 0x3A770: 0x00000000, 0x3A774: 0xA0860056,
-        0x3A778: 0x00000000, 0x3A77C: 0x00000000, 0x3A780: 0xA0880060,
-        0x3A790: 0x34060006, 0x3A794: 0x34070004, 0x3A798: 0x34090001,
-        0x3A79C: 0x00000000, 0x3A7A4: 0xA0860057, 0x3A7B0: 0xA0870058,
-        0x3A7B8: 0xA0890062, 0x3A7C4: 0xA0870059, 0x3A7D4: 0x00000000,
-        0x3A7DC: 0x00000000, 0x3A7E0: 0xA0800064, 0x3A7E8: 0x00000000,
-        0x3A7F0: 0x00000000, 0x3A7F4: 0xA087005B, 0x3A7F8: 0xA0890065,
-        0x3A808: 0xA080005C, 0x3A80C: 0xA0800066, 0x3A814: 0x34060008,
-        0x3A818: 0x34050005, 0x3A81C: 0x00000000, 0x3A820: 0x00000000,
-        0x3A824: 0xA0860061, 0x3A828: 0x00000000, 0x3A82C: 0x00000000,
-        0x3A830: 0x00000000, 0x3A834: 0x00000000, 0x3A838: 0xA0850063,
-        0x3A83C: 0x00000000, 0x3A844: 0xA087005A,
-    }
-    if buf[0x3A6F4 + 0xC0 : 0x3A6F4 + 0xC0 + 4] != b"\x21\x30\xa5\x00":
-        raise ValueError("Unexpected prologue at 0x3a6f4")
-    for va, word in class_vwf_words.items():
-        buf[va + 0xC0 : va + 0xC0 + 4] = word.to_bytes(4, "little")
+    # Install a TRUE per-character exact pixel-width VWF table (164 bytes covering Shift-JIS
+    # 0x8140..0x8197 and 0x824F..0x829A) directly inside the already-relocated 184-byte buffer
+    # at 0x74700 (pointed to by 112(s2) via relocated 0x3a758, requiring ZERO new relocations).
+    try:
+        from tools import patch_menus
+    except ImportError:
+        import patch_menus
 
-    # Replace Japanese full-justification stretching (0x3bcb0..0x3bd24) with clean English
-    # spacing + dynamic horizontal auto-fit:
-    # - Normal lines (s1 * orig_scale <= (box_w - start_x - 12) * 100): +1px spacing, orig scale
-    # - Long lines (fp * orig_scale <= usable_w * 100): +0px spacing, orig scale
-    # - Ultra-long lines: +0px spacing, scale 46(s2) down smoothly (min 55%); restored at 0x3c6b0
+    vwf_tbl = patch_menus.build_carlito_vwf_table(eboot_data)
+    assert len(vwf_tbl) == 164
+    buf[0x74700 : 0x74700 + len(vwf_tbl)] = vwf_tbl
+
+    # Replace 0x3a950..0x3a99c (only called by 0x3bc50; stops 24 bytes before relocated 0x3a9b4!)
+    # with an O(1) exact pixel-width lookup for every ASCII character in Carlito-14 MOJI_00.IMY.
+    per_char_lookup = [
+        0x8C880070,  # 0x3a950: lw    t0, 112(a0)         ; &vwf_tbl[0] (0x74700)
+        0x30A5FFFF,  # 0x3a954: andi  a1, a1, 0xffff
+        0x340A8140,  # 0x3a958: ori   t2, zero, 0x8140
+        0x00AA4823,  # 0x3a95c: subu  t1, a1, t2          ; a1 - 0x8140
+        0x2D2A0058,  # 0x3a960: sltiu t2, t1, 88
+        0x11400004,  # 0x3a964: beq   t2, zero, 0x3a978
+        0x01095821,  # 0x3a968: addu  t3, t0, t1          ; delay slot
+        0x91620000,  # 0x3a96c: lbu   v0, 0(t3)           ; exact width
+        0x03E00008,  # 0x3a970: jr    ra
+        0x00000000,  # 0x3a974: nop
+        0x340A824F,  # 0x3a978: ori   t2, zero, 0x824f
+        0x00AA4823,  # 0x3a97c: subu  t1, a1, t2          ; a1 - 0x824f
+        0x2D2A004C,  # 0x3a980: sltiu t2, t1, 76
+        0x11400004,  # 0x3a984: beq   t2, zero, 0x3a998
+        0x01095821,  # 0x3a988: addu  t3, t0, t1          ; delay slot
+        0x91620058,  # 0x3a98c: lbu   v0, 88(t3)          ; exact width
+        0x03E00008,  # 0x3a990: jr    ra
+        0x00000000,  # 0x3a994: nop
+        0x03E00008,  # 0x3a998: jr    ra                  ; fallback for JP/symbols
+        0x3402000D,  # 0x3a99c: ori   v0, zero, 13
+    ]
+    if buf[0x3A950 + 0xC0 : 0x3A950 + 0xC0 + 4] != b"\xf0\xff\xbd\x27":
+        raise ValueError("Unexpected prologue at 0x3a950")
+    for idx, word in enumerate(per_char_lookup):
+        off = 0x3A950 + idx * 4 + 0xC0
+        buf[off : off + 4] = word.to_bytes(4, "little")
+
+    # At 0x3bc58..0x3bc78 (right after jal 0x3a950), store v0 directly as exact char width
+    # and 0 as left-bearing (since every Carlito-14 glyph in MOJI_00.IMY is left-aligned at x=1).
+    store_vwf_words = [
+        0xA6820000,  # 0x3bc58: sh    v0, 0(s4)
+        0xA68000A0,  # 0x3bc5c: sh    zero, 160(s4)
+        0x00000000,  # 0x3bc60: nop
+        0x00000000,  # 0x3bc64: nop
+        0x00000000,  # 0x3bc68: nop
+        0x00000000,  # 0x3bc6c: nop
+        0x00000000,  # 0x3bc70: nop
+        0x00000000,  # 0x3bc74: nop
+        0x00000000,  # 0x3bc78: nop
+    ]
+    if buf[0x3BC58 + 0xC0 : 0x3BC58 + 0xC0 + 4] != b"\x21\x20\x52\x00":
+        raise ValueError("Unexpected instruction at 0x3bc58")
+    for idx, word in enumerate(store_vwf_words):
+        off = 0x3BC58 + idx * 4 + 0xC0
+        buf[off : off + 4] = word.to_bytes(4, "little")
+
+    # Replace Japanese full-justification stretching (0x3bcb0..0x3bd08) with anti-collision
+    # dynamic horizontal auto-fit:
+    # - Inter-character spacing 340(sp) is ALWAYS +1px (NEVER drops to 0px so letters never touch!).
+    # - Normal lines (s1 * orig_scale <= (box_w - start_x - 10) * 100): 100% native orig_scale.
+    # - Rare extra-long lines: smoothly scale 46(s2) down (clamped at >= 70%) while preserving +1px gap!
     autofit_words = [
-        0xA2400090, 0x2508FFF4, 0x1900004B, 0xAFA00154,
-        0x8FA50164, 0x34060064, 0x01060018, 0x34070001,
-        0x00004812, 0x02250018, 0x00000000, 0x00002012,
-        0x0124202A, 0x10800040, 0xAFA70154, 0xAFA00154,
-        0x03C50018, 0x00000000, 0x00002012, 0x0124202A,
-        0x10800039, 0x00000000, 0x013E001A, 0x34060037,
-        0x00002012, 0x0086382A, 0x54E00001, 0x00C02025,
-        0x10000031, 0xA644002E,
+        0xA2400090,  # 0x3bcb0: sb    zero, 144(s2)
+        0x2508FFF6,  # 0x3bcb4: addiu t0, t0, -10
+        0x34070001,  # 0x3bcb8: ori   a3, zero, 1
+        0xAFA70154,  # 0x3bcbc: sw    a3, 340(sp)       ; +1px spacing ALWAYS ON
+        0x19000049,  # 0x3bcc0: blez  t0, 0x3bde8
+        0x8FA50164,  # 0x3bcc4: lw    a1, 356(sp)       ; orig_scale
+        0x34060064,  # 0x3bcc8: ori   a2, zero, 100
+        0x01060018,  # 0x3bccc: mult  t0, a2            ; usable_w * 100
+        0x00004812,  # 0x3bcd0: mflo  t1
+        0x02250018,  # 0x3bcd4: mult  s1, a1            ; s1 * orig_scale
+        0x00000000,  # 0x3bcd8: nop
+        0x00002012,  # 0x3bcdc: mflo  a0
+        0x0124202A,  # 0x3bce0: slt   a0, t1, a0        ; usable_w*100 < s1*orig_scale?
+        0x10800040,  # 0x3bce4: beq   a0, zero, 0x3bde8 ; fits at 100% native scale!
+        0x00000000,  # 0x3bce8: nop
+        0x0131001A,  # 0x3bcec: div   t1, s1            ; new_scale = (usable_w * 100) / s1
+        0x34060046,  # 0x3bcf0: ori   a2, zero, 70      ; min_scale = 70%
+        0x00002012,  # 0x3bcf4: mflo  a0
+        0x0086382A,  # 0x3bcf8: slt   a3, a0, a2
+        0x54E00001,  # 0x3bcfc: bnel  a3, zero, 0x3bd04
+        0x00C02025,  # 0x3bd00: or    a0, a2, zero
+        0x10000038,  # 0x3bd04: b     0x3bde8
+        0xA644002E,  # 0x3bd08: sh    a0, 46(s2)        ; restored at 0x3c6b0
     ]
     if buf[0x3BCB0 + 0xC0 : 0x3BCB0 + 0xC0 + 4] != b"\x1a\x00\x09\x01":
         raise ValueError("Unexpected instruction at 0x3bcb0")

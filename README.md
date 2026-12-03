@@ -22,10 +22,11 @@ An English fan-translation patch and modding toolkit for **Missing Parts: The Ta
   - CG Gallery notebook controls (`OCG_BG.MPB`) & `Unfiled` stamp (`OCG_PT.IMY`), plus all `27` Japanese Jukebox track title graphics in `MUSTTL.DAT`
   - Animated Episode 1–6 title cards (`TIT01`–`TIT02`, `TTL1`–`TTL6`), Detective Rank report card (`RANKBASE.MPB`), and all End Credits rolls (`ROLL7_1`–`5`, `ROLL_1`/`3`/`4`/`5_6`/`8`)
   - All readable investigation graphics: Episode 5 Detective Report (`REPORT.MPB` + `22` `REPO*` overlays), Episode 6 case notes (`32` `F_NOTE_*`), search queries (`BEYOND01`–`06`), story props (`SIGNBOARD`, `SOKOKU`, `MESSENGER`, `NAMECARD`, `KERUBEROS`), all `57` DD-Net News Archive articles (`NPAST01`–`27`, `NTOP*`) + `57` zoomed browser snapshots (`SN0WEB*`/`SN1WEB*`), and `27` in-game websites (`WEB*`, including the Episode 3 lullaby, underground BBS, MagaNet directory, Unsolved Case Files, and Episode 6 Banquet Castle riddle)
-- **`EBOOT.BIN` & Engine Enhancements:**
+- **`EBOOT.BIN`, Typography & Engine Enhancements:**
   - `150` system/save/quit/unlock/mail-header/dialog/Jukebox/PSP Savedata strings translated
-  - **9-class proportional VWF** (variable-width font) + **anti-stretch / dynamic horizontal auto-fit** so English lines fit cleanly inside dialogue boxes without clipping
-  - **Baseline-aligned `MOJI_00.IMY`** font sheet (`Q, g, j, p, q, y` aligned with adjacent characters)
+  - **Custom `Carlito-14` proportional English font (`MOJI_00.IMY`)** replacing all 94 full-width ASCII glyphs (used in dialogue, speakers, choices, profiles, and mail) plus baseline-aligned, overlap-free half-width ASCII glyphs for 8px fixed-width menus (Move/location lists)
+  - **True per-character exact pixel-width VWF** (`O(1)` 164-byte lookup table in `EBOOT.BIN`) + **anti-collision auto-fit** that always preserves a `+1px` inter-character gap (minimum `70%` gentle horizontal scale on rare extra-long lines) so letters never collide or clump together
+  - **Pixel-exact multi-line dialogue box rebalancing** across `6,546` multi-line boxes (`247` script files) so `99.6%+` of dialogue lines render at crisp 100% native scale
   - Data Install override disabled (`DATA2.DAT` → `DATA2.OFF`) so unpatched Data Install files on Memory Stick don't override patched menus/fonts
 
 ---

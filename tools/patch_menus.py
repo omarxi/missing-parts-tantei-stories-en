@@ -254,9 +254,137 @@ def _swizzle_4bpp(buf: bytes, wbytes: int, h: int) -> bytes:
     return bytes(out)
 
 
+CARLITO_FONT_PATH = "/usr/share/fonts/google-carlito-fonts/Carlito-Regular.ttf"
+
+
+def _render_carlito_glyph(ch: str, font: ImageFont.FreeTypeFont, baseline_y: int = 12):
+    """Render one ASCII glyph into a 16x16 4-bit alpha grid (0..15) left-aligned at x=1.
+
+    Returns (grid_16x16_nibbles, exact_ink_width).
+    """
+    if ch == " ":
+        return [[0] * 16 for _ in range(16)], 4
+
+    tmp = Image.new("L", (24, 24), 0)
+    dr = ImageDraw.Draw(tmp)
+    dr.text((2, baseline_y), ch, font=font, fill=255, anchor="ls")
+    px = tmp.load()
+
+    # Quantize to 4-bit (0..15) with mild 0.82 gamma boost so white text pops crisply on PSP
+    nib = [[0] * 24 for _ in range(24)]
+    min_x, max_x = 24, -1
+    for y in range(16):
+        for x in range(24):
+            raw = px[x, y]
+            if raw > 0:
+                val = int(round(((raw / 255.0) ** 0.82) * 15.0))
+                val = max(0, min(15, val))
+                nib[y][x] = val
+                if val >= 2:
+                    if x < min_x:
+                        min_x = x
+                    if x > max_x:
+                        max_x = x
+
+    if max_x == -1:
+        return [[0] * 16 for _ in range(16)], 4
+
+    ink_w = max_x - min_x + 1
+    # Left-align to x=1 (1px left margin inside 16x16 cell prevents PSP bilinear bleed).
+    dst_x0 = 1 if ink_w <= 14 else 0
+    grid = [[0] * 16 for _ in range(16)]
+    for y in range(16):
+        for dx in range(ink_w):
+            tx = dst_x0 + dx
+            if 0 <= tx < 16:
+                grid[y][tx] = nib[y][min_x + dx]
+
+    adv_w = max(2, min(14, ink_w))
+    if ch in ("-", "_", "~"):
+        adv_w = max(adv_w, 5)
+    elif ch in (".", ",", ":", ";", "'", "!", "|"):
+        adv_w = max(adv_w, 2)
+    return grid, adv_w
+
+
+def _render_carlito_halfwidth(ch: str, font: ImageFont.FreeTypeFont, baseline_y: int = 12, max_w: int = 7):
+    """Render one half-width ASCII glyph strictly within an 8px fixed-width slot (ink <= 7px).
+
+    Preserves exact Carlito-14 baseline/cap-height while cleanly fitting wide letters (M, W, m, w)
+    so fixed-width 8px menus (e.g. Move menu) never overlap adjacent characters.
+    """
+    tmp = Image.new("L", (24, 24), 0)
+    dr = ImageDraw.Draw(tmp)
+    dr.text((2, baseline_y), ch, font=font, fill=255, anchor="ls")
+    px = tmp.load()
+
+    min_x, max_x = 24, -1
+    for y in range(16):
+        for x in range(24):
+            if px[x, y] >= 16:
+                if x < min_x:
+                    min_x = x
+                if x > max_x:
+                    max_x = x
+
+    grid = [[0] * 16 for _ in range(16)]
+    if max_x == -1:
+        return grid
+
+    ink_w = max_x - min_x + 1
+    strip = tmp.crop((min_x, 0, max_x + 1, 16))
+    if ink_w > max_w:
+        strip = strip.resize((max_w, 16), Image.LANCZOS)
+        ink_w = max_w
+
+    spx = strip.load()
+    dst_x0 = (8 - ink_w) // 2
+    for y in range(16):
+        for dx in range(ink_w):
+            raw = spx[dx, y]
+            if raw > 0:
+                val = int(round(((raw / 255.0) ** 0.82) * 15.0))
+                grid[y][dst_x0 + dx] = max(0, min(15, val))
+    return grid
+
+
+def build_carlito_vwf_table(eboot_bytes: bytes) -> bytes:
+    """Build the 164-byte exact per-character VWF width table for 0x74700 in EBOOT.BIN.
+
+    Layout:
+      bytes  0..87  -> Shift-JIS 0x8140..0x8197 (88 entries)
+      bytes 88..163 -> Shift-JIS 0x824F..0x829A (76 entries)
+    """
+    fpath = CARLITO_FONT_PATH if os.path.exists(CARLITO_FONT_PATH) else FONT_PATH
+    font = ImageFont.truetype(fpath, 14)
+
+    pat = struct.pack("<HHH", 0x8140, 0x8149, 0x8168)
+    idx = eboot_bytes.find(pat)
+    if idx == -1:
+        raise ValueError("Could not locate ASCII->SJIS table in EBOOT.BIN")
+    tbl_start = idx - 0x20 * 2
+
+    # Default widths for non-ASCII Shift-JIS punctuation/symbols in 0x8140..0x8197
+    vwf = bytearray([13] * 164)
+    for sj, default_w in [(0x8145, 6), (0x8163, 13), (0x815C, 14), (0x8175, 8), (0x8176, 8), (0x8177, 8), (0x8178, 8)]:
+        if 0x8140 <= sj <= 0x8197:
+            vwf[sj - 0x8140] = default_w
+
+    for code in range(0x20, 0x7F):
+        ch = chr(code)
+        sj = struct.unpack_from("<H", eboot_bytes, tbl_start + code * 2)[0]
+        _, adv_w = _render_carlito_glyph(ch, font, baseline_y=12)
+        if 0x8140 <= sj <= 0x8197:
+            vwf[sj - 0x8140] = adv_w
+        elif 0x824F <= sj <= 0x829A:
+            vwf[88 + (sj - 0x824F)] = adv_w
+
+    return bytes(vwf)
+
+
 def patch_moji00_imy(orig_bytes: bytes, eboot_bytes: bytes, moji_inb_bytes: bytes) -> bytes:
-    """Align vertical baselines of ASCII glyphs in 4bpp MOJI_00.IMY so Q/g/j/p/q/y don't float."""
-    pal_end = struct.unpack("<H", orig_bytes[4:6])[0]
+    """Replace all 94 printable ASCII glyphs in 4bpp MOJI_00.IMY with crisp Carlito-14 proportional glyphs."""
+    pal_end = 32 + struct.unpack("<H", orig_bytes[14:16])[0] * 4
     raw = _decompress_imy_raw(orig_bytes)[:131072]
     unswz = _unswizzle_4bpp(raw, 256, 512)
 
@@ -265,40 +393,38 @@ def patch_moji00_imy(orig_bytes: bytes, eboot_bytes: bytes, moji_inb_bytes: byte
         px[2 * i] = v & 0xF
         px[2 * i + 1] = v >> 4
 
-    ascii_tbl = [struct.unpack_from("<H", eboot_bytes, 0xC0CD0 + 0xC0 + 2 * i)[0] for i in range(128)]
+    pat = struct.pack("<HHH", 0x8140, 0x8149, 0x8168)
+    tbl_start = eboot_bytes.find(pat) - 0x20 * 2
     n = struct.unpack("<I", moji_inb_bytes[:4])[0]
     sj2i: Dict[int, int] = {}
     for i in range(n):
         code, idx = struct.unpack_from("<HH", moji_inb_bytes, 4 + 4 * i)
         sj2i.setdefault(code, idx)
 
-    def shift_glyph(gidx: int, dy: int) -> None:
-        if dy == 0 or gidx < 0 or gidx >= 1024:
-            return
-        gx, gy = (gidx % 32) * 16, (gidx // 32) * 16
-        cell = [[px[(gy + y) * 512 + (gx + x)] for x in range(16)] for y in range(16)]
-        for y in range(16):
-            sy = y - dy
-            for x in range(16):
-                px[(gy + y) * 512 + (gx + x)] = cell[sy][x] if 0 <= sy < 16 else 0
+    fpath = CARLITO_FONT_PATH if os.path.exists(CARLITO_FONT_PATH) else FONT_PATH
+    font = ImageFont.truetype(fpath, 14)
 
-    # Align ALL ASCII baselines to y=13 and lowercase x-heights to y=6 with zero clipping:
-    # - Q, g, j, p: shift down +1 (g/p 5..14 -> 6..15, Q/j 2..14 -> 3..15)
-    # - q, y, ',': stay at 0 (q/y 6..14 already start at x-height 6; comma descends 1px below 13)
-    # - all other ASCII (A-Z, a-z, 0-9, punct): shift up -1 (4..14 -> 3..13, 7..14 -> 6..13)
     for code in range(0x21, 0x7F):
         ch = chr(code)
-        sj = ascii_tbl[code]
-        if sj not in sj2i:
-            continue
-        gidx = sj2i[sj] - 33
-        if ch in ("Q", "g", "j", "p"):
-            dy = 1
-        elif ch in ("q", "y", ","):
-            dy = 0
-        else:
-            dy = -1
-        shift_glyph(gidx, dy)
+        grid, adv_w = _render_carlito_glyph(ch, font, baseline_y=12)
+        # 1. Replace full-width ASCII slot (used by VWF dialogue/speaker/profile/mail renderer)
+        sj = struct.unpack_from("<H", eboot_bytes, tbl_start + code * 2)[0]
+        if sj in sj2i:
+            gidx = sj2i[sj] - 33
+            if 0 <= gidx < 1024:
+                gx, gy = (gidx % 32) * 16, (gidx // 32) * 16
+                for y in range(16):
+                    row_off = (gy + y) * 512 + gx
+                    for x in range(16):
+                        px[row_off + x] = grid[y][x]
+        # 2. Also replace half-width ASCII slot (gidx = code - 0x20, used by 8px fixed-width menus!)
+        hw_grid = _render_carlito_halfwidth(ch, font, baseline_y=12, max_w=7)
+        hw_gidx = code - 0x20
+        gx, gy = (hw_gidx % 32) * 16, (hw_gidx // 32) * 16
+        for y in range(16):
+            row_off = (gy + y) * 512 + gx
+            for x in range(16):
+                px[row_off + x] = hw_grid[y][x]
 
     packed = bytearray(131072)
     for i in range(131072):
